@@ -1,6 +1,59 @@
 {
- "updated": "2026-11-28T20:57:40.616Z",
+ "updated": "2026-11-29T02:08:18.299Z",
  "items": [
+  {
+   "id": "e2898b1e1731",
+   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/guller-ve-gunahlarin-43-bolumunde-neler-oldu-43394733",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Güller ve Günahlar'ın 43. bölümünde neler oldu? Serhat'ın zamanla yarışı",
+   "snippet": "Başrollerini Cemre Baysel ile Murat Yıldırım’ın paylaştığı Kanal D’nin sevilen dizisi “Güller ve Günahlar” 43. bölümü ile ekranlardaydı...",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0b4522716333c09cfec256.jpg",
+   "video": null,
+   "published": "2026-11-28T21:19:02.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "guller-ve-gunahlar"
+    ],
+    "people": [
+     "murat-yildirim",
+     "cemre-baysel"
+    ],
+    "networks": [
+     "kanal-d"
+    ]
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/guller-ve-gunahlarin-43-bolumunde-neler-oldu-43394733",
+     "title": "Güller ve Günahlar'ın 43. bölümünde neler oldu? Serhat'ın zamanla yarışı",
+     "snippet": "Başrollerini Cemre Baysel ile Murat Yıldırım’ın paylaştığı Kanal D’nin sevilen dizisi “Güller ve Günahlar” 43. bölümü ile ekranlardaydı...",
+     "published": "2026-11-28T21:19:02.000Z",
+     "titleFa": "در قسمت ۴۳ گل‌ها و گناهان چه گذشت؟ رقابت سرهات با زمان"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b0b4522716333c09cfec256.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b0b4522716333c09cfec256.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3801",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3801",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3801",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3801"
+   ],
+   "mediaDone": true,
+   "titleFa": "پخش قسمت ۴۳ سریال گل‌ها و گناهان و رقابت سرهات با زمان",
+   "summaryFa": "قسمت چهل و سوم سریال «گل‌ها و گناهان» با نقش‌آفرینی مورات ییلدیریم و جمره بایسل از شبکه کانال دی پخش شد.",
+   "bodyFa": [
+    "سریال تلویزیونی «گل‌ها و گناهان» با بازی مورات ییلدیریم و جمره بایسل با قسمت چهل و سوم خود از شبکه کانال دی روی آنتن رفت. بر اساس گزارش‌های رسانه‌ای، این قسمت با محوریت رقابت شخصیت سرهات با زمان به تصویر کشیده شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
   {
    "id": "a58151dc051c",
    "url": "https://www.milliyet.com.tr/magazin/galeri/aras-aydin-aska-geldi-esi-melis-birkanin-yanagina-opucuk-kondurdu-7710081",
@@ -322,7 +375,8 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/daha-17nin-leylasi-ceren-ayruktan-ask-itirafi-hic-yaz-askim-olmadi-7709898",
      "title": "Daha 17'nin Leyla'sı Ceren Ayruk'tan aşk itirafı! 'Hiç yaz aşkım olmadı'",
      "snippet": "Kanal D'nin sevilen dizisi Daha 17'de Leyla karakterine hayat veren Ceren Ayruk, özel hayatına ve oyunculuk kariyerine ilişkin samimi açıklamalarda bulundu.",
-     "published": "2026-11-28T13:09:19.000Z"
+     "published": "2026-11-28T13:09:19.000Z",
+     "titleFa": "اعتراف عاشقانه از جرن آیروک، لیلای سریال «هنوز ۱۷ سالشه»! «هرگز عشق تابستانی نداشته‌ام»"
     }
    ],
    "images": [
@@ -333,7 +387,15 @@
     "https://static.milliyet.com.tr/images/common/_youtube.svg",
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "اعتراف عاشقانه جرن آیروک، بازیگر سریال «هنوز ۱۷ سالشه»: هرگز عشق تابستانی نداشته‌ام",
+   "summaryFa": "جرن آیروک، بازیگر نقش لیلا در سریال «هنوز ۱۷ سالشه»، در سخنانی درباره زندگی شخصی‌اش گفت که تاکنون تجربه عشق تابستانی نداشته است.",
+   "bodyFa": [
+    "جرن آیروک، بازیگر نقش لیلا در سریال «هنوز ۱۷ سالشه» از شبکه کانال دی، درباره زندگی شخصی و روند حرفه‌ای بازیگری خود توضیحاتی ارائه داد.",
+    "او در بخشی از صحبت‌های خود به موضوع روابط عاطفی‌اش پرداخت و بیان کرد که تا به حال هیچ‌گاه عشق تابستانی را تجربه نکرده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "7ce676c1267d",
@@ -440,7 +502,8 @@
      "url": "https://www.milliyet.com.tr/magazin/guller-ve-gunahlarda-nefes-kesen-anlar-7709879",
      "title": "Güller ve Günahlar'da nefes kesen anlar",
      "snippet": "HABER MERKEZİ - Heyecan dolu bir bölümle ekrana gelecek Güller ve Günahlar’da İlkim’i, Serhat ve Zeynep’ten intikam almak amacıyla kaçıran Sonay, bu kez Serhat’ı hayatının en zor kararlarından birini vermeye zorlayacak. Sonay’ın İlkim’le ilgili söylediği son sözler ise Serhat’ı darmadağın edecek. SE",
-     "published": "2026-11-28T12:17:50.000Z"
+     "published": "2026-11-28T12:17:50.000Z",
+     "titleFa": "لحظات نفس‌گیر در سریال گل‌ها و گناهان"
     },
     {
      "source": "hurriyet-kelebek",
@@ -448,7 +511,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/guller-ve-gunahlarda-nefes-kesen-anlar-43394382",
      "title": "Güller ve Günahlar'da nefes kesen anlar",
      "snippet": "Kanal D’nin sevilen dizisi Güller ve Günahlar, bu akşam heyecan dolu bir bölümle izleyici karşısına çıkmaya hazırlanıyor. İlkim’in kaçırılmasıyla büyük bir yıkım yaşayan Serhat, kızına ulaşabilmek için zamana karşı amansız bir mücadele verecek.",
-     "published": "2026-11-28T12:30:00.000Z"
+     "published": "2026-11-28T12:30:00.000Z",
+     "titleFa": "لحظات نفس‌گیر در سریال گل‌ها و گناهان"
     }
    ],
    "mergedIds": [
@@ -462,7 +526,26 @@
     "https://static.milliyet.com.tr/images/common/_youtube.svg",
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "لحظات نفس‌گیر در قسمت جدید سریال گل‌ها و گناهان",
+   "summaryFa": "قسمت جدید سریال «گل‌ها و گناهان» امشب از شبکه کانال دی پخش می‌شود. در این قسمت سرحد برای نجات دخترش ایلکیم که ربوده شده، وارد رقابتی سخت با زمان می‌شود.",
+   "bodyFa": [
+    "قسمت جدید سریال پرطرفدار «گل‌ها و گناهان» امشب با ماجراهایی پر از هیجان از شبکه کانال دی به روی آنتن می‌رود. داستان این قسمت حول محور ربوده شدن ایلکیم و تلاش‌های بی‌وقفه پدرش می‌چرخد؛ ماجرایی که سرحد را دچار فروپاشی روحی کرده و او را مجبور می‌سازد برای پیدا کردن و نجات دخترش، مبارزه‌ای نفس‌گیر و شتابان را در برابر زمان آغاز کند.",
+    "در این میان، بر اساس گزارش‌های منتشرشده، شخصیت سونای با هدف انتقام‌جویی از سرحد و زینیپ، اقدام به دزدیدن ایلکیم کرده است. سونای با این کار، سرحد را در برابر یکی از سخت‌ترین و پیچیده‌ترین تصمیم‌های زندگی‌اش قرار می‌دهد. همچنین ادعا شده که آخرین سخنان سونای درباره ایلکیم، سرحد را به طور کامل بهم می‌ریزد و شوک بزرگی به او وارد می‌کند."
+   ],
+   "comparison": {
+    "agree": [
+     "قسمت جدید سریال «گل‌ها و گناهان» امشب از شبکه کانال دی به روی آنتن می‌رود.",
+     "ایلکیم ربوده شده و سرحد برای رسیدن به دخترش وارد مبارزه‌ای سخت با زمان شده است."
+    ],
+    "differ": [],
+    "unconfirmed": [
+     "سونای برای انتقام از سرحد و زینیپ اقدام به ربودن ایلکیم کرده است (تنها در s1 آمده است).",
+     "سونای سرحد را مجبور به گرفتن تصمیمی بسیار سخت می‌کند و حرف‌های پایانی او سرحد را بهم می‌ریزد (تنها در s1 آمده است)."
+    ]
+   },
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "18a94ad1f55f",
@@ -535,7 +618,26 @@
      "snippet": "SHOW TV'nin sevilen dizisi 'Kızılcık Şerbeti' dün akşam yeni bölümüyle ekranlara geldi. Ömer ve Kıvılcım arasında soğuk rüzgarlar eserken, Çimen ve Emir’in evlenme haberi herkesi şoka uğrattı",
      "published": "2026-11-28T09:49:12.000Z"
     }
-   ]
+   ],
+   "videos": [
+    {
+     "provider": "youtube",
+     "id": "t16VJW309UM"
+    },
+    {
+     "provider": "youtube",
+     "id": "tEuVnM-twn8"
+    },
+    {
+     "provider": "youtube",
+     "id": "fTX1LcjlRpc"
+    },
+    {
+     "provider": "youtube",
+     "id": "1cYz5VigVkA"
+    }
+   ],
+   "mediaDone": true
   },
   {
    "id": "4e5a52e6ac82",
@@ -949,7 +1051,16 @@
      "snippet": "EMRE Aydın, söz ve müziği kendisine ait yeni şarkısı ‘Bul Beni’yi dinleyiciyle buluşturdu.",
      "published": "2026-11-28T06:29:39.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b0a74d108488df397511d93.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b0a74d108488df397511d93.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3801",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3801",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3801",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3801"
+   ],
+   "mediaDone": true
   },
   {
    "id": "4c4d16fe8e32",
