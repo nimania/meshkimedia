@@ -298,7 +298,9 @@
     "editorial:dubbed-30:0",
     "slot:2026-11-29:0",
     "editorial:dubbed-31:0",
-    "slot:2026-11-29:1"
+    "slot:2026-11-29:1",
+    "editorial:original-16:3",
+    "slot:2026-11-29:2"
   ],
   "contentHashes": [
     "7452641fdade7a791eef4f0d",
@@ -425,7 +427,8 @@
     "f104f76e902c9175136254da",
     "66336b5dc1a6c3e4a5f71b65",
     "c9d2e43f964132b4c903bde7",
-    "add75077401066e2eff38cdf"
+    "add75077401066e2eff38cdf",
+    "76a960c81e8421eacbb6f886"
   ],
   "lastSubjects": {
     "episode:1": "2026-11-09",
@@ -467,9 +470,10 @@
     "episode:14": "2026-11-29",
     "episode:15": "2026-11-29",
     "poll:speculation": "2026-11-23",
-    "poll:partnership": "2026-11-26"
+    "poll:partnership": "2026-11-26",
+    "episode:16": "2026-11-29"
   },
-  "updated": "2026-11-29T16:07:38.620Z",
+  "updated": "2026-11-29T19:23:07.231Z",
   "youtubeSources": {},
   "engagementReceipts": {
     "engagement:quiz:actor:ayca-aysin-turan": {
