@@ -296,7 +296,9 @@
     "pavaraghi:dubbed-37",
     "pavaraghi:dubbed-38",
     "editorial:dubbed-30:0",
-    "slot:2026-11-29:0"
+    "slot:2026-11-29:0",
+    "editorial:dubbed-31:0",
+    "slot:2026-11-29:1"
   ],
   "contentHashes": [
     "7452641fdade7a791eef4f0d",
@@ -422,7 +424,8 @@
     "010fd76d2e0c15c53c84f197",
     "f104f76e902c9175136254da",
     "66336b5dc1a6c3e4a5f71b65",
-    "c9d2e43f964132b4c903bde7"
+    "c9d2e43f964132b4c903bde7",
+    "add75077401066e2eff38cdf"
   ],
   "lastSubjects": {
     "episode:1": "2026-11-09",
@@ -462,11 +465,11 @@
     "poll:character": "2026-11-19",
     "episode:13": "2026-11-28",
     "episode:14": "2026-11-29",
-    "episode:15": "2026-11-26",
+    "episode:15": "2026-11-29",
     "poll:speculation": "2026-11-23",
     "poll:partnership": "2026-11-26"
   },
-  "updated": "2026-11-29T10:32:55.903Z",
+  "updated": "2026-11-29T16:07:38.620Z",
   "youtubeSources": {},
   "engagementReceipts": {
     "engagement:quiz:actor:ayca-aysin-turan": {
