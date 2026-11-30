@@ -303,7 +303,10 @@
     "slot:2026-11-29:2",
     "pavaraghi:dubbed-39",
     "editorial:original-17:0",
-    "slot:2026-11-30:0"
+    "slot:2026-11-30:0",
+    "engagement:poll:actors",
+    "engagement-day:2026-11-30",
+    "slot:2026-11-30:3"
   ],
   "contentHashes": [
     "7452641fdade7a791eef4f0d",
@@ -476,9 +479,10 @@
     "episode:15": "2026-11-29",
     "poll:speculation": "2026-11-23",
     "poll:partnership": "2026-11-26",
-    "episode:16": "2026-11-29"
+    "episode:16": "2026-11-29",
+    "poll:actors": "2026-11-30"
   },
-  "updated": "2026-11-30T11:46:40.460Z",
+  "updated": "2026-11-30T20:03:08.980Z",
   "youtubeSources": {},
   "engagementReceipts": {
     "engagement:quiz:actor:ayca-aysin-turan": {
@@ -627,6 +631,13 @@
       "url": "https://t.me/ehtemalaneshgheh/159",
       "poll_id": "5789531067929068517",
       "date": "2026-11-28"
+    },
+    "engagement:poll:actors": {
+      "channel": "@ehtemalaneshgheh",
+      "message_id": 167,
+      "url": "https://t.me/ehtemalaneshgheh/167",
+      "poll_id": "5794383513390156269",
+      "date": "2026-11-30"
     }
   }
 }
