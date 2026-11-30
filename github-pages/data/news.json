@@ -1,6 +1,325 @@
 {
- "updated": "2026-11-30T11:42:34.196Z",
+ "updated": "2026-11-30T19:59:41.140Z",
  "items": [
+  {
+   "id": "b47592f61102",
+   "url": "https://www.sozcu.com.tr/unlu-isim-19-kilo-verdi-degisimini-anlatirken-gozyaslarina-boguldu-p385660",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Ünlü isim 19 kilo verdi! Değişimini anlatırken gözyaşlarına boğuldu",
+   "snippet": "İngiliz televizyon yıldızı Lauren Goodger, son 6-7 ayda verdiği 19 kilonun ardından yaşadığı değişimi anlattı. Haftada o...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/kazakjpg-4jfRkWsrTE2vxwT-DB5exA.jpg",
+   "video": null,
+   "published": "2026-11-30T15:41:23.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/unlu-isim-19-kilo-verdi-degisimini-anlatirken-gozyaslarina-boguldu-p385660",
+     "title": "Ünlü isim 19 kilo verdi! Değişimini anlatırken gözyaşlarına boğuldu",
+     "snippet": "İngiliz televizyon yıldızı Lauren Goodger, son 6-7 ayda verdiği 19 kilonun ardından yaşadığı değişimi anlattı. Haftada o...",
+     "published": "2026-11-30T15:41:23.000Z"
+    }
+   ]
+  },
+  {
+   "id": "89e7d268e9f3",
+   "url": "https://www.haberturk.com/magazin/foto/dorukhan-tokoz-den-helin-kandemir-e-romantik-surpriz-3931289",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "Romantik jest",
+   "snippet": "Trendyol 1. Lig ekibi Fatih Karagümrük'te forma giyen milli futbolcu Dorukhan Toköz, oyuncu sevgilisi Helin Kandemir'e çiçek buketiyle romantik bir sürpriz yaptı",
+   "image": "https://im.haberturk.com/l/2026/11/30/ver1796053075/3931289/jpg/1920x1080",
+   "video": null,
+   "published": "2026-11-30T15:38:01.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [
+     "helin-kandemir"
+    ],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/foto/dorukhan-tokoz-den-helin-kandemir-e-romantik-surpriz-3931289",
+     "title": "Romantik jest",
+     "snippet": "Trendyol 1. Lig ekibi Fatih Karagümrük'te forma giyen milli futbolcu Dorukhan Toköz, oyuncu sevgilisi Helin Kandemir'e çiçek buketiyle romantik bir sürpriz yaptı",
+     "published": "2026-11-30T15:38:01.000Z"
+    }
+   ],
+   "mediaDone": true
+  },
+  {
+   "id": "da2aa31206b8",
+   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/uzak-sehirde-ask-baskadir-43396464",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Uzak Şehir'de aşk başkadır!",
+   "snippet": "Kanal D’nin fenomen dizisi Uzak Şehir, bu akşam heyecan dolu bir bölümle ekrana gelecek. Bölüme, Kartal’ı konağa yemeğe davet edeceğini söyleyen Cihan’a Alya’nın sarıldığı anlar damga vuracak.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0d85e491770ee9b57de931.jpg",
+   "video": null,
+   "published": "2026-11-30T14:19:00.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "uzak-sehir"
+    ],
+    "people": [],
+    "networks": [
+     "kanal-d"
+    ]
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/uzak-sehirde-ask-baskadir-43396464",
+     "title": "Uzak Şehir'de aşk başkadır!",
+     "snippet": "Kanal D’nin fenomen dizisi Uzak Şehir, bu akşam heyecan dolu bir bölümle ekrana gelecek. Bölüme, Kartal’ı konağa yemeğe davet edeceğini söyleyen Cihan’a Alya’nın sarıldığı anlar damga vuracak.",
+     "published": "2026-11-30T14:19:00.000Z"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b0d85e491770ee9b57de931.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b0d85e491770ee9b57de931.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3801",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3801",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3801",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3801"
+   ],
+   "mediaDone": true
+  },
+  {
+   "id": "4e6cdfd49ea0",
+   "url": "https://www.sozcu.com.tr/6-yillik-iliski-bitti-sila-dan-ayrilikla-ilgili-ilk-aciklama-p385647",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "6 yıllık ilişki bitti: Sıla'dan ayrılıkla ilgili ilk açıklama",
+   "snippet": "Sıla Gençoğlu ile oyuncu İlker Kaleli'nin 6 yıldır süren ilişkisi sona erdi. Bir süredir yaşadıkları sorunları aşamayan ...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/919jpg-qgrbowbNQ0ahSt-aYjxibA.jpg",
+   "video": null,
+   "published": "2026-11-30T13:59:39.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/6-yillik-iliski-bitti-sila-dan-ayrilikla-ilgili-ilk-aciklama-p385647",
+     "title": "6 yıllık ilişki bitti: Sıla'dan ayrılıkla ilgili ilk açıklama",
+     "snippet": "Sıla Gençoğlu ile oyuncu İlker Kaleli'nin 6 yıldır süren ilişkisi sona erdi. Bir süredir yaşadıkları sorunları aşamayan ...",
+     "published": "2026-11-30T13:59:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "4beedb14e67f",
+   "url": "https://www.milliyet.com.tr/magazin/hadiseden-mustafa-sarigul-iddiasina-yanit-avukati-araciligiyla-aciklama-yapti-7711173",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Hadise'den Mustafa Sarıgül iddiasına yanıt! Avukatı aracılığıyla açıklama yaptı",
+   "snippet": "HABER MERKEZİ - Sosyal medya fenomeni Testo Taylan'ın bağımsız Erzincan Milletvekili Mustafa Sarıgül'ün evine gerçekleştirdiği ziyarete ilişkin açıklamaları, ünlü şarkıcı Hadise'yi magazin gündemine taşıdı. Taylan'ın sözlerinin ardından Hadise'nin Mustafa Sarıgül'ün evinde konakladığı yönündeki iddialara şarkıcının avukatı Orhan Erol Müezzinoğlu'ndan yanıt geldi. Sefo'dan 30 milyon TL'lik köy evi iddiasına esprili yanıt: Sekiz veririm KONAKLAMA İDDİASINI YALANLADI Ünlü şarkıcının 19 Haziran 2025",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b0d7cfad314da6ed517cdd4.jpg",
+   "video": null,
+   "published": "2026-11-30T13:43:47.000Z",
+   "scope": "general",
+   "kind": "rumor",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/hadiseden-mustafa-sarigul-iddiasina-yanit-avukati-araciligiyla-aciklama-yapti-7711173",
+     "title": "Hadise'den Mustafa Sarıgül iddiasına yanıt! Avukatı aracılığıyla açıklama yaptı",
+     "snippet": "HABER MERKEZİ - Sosyal medya fenomeni Testo Taylan'ın bağımsız Erzincan Milletvekili Mustafa Sarıgül'ün evine gerçekleştirdiği ziyarete ilişkin açıklamaları, ünlü şarkıcı Hadise'yi magazin gündemine taşıdı. Taylan'ın sözlerinin ardından Hadise'nin Mustafa Sarıgül'ün evinde konakladığı yönündeki iddi",
+     "published": "2026-11-30T13:43:47.000Z"
+    }
+   ]
+  },
+  {
+   "id": "7b77391287a9",
+   "url": "https://www.milliyet.com.tr/magazin/demet-sener-ve-ibrahim-kutluayin-en-gururlu-gunu-mac-sonunda-duygusal-anlar-7711161",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Demet Şener ve İbrahim Kutluay'ın en gururlu günü! Maç sonunda duygusal anlar",
+   "snippet": "HABER MERKEZİ - Ünlü manken Demet Şener ile eski milli basketbolcu İbrahim Kutluay'ın oğlu Ömer Kutluay, babasının izinden gidiyor. Eğitimini ve basketbol kariyerini İspanya'da sürdüren 17 yaşındaki genç sporcu, milli formayla ailesine büyük bir gurur yaşattı. 17 YAŞINDA MİLLİ FORMAYI GİYDİ A Milli Basketbol Takımı formasıyla ilk resmi maçına İzlanda karşısında çıkan Ömer Kutluay, mücadelede ilk sayısını da kaydetti. Genç basketbolcunun bu özel gününde annesi Demet Şener ve babası İbrahim Kutlua",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b0d79e4d314da6ed517cdae.jpg",
+   "video": null,
+   "published": "2026-11-30T13:28:42.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/demet-sener-ve-ibrahim-kutluayin-en-gururlu-gunu-mac-sonunda-duygusal-anlar-7711161",
+     "title": "Demet Şener ve İbrahim Kutluay'ın en gururlu günü! Maç sonunda duygusal anlar",
+     "snippet": "HABER MERKEZİ - Ünlü manken Demet Şener ile eski milli basketbolcu İbrahim Kutluay'ın oğlu Ömer Kutluay, babasının izinden gidiyor. Eğitimini ve basketbol kariyerini İspanya'da sürdüren 17 yaşındaki genç sporcu, milli formayla ailesine büyük bir gurur yaşattı. 17 YAŞINDA MİLLİ FORMAYI GİYDİ A Milli ",
+     "published": "2026-11-30T13:28:42.000Z"
+    }
+   ]
+  },
+  {
+   "id": "1750f25eb6b9",
+   "url": "https://www.sozcu.com.tr/kizilcik-serbeti-ne-bir-oyuncu-daha-katildi-karakteri-belli-oldu-p385631",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Kızılcık Şerbeti'ne bir oyuncu daha katıldı: Karakteri belli oldu",
+   "snippet": "Show TV'nin sevilen dizisi Kızılcık Şerbeti'nin kadrosuna yeni bir isim dahil oldu. 150. bölüme doğru ilerleyen dizide G...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/kizilcikserbetiyenioyuncujpg-bbgX6TRrHE2unAlUZzo-Gg.jpg",
+   "video": null,
+   "published": "2026-11-30T13:03:54.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "kizilcik-serbeti"
+    ],
+    "people": [],
+    "networks": [
+     "show-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/kizilcik-serbeti-ne-bir-oyuncu-daha-katildi-karakteri-belli-oldu-p385631",
+     "title": "Kızılcık Şerbeti'ne bir oyuncu daha katıldı: Karakteri belli oldu",
+     "snippet": "Show TV'nin sevilen dizisi Kızılcık Şerbeti'nin kadrosuna yeni bir isim dahil oldu. 150. bölüme doğru ilerleyen dizide G...",
+     "published": "2026-11-30T13:03:54.000Z"
+    }
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/kizilcikserbetiyenioyuncujpg-bbgX6TRrHE2unAlUZzo-Gg.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/kizilcikserbetiyenioyuncujpg-bbgX6TRrHE2unAlUZzo-Gg.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/kizilcik-serbetine-bir-oyuncu-daha-katildi-karakteri-belli-oldu-2jpg-Msdhw3E0Z0mSB-7XBAJCDQ.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/kizilcik-serbetine-bir-oyuncu-daha-katildi-karakteri-belli-oldu-1jpg-hNr-Ae99F0a2-x-p_4IDXA.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/439jpg-iLdU-32bx0GsDs0ciFAuRQ.jpg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true
+  },
+  {
+   "id": "b71370566a5f",
+   "url": "https://www.milliyet.com.tr/magazin/mert-ramazan-demir-ilk-kez-bir-donem-hikayesinde-yer-aliyorum-7711053",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Mert Ramazan Demir: İlk kez bir dönem hikayesinde yer alıyorum",
+   "snippet": "HABER MERKEZİ - İlk kez bir dönem hikâyesinde rol aldığını belirten Mert Ramazan Demir, Susuz Yaz’ın zamansız insan hikâyesine dikkat çekti. “GERÇEK VE ZAMANSIZ” Dönem işlerinde dilin ve tavrın önemine değinen başarılı oyuncu, şöyle konuştu; “İlk kez bir dönem hikâyesinde yer alıyorum. Dönem hikâyesi olduğu için işin dilini ve tavrını günümüzden biraz ayrıştırmak gerekiyor. Ancak Susuz Yaz, insan psikolojisini o kadar gerçek ve zamansız bir yerden ele alıyor ki dönemden bağımsız olarak günümüzde",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b0d6b0ed314da6ed517cd35.jpg",
+   "video": null,
+   "published": "2026-11-30T12:56:54.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/mert-ramazan-demir-ilk-kez-bir-donem-hikayesinde-yer-aliyorum-7711053",
+     "title": "Mert Ramazan Demir: İlk kez bir dönem hikayesinde yer alıyorum",
+     "snippet": "HABER MERKEZİ - İlk kez bir dönem hikâyesinde rol aldığını belirten Mert Ramazan Demir, Susuz Yaz’ın zamansız insan hikâyesine dikkat çekti. “GERÇEK VE ZAMANSIZ” Dönem işlerinde dilin ve tavrın önemine değinen başarılı oyuncu, şöyle konuştu; “İlk kez bir dönem hikâyesinde yer alıyorum. Dönem hikâyes",
+     "published": "2026-11-30T12:56:54.000Z"
+    }
+   ]
+  },
+  {
+   "id": "388c2d98eb77",
+   "url": "https://www.haberturk.com/magazin/foto/leonardo-dicaprio-yeniden-brad-pitt-le-ayni-filmde-oynamak-istemiyor-3931242",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "Bu kez reddetti",
+   "snippet": "Leonardo DiCaprio, 'Bir Zamanlar... Hollywood'da'nın devam filminde yeniden Brad Pitt'le başrolleri paylaşmak istemedi. Rolü reddetmesinin sebebi Pitt değil, giyeceği özel kostümdü",
+   "image": "https://im.haberturk.com/l/2026/11/30/ver1796042767/3931242/jpg/1920x1080",
+   "video": null,
+   "published": "2026-11-30T12:37:18.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/foto/leonardo-dicaprio-yeniden-brad-pitt-le-ayni-filmde-oynamak-istemiyor-3931242",
+     "title": "Bu kez reddetti",
+     "snippet": "Leonardo DiCaprio, 'Bir Zamanlar... Hollywood'da'nın devam filminde yeniden Brad Pitt'le başrolleri paylaşmak istemedi. Rolü reddetmesinin sebebi Pitt değil, giyeceği özel kostümdü",
+     "published": "2026-11-30T12:37:18.000Z"
+    }
+   ]
+  },
+  {
+   "id": "1353c96cfd38",
+   "url": "https://www.sozcu.com.tr/tarkan-abu-dabi-de-12-bin-kisiye-konser-verdi-sahne-tarziyla-goz-kamastirdi-p385605",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Tarkan Abu Dabi'de 12 bin kişiye konser verdi: Sahne tarzıyla göz kamaştırdı",
+   "snippet": "Megastar Tarkan, Abu Dabi'de verdiği konserde binlerce hayranıyla buluştu. Etihad Arena'da gerçekleşen geceden kareleri ...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/tarkan-abu-dabide-12-bin-kisiye-konser-verdi-sahne-tarziyla-goz-kamastirdi2png-AzP7mNchZEOA_kHALB1wtQ.png",
+   "video": null,
+   "published": "2026-11-30T11:56:00.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/tarkan-abu-dabi-de-12-bin-kisiye-konser-verdi-sahne-tarziyla-goz-kamastirdi-p385605",
+     "title": "Tarkan Abu Dabi'de 12 bin kişiye konser verdi: Sahne tarzıyla göz kamaştırdı",
+     "snippet": "Megastar Tarkan, Abu Dabi'de verdiği konserde binlerce hayranıyla buluştu. Etihad Arena'da gerçekleşen geceden kareleri ...",
+     "published": "2026-11-30T11:56:00.000Z"
+    }
+   ]
+  },
   {
    "id": "523c9adeee72",
    "url": "https://www.haberturk.com/magazin/birol-guven-turkiye-yi-tanitan-12-mini-dizi-7-milyara-yakin-izlendi-3931013",
@@ -56,7 +375,18 @@
      "title": "Sinema Genel Müdürü Birol Güven: 2027 sinemada destek bütçesi yüzde 36 artırıldı",
      "snippet": "Kültür ve Turizm Bakanlığı Sinema Genel Müdürü Birol Güven, 2027 yılı sinema destek bütçesinin yüzde 36 artırıldığını açıkladı. Türkiye’nin müzelerini, ören yerlerini ve kültürel değerlerini anlatan dizilere destek verileceğini belirten Güven, ülke tanıtımı için hazırlanan 12 mini dizinin 7 milyara ",
      "published": "2026-11-30T11:14:00.000Z"
+    },
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/2027-sinema-destek-butcesi-yuzde-36-artirildi-7711042",
+     "title": "2027 sinema destek bütçesi yüzde 36 artırıldı",
+     "snippet": "HABER MERKEZİ - Kültür ve Turizm Bakanlığı Sinema Genel Müdürü Birol Güven, Kazakistan’ın başkenti Astana’da düzenlenen Türk Film Günleri kapsamında açıklamalarda bulundu. Güven, 2027 yılı sinema destek bütçesinin yüzde 36 artırıldığını, dizi sektörüne yönelik devlet desteklerinin de yakında açıklan",
+     "published": "2026-11-30T11:48:29.000Z"
     }
+   ],
+   "mergedIds": [
+    "7b425338d500"
    ]
   },
   {
@@ -987,6 +1317,35 @@
    ]
   },
   {
+   "id": "2f4555f29b22",
+   "url": "https://www.hurriyet.com.tr/kelebek/hayat/sila-ile-ilker-kaleli-ayrildi-aciklama-geldi-43395615",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Sıla ile İlker Kaleli ayrıldı... Açıklama geldi",
+   "snippet": "Pop müziğin sevilen seslerinden Sıla ile ünlü oyuncu İlker Kaleli, yaklaşık 6 yıldır devam eden beraberliklerini noktaladı. Sıla yaptığı açıklamada, 'İlker Kaleli’yle altı yıldır sürdürdüğümüz ilişkimizi, karşılıklı anlayış ve saygı çerçevesinde, ortak bir kararla sonlandırdık.' ifadelerini kullandı.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0cfb23e4260a756c078d31.jpg",
+   "video": null,
+   "published": "2026-11-30T04:27:00.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/hayat/sila-ile-ilker-kaleli-ayrildi-aciklama-geldi-43395615",
+     "title": "Sıla ile İlker Kaleli ayrıldı... Açıklama geldi",
+     "snippet": "Pop müziğin sevilen seslerinden Sıla ile ünlü oyuncu İlker Kaleli, yaklaşık 6 yıldır devam eden beraberliklerini noktaladı. Sıla yaptığı açıklamada, 'İlker Kaleli’yle altı yıldır sürdürdüğümüz ilişkimizi, karşılıklı anlayış ve saygı çerçevesinde, ortak bir kararla sonlandırdık.' ifadelerini kullandı",
+     "published": "2026-11-30T04:27:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "4249baba2699",
    "url": "https://www.milliyet.com.tr/magazin/sonayin-plani-ters-tepti-7710608",
    "source": "milliyet-magazin",
@@ -1088,7 +1447,18 @@
      "title": "‘İlk kez dönem hikâyesinde yer alıyorum’",
      "snippet": "Mert Ramazan Demir, Kanal D’nin, Necati Cumalı’nın aynı adlı eserinden uyarlanan yeni dizisi ‘Susuz Yaz’la ilgili konuştu. Projenin zamansız insan hikâyesine dikkat çeken oyuncu, “İlk kez bir dönem hikâyesinde yer alıyorum. Dönem hikâyesi olduğu için işin dilini ve tavrını günümüzden biraz ayrıştırm",
      "published": "2026-11-30T04:01:24.000Z"
+    },
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/mert-ramazan-demir-ilk-kez-bir-donem-hikayesinde-yer-aliyorum-43396269",
+     "title": "Mert Ramazan Demir: İlk kez bir dönem hikayesinde yer alıyorum",
+     "snippet": "Kanal D’nin, Necati Cumalı’nın aynı adlı eserinden uyarlanan yeni dizisi Susuz Yaz, 1 Aralık Salı günü ekran macerasına başlayacak. Dizide Osman karakterine hayat veren Mert Ramazan Demir, hem projeye hem de hikâyeye ilişkin samimi açıklamalarda bulundu.",
+     "published": "2026-11-30T12:28:00.000Z"
     }
+   ],
+   "mergedIds": [
+    "35295cd7c2d1"
    ]
   },
   {
@@ -11220,53 +11590,6 @@
    "aiTries": 1
   },
   {
-   "id": "1f4c0d192fb7",
-   "url": "https://www.sozcu.com.tr/10-yildir-bugunu-bekliyorlardi-mustakbel-esi-kapida-karsiladi-p384357",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "10 yıldır bugünü bekliyorlardı: Müstakbel eşi kapıda karşıladı",
-   "snippet": "Derya Uluğ ile Asil Gök, 10 yıllık birlikteliklerini evlilikle taçlandırmaya hazırlanıyor. Düğün günü gelen şarkıcıyı ot...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/10-yildir-bugunu-bekliyorlardi-mustakbel-esi-kapida-karsiladipng-TnogFK4dkUumGgYqJAueuA.png",
-   "video": null,
-   "published": "2026-11-25T13:10:22.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/10-yildir-bugunu-bekliyorlardi-mustakbel-esi-kapida-karsiladi-p384357",
-     "title": "10 yıldır bugünü bekliyorlardı: Müstakbel eşi kapıda karşıladı",
-     "snippet": "Derya Uluğ ile Asil Gök, 10 yıllık birlikteliklerini evlilikle taçlandırmaya hazırlanıyor. Düğün günü gelen şarkıcıyı ot...",
-     "published": "2026-11-25T13:10:22.000Z",
-     "titleFa": "ده سال است منتظر امروز بودند: همسر آینده در ورودی به استقبال آمد"
-    }
-   ],
-   "images": [
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/10-yildir-bugunu-bekliyorlardi-mustakbel-esi-kapida-karsiladipng-TnogFK4dkUumGgYqJAueuA.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/10-yildir-bugunu-bekliyorlardi-mustakbel-esi-kapida-karsiladipng-TnogFK4dkUumGgYqJAueuA.png?w=1270&h=675&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/derya-ulug-esipng-NGjKGbwYM0G6TBXBlsMM9A.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/yeni-proje-30png-OxDLMd73FUyRvKCkN9JOWA.png?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/yeni-proje-97png-4RO-HpQyLEO6CCiT5VjcRQ.png?w=288&h=162&mode=crop&scale=both"
-   ],
-   "mediaDone": true,
-   "titleFa": "دریا اولوغ و اصل گوک پس از ۱۰ سال رابطه ازدواج می‌کنند",
-   "summaryFa": "دریا اولوغ و اصل گوک پس از ده سال رابطه آماده ازدواج می‌شوند و خواننده در روز عروسی در ورودی هتل مورد استقبال نامزدش قرار گرفت.",
-   "bodyFa": [
-    "دریا اولوغ و اصل گوک پس از ده سال رابطه عاطفی، اکنون آماده می‌شوند تا زندگی مشترک خود را آغاز کنند و این زوج تصمیم به ازدواج گرفته‌اند.",
-    "در روز برگزاری مراسم، دریا اولوغ برای شرکت در عروسی وارد هتل شد و اصل گوک در ورودی هتل به استقبال او رفت. جزئیات این شب مورد توجه مخاطبان قرار گرفته است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
    "id": "86e193e82dc3",
    "url": "https://www.sozcu.com.tr/sifir-bir-in-cihat-i-yeralti-na-geliyor-onur-akbay-in-ilk-aciklamasi-dikkat-cekti-p384351",
    "source": "sozcu-magazin",
@@ -11317,100 +11640,6 @@
    "bodyFa": [
     "سریال «زیرزمین» که نقش‌های اصلی آن را اوراز کایگیلاراوغلو، دوریم اوزکان و دنیز جان آکتاش ایفا می‌کنند، بازیگر جدیدی را به کادر خود افزوده است. انور آکبای که پیش‌تر با بازی در نقش «جهاد» در سریال Sıfır Bir شناخته شده بود، با نقش «بهرام» به این مجموعه پیوسته است.",
     "طبق گزارش‌های منتشرشده، شخصیت بهرام قرار است برای نخستین بار امشب وارد داستان سریال شود و انتظار می‌رود که با شخصیت‌های «بوزو» و «روزگار» به تقابل بپردازد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "a46954c5855d",
-   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/36-yasinda-olen-unlu-oyuncunun-her-seyi-tek-evladina-kaldi-43390546",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "36 yaşında ölen ünlü oyuncunun her şeyi tek evladına kaldı",
-   "snippet": "Genç yaşta ünlenip, kazandığı bu ünün getirdiği ağırlığı zorlukta taşıyan, hayatının ilerleyen dönemlerinde yaşadığı büyük acıları ve bunalımları da tüm samimiyetiyle hayranlarıyla paylaşan yıldız oyuncu ağustos ayında hayatını kaybetmiş, ailesini ve hayranlarını yasa boğmuştu.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b06af9d3516f14679cccbc5.jpg",
-   "video": null,
-   "published": "2026-11-25T12:19:30.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/36-yasinda-olen-unlu-oyuncunun-her-seyi-tek-evladina-kaldi-43390546",
-     "title": "36 yaşında ölen ünlü oyuncunun her şeyi tek evladına kaldı",
-     "snippet": "Genç yaşta ünlenip, kazandığı bu ünün getirdiği ağırlığı zorlukta taşıyan, hayatının ilerleyen dönemlerinde yaşadığı büyük acıları ve bunalımları da tüm samimiyetiyle hayranlarıyla paylaşan yıldız oyuncu ağustos ayında hayatını kaybetmiş, ailesini ve hayranlarını yasa boğmuştu.",
-     "published": "2026-11-25T12:19:30.000Z",
-     "titleFa": "تمام دارایی بازیگر مشهور که در ۳۶ سالگی درگذشت برای تنها فرزندش باقی ماند"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b06af9d3516f14679cccbc5.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b06af9d3516f14679cccbc5.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3761",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3761",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3761",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3761"
-   ],
-   "mediaDone": true,
-   "titleFa": "ارثیه بازیگر ۳۶ ساله متوفی به تنها فرزندش رسید",
-   "summaryFa": "یک بازیگر مشهور که در سن ۳۶ سالگی در ماه اوت درگذشته بود، تمام دارایی خود را برای تنها فرزندش به ارث گذاشت.",
-   "bodyFa": [
-    "یک بازیگر مشهور که در سنین جوانی به شهرت رسیده بود و در دوران زندگی‌اش با دشواری‌های شهرت، دردهای بزرگ و افسردگی دست‌وپنجه نرم کرده و آن‌ها را با طرفدارانش به اشتراک گذاشته بود، در ماه اوت دار فانی را وداع گفت و خانواده و هوادارانش را در اندوه فرو برد.",
-    "بر اساس اطلاعات منتشرشده، تمام دارایی و اموال این هنرمند ۳۶ ساله پس از درگذشت به تنها فرزندش واگذار شده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "ce3ed6653902",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/hande-ercel-33-yasinda-elbisesi-ayri-pastasi-ayri-begenildi-7707645",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Hande Erçel 33 yaşında! Elbisesi ayrı pastası ayrı beğenildi",
-   "snippet": "Hande Erçel, 33'üncü yaşını arkadaşlarıyla birlikte kutladı. Doğum günü partisinden kareleri sosyal medya hesabından paylaşan ünlü oyuncu, siyah-beyaz püsküllü elbisesi, doğal makyajı ve çiçeklerle süslenen pastasıyla dikkat çekti.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b06aa821c3369444cf1e600.jpg",
-   "video": null,
-   "published": "2026-11-25T11:51:35.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/hande-ercel-33-yasinda-elbisesi-ayri-pastasi-ayri-begenildi-7707645",
-     "title": "Hande Erçel 33 yaşında! Elbisesi ayrı pastası ayrı beğenildi",
-     "snippet": "Hande Erçel, 33'üncü yaşını arkadaşlarıyla birlikte kutladı. Doğum günü partisinden kareleri sosyal medya hesabından paylaşan ünlü oyuncu, siyah-beyaz püsküllü elbisesi, doğal makyajı ve çiçeklerle süslenen pastasıyla dikkat çekti.",
-     "published": "2026-11-25T11:51:35.000Z",
-     "titleFa": "هانده ارچل ۳۳ ساله شد! هم لباس و هم کیکش مورد پسند واقع شد"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b06aa821c3369444cf1e600.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b06aa821c3369444cf1e600.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "جشن تولد ۳۳ سالگی هانده ارچل با حضور دوستان",
-   "summaryFa": "هانده ارچل سی و سومین سالگرد تولد خود را در کنار دوستانش جشن گرفت. او تصاویری از این مهمانی را در صفحه اجتماعی خود منتشر کرد.",
-   "bodyFa": [
-    "هانده ارچل، بازیگر سرشناس، تولد ۳۳ سالگی خود را جشن گرفت. این مراسم با حضور دوستانش برگزار شد و تصاویر آن در حساب کاربری او در شبکه‌های اجتماعی بازنشر یافت.",
-    "در این مهمانی، ظاهر او شامل لباس مشکی و سفید ریش‌دار و آرایش طبیعی و همچنین کیک تزئین‌شده با گل، توجه مخاطبان را به خود جلب کرد."
    ],
    "ai": true,
    "aiTries": 1
@@ -11516,140 +11745,6 @@
    "aiTries": 1
   },
   {
-   "id": "7bcf31cafbd4",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/hailey-bieber-30-yasina-girdi-esi-justin-bieber-ile-dudak-dudaga-poz-7707770",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Hailey Bieber 30 yaşına girdi! Eşi Justin Bieber ile dudak dudağa poz",
-   "snippet": "Hailey Bieber, 30'uncu yaşına özel fotoğraflarını sosyal medya hesabından paylaştı. Ünlü model paylaşımında eşi Justin Bieber ile romantik karelerine de yer verdi.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b06c91bc00aca18cb4b0e08.jpg",
-   "video": null,
-   "published": "2026-11-25T11:40:57.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/hailey-bieber-30-yasina-girdi-esi-justin-bieber-ile-dudak-dudaga-poz-7707770",
-     "title": "Hailey Bieber 30 yaşına girdi! Eşi Justin Bieber ile dudak dudağa poz",
-     "snippet": "Hailey Bieber, 30'uncu yaşına özel fotoğraflarını sosyal medya hesabından paylaştı. Ünlü model paylaşımında eşi Justin Bieber ile romantik karelerine de yer verdi.",
-     "published": "2026-11-25T11:40:57.000Z",
-     "titleFa": "هایلی بیبر ۳۰ ساله شد! عکس لب به لب با همسرش جاستین بیبر"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b06c91bc00aca18cb4b0e08.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b06c91bc00aca18cb4b0e08.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "جشن تولد ۳۰ سالگی هایلی بیبر و انتشار عکس‌های عاشقانه با جاستین بیبر",
-   "summaryFa": "هایلی بیبر تصاویر مربوط به تولد سی‌سالگی خود را در شبکه‌های اجتماعی منتشر کرد. این مدل معروف در میان این تصاویر، عکس‌های رمانتیکی نیز از خود و همسرش جاستین بیبر به اشتراک گذاشت.",
-   "bodyFa": [
-    "هایلی بیبر، مدل مشهور، به مناسبت ورود به سن سی‌سالگی مجموعه‌ای از عکس‌های شخصی خود را در حساب کاربری‌اش در شبکه‌های اجتماعی با مخاطبان به اشتراک گذاشت.",
-    "در میان تصاویر منتشر شده، عکس‌های رمانتیک و دو نفره‌ای از او و همسرش جاستین بیبر نیز دیده می‌شود که توجه طرفداران را به خود جلب کرده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "3f85f96d9de0",
-   "url": "https://www.sozcu.com.tr/oktay-kaynarca-nin-yeni-dizisinin-yayin-tarihi-belli-oldu-hamal-dizisinin-konusu-ve-oyunculari-p384246",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Oktay Kaynarca'nın yeni dizisinin yayın tarihi belli oldu: Hamal dizisinin konusu ve oyuncuları",
-   "snippet": "Oktay Kaynarca, Fahriye Evcen ve Caner Cindoruk'u aynı projede buluşturan Hamal dizisinden ilk tanıtım yayınlandı. İstan...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/hamaldizisijpg-FMWzGbycYkOTFV4A4DlZSw.jpg",
-   "video": null,
-   "published": "2026-11-25T10:52:12.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/oktay-kaynarca-nin-yeni-dizisinin-yayin-tarihi-belli-oldu-hamal-dizisinin-konusu-ve-oyunculari-p384246",
-     "title": "Oktay Kaynarca'nın yeni dizisinin yayın tarihi belli oldu: Hamal dizisinin konusu ve oyuncuları",
-     "snippet": "Oktay Kaynarca, Fahriye Evcen ve Caner Cindoruk'u aynı projede buluşturan Hamal dizisinden ilk tanıtım yayınlandı. İstan...",
-     "published": "2026-11-25T10:52:12.000Z",
-     "titleFa": "تاریخ پخش سریال جدید اکتای کایnarca مشخص شد: موضوع و بازیگران سریال Hamal"
-    }
-   ],
-   "images": [
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/hamaldizisijpg-FMWzGbycYkOTFV4A4DlZSw.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/hamaldizisijpg-FMWzGbycYkOTFV4A4DlZSw.jpg?w=1270&h=675&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/38jpg-kn_HDA6_PESrEmjQqRxP3w.jpg?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/tirtilposetdeneyjpg-6WFRyYmLAUCZZfc5EOs1mg.jpg?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/yapay-zekayla-avrupadaki-82-belediyeyi-hedef-aldilar-12-milyon-kisinin-bilgileri-calindipng-03RC_NqgiUaV0sfqxWSW4A.png?w=320&h=248&mode=crop&scale=both"
-   ],
-   "mediaDone": true,
-   "titleFa": "تاریخ and طرح سریال جدید «hamal» با بازی اکتای کایnarca مشخص شد",
-   "summaryFa": "اولین معرفی‌نامه سریال «Hamal» با حضور بازیگرانی چون اکتای کایnarca، فحریه اوجن و جانر جیندوروک منتشر شد و تاریخ پخش آن تعیین گردید.",
-   "bodyFa": [
-    "سریال جدید «Hamal» که بازیگران سرشناسی همچون اکتای کایnarca، فحریه اوجن و جانر جیندوروک را در کنار یکدیگر جمع کرده است، با انتشار اولین تیزر معرفی شد. این مجموعه قرار است داستانی را روایت کند که از کوچه‌های پشت شهر استانبول آغاز شده و تا ساختمان‌های مدرن و پلازاها امتداد می‌یابد.",
-    "همچنین در کنار انتشار این تیزر، تاریخ پخش این پروژه تلویزیونی جدید نیز مشخص شده است تا مخاطبان در جریان زمان آغاز پخش آن قرار گیرند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "db393a8894fa",
-   "url": "https://www.haberturk.com/magazin/usta-yonetmen-temel-gursu-evinin-kapilarini-acti-3929998",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "Usta yönetmen evinin kapılarını açtı",
-   "snippet": "Türk sinemasının usta yönetmeni Temel Gürsu, Ferdi Tayfur’dan Türkan Şoray’a, Fatma Girik’ten Cüneyt Arkın’a uzanan yıldızlarla geçen yıllarını ve unutulmaz filmlerinin hikayelerini paylaştı",
-   "image": "https://im.haberturk.com/l/2026/11/25/ver1795600507/3929998/jpg/1920x1080",
-   "video": null,
-   "published": "2026-11-25T10:52:05.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/usta-yonetmen-temel-gursu-evinin-kapilarini-acti-3929998",
-     "title": "Usta yönetmen evinin kapılarını açtı",
-     "snippet": "Türk sinemasının usta yönetmeni Temel Gürsu, Ferdi Tayfur’dan Türkan Şoray’a, Fatma Girik’ten Cüneyt Arkın’a uzanan yıldızlarla geçen yıllarını ve unutulmaz filmlerinin hikayelerini paylaştı",
-     "published": "2026-11-25T10:52:05.000Z",
-     "titleFa": "کارگردان پیشکسوت درهای خانه‌اش را گشود"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "کارگردان پیشکسوت سینمای ترکیه درهای خانه‌اش را گشود",
-   "summaryFa": "تمتل گورسو، کارگردان نام‌آشنای سینمای ترکیه، در خانه‌اش در سیلوری میزبان شد و از سال‌های فعالیت و همکاری با ستارگان بزرگ سخن گفت. همسرش جانان پرور نیز در این گفتگو همراه او بود.",
-   "bodyFa": [
-    "تمتل گورسو، کارگردان پیشکسوت سینمای ترکیه که در ۲۴ سالگی وارد عرصه کارگردانی شده، با ساخت ۱۱۸ فیلم و ۱۷ مجموعه تلویزیونی به کارنامه پرباری دست یافته است. او در گفتگو در خانه‌اش واقع در سیلوری، از تجربیات خود و همکاری با نام‌های بزرگی همچون لطفی اکاد، ممدوح اون، عاطف ییلماز، ثریا دورو، اولکو اراکالین و ارتم اگیلمز یاد کرد.",
-    "این هنرمند همچنین خاطراتی از همکاری با ستارگانی چون فردی تایفور، تورکان شورای، فاطمه گیریک و جنید آرکین و همچنین ساخت آثار پرمخاطبی مانند «چشمه»، «دربدر»، «باتان گونش»، مجموعه «جانیسی» با بازی ابراهیم ارکال و سری «گرگیریه» را بازگو کرد. در این گفتگو همسرش جانان پرور که در کودکی با فیلم «شیطان» اثر متین ارکسان وارد سینما شده بود، او را همراهی نمود.",
-    "گورسو با اشاره به اینکه سینما تنها شغل اول و آخر او بوده است، توضیح داد که پس از پایان دبیرستان وارد استودیوهای آکار فیلم شده و تمامی مراحل فنی از جمله مونتاژ، سنکرون، آزمایشگاه و واحدهای صدا را تجربه کرده است. او تأکید کرد که آموزش و تجربه عملی او در صحنه‌های فیلمبرداری مسیر رسیدن به جایگاه کارگردانی را برایش هموار ساخته است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
    "id": "6a5e90bc8956",
    "url": "https://www.haberturk.com/magazin/kazim-yarim-kalan-filminin-fragmani-yayinlandi-3930029",
    "source": "haberturk-magazin",
@@ -11691,99 +11786,6 @@
     "آنونس فیلم سینمایی «کاظم: نیمه‌کاره» که داستان زندگی کاظم Koyuncu، هنرمند معروف را روایت می‌کند، به تازگی منتشر شد. این اثر به کارگردانی Özcan Alper ساخته شده و قرار است در تاریخ ۱ ژانویه روی پرده سینماها برود. در این فیلم، Cem Yiğit Üzümoğlu در نقش کاظم Koyuncu ظاهر شده و تلاش‌های او برای تلفیق موسیقی محلی با راک، مسیر هنری‌اش و روابط عاطفی‌اش را به تصویر کشیده است.",
     "در کنار Cem Yiğit Üzümoğlu، بازیگران نام‌آشنای دیگری همچون Şifanur Gül، Serra Arıtürk، Aslıhan Kapanşahin، Ayça Bingöl، Fikret Kuşkan، Taner Birsel، Şevval Sam، İlker Sami Kılıç، Onur Durmaz، Baran Bölükbaşı و تعدادی دیگر در این پروژه حضور دارند. این فیلم محصول مشترک کمپانی‌های Nar Film، ARÇ Productions، Aktan Görsel Sanatlar و Neo Portföy است.",
     "داستان فیلم به دوران کودکی در سایه فاجعه چرنوبیل، جنبش‌های جوانی دهه ۹۰، شکل‌گیری گروه راک لازی «Zuğaşi Berepe»، حضور در سریال «Gülbeyaz» و وداع زودهنگام این هنرمند می‌پردازد و زندگی پربار او را از نگاه خودش روایت می‌کند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "050ad0126e5d",
-   "url": "https://www.hurriyet.com.tr/kelebek/hayat/bisikleti-yere-vurularak-kirilar-kiz-cocuguna-sarkici-demet-akalindan-hediye-43390635",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Bisikleti yere vurularak kırılan kız çocuğuna şarkıcı Demet Akalın’dan jest",
-   "snippet": "Kocaeli’nin İzmit ilçesinde otomobiline zarar verdiğini iddia eden sürücünün annesi tarafından bisikleti defalarca yere vurularak kırılan 7 yaşındaki kız çocuğuna, şarkıcı Demet Akalın yeni bisiklet hediye etti.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b06bcd88c01a1364d06bb94.jpg",
-   "video": null,
-   "published": "2026-11-25T10:49:00.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/hayat/bisikleti-yere-vurularak-kirilar-kiz-cocuguna-sarkici-demet-akalindan-hediye-43390635",
-     "title": "Bisikleti yere vurularak kırılan kız çocuğuna şarkıcı Demet Akalın’dan jest",
-     "snippet": "Kocaeli’nin İzmit ilçesinde otomobiline zarar verdiğini iddia eden sürücünün annesi tarafından bisikleti defalarca yere vurularak kırılan 7 yaşındaki kız çocuğuna, şarkıcı Demet Akalın yeni bisiklet hediye etti.",
-     "published": "2026-11-25T10:49:00.000Z",
-     "titleFa": "هدیه خواننده دمت آکالین به دختربچه‌ای که دوچرخه‌اش با کوبیده شدن به زمین شکسته شد"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b06bcd88c01a1364d06bb94.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b06bcd88c01a1364d06bb94.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3761",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3761",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3761",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3761"
-   ],
-   "mediaDone": true,
-   "titleFa": "هدیه دادن یک دستگاه دوچرخه جدید توسط دمت آکالین به دختربچه‌ای که دوچرخه‌اش شکسته شده بود",
-   "summaryFa": "خواننده معروف، دمت آکالین، برای یک دختربچه ۷ ساله که دوچرخه‌اش توسط مادر یک راننده شکسته شده بود، دوچرخه جدیدی هدیه فرستاد.",
-   "bodyFa": [
-    "در شهرستان ازمیت از توابع استان کوجاعلی، مادر یک راننده مدعی شد که یک دختربچه ۷ ساله به خودروی آن‌ها آسیب رسانده است. او در پی این ادعا، دوچرخه این کودک را چندین بار به زمین کوبید و آن را شکست.",
-    "پس از انتشار این رویداد، دمت آکالین، خواننده سرشناس، تصمیم گرفت برای دلجویی از این دختربچه، یک دستگاه دوچرخه جدید به او هدیه بدهد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "4db23d86e52b",
-   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/kizi-icin-hastaneye-kostu-43390555",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Kızı için eczane koştu",
-   "snippet": "Oyuncu Özge Özder ve eşi Sinan Güleryüz önceki akşam kızları Eva Luna ile Etiler Akmerkez’de objektiflere yansıdı.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b06ad1c8c01a1364d06bb61.jpg",
-   "video": null,
-   "published": "2026-11-25T09:40:00.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/kizi-icin-hastaneye-kostu-43390555",
-     "title": "Kızı için eczane koştu",
-     "snippet": "Oyuncu Özge Özder ve eşi Sinan Güleryüz önceki akşam kızları Eva Luna ile Etiler Akmerkez’de objektiflere yansıdı.",
-     "published": "2026-11-25T09:40:00.000Z",
-     "titleFa": "Kızı için eczane koştu"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b06ad1c8c01a1364d06bb61.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b06ad1c8c01a1364d06bb61.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3761",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3761",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3761",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3761"
-   ],
-   "mediaDone": true,
-   "titleFa": "Özge Özder و همسرش در مرکز خرید",
-   "summaryFa": "بازیگر Özge Özder به همراه همسر و فرزندشان در یک مرکز خرید دیده شدند.",
-   "bodyFa": [
-    "بازیگر Özge Özder به همراه همسرش Sinan Güleryüz و دخترشان Eva Luna، شب گذشته در مرکز خرید Akmerkez واقع در منطقه Etiler توسط دوربین‌ها ثبت شدند."
    ],
    "ai": true,
    "aiTries": 1
