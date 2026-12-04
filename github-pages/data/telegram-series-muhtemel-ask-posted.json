@@ -319,7 +319,9 @@
     "editorial:original-13:3",
     "slot:2026-12-03:1",
     "editorial:original-16:0",
-    "slot:2026-12-04:0"
+    "slot:2026-12-04:0",
+    "editorial:original-14:3",
+    "slot:2026-12-04:1"
   ],
   "contentHashes": [
     "7452641fdade7a791eef4f0d",
@@ -455,7 +457,8 @@
     "8799c6d3b6dbcb7968e1c54c",
     "05dfe06da0c6892400d3752a",
     "1be8dcf1c719ea548d95f3ba",
-    "cf382bf0fa5e81196ba4980f"
+    "cf382bf0fa5e81196ba4980f",
+    "a627d14a044cabb5780b7452"
   ],
   "lastSubjects": {
     "episode:1": "2026-11-09",
@@ -494,7 +497,7 @@
     "poll:emotion": "2026-11-16",
     "poll:character": "2026-11-19",
     "episode:13": "2026-12-03",
-    "episode:14": "2026-11-29",
+    "episode:14": "2026-12-04",
     "episode:15": "2026-12-03",
     "poll:speculation": "2026-11-23",
     "poll:partnership": "2026-11-26",
@@ -502,7 +505,7 @@
     "poll:actors": "2026-11-30",
     "episode:18": "2026-12-01"
   },
-  "updated": "2026-12-04T07:06:35.632Z",
+  "updated": "2026-12-04T09:57:38.294Z",
   "youtubeSources": {},
   "engagementReceipts": {
     "engagement:quiz:actor:ayca-aysin-turan": {
