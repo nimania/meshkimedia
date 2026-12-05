@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-05T16:09:22.747Z",
+ "updated": "2026-12-05T19:18:32.886Z",
  "items": [
+  {
+   "id": "7a6171ebf01b",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/kizi-yazin-son-hali-paylasti-gizem-karacadan-duygusal-sozler-7715000",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Kızı Yaz'ın son halini paylaştı! Gizem Karaca'dan duygusal sözler",
+   "snippet": "Uzun süredir ekranlardan uzak kalan oyuncu Gizem Karaca, şu sıralar anneliğin tadını çıkarıyor. Sosyal medya paylaşımlarıyla adından söz ettiren Karaca, minik kızı Leyla Yaz'ın son halini duygusal sözlerle sevenlerinin beğenisine sundu.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b145d8cc00aca18cb4b4181.jpg",
+   "video": null,
+   "published": "2026-12-05T19:03:33.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/kizi-yazin-son-hali-paylasti-gizem-karacadan-duygusal-sozler-7715000",
+     "title": "Kızı Yaz'ın son halini paylaştı! Gizem Karaca'dan duygusal sözler",
+     "snippet": "Uzun süredir ekranlardan uzak kalan oyuncu Gizem Karaca, şu sıralar anneliğin tadını çıkarıyor. Sosyal medya paylaşımlarıyla adından söz ettiren Karaca, minik kızı Leyla Yaz'ın son halini duygusal sözlerle sevenlerinin beğenisine sundu.",
+     "published": "2026-12-05T19:03:33.000Z"
+    }
+   ]
+  },
   {
    "id": "e50515a16d8d",
    "url": "https://www.sozcu.com.tr/mehmet-ali-erbil-kesenin-agzini-acti-kizina-araba-parasina-canta-aldi-p387013",
@@ -13854,53 +13883,6 @@
     ],
     "unconfirmed": []
    },
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "06c309788329",
-   "url": "https://www.hurriyet.com.tr/kelebek/stil/bin-birinci-gece-ankarada-43396131",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Bin Birinci Gece Ankara'da",
-   "snippet": "İspanyol kemancı Leticia Moreno, 8 Aralık akşamı CSO Ada Ankara'da müzikseverlerle buluşacak. Beta Enerji Filarmoni Orkestrası eşliğinde sahne alacak Moreno, Fazıl Say'ın “Haremde 1001 Gece” adlı 1. Keman Konçertosu'nu yorumlayacak.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0d4fda91770ee9b57de7df.jpg",
-   "video": null,
-   "published": "2026-11-30T10:28:50.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/stil/bin-birinci-gece-ankarada-43396131",
-     "title": "Bin Birinci Gece Ankara'da",
-     "snippet": "İspanyol kemancı Leticia Moreno, 8 Aralık akşamı CSO Ada Ankara'da müzikseverlerle buluşacak. Beta Enerji Filarmoni Orkestrası eşliğinde sahne alacak Moreno, Fazıl Say'ın “Haremde 1001 Gece” adlı 1. Keman Konçertosu'nu yorumlayacak.",
-     "published": "2026-11-30T10:28:50.000Z",
-     "titleFa": "هزار و یک شب در آنکارا"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b0d4fda91770ee9b57de7df.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b0d4fda91770ee9b57de7df.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3801"
-   ],
-   "mediaDone": true,
-   "titleFa": "اجرای «هزار و یک شب» در آنکارا",
-   "summaryFa": "لتیسیا مورنو، نوازنده ویولن اهل اسپانیا، در تاریخ ۸ دسامبر در سالن CSO Ada آنکارا به روی صحنه خواهد رفت. او در این اجرا کنسرتو شماره ۱ ویولن اثر فاضل سای را نوا خواهد کرد.",
-   "bodyFa": [
-    "لتیسیا مورنو، نوازنده برجسته ویولن اهل اسپانیا، قرار است در تاریخ ۸ دسامبر در مرکز فرهنگی CSO Ada آنکارا به اجرای برنامه بپردازد و با علاقه‌مندان به موسیقی دیدار کند.",
-    "در این رویداد موسیقایی، مورنو با همراهی ارکستر فیلارمونیک بتا انرژی به روی صحنه می‌رود و قطعه «هزار و یک شب در حرم» که نخستین کنسرتو ویولن اثر فاضل سای است را برای مخاطبان اجرا خواهد کرد."
-   ],
    "ai": true,
    "aiTries": 1
   },
