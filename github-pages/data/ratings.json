@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:16:01.817Z",
+  "updatedAt": "2026-12-06T10:28:05.267Z",
   "metric": "Rating %",
   "windowDays": 120,
   "source": {
@@ -27,6 +27,233 @@
     }
   },
   "days": [
+    {
+      "date": "03.12.2026",
+      "weekday": "",
+      "hasNumbers": {
+        "total": true,
+        "ab": true,
+        "abc1": true
+      },
+      "categories": {
+        "total": [
+          {
+            "rank": 1,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 5.84,
+            "share": 22.3
+          },
+          {
+            "rank": 2,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 5.77,
+            "share": 38.12
+          },
+          {
+            "rank": 3,
+            "program": "SEVDIGIM SENSIN",
+            "network": "STAR TV",
+            "rating": 5.48,
+            "share": 15.34
+          },
+          {
+            "rank": 4,
+            "program": "GUNESIN DOGDUGU YER",
+            "network": "ATV",
+            "rating": 5,
+            "share": 13.81
+          },
+          {
+            "rank": 5,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.57,
+            "share": 13.51
+          },
+          {
+            "rank": 6,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 4.44,
+            "share": 13.19
+          },
+          {
+            "rank": 7,
+            "program": "HAYSIYET",
+            "network": "KANAL D",
+            "rating": 3.72,
+            "share": 10.42
+          },
+          {
+            "rank": 8,
+            "program": "GUNESIN DOGDUGU YER (OZET)",
+            "network": "ATV",
+            "rating": 3.54,
+            "share": 9.5
+          },
+          {
+            "rank": 9,
+            "program": "SEVDIGIM SENSIN (OZET)",
+            "network": "STAR TV",
+            "rating": 3.48,
+            "share": 9.23
+          },
+          {
+            "rank": 10,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.15,
+            "share": 9.3
+          }
+        ],
+        "ab": [
+          {
+            "rank": 1,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.29,
+            "share": 15.47
+          },
+          {
+            "rank": 2,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 4.27,
+            "share": 36.56
+          },
+          {
+            "rank": 3,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.79,
+            "share": 12.94
+          },
+          {
+            "rank": 4,
+            "program": "GUNESIN DOGDUGU YER",
+            "network": "ATV",
+            "rating": 3.67,
+            "share": 11.73
+          },
+          {
+            "rank": 5,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 3.24,
+            "share": 16.32
+          },
+          {
+            "rank": 6,
+            "program": "SEVDIGIM SENSIN",
+            "network": "STAR TV",
+            "rating": 3.04,
+            "share": 9.81
+          },
+          {
+            "rank": 7,
+            "program": "GUNESIN DOGDUGU YER (OZET)",
+            "network": "ATV",
+            "rating": 2.84,
+            "share": 8.99
+          },
+          {
+            "rank": 8,
+            "program": "HAYSIYET",
+            "network": "KANAL D",
+            "rating": 2.43,
+            "share": 7.87
+          },
+          {
+            "rank": 9,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 2.43,
+            "share": 8.8
+          },
+          {
+            "rank": 10,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 2.39,
+            "share": 8.65
+          }
+        ],
+        "abc1": [
+          {
+            "rank": 1,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 5.55,
+            "share": 39.01
+          },
+          {
+            "rank": 2,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 4.79,
+            "share": 21.23
+          },
+          {
+            "rank": 3,
+            "program": "GUNESIN DOGDUGU YER",
+            "network": "ATV",
+            "rating": 4.79,
+            "share": 13.35
+          },
+          {
+            "rank": 4,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.77,
+            "share": 15.48
+          },
+          {
+            "rank": 5,
+            "program": "SEVDIGIM SENSIN",
+            "network": "STAR TV",
+            "rating": 4.34,
+            "share": 12.24
+          },
+          {
+            "rank": 6,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 4.18,
+            "share": 13.67
+          },
+          {
+            "rank": 7,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.87,
+            "share": 11.5
+          },
+          {
+            "rank": 8,
+            "program": "GUNESIN DOGDUGU YER (OZET)",
+            "network": "ATV",
+            "rating": 3.37,
+            "share": 9.47
+          },
+          {
+            "rank": 9,
+            "program": "HAYSIYET",
+            "network": "KANAL D",
+            "rating": 3.28,
+            "share": 9.29
+          },
+          {
+            "rank": 10,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 2.75,
+            "share": 8.99
+          }
+        ]
+      }
+    },
     {
       "date": "02.12.2026",
       "weekday": "",
