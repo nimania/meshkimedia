@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T20:25:29.480706+00:00",
+  "generatedAt": "2026-12-06T07:25:54.507635+00:00",
   "mode": "discovery-only-no-auto-publication",
   "firstPriority": "tuzlu-kahve",
   "totalExistingOriginalEpisodes": 81,
   "processedThisRun": [
-    "muhtemel-ask:12",
-    "muhtemel-ask:13",
-    "muhtemel-ask:14",
-    "muhtemel-ask:15"
+    "muhtemel-ask:16",
+    "muhtemel-ask:17",
+    "muhtemel-ask:18",
+    "muhtemel-ask:19"
   ],
   "episodes": [
     {
@@ -1968,7 +1968,7 @@
       "seriesSlug": "muhtemel-ask",
       "seriesTitle": "احتمالاً عشقه",
       "originalEpisode": 16,
-      "checkedAt": "2026-11-23T23:49:55.423075+00:00",
+      "checkedAt": "2026-12-06T07:25:54.507635+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -2000,7 +2000,7 @@
       "seriesSlug": "muhtemel-ask",
       "seriesTitle": "احتمالاً عشقه",
       "originalEpisode": 17,
-      "checkedAt": "2026-11-24T09:49:55.726039+00:00",
+      "checkedAt": "2026-12-06T07:25:54.507635+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -2032,7 +2032,7 @@
       "seriesSlug": "muhtemel-ask",
       "seriesTitle": "احتمالاً عشقه",
       "originalEpisode": 18,
-      "checkedAt": "2026-11-24T09:49:55.726039+00:00",
+      "checkedAt": "2026-12-06T07:25:54.507635+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -2064,7 +2064,7 @@
       "seriesSlug": "muhtemel-ask",
       "seriesTitle": "احتمالاً عشقه",
       "originalEpisode": 19,
-      "checkedAt": "2026-11-24T09:49:55.726039+00:00",
+      "checkedAt": "2026-12-06T07:25:54.507635+00:00",
       "languagesToTry": [
         "tr",
         "fa",
