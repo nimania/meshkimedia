@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:28:05.267Z",
+  "updatedAt": "2026-12-06T16:11:27.287Z",
   "metric": "Rating %",
   "windowDays": 120,
   "source": {
@@ -27,6 +27,460 @@
     }
   },
   "days": [
+    {
+      "date": "05.12.2026",
+      "weekday": "",
+      "hasNumbers": {
+        "total": true,
+        "ab": true,
+        "abc1": true
+      },
+      "categories": {
+        "total": [
+          {
+            "rank": 1,
+            "program": "GULLER VE GUNAHLAR",
+            "network": "KANAL D",
+            "rating": 6.54,
+            "share": 17.48
+          },
+          {
+            "rank": 2,
+            "program": "GONUL DAGI",
+            "network": "TRT 1",
+            "rating": 4.97,
+            "share": 13.33
+          },
+          {
+            "rank": 3,
+            "program": "BASKALARININ HAYATI",
+            "network": "STAR TV",
+            "rating": 4.37,
+            "share": 11.56
+          },
+          {
+            "rank": 4,
+            "program": "DENIZ URAS ILE NOW ANA HABER HAFTA SONU",
+            "network": "NOW",
+            "rating": 3.58,
+            "share": 10.88
+          },
+          {
+            "rank": 5,
+            "program": "GULLER VE GUNAHLAR (OZET)",
+            "network": "KANAL D",
+            "rating": 3.53,
+            "share": 9.63
+          },
+          {
+            "rank": 6,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 2.83,
+            "share": 7.88
+          },
+          {
+            "rank": 7,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 2.81,
+            "share": 8.59
+          },
+          {
+            "rank": 8,
+            "program": "GONUL DAGI (OZET)",
+            "network": "TRT 1",
+            "rating": 2.59,
+            "share": 7.1
+          },
+          {
+            "rank": 9,
+            "program": "BASKALARININ HAYATI (OZET)",
+            "network": "STAR TV",
+            "rating": 2.45,
+            "share": 6.67
+          },
+          {
+            "rank": 10,
+            "program": "KANAL D ANA HABER",
+            "network": "KANAL D",
+            "rating": 2.28,
+            "share": 6.94
+          }
+        ],
+        "ab": [
+          {
+            "rank": 1,
+            "program": "BASKALARININ HAYATI",
+            "network": "STAR TV",
+            "rating": 3.71,
+            "share": 10.82
+          },
+          {
+            "rank": 2,
+            "program": "GONUL DAGI",
+            "network": "TRT 1",
+            "rating": 3.64,
+            "share": 10.72
+          },
+          {
+            "rank": 3,
+            "program": "GULLER VE GUNAHLAR",
+            "network": "KANAL D",
+            "rating": 3.22,
+            "share": 9.49
+          },
+          {
+            "rank": 4,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.14,
+            "share": 9.62
+          },
+          {
+            "rank": 5,
+            "program": "DENIZ URAS ILE NOW ANA HABER HAFTA SONU",
+            "network": "NOW",
+            "rating": 2.88,
+            "share": 10.01
+          },
+          {
+            "rank": 6,
+            "program": "GULDUR GULDUR SHOW",
+            "network": "SHOW TV",
+            "rating": 2.7,
+            "share": 7.88
+          },
+          {
+            "rank": 7,
+            "program": "BASKALARININ HAYATI (OZET)",
+            "network": "STAR TV",
+            "rating": 2.23,
+            "share": 6.75
+          },
+          {
+            "rank": 8,
+            "program": "GULDUR GULDUR SHOW OZET",
+            "network": "SHOW TV",
+            "rating": 1.95,
+            "share": 6.13
+          },
+          {
+            "rank": 9,
+            "program": "GONUL DAGI (OZET)",
+            "network": "TRT 1",
+            "rating": 1.84,
+            "share": 5.61
+          },
+          {
+            "rank": 10,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 1.67,
+            "share": 5.85
+          }
+        ],
+        "abc1": [
+          {
+            "rank": 1,
+            "program": "GULLER VE GUNAHLAR",
+            "network": "KANAL D",
+            "rating": 5.2,
+            "share": 14.16
+          },
+          {
+            "rank": 2,
+            "program": "GONUL DAGI",
+            "network": "TRT 1",
+            "rating": 4.15,
+            "share": 11.33
+          },
+          {
+            "rank": 3,
+            "program": "DENIZ URAS ILE NOW ANA HABER HAFTA SONU",
+            "network": "NOW",
+            "rating": 3.98,
+            "share": 12.84
+          },
+          {
+            "rank": 4,
+            "program": "BASKALARININ HAYATI",
+            "network": "STAR TV",
+            "rating": 3.8,
+            "share": 10.23
+          },
+          {
+            "rank": 5,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.16,
+            "share": 8.95
+          },
+          {
+            "rank": 6,
+            "program": "GULLER VE GUNAHLAR (OZET)",
+            "network": "KANAL D",
+            "rating": 2.6,
+            "share": 7.3
+          },
+          {
+            "rank": 7,
+            "program": "GONUL DAGI (OZET)",
+            "network": "TRT 1",
+            "rating": 2.4,
+            "share": 6.78
+          },
+          {
+            "rank": 8,
+            "program": "GULDUR GULDUR SHOW",
+            "network": "SHOW TV",
+            "rating": 2.38,
+            "share": 6.43
+          },
+          {
+            "rank": 9,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 2.37,
+            "share": 7.69
+          },
+          {
+            "rank": 10,
+            "program": "GULDUR GULDUR SHOW OZET",
+            "network": "SHOW TV",
+            "rating": 2.31,
+            "share": 6.66
+          }
+        ]
+      }
+    },
+    {
+      "date": "04.12.2026",
+      "weekday": "",
+      "hasNumbers": {
+        "total": true,
+        "ab": true,
+        "abc1": true
+      },
+      "categories": {
+        "total": [
+          {
+            "rank": 1,
+            "program": "TASACAK BU DENIZ",
+            "network": "TRT 1",
+            "rating": 11.38,
+            "share": 29.56
+          },
+          {
+            "rank": 2,
+            "program": "KIZILCIK SERBETI",
+            "network": "SHOW TV",
+            "rating": 7.02,
+            "share": 18.16
+          },
+          {
+            "rank": 3,
+            "program": "TASACAK BU DENIZ (OZET)",
+            "network": "TRT 1",
+            "rating": 6.04,
+            "share": 15.68
+          },
+          {
+            "rank": 4,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 5.64,
+            "share": 21.56
+          },
+          {
+            "rank": 5,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 5.54,
+            "share": 36.7
+          },
+          {
+            "rank": 6,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.45,
+            "share": 12.96
+          },
+          {
+            "rank": 7,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 4.22,
+            "share": 12.41
+          },
+          {
+            "rank": 8,
+            "program": "KIZILCIK SERBETI (OZET)",
+            "network": "SHOW TV",
+            "rating": 3.69,
+            "share": 9.59
+          },
+          {
+            "rank": 9,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 3.23,
+            "share": 9.46
+          },
+          {
+            "rank": 10,
+            "program": "ATV GUN ORTASI",
+            "network": "ATV",
+            "rating": 2.87,
+            "share": 19.75
+          }
+        ],
+        "ab": [
+          {
+            "rank": 1,
+            "program": "TASACAK BU DENIZ",
+            "network": "TRT 1",
+            "rating": 10.43,
+            "share": 29.51
+          },
+          {
+            "rank": 2,
+            "program": "KIZILCIK SERBETI",
+            "network": "SHOW TV",
+            "rating": 7.01,
+            "share": 19.74
+          },
+          {
+            "rank": 3,
+            "program": "TASACAK BU DENIZ (OZET)",
+            "network": "TRT 1",
+            "rating": 5.05,
+            "share": 14.86
+          },
+          {
+            "rank": 4,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.28,
+            "share": 15.39
+          },
+          {
+            "rank": 5,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 3.9,
+            "share": 32.56
+          },
+          {
+            "rank": 6,
+            "program": "KIZILCIK SERBETI (OZET)",
+            "network": "SHOW TV",
+            "rating": 3.59,
+            "share": 10.57
+          },
+          {
+            "rank": 7,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 2.96,
+            "share": 14.46
+          },
+          {
+            "rank": 8,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 2.49,
+            "share": 7.26
+          },
+          {
+            "rank": 9,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 2.14,
+            "share": 7.83
+          },
+          {
+            "rank": 10,
+            "program": "LINGO TURKIYE",
+            "network": "TRT 1",
+            "rating": 1.92,
+            "share": 8.3
+          }
+        ],
+        "abc1": [
+          {
+            "rank": 1,
+            "program": "TASACAK BU DENIZ",
+            "network": "TRT 1",
+            "rating": 11.68,
+            "share": 29.6
+          },
+          {
+            "rank": 2,
+            "program": "KIZILCIK SERBETI",
+            "network": "SHOW TV",
+            "rating": 7.68,
+            "share": 19.37
+          },
+          {
+            "rank": 3,
+            "program": "TASACAK BU DENIZ (OZET)",
+            "network": "TRT 1",
+            "rating": 5.76,
+            "share": 15.47
+          },
+          {
+            "rank": 4,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 5.24,
+            "share": 36.01
+          },
+          {
+            "rank": 5,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.64,
+            "share": 14.91
+          },
+          {
+            "rank": 6,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 4.59,
+            "share": 20.06
+          },
+          {
+            "rank": 7,
+            "program": "KIZILCIK SERBETI (OZET)",
+            "network": "SHOW TV",
+            "rating": 3.98,
+            "share": 10.71
+          },
+          {
+            "rank": 8,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 3.21,
+            "share": 10.45
+          },
+          {
+            "rank": 9,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 2.71,
+            "share": 8.8
+          },
+          {
+            "rank": 10,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 2.54,
+            "share": 6.64
+          }
+        ]
+      }
+    },
     {
       "date": "03.12.2026",
       "weekday": "",
