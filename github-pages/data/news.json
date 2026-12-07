@@ -1,6 +1,879 @@
 {
- "updated": "2026-12-07T11:38:53.513Z",
+ "updated": "2026-12-07T20:34:50.413Z",
  "items": [
+  {
+   "id": "5c9b73c8a0e1",
+   "url": "https://www.haberturk.com/magazin/sevdan-bir-ates-ten-yeni-tanitim-geldi-3933099",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "\"Yaman'la evleniyoruz!\"",
+   "snippet": "SHOW TV'nin sevilen dizisi 'Sevdan Bir Ateş'in yeni bölümünden bir tanıtım daha yayınlandı",
+   "image": "https://im.haberturk.com/l/2026/12/07/ver1796671535/3933099/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-07T19:26:22.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "sevdan-bir-ates"
+    ],
+    "people": [],
+    "networks": [
+     "show-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/sevdan-bir-ates-ten-yeni-tanitim-geldi-3933099",
+     "title": "\"Yaman'la evleniyoruz!\"",
+     "snippet": "SHOW TV'nin sevilen dizisi 'Sevdan Bir Ateş'in yeni bölümünden bir tanıtım daha yayınlandı",
+     "published": "2026-12-07T19:26:22.000Z",
+     "titleFa": "«با یامان ازدواج می‌کنیم!»"
+    }
+   ],
+   "videos": [
+    {
+     "provider": "youtube",
+     "id": "YBQTpFzgzgA"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "انتشار دومین تیزر از قسمت ۱۴ سریال «عشقت یک آتش است»",
+   "summaryFa": "دومین تیزر قسمت چهاردهم سریال «عشقت یک آتش است» منتشر شد. این قسمت روز چهارشنبه ساعت ۲۰:۰۰ از شبکه شو تی‌وی پخش می‌شود.",
+   "bodyFa": [
+    "دومین پیش‌نمایش از قسمت چهاردهم سریال «عشقت یک آتش است» که توسط شرکت سی‌ان‌پی فیلم ساخته شده، از شبکه شو تی‌وی به نمایش درآمد.",
+    "قسمت جدید این سریال محبوب روز چهارشنبه ساعت ۲۰:۰۰ به وقت محلی از شبکه شو تی‌وی روی آنتن خواهد رفت."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "3cc366a89291",
+   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ozgun-uzule-uzule-cikti-43405520",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Özgün 'Üzüle Üzüle' Çıktı",
+   "snippet": "Sevilen şarkıcı Özgün, “Üzüle Üzüle” isimli yepyeni single çalışmasını dinleyicisinin beğenisine sundu. Türk pop müziğine iz bırakan isimlerden Özgün, yeni teklisi “Üzüle Üzüle” ile bir kez daha müzikseverlerin gönlünde taht kurmaya hazırlanıyor!",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b17035f9a7be0d9c9fa7f8f.jpg",
+   "video": null,
+   "published": "2026-12-07T19:06:16.000Z",
+   "scope": "general",
+   "kind": "official",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ozgun-uzule-uzule-cikti-43405520",
+     "title": "Özgün 'Üzüle Üzüle' Çıktı",
+     "snippet": "Sevilen şarkıcı Özgün, “Üzüle Üzüle” isimli yepyeni single çalışmasını dinleyicisinin beğenisine sundu. Türk pop müziğine iz bırakan isimlerden Özgün, yeni teklisi “Üzüle Üzüle” ile bir kez daha müzikseverlerin gönlünde taht kurmaya hazırlanıyor!",
+     "published": "2026-12-07T19:06:16.000Z",
+     "titleFa": "تک‌آهنگ جدید اوزگون به نام «Üzüle Üzüle» منتشر شد"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b17035f9a7be0d9c9fa7f8f.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b17035f9a7be0d9c9fa7f8f.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true,
+   "titleFa": "انتشار تک‌آنگاه جدید «اوزگون» به نام «Üzüle Üzüle»",
+   "summaryFa": "خواننده محبوب اوزگون اثر جدید خود را منتشر کرد. این تک‌آهنگ جدید برای طرفداران موسیقی پاپ آماده شده است.",
+   "bodyFa": [
+    "خواننده محبوب، اوزگون، تک‌آهنگ جدید خود با عنوان «Üzüle Üzüle» را به طور رسمی منتشر کرد و در اختیار مخاطبان قرار داد.",
+    "این اثر جدید از سوی این هنرمند شناخته‌شده موسیقی پاپ ترکیه عرضه شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "e9204fd0f7e0",
+   "url": "https://www.haberturk.com/magazin/rafadan-tayfa-nin-yapimcisindan-yeni-animasyon-dizisi-3933091",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "Rafadan Tayfa'nın yapımcısından yeni dizi",
+   "snippet": "Rafadan Tayfa'nın yapımcısı İSF Studios ve İsmail Fidan'ın imzasını taşıyan 'Yabik: Az Demli Ekip' animasyon dizisi, 5 Aralık'ta gerçekleştirilen bir gösterimle tanıtıldı",
+   "image": "https://im.haberturk.com/l/2026/12/07/ver1796668995/3933091/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-07T18:45:09.000Z",
+   "scope": "dizi",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/rafadan-tayfa-nin-yapimcisindan-yeni-animasyon-dizisi-3933091",
+     "title": "Rafadan Tayfa'nın yapımcısından yeni dizi",
+     "snippet": "Rafadan Tayfa'nın yapımcısı İSF Studios ve İsmail Fidan'ın imzasını taşıyan 'Yabik: Az Demli Ekip' animasyon dizisi, 5 Aralık'ta gerçekleştirilen bir gösterimle tanıtıldı",
+     "published": "2026-12-07T18:45:09.000Z",
+     "titleFa": "سریال جدیدی از سازنده رافادان تایفا"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "سریال انیمیشنی جدید سازنده «رافادان تایفا» معرفی شد",
+   "summaryFa": "مجموعه انیمیشن ۱۲ قسمتی «یابیک» به تهیه‌کنندگی اسماعیل فیدان در نتفلیکس منتشر شد. این سریال ماجراهای کاپیتان آلپ و همراهانش را در یک سفینه فضایی روایت می‌کند.",
+   "bodyFa": [
+    "استودیو İSF و اسماعیل فیدان، سازنده انیمیشن «رافادان تایفا»، از مجموعه انیمیشنی جدید خود با عنوان «یابیک: تیم کم‌دم‌کرده» رونمایی کردند. این سریال ۱۲ قسمتی که آماده‌سازی آن حدود دو سال زمان برده است، از چهارم دسامبر در پلتفرم نتفلیکس پخش شد و مراسم معرفی آن نیز در پنجم دسامبر با حضور عوامل، صداپیشگان و برخی مسئولان برگزار گردید.",
+    "داستان این انیمیشن به تهیه‌کنندگی و کارگردانی اسماعیل فیدان و نویسندگی و مدیریت هنری اوزان چیویت، در آینده‌ای دور می‌گذرد. این مجموعه ماجراهای کاپیتان آلپ و همراهش یابیک را در سفینه‌ای فضایی به نام «بایکوش» دنبال می‌کند. در این مسیر، یاده و ایبو (خواهرزاده‌های آلپ و دانشجویان آکادمی فضایی) به همراه رباتی به نام زاگی آن‌ها را همراهی می‌کنند.",
+    "این اثر مفاهیمی مانند خانواده، احساس تعلق و همبستگی را در کنار اطلاعات علمی و فضایی به مخاطبان ارائه می‌دهد."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "ac428c664aac",
+   "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nden-yeni-bir-tanitim-daha-3933088",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "\"Nursema, Asil'e aşık!\"",
+   "snippet": "SHOW TV'nin fenomen dizisi 'Kızılcık Şerbeti'nin yeni bölümünden 2'nci tanıtım izleyiciyle buluştu",
+   "image": "https://im.haberturk.com/l/2026/12/07/ver1796667355/3933088/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-07T18:39:49.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "kizilcik-serbeti"
+    ],
+    "people": [],
+    "networks": [
+     "show-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nden-yeni-bir-tanitim-daha-3933088",
+     "title": "\"Nursema, Asil'e aşık!\"",
+     "snippet": "SHOW TV'nin fenomen dizisi 'Kızılcık Şerbeti'nin yeni bölümünden 2'nci tanıtım izleyiciyle buluştu",
+     "published": "2026-12-07T18:39:49.000Z",
+     "titleFa": "نورسیما عاشق اصیل است!"
+    }
+   ],
+   "videos": [
+    {
+     "provider": "youtube",
+     "id": "ODdoQ1zVfjo"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "انتشار دومین پیش‌نمایش قسمت جدید سریال شربت زغال‌اخته",
+   "summaryFa": "دومین پیش‌نمایش از قسمت جدید سریال «شربت زغال‌اخته» منتشر شد. این مجموعه از شبکه شو تی‌وی پخش می‌شود.",
+   "bodyFa": [
+    "دومین پیش‌نمایش از قسمت جدید سریال پرطرفدار «شربت زغال‌اخته» که ساخت شرکت گلد فیلم به تهیه‌کنندگی فاروق تورگوت است، از شبکه شو تی‌وی در دسترس بینندگان قرار گرفت.",
+    "در کادر بازیگران این سریال اسامی هنرمندانی چون باریش کیلیچ، اوریم آلاسیا، احمد ممتاز تایلان، سرای کایا، ارکان آوجی، اوزگه بوراک، چرن یالازاوغلو کاراکوچ و جمعی دیگر از بازیگران دیده می‌شود."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "d321879cb553",
+   "url": "https://www.haberturk.com/magazin/foto/cemre-baysel-ve-emirhan-topcu-birbirini-sildi-3933080",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "Birbirlerini sildiler",
+   "snippet": "Beşiktaş'ın milli futbolcusu Emirhan Topçu ve oyuncu Cemre Baysel, sosyal medya hesaplarında karşılıklı olarak birbirini takipten çıkardı",
+   "image": "https://im.haberturk.com/l/2026/12/07/ver1796665725/3933080/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-07T17:54:56.000Z",
+   "scope": "linked",
+   "kind": "rumor",
+   "entities": {
+    "series": [],
+    "people": [
+     "cemre-baysel"
+    ],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/foto/cemre-baysel-ve-emirhan-topcu-birbirini-sildi-3933080",
+     "title": "Birbirlerini sildiler",
+     "snippet": "Beşiktaş'ın milli futbolcusu Emirhan Topçu ve oyuncu Cemre Baysel, sosyal medya hesaplarında karşılıklı olarak birbirini takipten çıkardı",
+     "published": "2026-12-07T17:54:56.000Z",
+     "titleFa": "یکدیگر را حذف کردند"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "حذف متقابل جمره بایسل و امیرهان توپچو در شبکه‌های اجتماعی",
+   "summaryFa": "جمره بایسل و امیرهان توپچو یکدیگر را در اینستاگرام آنفالو کردند. این اقدام باعث گمانه‌زنی‌هایی درباره احتمال جدایی این زوج شده است.",
+   "bodyFa": [
+    "جمره بایسل، بازیگر ترکیه‌ای، و امیرهان توپچو، فوتبالیست ملی‌پوش تیم بشیکتاش، با اقدام جدید خود در شبکه‌های اجتماعی توجه‌ها را به خود جلب کرده‌اند. این دو نفر به تازگی حساب‌های یکدیگر را در شبکه اجتماعی اینستاگرام آنفالو کرده‌اند.",
+    "رابطه این زوج که مدتی پیش آغاز شده بود، در ماه نوامبر توسط جمره بایسل تأیید شد. آن‌ها پیش از این نیز با انتشار پست‌هایی در حساب‌های خود، رابطه عاشقانه را علنی کرده بودند.",
+    "حرکت اخیر این دو در آنفالو کردن یکدیگر از سوی رسانه‌ها به عنوان نشانه جدایی تعبیر شده است. با این حال، تا این لحظه هیچ توضیحی یا بیانیه رسمی از سمت جمره بایسل یا امیرهان توپچو در این باره منتشر نشده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "473f59454f20",
+   "url": "https://www.milliyet.com.tr/magazin/eyvah-eyvah-2-filmi-nerede-cekildi-2010-yapimi-eyvah-eyvah-2-oyunculari-kimler-konusu-ne-7716478",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Eyvah Eyvah 2 filmi nerede çekildi? 2010 yapımı Eyvah Eyvah 2 oyuncuları kimler, konusu ne?",
+   "snippet": "Eyvah Eyvah 2 filmi nerede çekildi sorusu, filmin yeniden ekranlara gelmesiyle birlikte sinemaseverlerin araştırdığı konular arasında öne çıkıyor. Komedi türündeki yapımda Hüseyin Badem’in maceraları kaldığı yerden devam ederken güçlü oyuncu kadrosu ve eğlenceli senaryosu izleyicilerin ilgisini çekiyor. Ata Demirer, Demet Akbağ ve Özge Borak gibi isimlerin rol aldığı Eyvah Eyvah 2’nin çekim yerleri, oyuncuları ve filmde yaşananlar merak konusu oldu. Peki,Eyvah Eyvah 2 filmi nerede çekildi? Eyvah",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b16ecd5a268b60893909ed0.jpg",
+   "video": null,
+   "published": "2026-12-07T17:28:54.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [
+     "ozge-borak"
+    ],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/eyvah-eyvah-2-filmi-nerede-cekildi-2010-yapimi-eyvah-eyvah-2-oyunculari-kimler-konusu-ne-7716478",
+     "title": "Eyvah Eyvah 2 filmi nerede çekildi? 2010 yapımı Eyvah Eyvah 2 oyuncuları kimler, konusu ne?",
+     "snippet": "Eyvah Eyvah 2 filmi nerede çekildi sorusu, filmin yeniden ekranlara gelmesiyle birlikte sinemaseverlerin araştırdığı konular arasında öne çıkıyor. Komedi türündeki yapımda Hüseyin Badem’in maceraları kaldığı yerden devam ederken güçlü oyuncu kadrosu ve eğlenceli senaryosu izleyicilerin ilgisini çeki",
+     "published": "2026-12-07T17:28:54.000Z",
+     "titleFa": "فیلم ایوای ایوای ۲ کجا فیلم‌برداری شد؟ بازیگران و موضوع فیلم ایوای ایوای ۲ محصول ۲۰۱۰ چیست؟"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b16ecd5a268b60893909ed0.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b16ecd5a268b60893909ed0.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "پخش مجدد فیلم کمدی «ایوای ایوای ۲»؛ نگاهی به داستان و بازیگران",
+   "summaryFa": "فیلم کمدی «ایوای ایوای ۲» با نقش‌آفرینی آتا دمیرر و دمت آکباغ بار دیگر از تلویزیون پخش شده است. این اثر ادامه ماجراهای شخصیت حسین بادم را به تصویر می‌کشد.",
+   "bodyFa": [
+    "فیلم سینمایی کمدی «ایوای ایوای ۲» محصول سال ۲۰۱۰، به دنبال پخش مجدد از شبکه‌های تلویزیونی، بار دیگر توجه علاقه‌مندان به سینمای ترکیه را به خود جلب کرده است. با نمایش دوباره این اثر، پرسش‌هایی درباره محل فیلم‌برداری، داستان و کادر بازیگران آن مطرح شده است.",
+    "این اثر که در ادامه موفقیت قسمت نخست ساخته شده، داستان و ماجراهای شخصیت «حسین بادم» را دنبال می‌کند. در این فیلم کمدی، آتا دمیرر و دمت آکباغ نقش‌های اصلی را بر عهده دارند."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "d4e2cbbab31c",
+   "url": "https://www.haberturk.com/magazin/foto/can-bonomo-esim-turkiye-nin-en-iyi-oyuncularindan-3933075",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "\"Türkiye'nin en iyi oyuncularından\"",
+   "snippet": "Can Bonomo, konuk olduğu programda eşi Öykü Karayel'in çalışma disiplinine ve oyunculuğuna övgü yağdırarak, \"Eşim bence Türkiye'deki en iyi oyunculardan biri\" dedi",
+   "image": "https://im.haberturk.com/l/2026/12/07/ver1796663800/3933075/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-07T17:17:33.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/foto/can-bonomo-esim-turkiye-nin-en-iyi-oyuncularindan-3933075",
+     "title": "\"Türkiye'nin en iyi oyuncularından\"",
+     "snippet": "Can Bonomo, konuk olduğu programda eşi Öykü Karayel'in çalışma disiplinine ve oyunculuğuna övgü yağdırarak, \"Eşim bence Türkiye'deki en iyi oyunculardan biri\" dedi",
+     "published": "2026-12-07T17:17:33.000Z",
+     "titleFa": "یکی از بهترین بازیگران ترکیه"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "تمجید جان بونومو از انضباط کاری و بازیگری همسرش اویکو کارایل",
+   "summaryFa": "جان بونومو، خواننده ترکیه‌ای، در یک برنامه با تمجید از همسرش اویکو کارایل، او را یکی از معدود بازیگران برتر ترکیه خواند.",
+   "bodyFa": [
+    "جان بونومو، خواننده شناخته‌شده ترکیه‌ای، با حضور در برنامه «Apartman Broadcast» به تمجید از استعداد و انضباط کاری همسر بازیگرش، اویکو کارایل، پرداخت. بونومو در این مصاحبه تأکید کرد که از نزدیک شاهد تلاش‌ها و سخت‌کوشی همسرش در کار بوده و او را یکی از بهترین بازیگران کشور ترکیه می‌داند که تعدادشان بسیار محدود است.",
+    "این زوج که در ۱۲ ژوئیه ۲۰۱۸ ازدواج کرده‌اند و در آوریل ۲۰۲۱ صاحب پسری به نام رومن شده‌اند، همواره ترجیح داده‌اند زندگی خصوصی خود را دور از حواشی و چشم رسانه‌ها نگه دارند. بونومو همچنین اضافه کرد که هنگام تماشای بازی همسرش در یک صحنه، قدرت بازیگری او کاملاً مشهود است و این سطح از انضباط کاری را در خود نمی‌بیند."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "436ff269c1d7",
+   "url": "https://www.haberturk.com/magazin/menekse-nin-2-nci-bolumunden-tanitim-yayinlandi-3933066",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "\"Bana hala deliler gibi aşıksın\"",
+   "snippet": "SHOW TV'nin yeni günlük dizisi 'Menekşe'nin 2'nci bölümünden tanıtım izleyiciyle buluştu",
+   "image": "https://im.haberturk.com/l/2026/12/07/ver1796659959/3933066/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-07T16:15:45.000Z",
+   "scope": "dizi",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": [
+     "show-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/menekse-nin-2-nci-bolumunden-tanitim-yayinlandi-3933066",
+     "title": "\"Bana hala deliler gibi aşıksın\"",
+     "snippet": "SHOW TV'nin yeni günlük dizisi 'Menekşe'nin 2'nci bölümünden tanıtım izleyiciyle buluştu",
+     "published": "2026-12-07T16:15:45.000Z",
+     "titleFa": "«هنوز دیوانه‌وار عاشق من هستی»"
+    }
+   ],
+   "videos": [
+    {
+     "provider": "youtube",
+     "id": "VGYF-Aat5aQ"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "انتشار تیزر قسمت دوم سریال روزانه «منکشه» از شبکه شو تی‌وی",
+   "summaryFa": "تیزر قسمت دوم سریال روزانه جدید «منکشه» منتشر شد. در این سریال گوز بوزکورت و باتوهان دمیر نقش‌های اصلی را بر عهده دارند.",
+   "bodyFa": [
+    "شبکه شو تی‌وی تیزر قسمت دوم سریال روزانه جدید خود با عنوان «منکشه» را در اختیار مخاطبان قرار داد. این مجموعه تلویزیونی ساخت شرکت لیمون یاپیم است و بازیگرانی همچون گوز بوزکورت و باتوهان دمیر در نقش‌های اصلی آن به ایفا نقش می‌پردازند.",
+    "اطلاعات ارائه شده صرفاً مربوط به پخش پیش‌نمایش قسمت دوم این سریال بوده و جزئیات بیشتری از داستان مطرح نشده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "499c41840d73",
+   "url": "https://www.milliyet.com.tr/magazin/en-buyuk-saban-filmi-nerede-cekildi-kac-yilinda-vizyona-girildi-en-buyuk-saban-filmi-oyunculari-ve-konusu-7716462",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "En Büyük Şaban filmi nerede çekildi, kaç yılında vizyona girildi? En Büyük Şaban filmi oyuncuları ve konusu",
+   "snippet": "Kemal Sunal’ın hafızalara kazınan karakterlerinden birine hayat verdiği En Büyük Şaban filmi, yıllar geçmesine rağmen izleyicilerin ilgisini çekmeye devam ediyor. Senaryosunu Suphi Tekniker’in kaleme aldığı, yönetmen koltuğunda Kartal Tibet’in oturduğu filmde Nilgün Bubikoğlu, Kamran Usluer ve Reha Yurdakul gibi usta isimler de rol alıyor. En Büyük Şaban filminin vizyona girdiği yıl, oyuncuları ve hikayesi araştırılıyor. Peki,En Büyük Şaban filmi nerede çekildi, kaç yılında vizyona girildi? İşte",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b16d4e3a268b60893909e76.jpg",
+   "video": null,
+   "published": "2026-12-07T15:46:43.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/en-buyuk-saban-filmi-nerede-cekildi-kac-yilinda-vizyona-girildi-en-buyuk-saban-filmi-oyunculari-ve-konusu-7716462",
+     "title": "En Büyük Şaban filmi nerede çekildi, kaç yılında vizyona girildi? En Büyük Şaban filmi oyuncuları ve konusu",
+     "snippet": "Kemal Sunal’ın hafızalara kazınan karakterlerinden birine hayat verdiği En Büyük Şaban filmi, yıllar geçmesine rağmen izleyicilerin ilgisini çekmeye devam ediyor. Senaryosunu Suphi Tekniker’in kaleme aldığı, yönetmen koltuğunda Kartal Tibet’in oturduğu filmde Nilgün Bubikoğlu, Kamran Usluer ve Reha ",
+     "published": "2026-12-07T15:46:43.000Z",
+     "titleFa": "بزرگترین فیلم شعبان کجا فیلمبرداری شد و در چه سالی اکران شد؟ بازیگران و موضوع فیلم En Büyük Şaban"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b16d4e3a268b60893909e76.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b16d4e3a268b60893909e76.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "محل فیلمبرداری، سال اکران، بازیگران و موضوع film «En Büyük Şaban»",
+   "summaryFa": "فیلم کمدی «En Büyük Şaban» با بازی کمال سونال دوباره از تلویزیون پخش می‌شود و جزئیات ساخت، بازیگران و محل فیلمبرداری آن مورد توجه مخاطبان قرار گرفته است.",
+   "bodyFa": [
+    "فیلم خاطره‌انگیز «En Büyük Şaban» با بازی ماندگار کمال سونال همچنان توجه بینندگان را به خود جلب می‌کند و هم‌زمان با پخش دوباره آن در تلویزیون، اطلاعات مربوط به محل‌های فیلمبرداری در استانبول، سال اکران، بازیگران و داستان این اثر مورد پرسش قرار گرفته است.",
+    "این اثر از آثار کمدی محبوب سینمای یش‌çam است که کارگردانی آن را کارتال تیبت بر عهده داشته و فیلمنامه آن توسط سوحی تکنیکر نوشته شده است. در این فیلم بازیگرانی چون نیلسون بوبیک‌اوغلو، کامران اوسلوئر و رها حضور دارند و علاقه‌مندان سینما به دنبال جزئیات بیشتر درباره مکان‌های ضبط آن هستند."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "74e5310d9207",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/reynmenden-masalsi-dogum-gunu-31inci-yasini-kuzey-isiklarinin-altinda-karsiladi-7716423",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Reynmen'den masalsı doğum günü! 31'inci yaşını Kuzey ışıklarının altında karşıladı",
+   "snippet": "Reynmen adıyla tanınan şarkıcı Yusuf Aktaş, 31'inci yaşını eşi Emire Cansu Kurtaran ile Finlandiya'da karşıladı. Kuzey Işıkları'nı izleyen ve husky safari yapan ünlü şarkıcı, tatil karelerini takipçileriyle paylaştı.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b16c4fb545758672f57dd79.jpg",
+   "video": null,
+   "published": "2026-12-07T15:45:20.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/reynmenden-masalsi-dogum-gunu-31inci-yasini-kuzey-isiklarinin-altinda-karsiladi-7716423",
+     "title": "Reynmen'den masalsı doğum günü! 31'inci yaşını Kuzey ışıklarının altında karşıladı",
+     "snippet": "Reynmen adıyla tanınan şarkıcı Yusuf Aktaş, 31'inci yaşını eşi Emire Cansu Kurtaran ile Finlandiya'da karşıladı. Kuzey Işıkları'nı izleyen ve husky safari yapan ünlü şarkıcı, tatil karelerini takipçileriyle paylaştı.",
+     "published": "2026-12-07T15:45:20.000Z",
+     "titleFa": "تولد افسانه‌ای از رینمن! او ۳۱ سالگی خود را زیر نورهای قطبی آغاز کرد"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b16c4fb545758672f57dd79.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b16c4fb545758672f57dd79.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "جشن تولد ۳۱ سالگی رینمن زیر نورهای قطبی در فنلاند",
+   "summaryFa": "یوسف آکتاش، خواننده معروف ملقب به رینمن، سی و یکمین سالگرد تولد خود را در کنار همسرش امیره جانسو کورتاران در فنلاند جشن گرفت. او تصاویری از تماشای نورهای قطبی و سافاری با سگ‌های هاسکی را با دنبال‌کنندگان خود به اشتراک گذاشت.",
+   "bodyFa": [
+    "یوسف آکتاش، خواننده ترک که با نام رینمن شناخته می‌شود، تولد ۳۱ سالگی خود را به شکلی متفاوت در کشور فنلاند جشن گرفت. او این رویداد را در کنار همسرش، امیره جانسو کورتاران، سپری کرد.",
+    "این خواننده معروف در جریان سفر خود به فنلاند، به تماشای نورهای قطبی نشست و سافاری با سگ‌های هاسکی را تجربه کرد. او همچنین تصاویر و خاطرات این سفر و جشن تولد رویایی را با طرفداران و دنبال‌کنندگان خود در شبکه‌های اجتماعی به اشتراک گذاشت."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "f699141fc8c7",
+   "url": "https://www.haberturk.com/magazin/erol-sayan-hayatini-kaybetti-3933014",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "Türk müziğinin acı günü",
+   "snippet": "Türk sanat müziğinde 300'ü aşkın esere imza atan Erol Sayan, 90 yaşında vefat etti. 2018 yılında Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülü'ne layık görülen Sayan, çarşamba günü son yolculuğuna uğurlanacak",
+   "image": "https://im.haberturk.com/l/2026/12/07/ver1796649586/3933014/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-07T15:41:11.000Z",
+   "scope": "general",
+   "kind": "official",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/erol-sayan-hayatini-kaybetti-3933014",
+     "title": "Türk müziğinin acı günü",
+     "snippet": "Türk sanat müziğinde 300'ü aşkın esere imza atan Erol Sayan, 90 yaşında vefat etti. 2018 yılında Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülü'ne layık görülen Sayan, çarşamba günü son yolculuğuna uğurlanacak",
+     "published": "2026-12-07T15:41:11.000Z",
+     "titleFa": "روز تلخ موسیقی ترکیه"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "درگذشت ارول سایان، آهنگساز برجسته موسیقی سنتی ترکیه",
+   "summaryFa": "ارول سایان، آهنگساز و مربی برجسته موسیقی سنتی ترکیه در سن ۹۰ سالگی درگذشت. خبر درگذشت او توسط کنسرواتوار دولتی موسیقی ترکی دانشگاه فنی استانبول اعلام شد.",
+   "bodyFa": [
+    "ارول سایان، از چهره‌های مهم و آهنگسازان برجسته موسیقی سنتی ترکیه، در سن ۹۰ سالگی چشم از جهان فروبست. خبر درگذشت این هنرمند پیشکسوت و مدرس دانشگاه، از سوی حساب کاربری کنسرواتوار دولتی موسیقی ترکی دانشگاه فنی استانبول (İTÜ) رسماً اعلام شد.",
+    "این هنرمند در طول فعالیت هنری خود بیش از ۳۰۰ اثر در انواع و مقام‌های مختلف موسیقی خلق کرد و آثار او در کارنامه هنرمندان سرشناسی همچون زکی مورن و امেল سایین جای گرفت. او همچنین با نگارش کتاب‌های تخصصی، سهم بسزایی در نظریه موسیقی داشت.",
+    "ارول سایان در سال ۲۰۱۸ برنده جایزه بزرگ فرهنگ و هنر ریاست جمهوری ترکیه شده بود و در سال ۲۰۲۲ نیز از دانشگاه فنی استانبول دکترای افتخاری دریافت کرد. پیکر این استاد فقید روز چهارشنبه برای آخرین سفر بدرقه خواهد شد."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "7e6d6fdbf844",
+   "url": "https://www.hurriyet.com.tr/kelebek/hayat/altin-kure-adaylari-aciklandi-43405214",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Altın Küre adayları açıklandı",
+   "snippet": "Hollywood bir ödül sezonuna daha giriyor... Sinemanın önde gelen ödüllerinden biri olan Altın Küre'nin (Golden Globes) adayları açıklandı.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b16bbea9a7be0d9c9fa7db0.jpg",
+   "video": null,
+   "published": "2026-12-07T14:00:00.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/hayat/altin-kure-adaylari-aciklandi-43405214",
+     "title": "Altın Küre adayları açıklandı",
+     "snippet": "Hollywood bir ödül sezonuna daha giriyor... Sinemanın önde gelen ödüllerinden biri olan Altın Küre'nin (Golden Globes) adayları açıklandı.",
+     "published": "2026-12-07T14:00:00.000Z",
+     "titleFa": "نامزدهای altın Küre اعلام شدند"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b16bbea9a7be0d9c9fa7db0.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b16bbea9a7be0d9c9fa7db0.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true,
+   "titleFa": "اعلام نامزدهای جوایز گلدن گلوب",
+   "summaryFa": "نامزدهای جایزه معتبر سینمایی گلدن گلوب اعلام شدند و هالیوود وارد فصل جدید جوایز شد.",
+   "bodyFa": [
+    "هالیوود بار دیگر با آغاز فصل جدید جوایز سینمایی روبرو شده است. در همین راستا، نامزدهای یکی از جوایز برجسته دنیای سینما یعنی گلدن گلوب به‌طور رسمی اعلام شدند.",
+    "این خبر نشان‌دهنده شروع رقابت‌های سینمایی در میان آثار و هنرمندان مختلف است که توجه اهالی رسانه و سینما را به خود جلب کرده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "7f3a5d64ecc4",
+   "url": "https://www.haberturk.com/magazin/piyanist-ve-besteci-tony-ann-yeniden-istanbul-da-3933042",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "Yeniden İstanbul'da",
+   "snippet": "Dünyanın dört bir yanında kapalı gişe konserlere imza atan, sosyal medyada 7 milyon takipçiye ve 1 milyarı aşkın izlenmeye ulaşan piyanist ve besteci Tony Ann, 9 Kasım 2027’de İstanbul’da müzikseverlerle buluşacak",
+   "image": "https://im.haberturk.com/l/2026/12/07/ver1796651380/3933042/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-07T13:51:16.000Z",
+   "scope": "general",
+   "kind": "official",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/piyanist-ve-besteci-tony-ann-yeniden-istanbul-da-3933042",
+     "title": "Yeniden İstanbul'da",
+     "snippet": "Dünyanın dört bir yanında kapalı gişe konserlere imza atan, sosyal medyada 7 milyon takipçiye ve 1 milyarı aşkın izlenmeye ulaşan piyanist ve besteci Tony Ann, 9 Kasım 2027’de İstanbul’da müzikseverlerle buluşacak",
+     "published": "2026-12-07T13:51:16.000Z",
+     "titleFa": "دوباره در استانبول"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "برگزاری کنسرت تونی آن در استانبول",
+   "summaryFa": "پیانیست و آهنگساز کانادایی، تونی آن، در تاریخ ۹ نوامبر ۲۰۲۷ در استانبول به روی صحنه می‌رود. این هنرمند با تلفیق موسیقی کلاسیک و ملودی‌های معاصر توانسته مخاطبان زیادی در سراسر جهان جذب کند.",
+   "bodyFa": [
+    "تونی آن، پیانیست، آهنگساز و تنظیم‌کننده اهل کانادا که به عنوان «متخصص هارمونی» شناخته می‌شود، بار دیگر خود را آماده می‌کند تا در جریان تور بین‌المللی خود در استانبول به اجرای برنامه بپردازد. این هنرمند پیش‌تر در سالن‌های برجسته جهانی نظیر پاریس المپیا و کوئین الیزابت تورنتو کنسرت‌های پرمخاطبی داشته است.",
+    "او که علاوه بر تحصیلات کلاسیک، با آثار نئوکلاسیک و مدرن شناخته می‌شود، با مجموعه‌ای از ویدیوهای شبکه‌های اجتماعی به نام #PlayThatWord به شهرت جهانی دست یافته است. همچنین همکاری با چهره‌های سرشناس موسیقی جهان همچون لانگ لانگ و مشارکت در نویسندگی قطعاتی برای گروه د چِین‌اسمۆکرز و بیبی رکسا از نقاط عطف کارنامه هنری وی به شمار می‌رود."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "ee3d69e91e33",
+   "url": "https://www.sozcu.com.tr/burak-hakki-annesi-ve-teyzesiyle-tren-yolculuguna-cikti-eskisehir-den-afyon-a-uzanan-aile-gezisi-p387555",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Burak Hakkı annesi ve teyzesiyle tren yolculuğuna çıktı: Eskişehir'den Afyon'a uzanan aile gezisi",
+   "snippet": "Oyuncu ve eski manken Burak Hakkı, annesi Gülsüm Hakkı ve teyzesiyle hafta sonu gezisine çıktı. YHT ile Eskişehir'e gide...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/496jpg-xrJpOVrglU2bxQuapYVvdg.jpg",
+   "video": null,
+   "published": "2026-12-07T13:32:41.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/burak-hakki-annesi-ve-teyzesiyle-tren-yolculuguna-cikti-eskisehir-den-afyon-a-uzanan-aile-gezisi-p387555",
+     "title": "Burak Hakkı annesi ve teyzesiyle tren yolculuğuna çıktı: Eskişehir'den Afyon'a uzanan aile gezisi",
+     "snippet": "Oyuncu ve eski manken Burak Hakkı, annesi Gülsüm Hakkı ve teyzesiyle hafta sonu gezisine çıktı. YHT ile Eskişehir'e gide...",
+     "published": "2026-12-07T13:32:41.000Z",
+     "titleFa": "بوراک هاکی همراه با مادر و خاله اش به سفر با قطار رفت: سفری خانوادگی از اسکی‌شهر تا افیون"
+    }
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/496jpg-xrJpOVrglU2bxQuapYVvdg.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/496jpg-xrJpOVrglU2bxQuapYVvdg.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/saveclipapp947060554186574170190101612753992607586007877njpg-E-0Zcu0TpU_L9lzNTy9s-Q.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/burak-hakki-annesi-ve-teyzesiyle-tren-yolculuguna-cikti-aile-gezisine-begeni-yagdi-2jpg-W5B0wvw8zEas-GIzEqd8mw.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/saveclipapp945034161186574171810101615703127255698589711njpg-rUaRyNz_hUG3wvxM-kXuMg.jpg"
+   ],
+   "mediaDone": true,
+   "titleFa": "سفر خانوادگی بوراک هاکی با قطار همراه با مادر و خاله اش",
+   "summaryFa": "بوراک هاکی، بازیگر و مدل سابق، آخر هفته به همراه مادر و خاله خود با قطار سریع‌السیر به Eskişehir سفر کرد. او تصاویری از این سفر خانوادگی را در حساب کاربری خود در شبکه‌های اجتماعی به اشتراک گذاشت.",
+   "bodyFa": [
+    "بوراک هاکی، بازیگر و مدل سابق شناخته‌شده، در سفر آخر هفته خود تصمیم گرفت لحظات خوشی را در کنار خانواده‌اش بگذراند. او به همراه مادرش، گولسوم هاکی، و خاله خود راهی یک سفر خانوادگی شد.",
+    "این چهره مشهور برای سفر خود قطار سریع‌السیر (YHT) را انتخاب کرد و مقصد آن‌ها شهر Eskişehir بود. هاکی تصاویری از این سفر و لحظات درون قطار را در شبکه اجتماعی خود منتشر کرد تا دنبال‌کنندگانش را در جریان این گردش خانوادگی بگذارد."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "3ece6e1c199e",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/demet-sener-formunun-sirrini-acikladi-49-yasinda-55-kilo-iste-bir-gunde-yedikleri-7716320",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Demet Şener formunun sırrını açıkladı! 49 yaşında 55 kilo: İşte bir günde yedikleri",
+   "snippet": "49 yaşında 55 kilo olan ve fit görünümüyle dikkat çeken ünlü model Demet Şener, formunu nasıl koruduğunu takipçileriyle paylaştı. Kahvaltıdan akşam yemeğine kadar bir gün boyunca tükettiği besinleri tek tek sıralayan Şener, spor rutinini de açıkladı.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b16b3a8545758672f57dce0.jpg",
+   "video": null,
+   "published": "2026-12-07T13:25:46.000Z",
+   "scope": "general",
+   "kind": "official",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/demet-sener-formunun-sirrini-acikladi-49-yasinda-55-kilo-iste-bir-gunde-yedikleri-7716320",
+     "title": "Demet Şener formunun sırrını açıkladı! 49 yaşında 55 kilo: İşte bir günde yedikleri",
+     "snippet": "49 yaşında 55 kilo olan ve fit görünümüyle dikkat çeken ünlü model Demet Şener, formunu nasıl koruduğunu takipçileriyle paylaştı. Kahvaltıdan akşam yemeğine kadar bir gün boyunca tükettiği besinleri tek tek sıralayan Şener, spor rutinini de açıkladı.",
+     "published": "2026-12-07T13:25:46.000Z",
+     "titleFa": "دمت شنر راز تناسب اندام خود را فاش کرد! ۴۹ ساله و ۵۵ کیلویی: این هم خوراکی‌های یک روز او"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b16b3a8545758672f57dce0.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b16b3a8545758672f57dce0.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "دمت شنر راز تناسب اندام خود را فاش کرد",
+   "summaryFa": "دمت شنر، مدل مشهور، برنامه غذایی روزانه و روتین ورزشی خود را با طرفدارانش به اشتراک گذاشت. او در ۴۹ سالگی ۵۵ کیلوگرم وزن دارد.",
+   "bodyFa": [
+    "دمت شنر، مدل معروف که با ظاهر متناسب خود توجه‌ها را به خود جلب می‌کند، اخیراً راز حفظ تناسب اندام خود را فاش کرد. او در ۴۹ سالگی ۵۵ کیلوگرم وزن دارد و تصمیم گرفته است تا جزئیات سبک زندگی سالم خود را با دنبال‌کنندگانش در میان بگذارد.",
+    "این مدل سرشناس مواد غذایی مصرفی خود در طول یک روز کامل، از وعده صبحانه گرفته تا شام، را به تفکیک شرح داد. علاوه بر رژیم غذایی، شنر برنامه‌ها و روتین ورزشی خود را نیز برای حفظ این فرم بدنی اعلام کرد."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "8855342a7500",
+   "url": "https://www.sozcu.com.tr/zeki-muren-in-de-sarkilarina-imza-atmisti-usta-besteci-erol-sayan-hayatini-kaybetti-p387537",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Zeki Müren'in de şarkılarına imza atmıştı... Usta besteci Erol Sayan hayatını kaybetti",
+   "snippet": "Türk sanat müziğinin önemli isimlerinden Erol Sayan'dan acı haber geldi. Aralarında hafızalara kazınan pek çok eserin de...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/erol-sayanjpg-6PrR6MTelEy_w1Ep1Mdo5Q.jpg",
+   "video": null,
+   "published": "2026-12-07T12:24:19.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/zeki-muren-in-de-sarkilarina-imza-atmisti-usta-besteci-erol-sayan-hayatini-kaybetti-p387537",
+     "title": "Zeki Müren'in de şarkılarına imza atmıştı... Usta besteci Erol Sayan hayatını kaybetti",
+     "snippet": "Türk sanat müziğinin önemli isimlerinden Erol Sayan'dan acı haber geldi. Aralarında hafızalara kazınan pek çok eserin de...",
+     "published": "2026-12-07T12:24:19.000Z",
+     "titleFa": "آهنگساز چیره دست ارول سایان که آهنگ های زکی مورن را هم ساخته بود، درگذشت"
+    }
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/erol-sayanjpg-6PrR6MTelEy_w1Ep1Mdo5Q.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/erol-sayanjpg-6PrR6MTelEy_w1Ep1Mdo5Q.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/erol-sayannjpg-d_SQZtMcgkugmDKqJ-S8Vw.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdan-bir-ates-setini-kar-basti-oyuncularin-neseli-pozlarina-begeni-yagdipng-coVq1zClR0yIuDq7GbWRZA.png?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/72jpg-XBw7Lzk78Ua9UJr2uR3ohw.jpg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "ارول سایان، آهنگساز برجسته، درگذشت",
+   "summaryFa": "ارول سایان، آهنگساز نامدار موسیقی سنتی ترکیه و خالق بیش از سیصد اثر، در سن نود سالگی درگذشت.",
+   "bodyFa": [
+    "ارول سایان، از چهره‌های برجسته موسیقی سنتی ترکیه و آهنگساز آثار ماندگار، در سن نود سالگی جان خود را از دست داد.",
+    "این هنرمند در طول فعالیت هنری خود بیش از سیصد اثر آفرید که برخی از آن‌ها توسط چهره‌هایی چون زکی مورن و امل سایین نیز اجرا شده بود."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "fe4682a2c1a1",
+   "url": "https://www.hurriyet.com.tr/kelebek/stil/saclarim-icin-saatler-harciyorum-43404978",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Saçlarım için saatler harcıyorum",
+   "snippet": "Oyuncu Larissa Gacemer, bir kozmetik firmasının dijital reklam yüzü oldu. Sarıyer’de basın mensuplarıyla bir araya gelen Gacemer, “Her hafta saçlarıma maske yaparım, serumlarla beslerim ve bakım için saatler harcarım” dedi.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b16a0525b4c3821c6ce760c.jpg",
+   "video": null,
+   "published": "2026-12-07T12:02:45.000Z",
+   "scope": "general",
+   "kind": "official",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/stil/saclarim-icin-saatler-harciyorum-43404978",
+     "title": "Saçlarım için saatler harcıyorum",
+     "snippet": "Oyuncu Larissa Gacemer, bir kozmetik firmasının dijital reklam yüzü oldu. Sarıyer’de basın mensuplarıyla bir araya gelen Gacemer, “Her hafta saçlarıma maske yaparım, serumlarla beslerim ve bakım için saatler harcarım” dedi.",
+     "published": "2026-12-07T12:02:45.000Z",
+     "titleFa": "برای موهایم ساعت‌ها وقت صرف می‌کنم"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b16a0525b4c3821c6ce760c.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b16a0525b4c3821c6ce760c.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true,
+   "titleFa": "لاریسا گاجمیر چهره تبلیغاتی یک شرکت آرایشی شد",
+   "summaryFa": "لاریسا گاجمیر به عنوان چهره تبلیغاتی دیجیتال یک شرکت آرایشی معرفی شد. او در جمع خبرنگاران در ساری‌یر درباره اهمیت مراقبت از موهایش صحبت کرد.",
+   "bodyFa": [
+    "لاریسا گاجمیر، بازیگر، به عنوان چهره تبلیغاتی دیجیتال یک شرکت آرایشی انتخاب شد. او اخیراً در منطقه ساری‌یر با خبرنگاران دیدار و گفتگو کرد.",
+    "گاجمیر در این دیدار درباره روتین مراقبت از موهای خود توضیح داد و اعلام کرد که هر هفته از ماسک و سرم استفاده می‌کند و زمان زیادی را به مراقبت از موهایش اختصاص می‌دهد."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "811114863e18",
+   "url": "https://www.sozcu.com.tr/sevdan-bir-ates-setini-kar-basti-oyuncularin-neseli-pozlarina-begeni-yagdi-p387528",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Sevdan Bir Ateş setini kar bastı: Oyuncuların neşeli pozlarına beğeni yağdı",
+   "snippet": "Kapadokya'da çekimleri devam eden Sevdan Bir Ateş dizisinin setinde kar sürprizi yaşandı. Oyuncuların beyaza bürünen per...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdan-bir-ates-setini-kar-basti-oyuncularin-neseli-pozlarina-begeni-yagdipng-coVq1zClR0yIuDq7GbWRZA.png",
+   "video": null,
+   "published": "2026-12-07T12:01:15.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "sevdan-bir-ates"
+    ],
+    "people": [],
+    "networks": [
+     "show-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/sevdan-bir-ates-setini-kar-basti-oyuncularin-neseli-pozlarina-begeni-yagdi-p387528",
+     "title": "Sevdan Bir Ateş setini kar bastı: Oyuncuların neşeli pozlarına beğeni yağdı",
+     "snippet": "Kapadokya'da çekimleri devam eden Sevdan Bir Ateş dizisinin setinde kar sürprizi yaşandı. Oyuncuların beyaza bürünen per...",
+     "published": "2026-12-07T12:01:15.000Z",
+     "titleFa": "بارش برف در ست «عشقت یک آتش است»: استقبال از عکس‌های پرانرژی بازیگران"
+    }
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdan-bir-ates-setini-kar-basti-oyuncularin-neseli-pozlarina-begeni-yagdipng-coVq1zClR0yIuDq7GbWRZA.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdan-bir-ates-setini-kar-basti-oyuncularin-neseli-pozlarina-begeni-yagdipng-coVq1zClR0yIuDq7GbWRZA.png?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdan-bir-ates-setini-kar-basti-oyuncularin-neseli-pozlarina-begeni-yagdi-12jpg-o-k50jUdbEKU_Fl_Ab5aDg.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdan-bir-ates-setini-kar-basti-oyuncularin-neseli-pozlarina-begeni-yagdi-3jpg-LhByWO1otkCB9yOOLp_uxw.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdan-bir-ates-setini-kar-basti-oyuncularin-neseli-pozlarina-begeni-yagdi-7jpg-IlDyxroSHUy07BXa37i8Zg.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdan-bir-ates-setini-kar-basti-oyuncularin-neseli-pozlarina-begeni-yagdi-6jpg-sKnL_10aLUqwBNIEWpZkJw.jpg"
+   ],
+   "mediaDone": true,
+   "titleFa": "بارش برف در ست فیلم‌برداری سریال «عشقت یک آتش است» و استقبال از عکس‌های بازیگران",
+   "summaryFa": "بارش ناگهانی برف در محل فیلم‌برداری سریال «عشقت یک آتش است» در منطقه کاپادوکیه صحنه‌های زیبایی رقم زد. عکس‌های برفی بازیگران در شبکه‌های اجتماعی با استقبال فراوانی مواجه شد.",
+   "bodyFa": [
+    "تصویربرداری سریال «عشقت یک آتش است» که از شبکه SHOW TV پخش می‌شود، در منطقه کاپادوکیه ادامه دارد. بارش ناگهانی برف در ساعات عصر، فضا و محل ضبط این مجموعه را کاملاً برفی کرد و آب‌وهوای متفاوتی به ست فیلم‌برداری بخشید.",
+    "در پی این بارش برف و سفیدپوش شدن دودکش‌های جن (پری باجالاری)، بازیگران سریال از مناظر برفی نهایت استفاده را بردند. آن‌ها عکس‌های شاد و پرانرژی در مقابل این مناظر زمستانی گرفتند و در حساب‌های شبکه‌های اجتماعی خود به اشتراک گذاشتند که مورد توجه کاربران قرار گرفت.",
+    "مراد اونالمیش، اوزگه اوزاجار و تانر روملی از جمله بازیگرانی بودند که تصاویری از لذت بردن خود از هوای برفی و مناظر کاپادوکیه را منتشر کردند."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "ba358013d652",
+   "url": "https://www.sozcu.com.tr/yeralti-dizisinde-surpriz-ayrilik-bu-hafta-diziye-veda-edecek-p387521",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Yeraltı dizisinde sürpriz ayrılık: Bu hafta diziye veda edecek",
+   "snippet": "Televizyon ekranlarının sevilen dizisi Yeraltı'nda bu hafta sürpriz bir ayrılık yaşanacak. Dizide Ferhat Hanoğlu karakte...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/133jpg-2PkcuubAMU6cdIkU-cDibg.jpg",
+   "video": null,
+   "published": "2026-12-07T11:47:38.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "yeralti"
+    ],
+    "people": [],
+    "networks": [
+     "now"
+    ]
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/yeralti-dizisinde-surpriz-ayrilik-bu-hafta-diziye-veda-edecek-p387521",
+     "title": "Yeraltı dizisinde sürpriz ayrılık: Bu hafta diziye veda edecek",
+     "snippet": "Televizyon ekranlarının sevilen dizisi Yeraltı'nda bu hafta sürpriz bir ayrılık yaşanacak. Dizide Ferhat Hanoğlu karakte...",
+     "published": "2026-12-07T11:47:38.000Z",
+     "titleFa": "جدایی غیرمنتظره در سریال زیرزمین: این هفته با سریال خداحافظی می‌کند"
+    }
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/133jpg-2PkcuubAMU6cdIkU-cDibg.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/133jpg-2PkcuubAMU6cdIkU-cDibg.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/image-20261207t143449792png-M3gYUUaYxk2BoNIMmPwUxQ.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sultan22webp-kZ1hK58pZ0agkyJ9EQpMnA.webp",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/377jpg-t0pfF4NrQkiMp9kBT-8k5g.jpg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "جدایی غیرمنتظره در سریال زیرزمین: خداحافظی اکین مرت دایماز با این پروژه",
+   "summaryFa": "اکین مرت دایماز، بازیگر نقش فرهاد خان‌اوغلو، با پخش قسمت این هفته از سریال «زیرزمین» جدا می‌شود.",
+   "bodyFa": [
+    "مخاطبان سریال محبوب «زیرزمین» این هفته شاهد یک تغییر و خداحافظی غیرمنتظره در ترکیب بازیگران این مجموعه خواهند بود. اکین مرت دایماز، بازیگری که ایفاگر نقش فرهاد خان‌اوغلو در این سریال است، با قسمتی که این هفته روی آنتن می‌رود به کار خود در این پروژه پایان می‌دهد.",
+    "این مجموعه تلویزیونی که پخش آن از سال گذشته آغاز شده است، در حال حاضر دومین فصل خود را سپری می‌کند و توانسته در رتبه‌بندی میزان بینندگان عملکرد موفقی به نمایش بگذارد. خبر جدایی اکین مرت دایماز بر اساس گزارش بیرسن التونتاش منتشر شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
   {
    "id": "7811dbc6cc65",
    "url": "https://www.milliyet.com.tr/magazin/galeri/vahe-kilicarslan-kizini-kanadada-evlendirdi-duygularim-selale-7716200",
@@ -28,7 +901,63 @@
      "snippet": "Ünlü sunucu ve eski manken Vahe Kılıçarslan, kızı Audrean Melisa Kılıçarslan'ı Kanada'da evlendirdi.",
      "published": "2026-12-07T10:58:32.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b169134545758672f57dc05.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b169134545758672f57dc05.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true
+  },
+  {
+   "id": "8c63df0e8b4c",
+   "url": "https://www.dailysabah.com/arts/reviews/steps-offers-new-animated-take-on-cinderella-story",
+   "source": "dailysabah-arts",
+   "sourceName": "Daily Sabah",
+   "lang": "en",
+   "title": "‘Steps’ offers new animated take on Cinderella story",
+   "snippet": "The animated film \"Steps,\" directed by John Ripa and Alyce Tzue, has just been released on Netflix. The film is set in a fictional, France-inspired kingdom called Alouette, meaning...",
+   "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/07/473690.png",
+   "video": null,
+   "published": "2026-12-07T10:52:41.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "dailysabah-arts",
+     "name": "Daily Sabah",
+     "url": "https://www.dailysabah.com/arts/reviews/steps-offers-new-animated-take-on-cinderella-story",
+     "title": "‘Steps’ offers new animated take on Cinderella story",
+     "snippet": "The animated film \"Steps,\" directed by John Ripa and Alyce Tzue, has just been released on Netflix. The film is set in a fictional, France-inspired kingdom called Alouette, meaning...",
+     "published": "2026-12-07T10:52:41.000Z",
+     "titleFa": "انیمیشن «استپز» روایت انیمیشنی جدیدی از داستان سیندرلا ارائه می‌دهد"
+    }
+   ],
+   "images": [
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/07/473690.png",
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/07/thumbs/1200x675/473690.jpg",
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/images/menu_items/LkKGaG.jpg",
+    "https://idsb.tmgrup.com.tr/ly/theme_dailysabah/images/ds-tv.png",
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/07/thumbs/1200x675/473690.jpg?v=1796651555",
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/2020/03/20/thumbs/398x208/26198.jpg?v=1584695403"
+   ],
+   "mediaDone": true,
+   "titleFa": "فیلم انیمیشنی جدید «استپز» با روایتی متفاوت از داستان سیندرلا منتشر شد",
+   "summaryFa": "انیمیشن «استپز» به کارگردانی جان ریپا و آلیس تسو از طریق نتفلیکس عرضه شد. این فیلم داستان آشنای سیندرلا را از زاویه دید خواهرخوانده او روایت می‌کند.",
+   "bodyFa": [
+    "انیمیشن جدید «استپز» (Steps) به کارگردانی مشترک جان ریپا و آلیس تسو به تازگی روی پلتفرم نتفلیکس قرار گرفته است.",
+    "این اثر انیمیشنی در یک پادشاهی خیالی الهام‌گرفته از کشور فرانسه به نام «الوئت» جریان دارد و داستان را از نگاه خواهرخوانده ظاهراً شرور سیندرلا دنبال می‌کند و به موضوع خواهرود می‌پردازد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "dfdccede8e94",
@@ -112,7 +1041,8 @@
      "url": "https://www.sozcu.com.tr/omur-usta-da-beklenmedik-dusus-zirveyi-kaptirdi-p387494",
      "title": "Ömür Usta'da beklenmedik düşüş: Zirveyi kaptırdı",
      "snippet": "Pazar akşamının reyting sonuçları belli oldu. Son haftalarda yükselişiyle dikkat çeken Ömür Usta, bu kez Total kategoris...",
-     "published": "2026-12-07T10:18:39.000Z"
+     "published": "2026-12-07T10:18:39.000Z",
+     "titleFa": "افت غیرمنتظره در اومور اوستا: از دست رفتن صدرنشینی"
     }
    ],
    "images": [
@@ -123,7 +1053,16 @@
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/alanyaninyaylayollarinda56kisive24arackurtarildikapak7b61943290c47917jpg-o8exmHXgpEGE-ZupA1l1dg.jpg?w=288&h=162&mode=crop&scale=both",
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/turkiyesizolmuyor6b167140f4678357b8bd625dpng-WDfehK9KIUymjvRZw0lDKA.png?w=320&h=248&mode=crop&scale=both"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "افت غیرمنتظره در رتبه‌بندی سریال اومور اوستا و از دست رفتن صدرنشینی",
+   "summaryFa": "سریال «اومور اوستا» در رقابت آمار رتبه‌بندی یکشنبه‌شب، جایگاه نخست گروه توتال را به رقیب خود واگذار کرد. با این حال، موفقیت این مجموعه در سایر دسته‌بندی‌های مخاطبان همچنان ادامه دارد.",
+   "bodyFa": [
+    "نتایج آمار بازدید و رتبه‌بندی برنامه‌های تلویزیونی مربوط به یکشنبه‌شب، ۶ دسامبر ۲۰۲۶ اعلام شد. در این شب، مجموعه‌های مختلفی از جمله «اومور اوستا»، «Daha 17» و «Teşkilat» روی آنتن رفتند و رقابت فشرده‌ای برای جلب توجه بینندگان میان آن‌ها شکل گرفت.",
+    "سریال «اومور اوستا» که در هفته‌های اخیر با روند صعودی خود در جدول رتبه‌بندی جلب توجه کرده بود، این بار با افتی غیرمنتظره روبه‌رو شد. این مجموعه در دسته‌بندی مخاطبان عمومی (توتال) نتوانست رتبه نخست را حفظ کند و صدر جدول را به سریال رقیب داد.",
+    "با وجود افت جایگاه این سریال در گروه توتال، بر اساس گزارش‌های منتشرشده، موفقیت و عملکرد مطلوب «اومور اوستا» در سایر گروه‌ها و دسته‌بندی‌های رتبه‌بندی همچنان به قوت خود باقی است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "f3aa5875b7e2",
@@ -152,7 +1091,8 @@
      "snippet": "Şarkıcı Sıla, İlker Kaleli ile 6 yıllık ilişkisini noktalamasının ardından çıkan iddialara yanıt verdi. Sıla, ayrılık kararını birlikte aldıklarını söyleyerek, 'kıskançlık' iddialarına yanıt verdi",
      "published": "2026-12-07T09:53:29.000Z"
     }
-   ]
+   ],
+   "mediaDone": true
   },
   {
    "id": "a6bef40afaf4",
@@ -179,9 +1119,33 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/yasemin-sakallioglu-esiyle-duet-yapti-sesiyle-herkesi-sasirtti-7716111",
      "title": "Yasemin Sakallıoğlu eşiyle düet yaptı! Sesiyle herkesi şaşırttı",
      "snippet": "Gösterileriyle izleyicileri kahkahaya boğan Yasemin Sakallıoğlu, bu kez müzik performansıyla dikkat çekti. Sahnesinde eşi Burak Yırtar'ı konuk eden ünlü komedyen, birlikte şarkı söyledi. Sakallıoğlu'nun çıplak sesle sergilediği performans dinleyenlerden tam not aldı.",
-     "published": "2026-12-07T09:48:06.000Z"
+     "published": "2026-12-07T09:48:06.000Z",
+     "titleFa": "یاسمین ساکاللی‌اوغلو با همسرش دوئت کرد! با صدای خود همه را شگفت‌زده کرد"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b167b03545758672f57db48.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b167b03545758672f57db48.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "embeds": [
+    {
+     "provider": "x",
+     "url": "https://x.com/caddemilliyet/status/2129871019410166174"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "یاسمین ساکallıoğlu با همسرش هم‌خوانی کرد و صدایش همه را شگفت‌زده ساخت",
+   "summaryFa": "یاسمین ساکallıoğlu، کمدین معروف، این بار با اجرای موسیقی روی صحنه و خوانندگی همراه با همسرش توجه‌ها را به خود جلب کرد. اجرای صوتی بدون ساز او با استقبال حاضران روبرو شد.",
+   "bodyFa": [
+    "یاسمین ساکallıoğlu که با اجراهای کمدی خود شناخته می‌شود، در جدیدترین برنامه‌اش با هنرنمایی در عرصه موسیقی مورد توجه قرار گرفت.",
+    "او در این برنامه همسرش بوراک ییرتار را به روی صحنه آورد و به همراه او به خوانندگی پرداخت که اجرای بدون ساز وی با استقبال بسیار خوب مخاطبان همراه شد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "00068f6548a7",
@@ -208,9 +1172,27 @@
      "url": "https://www.hurriyet.com.tr/kelebek/stil/zara-yilbasi-gecesi-ankarada-sahne-alacak-43404708",
      "title": "Zara yılbaşı gecesi Ankara’da sahne alacak",
      "snippet": "Şarkıcı Zara, 2027’ye Ankara’da sahne alarak girecek. Sanatçı, 31 Aralık 2026 gecesi düzenlenecek yılbaşı programında müzikseverlerle buluşacak.",
-     "published": "2026-12-07T09:39:00.000Z"
+     "published": "2026-12-07T09:39:00.000Z",
+     "titleFa": "Zara yılbaşı gecesi Ankara’da sahne alacak"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b167eb35b4c3821c6ce749d.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b167eb35b4c3821c6ce749d.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true,
+   "titleFa": "اجرای کنسرت خواننده Zara در آنکارا در شب سال نو",
+   "summaryFa": "خواننده Zara قرار است در شب ۳۱ دسامبر ۲۰۲۶ روی صحنه برود. او سال ۲۰۲۷ را با اجرای برنامه در شهر آنکارا آغاز خواهد کرد.",
+   "bodyFa": [
+    "بر اساس اطلاعات منتشر شده، خواننده معروف Zara در شب سال نو میلادی در شهر آنکارا به اجرای برنامه خواهد پرداخت. این هنرمند قرار است در تاریخ ۳۱ دسامبر ۲۰۲۶ (۱۱ دی ۱۴۰۵) در یک کنسرت ویژه با علاقه‌مندان به موسیقی دیدار کند.",
+    "این اجرا به عنوان برنامه ویژه برای ورود به سال ۲۰۲۷ میلادی در نظر گرفته شده است و طرفداران این خواننده در آنکارا می‌توانند در این شب شاهد هنرنمایی او باشند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "1d376f5f49fb",
@@ -372,7 +1354,8 @@
      "url": "https://www.haberturk.com/magazin/muhtemel-ask-in-yeni-bolum-tanitimi-yayinlandi-3932846",
      "title": "Yeni bölüm tanıtımı yayınlandı",
      "snippet": "SHOW TV'nin sevilen dizisi 'Muhtemel Aşk'ın yeni bölüm tanıtımı izleyiciyle buluştu",
-     "published": "2026-12-07T07:48:34.000Z"
+     "published": "2026-12-07T07:48:34.000Z",
+     "titleFa": "انتشار تیزر قسمت جدید"
     }
    ],
    "videos": [
@@ -381,7 +1364,15 @@
      "id": "5R9k09k21MU"
     }
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "انتشار تیزر قسمت جدید سریال «احتمالاً عشقه»",
+   "summaryFa": "تیزر قسمت جدید سریال «احتمالاً عشقه» منتشر شد. این قسمت پنجشنبه‌شب ساعت ۲۰:۰۰ از شبکه شو تی‌وی پخش می‌شود.",
+   "bodyFa": [
+    "تیزر جدید سریال «احتمالاً عشقه» محصول شرکت ام‌اف یاپیم با نقش‌آفرینی آیچا آیشین توران، اکین کوچ و فیاض شریف‌اوغلو منتشر شده است. این سریال پنجشنبه‌شب ساعت ۲۰:۰۰ از شبکه شو تی‌وی به روی آنتن می‌رود.",
+    "در رویدادهای این قسمت، دفنه به دلیل مشکلاتی که اوغوز درگیر آن‌ها شده، در آستانه تصمیمی دشوار قرار می‌گیرد و اعلام می‌کند برای جلوگیری از زندانی شدن اوغوز مبارزه خواهد کرد. همچنین با اعتراف عاشقانه تولگا به کادر، سلما به دخترش هشدار می‌دهد که از تولگا فاصله بگیرد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "f05146f095aa",
@@ -497,9 +1488,20 @@
      "url": "https://www.haberturk.com/magazin/cevher-setinde-ertan-saban-a-siyah-beyaz-surpriz-3932884",
      "title": "'Cevher' setinde Ertan Saban'a siyah-beyaz sürpriz!",
      "snippet": "SHOW TV'nin, çekimleri devam eden yeni dizisi 'Cevher'de başrolü Elçin Sangu ile paylaşan Ertan Saban'ın doğum günü kutlandı. Saban, çekimler sırasında set ekibinin doğum günü sürpriziyle karşılaştı",
-     "published": "2026-12-07T07:02:04.000Z"
+     "published": "2026-12-07T07:02:04.000Z",
+     "titleFa": "سورپرایز سیاه و سفید برای ارتان سابان در ست سریال «گوهر»!"
     }
-   ]
+   ],
+   "mediaDone": true,
+   "titleFa": "جشن تولد ارتان سابان در پشت صحنه سریال گوهر",
+   "summaryFa": "اعضای پشت صحنه سریال جدید «گوهر» با غافلگیر کردن ارتان سابان در زمان فیلم‌برداری، تولد این بازیگر را جشن گرفتند.",
+   "bodyFa": [
+    "در جریان فیلم‌برداری سریال جدید شبکه شو تی‌وی با نام «گوهر» (Cevher)، عوامل پشت صحنه برای ارتان سابان، یکی از بازیگران نقش اصلی مجموعه، جشن تولد غافلگیرکننده‌ای تدارک دیدند. از آنجا که سابان از طرفداران پرشور تیم فوتبال بشیکتاش است، کیکی ویژه با لوگوی این باشگاه برای او آماده شد و او سالروز تولدش را در کنار همکارانش جشن گرفت.",
+    "این سریال که به تهیه‌کنندگی اونر ارسلانل و کارگردانی یوکسل آکسو ساخته می‌شود، اقتباسی از مجموعه محبوب فرانسوی «HPI» است. نگارش فیلم‌نامه این اثر را بورجو ییلماز بر عهده داشته و صالح فاهلیواوغولاری نیز تهیه‌کننده خلاق آن است.",
+    "در این داستان، الچین سانگو نقش «گوهر»، زنی نابغه و مادر سه فرزند را بازی می‌کند و ارتان سابان در نقش «کمیسر مرت»، مأموری منضبط و باکفایت ظاهر می‌شود. با تقاطع مسیر این دو شخصیت متفاوت، هوش فوق‌العاده گوهر به حل پرونده‌های جنایی کمک می‌کند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "92ed3d8a40d6",
@@ -555,9 +1557,27 @@
      "url": "https://www.sozcu.com.tr/lizge-comert-ahira-girip-sut-sagdi-susuz-yaz-in-yildizi-o-sahneyi-anlatti-p387405",
      "title": "Lizge Cömert ahıra girip süt sağdı: Susuz Yaz'ın yıldızı o sahneyi anlattı",
      "snippet": "Yeşilçam'ın unutulmaz yapımlarından Susuz Yaz'ın dizi uyarlamasında Bahar karakterine hayat vermeye hazırlanan Lizge Cöm...",
-     "published": "2026-12-07T06:59:26.000Z"
+     "published": "2026-12-07T06:59:26.000Z",
+     "titleFa": "لیزگه جومرت وارد طویله شد و شیر دوشید: ستاره «تابستان بی‌بخش» از آن صحنه گفت"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/lizge-comert-ahira-girip-sut-sagdi-susuz-yazin-yildizi-o-sahneyi-anlattipng-eNC7vvWC_kSU8RQPL_JTQA.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/lizge-comert-ahira-girip-sut-sagdi-susuz-yazin-yildizi-o-sahneyi-anlattipng-eNC7vvWC_kSU8RQPL_JTQA.png?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/lizge-comert-ahira-girip-sut-sagdi-susuz-yazin-yildizi-o-sahneyi-anlattijpg-px-z2rRc0USuTXmAinCv7g.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/j453hjreghepng-ljO2VL5kaku23Dyt31kNLg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yeni-proje-20261207t095249818jpg-mIYjxpTlG0aGozaQtDZ72A.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/jointarablist11jpeg-KY21NbFG4k68LY_LKPu8xA.jpeg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "تجربه متفاوت لیزگه جومرت در اقتباس سریالی «تابستان بی‌بخش»",
+   "summaryFa": "لیزگه جومرت برای بازی در نقش بهار در اقتباس سریالی اثر کلاسیک «تابستان بی‌بخش»، برای نخستین بار تجربه شیردوشی در برابر دوربین را از سر گذراند.",
+   "bodyFa": [
+    "لیزگه جومرت، بازیگر جوان که با حضور در سریال «خواهران و برادران» (Kardeşlerim) شناخته می‌شود، این روزها خود را برای بازی در نقش شخصیت «بهار» در اقتباس سریالی فیلم ماندگار سینمای ترکیه، «تابستان بی‌بخش» (Susuz Yaz)، آماده می‌کند.",
+    "این بازیگر برای ایفای نقش خود جلوی دوربین با تجربه جدیدی روبرو شد؛ او برای نخستین بار وارد طویله شد و اقدام به دوشیدن شیر کرد که این موضوع مورد توجه قرار گرفته است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "1563580d88e1",
@@ -640,7 +1660,7 @@
    "video": null,
    "published": "2026-12-07T06:41:32.000Z",
    "scope": "dizi",
-   "kind": "media",
+   "kind": "official",
    "entities": {
     "series": [],
     "people": [],
@@ -653,9 +1673,19 @@
      "url": "https://www.haberturk.com/magazin/menekse-bugun-basliyor-3930355",
      "title": "'Menekşe' bugün başlıyor",
      "snippet": "Başrollerini Güz Bozkurt ve Batuhan Demir'in paylaştığı 'Menekşe', bugün saat 16.30'da izleyiciyle buluşmaya hazırlanıyor. Dizi ve canlandırdıkları karakterler hakkında samimi açıklamalarda bulunan oyuncular; yarım kalan aşkları, aile içi hesaplaşmaları ve ekran başındakileri bekleyen büyük yüzleşme",
-     "published": "2026-12-07T06:41:32.000Z"
+     "published": "2026-12-07T06:41:32.000Z",
+     "titleFa": "سریال «بنفشه» امروز آغاز می شود"
     }
-   ]
+   ],
+   "mediaDone": true,
+   "titleFa": "آغاز پخش سریال «بنفشه» از امروز",
+   "summaryFa": "سریال «بنفشه» با بازی گوز بوزکورت و باتوهان دمیر از امروز ساعت ۱۶:۳۰ روی آنتن می‌رود. این سریال به داستان عشق‌های نیمه‌کاره و حساب‌کشی‌های خانوادگی می‌پردازد.",
+   "bodyFa": [
+    "سریال جدید «بنفشه» با نقش‌آفرینی گوز بوزکورت و باتوهان دمیر از امروز ساعت ۱۶:۳۰ پخش خود را آغاز می‌کند. بازیگران این مجموعه در مصاحبه‌ای درباره سریال و شخصیت‌های آن توضی دوست‌داشتنی و صمیمانه‌ای ارائه داده‌اند.",
+    "داستان این سریال حول محور بنفشه می‌چرخد که سال‌ها در عمارت سانجار و زیر فشار Rüksan گرفتار بوده و مجبور به ازدواج با حمزه می‌شود. با بازگشت غیرمنتظره مراد سانجار از آمریکا، تمام معادلات تغییر می‌کند و تنش‌ها و روبه‌رو شدن‌های احساسی میان او و بنفشه شکل می‌گیرد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "fa0a35ee5edd",
@@ -756,7 +1786,7 @@
    "video": null,
    "published": "2026-12-07T05:35:07.000Z",
    "scope": "dizi",
-   "kind": "media",
+   "kind": "official",
    "entities": {
     "series": [],
     "people": [],
@@ -769,9 +1799,20 @@
      "url": "https://www.haberturk.com/mehmet-gunsur-un-oglu-ali-gunsur-babasinin-izinde-hobi-olarak-oyunculuk-yapiyor-3932852-magazin",
      "title": "\"Oğlum hobi olarak oyunculuk yapıyor\"",
      "snippet": "Mehmet Günsür, oğlu Ali Günsür'ün kendisinin izinden giderek hobi olarak oyunculuk yaptığını ve İtalya'da yayınlanan bir dizinin oyuncu kadrosunda yer aldığını açıkladı",
-     "published": "2026-12-07T05:35:07.000Z"
+     "published": "2026-12-07T05:35:07.000Z",
+     "titleFa": "«پسرکم به عنوان سرگرمی بازیگری می‌کند»"
     }
-   ]
+   ],
+   "mediaDone": true,
+   "titleFa": "پTüşات Mehmet Günsür hakkında açıklamalar",
+   "summaryFa": "محمد گونسور در مصاحبه‌ای درباره فعالیت‌های بازیگری پسرش و همچنین اهدای عضو صحبت کرد. او اشاره کرد که پسرش علی به صورت تفننی بازی می‌کند.",
+   "bodyFa": [
+    "محمد گونسور، بازیگر شناخته‌شده، در شهر استانبول و در گفتگو با خبرنگاران اطلاعات تازه‌ای درباره زندگی شخصی و حرفه‌ای خود ارائه داد. او که با فیلم «عشق اتفاقات را دوست دارد ۳» به روی پرده آمده است، درباره موضوع اهدای عضو صحبت کرد و توضیح داد که خودش در سن ۱۸ سالگی و با تصمیم شخصی اقدام به اهدای عضو کرده است. او ابراز امیدواری کرد که کارش بتواند حداقل روی یک نفر تأثیر مثبت بگذارد.",
+    "این هنرمند همچنین درباره پسرش علی گونسور که در مراسم گلا نیز او را همراهی کرده بود، توضیحاتی داد. به گفته او، علی ۲۰ ساله است و تحصیلات دانشگاهی خود را آغاز کرده است. گونسور افزود که رابطه بسیار خوبی با فرزندانش دارد و مانند دوستان با آن‌ها رفتار می‌کند.",
+    "در ادامه این صحبت‌ها، محمد گونسور تایید کرد که پسرش راه او را ادامه داده و در حال حاضر به عنوان سرگرمی و به صورت تفننی به کار بازیگری مشغول است. بنا بر این اظهارات، علی گونسور در یک سریال که در کشور ایتالیا پخش می‌شود، به ایفای نقش پرداخته است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "aebcb9db4c1d",
@@ -802,9 +1843,28 @@
      "url": "https://www.sozcu.com.tr/masterchef-kim-elendi-6-aralik-pazar-masterchef-te-elenen-isim-belli-oldu-p387355",
      "title": "MasterChef kim elendi? 6 Aralık Pazar MasterChef'te elenen isim belli oldu",
      "snippet": "MasterChef Türkiye'de 6 Aralık Pazar akşamı eleme heyecanı yaşandı. Nilay, Burçin, Ayşe ve Tolga'nın mücadele ettiği gec...",
-     "published": "2026-12-07T05:23:22.000Z"
+     "published": "2026-12-07T05:23:22.000Z",
+     "titleFa": "چه کسی از مسترشف حذف شد؟ تکلیف نام حذف‌شده در مسترشف یکشنبه ۶ دسامبر مشخص شد"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/masterchefkimelendidunjpg-bTUpDKvdu0SdZX8sMOYSOA.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/masterchefkimelendidunjpg-bTUpDKvdu0SdZX8sMOYSOA.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-goruntusu-20261207-081655png-vbppgRot9kCcpfLiWWwusQ.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-goruntusu-20261207-081818png-XOkf5csEIUany5YvX8MYCg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-goruntusu-20261207-081811png-sMwLRzt6TUycW3WIL9Lyhw.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png"
+   ],
+   "mediaDone": true,
+   "titleFa": "برگزاری شب حذف در مسابقه مسترشف ترکیه در ۶ دسامبر",
+   "summaryFa": "در قسمت ۶ دسامبر مسابقه مسترشف ترکیه، چهار شرکت‌کننده در شب حذف به رقابت پرداختند. در پایان این رقابت، شرکت‌کننده دارنده کمترین امتیاز از داوران مشخص شد.",
+   "bodyFa": [
+    "مسابقه آشپزی مسترشف ترکیه در شب یکشنبه ۶ دسامبر شاهد برگزاری هیجان‌انگیز رقابت حذف بود. این برنامه که از شبکه تلویزیونی TV8 پخش شد، چهار شرکت‌کننده را در مرحله پایانی هفته در برابر داوران قرار داد.",
+    "در این شب رقابتی، نیلای، بورچین، آیشه و تولگا برای باقی ماندن در مسابقه به مبارزه پرداختند. هر یک از این شرکت‌کنندگان تلاش کردند با جلب نظر داوران، از دریافت کمترین امتیاز جلوگیری کنند.",
+    "در نهایت، با ارزیابی شف‌ها و داوران مسابقه، شرکت‌کننده‌ای که پایین‌ترین امتیاز شب را کسب کرد مشخص گردید و به کار خود در مسترشف ترکیه پایان داد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "84ed294a7d36",
@@ -833,9 +1893,27 @@
      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ahira-girdi-sut-sagdi-43404209",
      "title": "Ahıra girdi süt sağdı... Lizge Cömert köy hayatına ayak uydurdu!",
      "snippet": "Kanal D’nin yeni dizisi “Susuz Yaz”la ekranlara dönen Lizge Cömert, canlandırdığı Bahar karakteri için köy hayatına adım attı. İlk kez süt sağan genç oyuncu, çekimlerde bu deneyimi işin ustalarından öğrendi.",
-     "published": "2026-12-07T04:47:00.000Z"
+     "published": "2026-12-07T04:47:00.000Z",
+     "titleFa": "وارد آغل شد و شیر دوشید... لیزگه جومرت با زندگی روستایی سازگار شد!"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b163a245b4c3821c6ce7263.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b163a245b4c3821c6ce7263.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true,
+   "titleFa": "لیزگه جومرت برای سریال «سوسز یاز» با زندگی روستایی سازگار شد",
+   "summaryFa": "لیزگه جومرت برای ایفای نقش بهار در سریال جدید «سوسز یاز» وارد زندگی روستایی شد. این بازیگر جوان برای نخستین بار دوشیدن شیر را از استادان این کار یاد گرفت.",
+   "bodyFa": [
+    "لیزگه جومرت، بازیگر جوانی که با سریال جدید «سوسز یاز» محصول کانال د به تلویزیون بازگشته است، برای نقش‌آفرینی در قالب شخصیتی به نام بهار با فضای زندگی روستایی آشنا شد.",
+    "او در جریان فیلم‌برداری این سریال برای نخستین بار تجربه دوشیدن شیر را از سر گذراند و این مهارت را از استادان این حرفه آموخت."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "f41ff26d0916",
@@ -920,9 +1998,27 @@
      "url": "https://www.milliyet.com.tr/magazin/bastan-savma-hicbir-sey-yapmam-7715798",
      "title": "‘Baştan savma hiçbir şey yapmam’",
      "snippet": "Elexus Hotel’de sahne alan şarkıcı, “35 yıldır sizlerle tanışıyoruz. Az buz değil, beraber büyüdük. Bu süreçte onlarca hikâye, film, dizi ve şarkıyı birlikte paylaştık” dedi. Başarısının arkasında sevenlerinin desteğinin bulunduğunu vurgulayan Deniz, “Ben de buna karşılık elimden geldiği kadar en ka",
-     "published": "2026-12-07T04:01:39.000Z"
+     "published": "2026-12-07T04:01:39.000Z",
+     "titleFa": "«Baştan savma hiçbir şey yapmam»"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b15d399540fd9a7c6cc2065.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b15d399540fd9a7c6cc2065.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "سخنرانی اوزجان دنیز در کنسرت خود درباره ۳۵ سال فعالیت هنری",
+   "summaryFa": "اوزجان دنیز در اجرایی در هتل الکسوس از همراهی ۳۵ ساله مخاطبان خود قدردانی کرد. او تاکید کرد که موفقیت خود را مدیون حمایت طرفدارانش است.",
+   "bodyFa": [
+    "اوزجان دنیز طی اجرایی در هتل الکسوس، از مخاطبان خود به خاطر سی و پنج سال همراهی و حمایت تشکر کرد. او اشاره کرد که آن‌ها در این مدت زمان طولانی با هم بزرگ شده و داستان‌ها، فیلم‌ها، سریال‌ها و ترانه‌های زیادی را به اشتراک گذاشته‌اند.",
+    "این خواننده نقش هواداران را در پشت صحنه موفقیت‌های خود بسیار پررنگ دانست و یادآور شد که در تمام این سال‌ها ارتباط نزدیکی با مخاطبانش داشته است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "05aca99e00ef",
@@ -1043,9 +2139,27 @@
      "url": "https://www.milliyet.com.tr/magazin/odul-torenine-daha-17-damgasi-7715792",
      "title": "Ödül törenine ‘Daha 17’ damgası",
      "snippet": "İstanbul Kadir Has Üniversitesi’nde düzenlenen gecede, Ata Yaşat, ‘Yılın En İyi Çıkış Yapan Erkek Oyuncusu’, Helin Elveren ‘Yılın En İyi Çıkış Yapan Kadın Oyuncusu’ ödülüne layık görüldü. İkili, ‘Yılın En İyi Dizi Çifti’ ödülünü de kazanarak gecenin dikkat çeken isimleri arasında yer aldı. Proje ayr",
-     "published": "2026-12-07T04:01:37.000Z"
+     "published": "2026-12-07T04:01:37.000Z",
+     "titleFa": "درخشش «هنوز ۱۷ سالشه» در مراسم جوایز"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b15d269540fd9a7c6cc2047.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b15d269540fd9a7c6cc2047.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "درخشش سریال «هنوز ۱۷ سالشه» در دومین دوره جوایز مدیا آل",
+   "summaryFa": "سریال «هنوز ۱۷ سالشه» محصول کانال دی در جوایز «مدیا آل» به موفقیت دست یافت. آتا یاشات و هلین الورن جوایز بازیگران تازه‌کار و بهترین زوج سریالی سال را کسب کردند.",
+   "bodyFa": [
+    "سریال محبوب شبکه کانال دی با نام «هنوز ۱۷ سالشه» در دومین دوره مراسم جوایز «مدیا آل» که در دانشگاه قدیر خاص استانبول برگزار شد، جوایز متعددی را به دست آورد و توجه مخاطبان را به خود جلب کرد.",
+    "در این رویداد، آتا یاشات به عنوان «بهترین بازیگر مرد تازه‌کار سال» و هلین الورن به عنوان «بهترین بازیگر زن تازه‌کار سال» انتخاب شدند. همچنین این دو بازیگر جایزه «بهترین زوج سریالی سال» را نیز از آن خود کردند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "b2b932946c36",
@@ -1108,9 +2222,27 @@
      "url": "https://www.milliyet.com.tr/magazin/cihan-meydan-okuyacak-7715789",
      "title": "Cihan meydan okuyacak",
      "snippet": "Nehir kenarında patlayan silahın ardından Alya (Sinem Ünsal), kimseye anlatamayacağı bir sırla baş başa kalacak. Ailesine yapılan saldırının ardından Cihan (Ozan Akbaba), Albora’ya uzanan tehdide Midyat’ın dört bir yanında yankılanacak bir karşılık verecek. Sevdiği kadından vazgeçmeyeceğini ve hiçbi",
-     "published": "2026-12-07T04:01:34.000Z"
+     "published": "2026-12-07T04:01:34.000Z",
+     "titleFa": "خط‌ونشان کشیدن جیهان"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b15d132540fd9a7c6cc2033.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b15d132540fd9a7c6cc2033.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "خط‌ونشان کشیدن جیهان در قسمت جدید سریال شهر دور",
+   "summaryFa": "در قسمت جدید سریال «شهر دور»، آلیا با رازی نگفتنی تنها می‌ماند و جیهان در پاسخ به حمله به خانواده‌اش، واکنشی قاطع در میدیات نشان خواهد داد.",
+   "bodyFa": [
+    "قسمت جدید سریال «شهر دور» به زودی از شبکه کانال D پخش می‌شود. داستان این قسمت پس از شلیک گلوله‌ای در کنار رودخانه ادامه می‌یابد؛ جایی که شخصیت آلیا با بازی سینم اونسال با رازی دست‌پنجه نرم می‌کند که نمی‌تواند آن را با هیچ‌کس در میان بگذارد.",
+    "در همین حال، پس از حمله‌ای که به خانواده جیهان با بازی اوزان آکبابا انجام می‌شود، او در برابر تهدیدهای پیش‌آمده علیه البورا پاسخی محکم خواهد داد که طنین آن در سراسر منطقه میدیات خواهد پیچید. همچنین جیهان مصمم است که از زنی که دوست دارد دست نکشد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "9ab1bfe17bd7",
@@ -1341,7 +2473,16 @@
      "snippet": "Atv dizisi 'Altı Üstü İstanbul'un başarılı oyuncusu Rahimcan Kapkap, konuk olduğu bir programda çocukluğuna dair samimi açıklamalar yaptı. Konya'da zorlu şartlar altında büyüdüğünü belirten Kapkap, \"Henüz... Devamı için tıklayınız",
      "published": "2026-12-06T19:45:56.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/d78c56/1200/675/0/205/1409/1000?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/1796586283313.jpeg",
+    "https://iasbh.tmgrup.com.tr/3f563d/752/395/0/257/1409/995?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/1796586283313.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/app-store-app.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/appstrore-Qr.png"
+   ],
+   "mediaDone": true
   },
   {
    "id": "b21757e6a766",
@@ -1648,7 +2789,7 @@
    "lang": "tr",
    "title": "Yeni animasyon dizisi \"Yabik\" Netflix'te minik izleyicilerle buluştu",
    "snippet": "Yapımcılığını ve yönetmenliğini İsmail Fidan'ın üstlendiği 12 bölümlük \"Yabik: Az Demli Ekip\" dizisi, Kaptan Alp ve yol arkadaşı Yabik'in \"Baykuş\" adlı uzay gemisinde yaşadığı maceraları konu alıyor.",
-   "image": "",
+   "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_94637dc63a228b9ed3323b3099d05115.jpg",
    "video": null,
    "published": "2026-12-06T13:01:12.000Z",
    "scope": "dizi",
@@ -1665,9 +2806,27 @@
      "url": "https://www.aa.com.tr/tr/kultur/yeni-animasyon-dizisi-yabik-netflixte-minik-izleyicilerle-bulustu/4149548",
      "title": "Yeni animasyon dizisi \"Yabik\" Netflix'te minik izleyicilerle buluştu",
      "snippet": "Yapımcılığını ve yönetmenliğini İsmail Fidan'ın üstlendiği 12 bölümlük \"Yabik: Az Demli Ekip\" dizisi, Kaptan Alp ve yol arkadaşı Yabik'in \"Baykuş\" adlı uzay gemisinde yaşadığı maceraları konu alıyor.",
-     "published": "2026-12-06T13:01:12.000Z"
+     "published": "2026-12-06T13:01:12.000Z",
+     "titleFa": "سریال انیمیشنی جدید «یابیک» در نتفلیکس با بینندگان خردسال دیدار کرد"
     }
-   ]
+   ],
+   "images": [
+    "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/06/thumbs_b_c_94637dc63a228b9ed3323b3099d05115.jpg",
+    "https://web-cdnprod.aa.com.tr/uploads/PodCastChannel/2026/01/20/e3fd4cf4b4acbb555b6a1f260831c0e0.jpg",
+    "https://web-cdnprod.aa.com.tr/uploads/PodCast/2026/12/07/62dcc952-7afc-4ba5-bce5-ef810088dd7a.jpg",
+    "https://web-cdnprod.aa.com.tr/uploads/PodCast/2026/12/03/3ef30a36-1365-416e-9d3c-6b38310647a4.jpg",
+    "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/06/thumbs_m_c_557dce5d12ad3f0c886b02d11882f5c5.jpg",
+    "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/07/thumbs_m_c_e6a2acbced2e635f2cb1c7447d75434e.jpg"
+   ],
+   "mediaDone": true,
+   "titleFa": "انتشار سریال انیمیشنی جدید «یابیک» در نتفلیکس",
+   "summaryFa": "مجموعه انیمیشنی ۱۲ قسمتی «یابیک» به کارگردانی و تهیه‌کنندگی اسماعیل فیدان در نتفلیکس منتشر شد. این سریال ماجراهای کاپیتان آلپ و هم‌سفرش را در یک سفینه فضایی روایت می‌کند.",
+   "bodyFa": [
+    "مجموعه انیمیشنی جدیدی با عنوان «یابیک» (Yabik: Az Demli Ekip) برای مخاطبان خردسال در پلتفرم نتفلیکس منتشر شده است. ساخت این سریال ۱۲ قسمتی را اسماعیل فیدان به عنوان تهیه‌کننده و کارگردان بر عهده داشته است.",
+    "داستان این انیمیشن حول محور ماجراجویی‌های شخصیت «کاپیتان آلپ» و هم‌سفرش «یابیک» می‌چرخد که در سفینه‌ای فضایی به نام «بایکوش» (جغد) زندگی و سفر می‌کنند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "82c8ee04a042",
@@ -4969,7 +6128,7 @@
      "title": "‘Güller ve Günahlar’da sular durulmuyor!",
      "snippet": "Yayınlanan tanıtımda yaşanan gelişmeler, gerilimin giderek tırmanacağının sinyallerini veriyor. Azra’yı (Aleyna Solaker) eve hapsederek bebeği alan Cihan’ın (Serdar Orçin) Serhat’ın (Murat Yıldırım) yanına gitmesi ise akıllara tek bir soruyu getiriyor; Cihan’ın planı yine tehlikeli bir oyuna mı dönü",
      "published": "2026-12-05T04:01:30.000Z",
-     "titleFa": "آب‌ها در «گل‌ها و گناهان» آرام نمی‌گیرد!"
+     "titleFa": "آب‌ها در «گل‌ها و گناهان» آرام نمی‌گیرند!"
     },
     {
      "source": "hurriyet-kelebek",
@@ -4978,7 +6137,7 @@
      "title": "Güller ve Günahlar'da sular durulmuyor",
      "snippet": "Kanal D’nin sevilen dizisi Güller ve Günahlar, bu akşam heyecan dolu bölümüyle izleyicileri ekran başına kilitlemeye hazırlanıyor. Azra’yı eve hapsederek bebeği alan Cihan’ın Serhat’ın yanına gitmesi ise akıllara tek bir soruyu getiriyor; Cihan’ın planı yine tehlikeli bir oyuna mı dönüşecek?",
      "published": "2026-12-05T10:12:00.000Z",
-     "titleFa": "آب‌ها در گل‌ها و گناهان آرام نمی‌گیرد"
+     "titleFa": "آب‌ها در گل‌ها و گناهان آرام نمی‌گیرند"
     },
     {
      "source": "sozcu-magazin",
@@ -4986,7 +6145,8 @@
      "url": "https://www.sozcu.com.tr/guller-ve-gunahlar-dizisine-veda-etti-esref-tek-dizisinde-dahil-oldu-p387438",
      "title": "Güller ve Günahlar dizisine veda etti: Eşref Tek dizisinde dahil oldu",
      "snippet": "Güller ve Günahlar dizisinde Avukat Sonay karakterine hayat veren Ebru Şam, yeni projesiyle izleyici karşısına çıkmaya h...",
-     "published": "2026-12-07T08:07:01.000Z"
+     "published": "2026-12-07T08:07:01.000Z",
+     "titleFa": "خداحافظی با سریال گل‌ها و گناهان: حضور در سریال اشرف تک"
     }
    ],
    "mergedIds": [
@@ -5002,24 +6162,39 @@
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
    "mediaDone": true,
-   "titleFa": "آب‌ها در گل‌ها و گناهان آرام نمی‌گیرد",
-   "summaryFa": "سریال گل‌ها و گناهان با قسمتی پر از هیجان از شبکه کانال دی به روی آنتن می‌رود. اقدامات جهان و رفتن او نزد سرهات سوالاتی را درباره نقشه‌های خطرناک او ایجاد کرده است.",
+   "titleFa": "جدیدترین اخبار سریال گل‌ها و گناهان: جزئیات قسمت جدید و جدایی یکی از بازیگران",
+   "summaryFa": "با پخش تیزر قسمت جدید سریال «گل‌ها و گناهان»، تنش در داستان به اوج خود رسیده است. همچنین گزارش‌ها از جدایی ابرو شام از این سریال و پیوستنش به پروژه‌ای جدید خبر می‌دهند.",
    "bodyFa": [
-    "مجموعه تلویزیونی محبوب «گل‌ها و گناهان» از شبکه کانال دی خود را آماده می‌کند تا با قسمتی تازه و پرهیجان مخاطبان را پای تلویزیون بنشاند. تنش‌ها در این سریال همچنان رو به افزایش است.",
-    "در تحولات جدید، جهان با بازی سردار اورچین، پس از زندانی کردن آزرا با بازی آلینا سولاکر در خانه و برداشتن نوزاد، به نزد سرهات با بازی مورات ییلدیریم می‌رود. این رویداد این پرسش را به ذهن متبادر می‌کند که آیا نقشه جهان بار دیگر به یک بازی خطرناک تبدیل خواهد شد یا خیر."
+    "سریال محبوب «گل‌ها و گناهان» با انتشار جزئیاتی از داستان جدید خود، از افزایش تنش و هیجان در قسمت پیش‌رو خبر می‌دهد. در این قسمت، شخصیت جهان (با بازی سردار اورچین) پس از زندانی کردن آزرا در خانه و بردن نوزاد، به سمت سرهات (با بازی مورات ییلدیریم) می‌رود. این اقدام جهان این پرسش را برای مخاطبان مطرح کرده که آیا تصمیم او دوباره به یک بازی خطرناک تبدیل خواهد شد یا خیر.",
+    "از سوی دیگر، تغییراتی در ترکیب بازیگران این مجموعه رخ داده است. ابرو شام که ایفاگر نقش وکیل سونای در سریال «گل‌ها و گناهان» بود، به همکاری خود با این پروژه پایان داده است. این بازیگر برای بازی در سریال جدیدی به نام «اشرف تک» به تهیه‌کنندگی تیمور ساوجی و بوراک ساگیاشار به توافق رسیده و به‌زودی در نقشی تازه به روی صحنه خواهد رفت."
    ],
    "comparison": {
     "agree": [
-     "هر دو منبع به پخش قسمت جدید سریال «گل‌ها و گناهان» از شبکه کانال دی اشاره کرده‌اند.",
-     "هر دو منبع ذکر کرده‌اند که جهان، آزرا را در خانه حبس کرده و نوزاد را برداشته است.",
-     "هر دو منبع به رفتن جهان نزد سرهات و احتمال تبدیل شدن نقشه او به یک بازی خطرناک اشاره کرده‌اند."
+     "رسانه‌های s1 و s2 هر دو به اقدام جهان در زندانی کردن آزرا، گرفتن نوزاد و رفتن به سراغ سرهات اشاره دارند."
     ],
-    "differ": [],
+    "differ": [
+     {
+      "topic": "موضوع و تمرکز گزارش‌ها",
+      "views": [
+       {
+        "source": "milliyet-magazin",
+        "text": "بر افزایش هیجان در تیزر قسمت جدید سریال تمرکز دارد."
+       },
+       {
+        "source": "hurriyet-kelebek",
+        "text": "بر پخش قسمت جدید سریال در این شب و خلاصه داستان آن تمرکز دارد."
+       },
+       {
+        "source": "sozcu-magazin",
+        "text": "به جدایی ابرو شام از سریال و پیوستن او به پروژه اشرف تک پرداخته است."
+       }
+      ]
+     }
+    ],
     "unconfirmed": []
    },
    "ai": true,
-   "aiTries": 1,
-   "regen": true
+   "aiTries": 2
   },
   {
    "id": "baacbcb3ab2c",
@@ -12007,209 +13182,6 @@
    "aiTries": 1
   },
   {
-   "id": "29ca26990a7d",
-   "url": "https://www.haberturk.com/magazin/foto/engin-altan-duzyatan-dan-esine-romantik-kutlama-3931860",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "\"İyi ki varsın sevgilim\"",
-   "snippet": "Ünlü oyuncu Engin Altan Düzyatan, 38 yaşına basan eşi Neslişah Alkoçlar'ın doğum gününü sosyal medya hesabından kutladı",
-   "image": "https://im.haberturk.com/l/2026/12/02/ver1796220491/3931860/jpg/1920x1080",
-   "video": null,
-   "published": "2026-12-02T14:13:05.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/foto/engin-altan-duzyatan-dan-esine-romantik-kutlama-3931860",
-     "title": "\"İyi ki varsın sevgilim\"",
-     "snippet": "Ünlü oyuncu Engin Altan Düzyatan, 38 yaşına basan eşi Neslişah Alkoçlar'ın doğum gününü sosyal medya hesabından kutladı",
-     "published": "2026-12-02T14:13:05.000Z",
-     "titleFa": "خوب شد که هستی عشقم"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "تبریک تولد انگین آلتان دوزیاتان به همسرش نسلیشاه آلکوچلار",
-   "summaryFa": "انگین آلتان دوزیاتان تولد ۳۸ سالگی همسرش نسلیشاه آلکوچلار را در صفحه اجتماعی خود تبریک گفت. این زوج از سال ۲۰۱۴ با یکدیگر ازدواج کرده‌اند.",
-   "bodyFa": [
-    "انگین آلتان دوزیاتان، بازیگر مشهور، تولد ۳۸ سالگی همسر خود نسلیشاه آلکوچلار را با انتشار پیامی رمانتیک در شبکه اجتماعی‌اش جشن گرفت. او در این پیام نوشت: «خوب شد که هستی، تولدت مبارک عشقم، به امید سال‌های خوش بسیار در کنار هم...»",
-    "این زوج که در سال ۲۰۱۴ زندگی مشترک خود را آغاز کرده بودند، اکنون ۱۲ سال زندگی شاد مشترک را پشت سر می‌گذارند. آن‌ها در سال ۲۰۱۶ صاحب پسری به نام امیر ارس و در سال ۲۰۱۸ صاحب دختری به نام آلارا شدند و زندگی خانوادگی دور از چشم رسانه‌ای دارند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "716ba6ea2ef5",
-   "url": "https://www.haberturk.com/magazin/spotifyda-2026nin-en-cok-dinlenen-sanatcisi-bad-bunny-oldu-3931855",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "En çok dinlenen sanatçı oldu",
-   "snippet": "Bad Bunny, Spotify’da dünya genelinde yılın en çok dinlenen sanatçısı oldu ve bu ünvanı beşinci kez elde ederek rekora imza attı",
-   "image": "https://im.haberturk.com/l/2026/12/02/ver1796219963/3931855/jpg/1920x1080",
-   "video": null,
-   "published": "2026-12-02T13:59:53.000Z",
-   "scope": "general",
-   "kind": "official",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/spotifyda-2026nin-en-cok-dinlenen-sanatcisi-bad-bunny-oldu-3931855",
-     "title": "En çok dinlenen sanatçı oldu",
-     "snippet": "Bad Bunny, Spotify’da dünya genelinde yılın en çok dinlenen sanatçısı oldu ve bu ünvanı beşinci kez elde ederek rekora imza attı",
-     "published": "2026-12-02T13:59:53.000Z",
-     "titleFa": "او به پرمخاطب‌ترین هنرمند تبدیل شد"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "بد بانی به عنوان پرمخاطب‌ترین هنرمند سال اسپاتیفای شناخته شد",
-   "summaryFa": "بد بانی با ثبت بیش از ۱۹.۵ میلیارد بار پخش، عنوان پرمخاطب‌ترین هنرمند جهانی اسپاتیفای در سال ۲۰۲۶ را برای پنجمین بار به دست آورد. همچنین آلبوم او در صدر جدول آلبوم‌ها قرار گرفت.",
-   "bodyFa": [
-    "بر اساس داده‌های جهانی اسپاتیفای برای سال ۲۰۲۶، باد بانی توانست با بیش از ۱۹.۵ میلیارد بار پخش در سراسر جهان، عنوان پرمخاطب‌ترین هنرمند سال را به خود اختصاص دهد. این موسیقیدان اهل پورتوریکو با کسب این عنوان برای پنجمین بار، موفق به ثبت یک رکورد جدید شد.",
-    "در بخش‌های دیگر این آمار، قطعه «End of Beginning» اثر Djo به عنوان پرمخاطب‌ترین آهنگ جهان معرفی شد و آلبوم باد بانی با نام «DeBÍ TiRAR MáS FOToS» در صدر فهرست پرمخاطب‌ترین آلبوم‌های سال جای گرفت. علاوه بر این، پادکست «The Joe Rogan Experience» نیز برای هفتمین سال متوالی عنوان پرمخاطب‌ترین پادکست جهان را کسب کرد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "0b1deaf154a3",
-   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/daha-minicikken-olum-elinden-almasin-diye-dualar-etmisti-karisi-ekmek-parasi-icin-uzaklarda-canindan-bir-parca-kizi-43398337",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Daha minicikken ölüm elinden almasın diye dualar etmişti... Karısı ekmek parası için uzaklarda... Canından bir parça kızı ona emanet",
-   "snippet": "Aslına bakılırsa evliliğe uzanan bu ilişkinin başında ünlü oyuncu epey tereddüt geçirmişti... Çünkü kendisine aşkını ilan eden ünlü adam, kendisinden 10 yaş daha gençti. Aslında artık bu durum sıradan hale gelse de yine de kafasından bir \"Acaba?\" sorusu geçti güzel oyuncunun.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0fd9755a65b27fdb57bac9.jpg",
-   "video": null,
-   "published": "2026-12-02T13:49:00.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/daha-minicikken-olum-elinden-almasin-diye-dualar-etmisti-karisi-ekmek-parasi-icin-uzaklarda-canindan-bir-parca-kizi-43398337",
-     "title": "Daha minicikken ölüm elinden almasın diye dualar etmişti... Karısı ekmek parası için uzaklarda... Canından bir parça kızı ona emanet",
-     "snippet": "Aslına bakılırsa evliliğe uzanan bu ilişkinin başında ünlü oyuncu epey tereddüt geçirmişti... Çünkü kendisine aşkını ilan eden ünlü adam, kendisinden 10 yaş daha gençti. Aslında artık bu durum sıradan hale gelse de yine de kafasından bir \"Acaba?\" sorusu geçti güzel oyuncunun.",
-     "published": "2026-12-02T13:49:00.000Z",
-     "titleFa": "وقتی خیلی کوچک بود برای اینکه مرگ او را نگیرد دعا کرده بود... همسرش برای کسب درآمد دور از خانه است... دخترش که پاره تنش است به او سپرده شده است"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b0fd9755a65b27fdb57bac9.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b0fd9755a65b27fdb57bac9.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3829",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3829",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3829",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3829"
-   ],
-   "mediaDone": true,
-   "titleFa": "ترددهای یک بازیگر معروف در ابتدای رابطه عاشقانه با مردی کوچک‌تر",
-   "summaryFa": "بازیگر زن معروف در ابتدای رابطه خود با مردی که ۱۰ سال از او کوچک‌تر بود، دچار تردید شده بود. او برای شروع این رابطه که به ازدواج ختم شد، سوالاتی در ذهن داشت.",
-   "bodyFa": [
-    "در این گزارش به جزئیاتی درباره آغاز رابطه یک بازیگر زن معروف و همسرش پرداخته شده است. در ابتدای این رابطه، زن بازیگر در پذیرش عشق مردی که ۱۰ سال از خودش کوچک‌تر بود، دچار تردید و دودلی بود.",
-    "اگرچه تفاوت سنی در روابط امروزی موضوعی عادی به نظر می‌رسد، اما این زن در آغاز راه با این سوال که «آیا این رابطه درست است یا خیر» مواجه شده بود که در نهایت این رابطه به ازدواج منجر شد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "c6ebf65d5bde",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/12-yillik-ask-ilk-gunku-gibi-engin-altan-duzyatandan-esine-romantik-kutlama-7712810",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "12 yıllık aşk ilk günkü gibi! Engin Altan Düzyatan'dan eşine romantik kutlama",
-   "snippet": "2014 yılında dünyaevine giren Engin Altan Düzyatan ile Neslişah Alkoçlar, 12 yıllık mutlu evliliklerini sürdürüyor. Ünlü oyuncunun eşinin doğum günü için yaptığı romantik paylaşım, takipçilerinden ilgi gördü.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b101d32540fd9a7c6cc123b.jpg",
-   "video": null,
-   "published": "2026-12-02T13:30:57.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/12-yillik-ask-ilk-gunku-gibi-engin-altan-duzyatandan-esine-romantik-kutlama-7712810",
-     "title": "12 yıllık aşk ilk günkü gibi! Engin Altan Düzyatan'dan eşine romantik kutlama",
-     "snippet": "2014 yılında dünyaevine giren Engin Altan Düzyatan ile Neslişah Alkoçlar, 12 yıllık mutlu evliliklerini sürdürüyor. Ünlü oyuncunun eşinin doğum günü için yaptığı romantik paylaşım, takipçilerinden ilgi gördü.",
-     "published": "2026-12-02T13:30:57.000Z",
-     "titleFa": "عشق ۱۲ ساله مثل روز اول! جشن عاشقانه انگین آلتان دوزیاتان برای همسرش"
-    },
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/engin-altan-duzyatan-dan-esine-romantik-dogum-gunu-mesaji-p386455",
-     "title": "Engin Altan Düzyatan'dan eşine romantik doğum günü mesajı",
-     "snippet": "Ünlü oyuncu Engin Altan Düzyatan, 38 yaşına giren eşi Neslişah Alkoçlar'ın doğum gününü sosyal medya hesabından yaptığı ...",
-     "published": "2026-12-03T11:39:02.000Z",
-     "titleFa": "پیام تولد عاشقانه انگین آلتان دوزیاتان برای همسرش"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b101d32540fd9a7c6cc123b.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b101d32540fd9a7c6cc123b.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "پیam عاشقانه انگین آلتان دوزیاتان برای تولد همسرش",
-   "summaryFa": "انگین آلتان دوزیاتان تولد همسرش نسلیشاه آلکوچلار را در شبکه‌های اجتماعی با پیامی عاشقانه تبریک گفت. این زوج که در سال ۲۰۱۴ ازدواج کرده‌اند، زندگی مشترک دوازده ساله خود را ادامه می‌دهند.",
-   "bodyFa": [
-    "انگین آلتان دوزیاتان، بازیگر مشهور، تولد همسر خود نسلیشاه آلکوچلار را در صفحه اجتماعی‌اش با اشتراک‌گذاری یک پیام رمانتیک جشن گرفت. کلماتی که این بازیگر برای همسرش نوشته توجه مخاطبان را به خود جلب کرده است.",
-    "این زوج در سال ۲۰۱۴ با یکدیگر ازدواج کردند و اکنون دوازده سال از زندگی مشترک شاد آن‌ها می‌گذرد. گزارش‌ها حاکی از آن است که این زوج ترجیح می‌دهند زندگی خصوصی خود را به دور از چشم عموم سپری کنند."
-   ],
-   "ai": true,
-   "aiTries": 2,
-   "mergedIds": [
-    "f81e425ab20d"
-   ],
-   "comparison": {
-    "agree": [
-     "انگین آلتان دوزیاتان و نسلیشاه آلکوچلار در سال ۲۰۱۴ ازدواج کرده‌اند.",
-     "این زوج ۱۲ سال است که زندگی مشترک خود را ادامه می‌دهند.",
-     "این بازیگر مشهور تولد همسرش را با یک پست رمانتیک در شبکه‌های اجتماعی تبریک گفته است."
-    ],
-    "differ": [
-     {
-      "topic": "سن همسر",
-      "views": [
-       {
-        "source": "sozcu-magazin",
-        "text": "نسلیشاه آلکوچلار وارد ۳۸ سالگی شده است."
-       }
-      ]
-     }
-    ],
-    "unconfirmed": []
-   }
-  },
-  {
    "id": "0e6e67183988",
    "url": "https://www.sozcu.com.tr/sevilen-dizi-icin-erken-final-karari-izleyicilerden-tepki-yagdi-p386191",
    "source": "sozcu-magazin",
@@ -12256,100 +13228,6 @@
    "bodyFa": [
     "بر اساس اخبار منتشرشده، برای سریال «زندگی دیگران» تصمیم به پایان زودهنگام گرفته شده است. این مجموعه تلویزیونی که بازیگرانی چون ایلول لیزه کاندامیر و بوراک برکای آکگول نقش‌های اصلی آن را بر عهده دارند، با پخش قسمت یازدهم به کار خود در تلویزیون پایان خواهد داد.",
     "در این پروژه علاوه بر بازیگران نقش اصلی، چهره‌های دیگری مانند مهمت اصلان‌توغ و سزین آکباش‌اوغلاری نیز به ایفای نقش پرداخته‌اند. تصمیم برای ساخت قسمت پایانی در قسمت ۱۱، بازتاب‌های فراوانی داشته و با نظرات و واکنش‌های گوناگون تماشاگران مواجه شده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "7eb61475fc27",
-   "url": "https://www.milliyet.com.tr/magazin/survivor-baslamadan-gerilim-tirmandi-ogedaydan-turabiye-beden-hocan-geliyor-7712718",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Survivor başlamadan gerilim tırmandı! Ogeday'dan Turabi'ye: Beden hocan geliyor",
-   "snippet": "HABER MERKEZİ - Survivor 2027 için geri sayım sürerken yarışmanın iki takım kaptanı Ogeday Girişken ile Turabi Çamkıran arasındaki rekabet şimdiden kızıştı. 10 milyon TL'lik büyük ödülle 1 Ocak 2027'de başlaması planlanan yarışma öncesinde iki eski şampiyonun karşılıklı açıklamaları dikkat çekti. SURVIVOR BAŞLAMADAN GERİLİM YÜKSELDİ Daha önce bir YouTube programına konuk olan Ogeday Girişken, rakibi Turabi Çamkıran ile arasının \"ne iyi ne kötü\" olduğunu söylemişti. Turabi'nin yarışmadaki üslubun",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b100e11540fd9a7c6cc11e4.jpg",
-   "video": null,
-   "published": "2026-12-02T12:40:28.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/survivor-baslamadan-gerilim-tirmandi-ogedaydan-turabiye-beden-hocan-geliyor-7712718",
-     "title": "Survivor başlamadan gerilim tırmandı! Ogeday'dan Turabi'ye: Beden hocan geliyor",
-     "snippet": "HABER MERKEZİ - Survivor 2027 için geri sayım sürerken yarışmanın iki takım kaptanı Ogeday Girişken ile Turabi Çamkıran arasındaki rekabet şimdiden kızıştı. 10 milyon TL'lik büyük ödülle 1 Ocak 2027'de başlaması planlanan yarışma öncesinde iki eski şampiyonun karşılıklı açıklamaları dikkat çekti. SU",
-     "published": "2026-12-02T12:40:28.000Z",
-     "titleFa": "افزایش تنش پیش از شروع سورنایور! از اوگدای به ترابی: معلم ورزش تو می‌آید"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b100e11540fd9a7c6cc11e4.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b100e11540fd9a7c6cc11e4.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "افزایش تنش میان اوگدای و ترابی پیش از شروع مسابقه سورنایور ۲۰۲۷",
-   "summaryFa": "پیش از آغاز مسابقه سورنایور ۲۰۲۷ با جایزه ۱۰ میلیون لیره‌ای، رقابت و اظهارات متقابل میان دو کاپیتان و قهرمان سابق یعنی اوگدای گیریشکِن و ترابی چامکیران بالا گرفته است.",
-   "bodyFa": [
-    "در آستانه شروع مسابقه سورنایور ۲۰۲۷ که قرار است از اول ژانویه ۲۰۲۷ با جایزه بزرگ ۱۰ میلیون لیره‌ای آغاز شود، تنش‌ها و رقابت میان دو تن از چهره‌های شناخته‌شده این مسابقه یعنی اوگدای گیریشکِن و ترابی چامکیران افزایش یافته است.",
-    "این دو قهرمان سابق که به عنوان کاپیتان‌های دو تیم در این دوره حضور دارند، پیش از شروع رسمی مسابقات با اظهارات متقابل خود توجه مخاطبان را به خود جلب کرده‌اند؛ از جمله واکنش اوگدای به ترابی با این جمله که «معلم ورزش تو می‌آید»."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "c8643cc3ad94",
-   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/kalem-saticisi-bir-gunde-milyonlar-harcayan-unluye-donustu-yagli-solgun-hasta-oylece-oturuyordu-kizim-begendi-diye-43398667",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Kalem satıcısı, bir günde milyonlar savuran bir yıldıza dönüştü... Yağlı, solgun hasta öylece oturuyordu... Genç kızların çığlıkları şöhret yolunu açtı",
-   "snippet": "Aslına bakılırsa sadece ünlülerin değil herkesin hayatının bir dönüm noktası var. Bazıları için iyi, bazıları için kötü. Ama biz tatsız olanları bir yana bırakıp günümüzün ünlülerinden birinin hayatının dönüm noktasına bakalım...",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b100d785a65b27fdb57bcf4.jpg",
-   "video": null,
-   "published": "2026-12-02T12:21:00.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/kalem-saticisi-bir-gunde-milyonlar-harcayan-unluye-donustu-yagli-solgun-hasta-oylece-oturuyordu-kizim-begendi-diye-43398667",
-     "title": "Kalem satıcısı, bir günde milyonlar savuran bir yıldıza dönüştü... Yağlı, solgun hasta öylece oturuyordu... Genç kızların çığlıkları şöhret yolunu açtı",
-     "snippet": "Aslına bakılırsa sadece ünlülerin değil herkesin hayatının bir dönüm noktası var. Bazıları için iyi, bazıları için kötü. Ama biz tatsız olanları bir yana bırakıp günümüzün ünlülerinden birinin hayatının dönüm noktasına bakalım...",
-     "published": "2026-12-02T12:21:00.000Z",
-     "titleFa": "فروشنده قلم در یک روز به ستاره‌ای تبدیل شد که میلیون‌ها خرج می‌کند... آن فرد چرب و رنگ‌پریده همینطور نشسته بود... جیغ دختران جوان راه شهرت را باز کرد"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b100d785a65b27fdb57bcf4.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b100d785a65b27fdb57bcf4.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3801"
-   ],
-   "mediaDone": true,
-   "titleFa": "مسir تحول یک فروشنده قلم به ستاره‌ای مشهور",
-   "summaryFa": "این گزارش به بررسی نقطه عطف زندگی یکی از چهره‌های سرشناس امروزی و مسیر شهرت او می‌پردازد.",
-   "bodyFa": [
-    "زندگی هر فردی، از جمله افراد مشهور، دارای نقطه عطف مهمی است که می‌تواند خوب یا بد باشد. این مطلب به بررسی داستان زندگی یکی از چهره‌های شناخته‌شده امروزی می‌پردازد که سرنوشت او تغییر کرده است.",
-    "مسیر رسیدن این فرد به شهرت با فریادهای دختران جوان و تغییر وضعیت او از یک فروشنده ساده قلم به ستاره‌ای که مبالغ هنگفتی خرج می‌کند، پیوند خورده است."
    ],
    "ai": true,
    "aiTries": 1
@@ -12425,53 +13303,6 @@
      "توصیف قسمت اول سریال به عنوان دارنده «رکورد بینندگان» در گزارش میلیت."
     ]
    },
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "58031b8e96b1",
-   "url": "https://www.hurriyet.com.tr/kelebek/magazin/onu-bir-televizyon-reklaminda-gorup-vurulmustu-53-yil-ayni-yastiga-bas-koydular-son-nefesini-verirken-yaninda-torunlari-43398630",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Onu bir televizyon reklamında görüp vurulmuştu… 53 yıl aynı yastığa baş koydular… Son nefesini verirken yanında torunları, elinde büyük aşkının eli vardı…",
-   "snippet": "Sinema dünyasının gördüğü en büyük oyunculardan biriydi. Yoksul bir ailenin oğlu olarak doğup 16 yaşında çalışmaya başlamış, çifte Oscar ödüllü parlak bir yıldız olduğunda dahi geldiği yeri unutmayarak her zaman beyefendiliği ve alçak gönüllüğüyle hem meslektaşlarının hem de hayranlarının kalbinde büyük bir yer edinmişti.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0ffb42e4260a756c07a03c.jpg",
-   "video": null,
-   "published": "2026-12-02T11:36:35.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/magazin/onu-bir-televizyon-reklaminda-gorup-vurulmustu-53-yil-ayni-yastiga-bas-koydular-son-nefesini-verirken-yaninda-torunlari-43398630",
-     "title": "Onu bir televizyon reklamında görüp vurulmuştu… 53 yıl aynı yastığa baş koydular… Son nefesini verirken yanında torunları, elinde büyük aşkının eli vardı…",
-     "snippet": "Sinema dünyasının gördüğü en büyük oyunculardan biriydi. Yoksul bir ailenin oğlu olarak doğup 16 yaşında çalışmaya başlamış, çifte Oscar ödüllü parlak bir yıldız olduğunda dahi geldiği yeri unutmayarak her zaman beyefendiliği ve alçak gönüllüğüyle hem meslektaşlarının hem de hayranlarının kalbinde b",
-     "published": "2026-12-02T11:36:35.000Z",
-     "titleFa": "او را در یک آگهی تلویزیونی دید و شیفته‌اش شد… ۵۳ سال با هم زندگی کردند… هنگام آخرین نفس، نوه‌هایش در کنارش بودند و دست عشق بزرگش را در دست داشت…"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b0ffb42e4260a756c07a03c.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b0ffb42e4260a756c07a03c.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3801"
-   ],
-   "mediaDone": true,
-   "titleFa": "داستان زندگی و عشق بازیگر برجسته سینما با دو جایزه اسکار",
-   "summaryFa": "این گزارش به زندگی یکی از بزرگ‌ترین بازیگران سینما از دوران کودکی فقیرانه تا کسب دو جایزه اسکار و زندگی مشترک طولانی‌اش می‌پردازد.",
-   "bodyFa": [
-    "این گزارش به زندگی و کارنامه یکی از برجسته‌ترین بازیگران تاریخ سینما اختصاص دارد که از خانواده‌ای فقیر برخاسته و از سن ۱۶ سالگی کار خود را آغاز کرده است.",
-    "او پس از تبدیل شدن به ستاره‌ای درخشان و برنده دو جایزه اسکار، همواره فروتنی و اصالت خود را حفظ کرده و محبوب همکاران و هوادارانش باقی مانده است."
-   ],
    "ai": true,
    "aiTries": 1
   },
@@ -12659,53 +13490,6 @@
    "aiTries": 1
   },
   {
-   "id": "3cd76a291f3c",
-   "url": "https://www.milliyet.com.tr/magazin/demet-akalindan-hande-yener-itirafi-aramizi-sinan-akcil-bozdu-7712569",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Demet Akalın'dan Hande Yener itirafı! 'Aramızı Sinan Akçıl bozdu'",
-   "snippet": "HABER MERKEZİ - Türk pop müziğinin sevilen isimlerinden Demet Akalın, konuk olduğu 'Hitmakers' programında samimi açıklamalarda bulundu. 54 yaşındaki şarkıcı, bir dönem magazin gündeminden düşmeyen Hande Yener ile yaşadığı küslüğün nedenini anlattı. Susuz Yaz'a damga vuran sahne! 'Oynamamışlar yaşamışlar' \"KEŞKE O BAĞIMIZI BOZMASAYDIK\" Hande Yener ile geçmişte bir dönem oldukça yakın arkadaş olduklarını belirten Demet Akalın, meslektaşı hakkında övgü dolu ifadeler kullandı. Akalın, \"Aramızdaki o",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b0fe1da540fd9a7c6cc115e.jpg",
-   "video": null,
-   "published": "2026-12-02T09:17:09.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/demet-akalindan-hande-yener-itirafi-aramizi-sinan-akcil-bozdu-7712569",
-     "title": "Demet Akalın'dan Hande Yener itirafı! 'Aramızı Sinan Akçıl bozdu'",
-     "snippet": "HABER MERKEZİ - Türk pop müziğinin sevilen isimlerinden Demet Akalın, konuk olduğu 'Hitmakers' programında samimi açıklamalarda bulundu. 54 yaşındaki şarkıcı, bir dönem magazin gündeminden düşmeyen Hande Yener ile yaşadığı küslüğün nedenini anlattı. Susuz Yaz'a damga vuran sahne! 'Oynamamışlar yaşam",
-     "published": "2026-12-02T09:17:09.000Z",
-     "titleFa": "اعتراف دمت آکالین از هانده ینر! «سینان آکچیل رابطه ما را خراب کرد»"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b0fe1da540fd9a7c6cc115e.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b0fe1da540fd9a7c6cc115e.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "اعتراف دمت آکالین درباره هانده ینر: سینان آکچیل رابطه ما را خراب کرد",
-   "summaryFa": "دمت آکالین در یک برنامه تلویزیونی درباره دلیل قهر طولانی‌مدت خود با هانده ینر صحبت کرد و مدعی شد که سینان آکچیل باعث به هم خوردن رابطه آن‌ها شده است.",
-   "bodyFa": [
-    "دمت آکالین، خواننده سرشناس موسیقی پاپ، در جریان حضور خود در برنامه «Hitmakers» درباره پشت پرده سال‌ها قهر و اختلاف خود با همکارش هانده ینر توضیحاتی ارائه داد. این خواننده ۵۴ ساله که در گذشته اختلافاتش بازتاب گسترده‌ای در رسانه‌ها و اخبار مجلات داشت، این بار صراحتاً درباره ریشه این دلخوری‌ها سخن گفت.",
-    "بر اساس اظهارات دمت آکالین در این برنامه، او ادعا کرده است که سینان آکچیل نقش اصلی را در خراب شدن رابطه میان او و هانده ینر داشته و موجب ایجاد فاصله بین این دو هنرمند شده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
    "id": "e0ba0389d240",
    "url": "https://www.milliyet.com.tr/magazin/kisin-icimizi-isitan-yapimlar-d-smartta-7712543",
    "source": "milliyet-magazin",
@@ -12748,53 +13532,6 @@
    "bodyFa": [
     "با فرا رسیدن فصل زمستان و طولانی‌تر شدن شب‌ها، پلتفرم دی-اسپارت اعلام کرده است که برنامه‌های متنوع و جدیدی را برای مخاطبان خود در ماه دسامبر (آذر) آماده کرده است.",
     "این مجموعه شامل بیش از ۱۱۰۱ فیلم مختلف، آثار برنده جایزه، کمدی‌های محبوب داخلی و همچنین سریال‌ها و مستندهای جدید خواهد بود که بخشی از آن‌ها با برچسب «برای اولین بار در تلویزیون» پخش می‌شوند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "4d38e5bed295",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/mehmet-ali-erbilin-kizi-yasmin-erbil-30-yasinda-babasindan-duygusal-paylasim-7712509",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Mehmet Ali Erbil'in kızı Yasmin Erbil 30 yaşında! Babasından duygusal paylaşım",
-   "snippet": "Ünlü şovmen Mehmet Ali Erbil'in kızı Yasmin Erbil, 30 yaşına bastı. Kızının doğum gününü sosyal medya hesabından kutlayan Erbil, eski eşi ve kızıyla birlikte yer aldığı fotoğrafı sevgi dolu bir notla paylaştı.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b0fd5af540fd9a7c6cc1100.jpg",
-   "video": null,
-   "published": "2026-12-02T08:26:05.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/mehmet-ali-erbilin-kizi-yasmin-erbil-30-yasinda-babasindan-duygusal-paylasim-7712509",
-     "title": "Mehmet Ali Erbil'in kızı Yasmin Erbil 30 yaşında! Babasından duygusal paylaşım",
-     "snippet": "Ünlü şovmen Mehmet Ali Erbil'in kızı Yasmin Erbil, 30 yaşına bastı. Kızının doğum gününü sosyal medya hesabından kutlayan Erbil, eski eşi ve kızıyla birlikte yer aldığı fotoğrafı sevgi dolu bir notla paylaştı.",
-     "published": "2026-12-02T08:26:05.000Z",
-     "titleFa": "سی سالگی یاسمین اربیل، دختر محمد علی اربیل! پست احساسی پدرش"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b0fd5af540fd9a7c6cc1100.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b0fd5af540fd9a7c6cc1100.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "یاسمین اربیل، دختر محمد علی اربیل، ۳۰ ساله شد",
-   "summaryFa": "یاسمین اربیل، دختر شومن معروف محمد علی اربیل، وارد سن ۳۰ سالگی شد. پدرش با انتشار عکسی خانوادگی در صفحه مجازی خود این روز را تبریک گفت.",
-   "bodyFa": [
-    "یاسمین اربیل، دختر محمد علی اربیل، شومن مشهور، سی‌ساله شد. این رویداد با واکنش پدرش در شبکه‌های اجتماعی همراه بود.",
-    "محمد علی اربیل به مناسبت سی‌امین سالگرد تولد دخترش، تصویری مشترک از خود، همسر سابقش و دخترش را در فضای مجازی به اشتراک گذاشت و این روز را با پیامی احساسی تبریک گفت."
    ],
    "ai": true,
    "aiTries": 1
@@ -12850,45 +13587,6 @@
    "bodyFa": [
     "سریال جدید «Susuz Yaz» که با اقتباس از اثر هم‌نام نجاتی جومالی ساخته شده است، با پخش قسمت اول خود در شبکه کانال دی وارد رقابت تلویزیونی شد.",
     "این اثر که وقایع آن در روستای چارلاک در آدانا در دهه ۱۹۷۰ میلادی روایت می‌شود، داستان خود را حول محور عشق، برادری و مبارزه برای آب شکل داده است و در نخستین قسمت توانسته توجه مخاطبان را به خود جلب کند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "ec40c1d47358",
-   "url": "https://www.haberturk.com/magazin/amanda-seyfried-dokuz-yillik-esi-thomas-sadoski-ye-bosanma-davasi-acti-3931731",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "Sette başlayan aşk mahkemede bitti",
-   "snippet": "Amanda Seyfried ve Thomas Sadoski'nin film setinde başlayan aşkı mahkemede bitti. İki çocuk annesi Seyfried, dokuz yıllık evliliğini sonlandırmak için Sadoski'ye boşanma davası açtı",
-   "image": "https://im.haberturk.com/l/2026/12/02/ver1796198430/3931731/jpg/1920x1080",
-   "video": null,
-   "published": "2026-12-02T08:01:24.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/amanda-seyfried-dokuz-yillik-esi-thomas-sadoski-ye-bosanma-davasi-acti-3931731",
-     "title": "Sette başlayan aşk mahkemede bitti",
-     "snippet": "Amanda Seyfried ve Thomas Sadoski'nin film setinde başlayan aşkı mahkemede bitti. İki çocuk annesi Seyfried, dokuz yıllık evliliğini sonlandırmak için Sadoski'ye boşanma davası açtı",
-     "published": "2026-12-02T08:01:24.000Z",
-     "titleFa": "عشقی که در سر صحنه آغاز شده بود در دادگاه به پایان رسید"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "پایان زندگی مشترک آماندا سایفرید و توماس سادوسکی در دادگاه",
-   "summaryFa": "آماندا سایفرید پس از ۹ سال زندگی مشترک با توماس سادوسکی در دادگاه عالی نیویورک درخواست طلاق داد. این زوج هنرمند پیش‌تر در ماه سپتامبر جدایی خود را تأیید کرده بودند.",
-   "bodyFa": [
-    "آماندا سایفرید و توماس سادوسکی، زوج بازیگر، پس از ۹ سال زندگی مشترک تصمیم به جدایی گرفتند و سایفرید درخواست رسمی طلاق خود را در دادگاه عالی نیویورک ثبت کرد. آشنایی اولیه این دو بازیگر به سال ۲۰۱۵ و همکاری آن‌ها در یک نمایش تئاتر بازمی‌گردد و رابطه عاطفی آن‌ها پس از هم‌بازی شدن در فیلم «آخرین کلام» شکل جدی‌تری به خود گرفت.",
-    "این زوج در مارس ۲۰۱۷ و چند روز پیش از تولد فرزند اولشان با یکدیگر ازدواج کرده بودند. آن‌ها دارای دو فرزند به نام‌های نینا و توماس جونیور هستند. پیش از این نیز در ماه سپتامبر، این زوج جدایی خود را به طور مشترک تأیید کرده بودند و اکنون گزارش شده است که روند طلاق آن‌ها به صورت توافقی و بدون تنش دنبال می‌شود."
    ],
    "ai": true,
    "aiTries": 1
@@ -13038,53 +13736,6 @@
    "aiTries": 1
   },
   {
-   "id": "87195a292d0c",
-   "url": "https://www.hurriyet.com.tr/kelebek/hayat/sevgilisiyle-el-ele-allah-bizi-ayirmasin-43398249",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Sevgilisiyle el ele... 'Allah bizi ayırmasın'",
-   "snippet": "2017 yapımı “Aile Arasında”nın devam filmi “2 Aile Arasında” için Zorlu PSM’de düzenlenen galaya çok sayıda ünlü isim katıldı.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0fcbc2bb1c24f6181285c4.jpg",
-   "video": null,
-   "published": "2026-12-02T07:43:26.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/hayat/sevgilisiyle-el-ele-allah-bizi-ayirmasin-43398249",
-     "title": "Sevgilisiyle el ele... 'Allah bizi ayırmasın'",
-     "snippet": "2017 yapımı “Aile Arasında”nın devam filmi “2 Aile Arasında” için Zorlu PSM’de düzenlenen galaya çok sayıda ünlü isim katıldı.",
-     "published": "2026-12-02T07:43:26.000Z",
-     "titleFa": "Sevgilisiyle el ele... 'Allah bizi ayırmasın'"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b0fcbc2bb1c24f6181285c4.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b0fcbc2bb1c24f6181285c4.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3801"
-   ],
-   "mediaDone": true,
-   "titleFa": "برگزاری گالای فیلم «۲ Aile Arasında» در زورلو PSM",
-   "summaryFa": "گالای فیلم «۲ Aile Arasında» که دنباله فیلم «Aile Arasında» محصول ۲۰۱۷ است، در زورلو PSM برگزار شد. افراد مشهور زیادی در این مراسم حضور داشتند.",
-   "bodyFa": [
-    "مراسم گالی فیلم «۲ Aile Arasında» که به عنوان دنباله فیلم سینمایی «Aile Arasında» (ساخت ۲۰۱۷) شناخته می‌شود، در مرکز زورلو PSM برگزار شد.",
-    "در این رویداد سینمایی، چهره‌های سرشناس و مشهور زیادی شرکت کردند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
    "id": "f5ea2513a08a",
    "url": "https://www.haberturk.com/magazin/guldur-guldur-show-un-yeni-bolum-tanitimi-yayinlandi-3931710",
    "source": "haberturk-magazin",
@@ -13127,53 +13778,6 @@
    "bodyFa": [
     "شبکه شو تی‌وی از انتشار معرفی‌نامه قسمت جدید برنامه کمدی و محبوب «گولدور گولدور شو» خبر داد. این برنامه که تولید شرکت BKM است و با اجرای علی صونال روی آنتن می‌رود، این هفته نیز با بخش‌های طنز و سرگرم‌کننده از مخاطبان میزبانی می‌کند.",
     "در این برنامه بازیگرانی چون اونور بولدو، دوغا روتکای، اوغور بیلگین، اجم ارکک و جمعی دیگر از هنرمندان به ایفای نقش می‌پردازند. جدیدترین قسمت این مجموعه روز شنبه ساعت ۲۰:۰۰ از شبکه شو تی‌وی پخش خواهد شد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "4c39b074e361",
-   "url": "https://www.hurriyet.com.tr/kelebek/stil/edisten-yeni-yilin-ilk-buyuk-konseri-43398085",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Edis’ten yeni yılın ilk büyük konseri",
-   "snippet": "Türk pop müziğinin sevilen isimlerinden Edis, 23 Ocak Cumartesi akşamı Volkswagen Arena’da konser verecek.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0fbc8bbb1c24f618128530.jpg",
-   "video": null,
-   "published": "2026-12-02T06:37:20.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/stil/edisten-yeni-yilin-ilk-buyuk-konseri-43398085",
-     "title": "Edis’ten yeni yılın ilk büyük konseri",
-     "snippet": "Türk pop müziğinin sevilen isimlerinden Edis, 23 Ocak Cumartesi akşamı Volkswagen Arena’da konser verecek.",
-     "published": "2026-12-02T06:37:20.000Z",
-     "titleFa": "اولین کنسرت بزرگ سال جدید از ادیس"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b0fbc8bbb1c24f618128530.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b0fbc8bbb1c24f618128530.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3801",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3801"
-   ],
-   "mediaDone": true,
-   "titleFa": "اولین کنسرت بزرگ سال جدید ادیس",
-   "summaryFa": "ادیس، یکی از چهره‌های محبوب موسیقی پاپ ترکیه، در تاریخ ۲۳ ژانویه در وُکسواگن آرنا روی صحنه خواهد رفت.",
-   "bodyFa": [
-    "ادیس، خواننده محبوب سبک پاپ ترکیه، خود را برای اجرای یکی از بزرگ‌ترین کنسرت‌های سال جدید آماده می‌کند. بر اساس اطلاعات منتشر شده، این هنرمند قرار است در تاریخ ۲۳ ژانویه، شنبه شب، در سالن وُکسواگن آرنا برای طرفداران خود به اجرای برنامه بپردازد.",
-    "این رویداد موسیقی یکی از برنامه‌های مهم این خواننده در آغاز سال جدید میلادی به شمار می‌رود که علاقه‌مندان به موسیقی پاپ می‌توانند در آن شرکت کنند."
    ],
    "ai": true,
    "aiTries": 1
@@ -40080,433 +40684,6 @@
    "bodyFa": [
     "سریال تلویزیونی «بالا و پایین استانبول» که از شبکه ATV پخش می‌شود، با تکیه بر داستانی پرکشش توانسته است گروه گسترده‌ای از بینندگان را با خود همراه سازد. محور اصلی داستان این مجموعه، تقابل میان خانواده‌های فقیر و ثروتمند و ماجراهای جوانانی است که با وجود تمامی تفاوت‌ها و چالش‌ها، در نقاطی مشترک به هم پیوند می‌خورند.",
     "در این میان، بازی یوسرا گیک در نقش شخصیت «نهال» مورد توجه مخاطبان قرار گرفته و درخشش او در این نقش یکی از نقاط توجه این سریال محسوب می‌شود."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "4057dae1827a",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/baskalarinin-hayati-bu-aksam-yok-mu-neden-yok-baskalarinin-hayati-yeni-bolumu-ne-zaman-31-ekim-2026-star-tv-yayin-akisi-7691441",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Başkalarının Hayatı bu akşam yok mu, neden yok? Başkalarının Hayatı yeni bölümü ne zaman? 31 Ekim 2026 Star TV yayın akışı",
-   "snippet": "Başkalarının Hayatı yeni bölüm tarihi merak konusu oldu. Bu hafta pek çok dizinin yeni bölümleriyle ilgili peş peşe iptal haberi geldi. Bu kapsamda Başkalarının Hayatı dizisinin bu akşam yayınlanıp yayınlanmayacağı sorusu gündeme geldi. Her hafta Cumartesi akşamı Star TV ekranlarında yayınlanan Başkalarının Hayatı dizisi 31 Ekim 2026 TV yayın akışı rehberinden çıkarıldı. Peki, Başkalarının Hayatı neden yok? Başkalarının Hayatı yeni bölümü ne zaman? İşte, konuyla ilgili son bilgiler...",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6ae5cf75ad4ceab0d15020f7.jpg",
-   "video": null,
-   "published": "2026-10-31T11:26:55.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "baskalarinin-hayati"
-    ],
-    "people": [],
-    "networks": [
-     "star-tv"
-    ]
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/baskalarinin-hayati-bu-aksam-yok-mu-neden-yok-baskalarinin-hayati-yeni-bolumu-ne-zaman-31-ekim-2026-star-tv-yayin-akisi-7691441",
-     "title": "Başkalarının Hayatı bu akşam yok mu, neden yok? Başkalarının Hayatı yeni bölümü ne zaman? 31 Ekim 2026 Star TV yayın akışı",
-     "snippet": "Başkalarının Hayatı yeni bölüm tarihi merak konusu oldu. Bu hafta pek çok dizinin yeni bölümleriyle ilgili peş peşe iptal haberi geldi. Bu kapsamda Başkalarının Hayatı dizisinin bu akşam yayınlanıp yayınlanmayacağı sorusu gündeme geldi. Her hafta Cumartesi akşamı Star TV ekranlarında yayınlanan Başk",
-     "published": "2026-10-31T11:26:55.000Z",
-     "titleFa": "آیا زندگی دیگران امشب پخش نمی‌شود و چرا نیست؟ زمان قسمت جدید زندگی دیگران؟ جدول پخش ۳۱ اکتبر ۲۰۲۶ استار تی‌وی"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6ae5cf75ad4ceab0d15020f7.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6ae5cf75ad4ceab0d15020f7.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "وضعیت پخش سریال زندگی دیگران در ۳۱ اکتبر ۲۰۲۶ و انتشار جدول پخش استار تی‌وی",
-   "summaryFa": "با انتشار خبرهای پیاپی درباره لغو پخش بسیاری از سریال‌ها در این هفته، زمان پخش قسمت جدید سریال زندگی دیگران مورد توجه مخاطبان قرار گرفته است. این سریال که هر هفته شنبه‌ها از شبکه استار تی‌وی پخش می‌شد، از جدول پخش ۳۱ اکتبر ۲۰۲۶ خارج شده است.",
-   "bodyFa": [
-    "در پی لغو شدن پخش قسمت‌های جدید تعداد زیادی از سریال‌ها در این هفته، مخاطبان و طرفداران سریال زندگی دیگران به دنبال دانستن وضعیت پخش این مجموعه هستند.",
-    "این سریال که معمولاً هر هفته شنبه‌شب‌ها از طریق شبکه استار تی‌وی روی آنتن می‌رفت، از برنامه و راهنمای جدول پخش تلویزیونی مورخ ۳۱ اکتبر ۲۰۲۶ حذف شده است.",
-    "تاکنون اطلاعات نهایی درباره علت دقیق عدم پخش این قسمت و زمان انتشار قسمت جدید آن اعلام نشده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "c48c43b20b4f",
-   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/guller-ve-gunahlar-setinde-eglence-dolu-anlar-43361552",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Güller ve Günahlar setinde eğlence dolu anlar",
-   "snippet": "Kanal D’nin sevilen dizisi Güller ve Günahlar izleyicileri heyecan dolu hikâyesiyle buluştururken, set arkasında ise kahkaha ve eğlence hiç eksik olmuyor. Başarılı oyuncu kadrosuyla dikkat çeken dizinin çekimlerinde samimi ve sıcacık bir ekip ruhu yaşanıyor.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6ae5bf52e801c6dc9244e22f.jpg",
-   "video": null,
-   "published": "2026-10-31T10:15:16.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "guller-ve-gunahlar"
-    ],
-    "people": [],
-    "networks": [
-     "kanal-d"
-    ]
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/guller-ve-gunahlar-setinde-eglence-dolu-anlar-43361552",
-     "title": "Güller ve Günahlar setinde eğlence dolu anlar",
-     "snippet": "Kanal D’nin sevilen dizisi Güller ve Günahlar izleyicileri heyecan dolu hikâyesiyle buluştururken, set arkasında ise kahkaha ve eğlence hiç eksik olmuyor. Başarılı oyuncu kadrosuyla dikkat çeken dizinin çekimlerinde samimi ve sıcacık bir ekip ruhu yaşanıyor.",
-     "published": "2026-10-31T10:15:16.000Z",
-     "titleFa": "لحظات پر از سرگرمی در پشت صحنه گل‌ها و گناهان"
-    },
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/guller-ve-gunahlar-setinde-eglence-dolu-anlar-7691386",
-     "title": "Güller ve Günahlar setinde eğlence dolu anlar",
-     "snippet": "Kanal D’nin sevilen dizisi Güller ve Günahlar izleyicileri heyecan dolu hikâyesiyle buluştururken, set arkasında ise kahkaha ve eğlence hiç eksik olmuyor.",
-     "published": "2026-10-31T10:21:21.000Z",
-     "titleFa": "لحظات پر از سرگرمی در پشت صحنه گل‌ها و گناهان"
-    }
-   ],
-   "mergedIds": [
-    "9e50a0e6af69"
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6ae5bf52e801c6dc9244e22f.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6ae5bf52e801c6dc9244e22f.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3721",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3721",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3721",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3721"
-   ],
-   "mediaDone": true,
-   "titleFa": "لحظات پر از سرگرمی در پشت صحنه سریال «گل‌ها و گناهان»",
-   "summaryFa": "پشت صحنه سریال «گل‌ها و گناهان» شبکه Kanal D شاهد فضایی پر از خنده و سرگرمی است. اعضای این پروژه روحیه‌ای صمیمی در زمان فیلم‌برداری دارند.",
-   "bodyFa": [
-    "سریال «گل‌ها و گناهان» که از شبکه Kanal D پخش می‌شود، علاوه بر ارائه داستانی هیجان‌انگیز برای مخاطبان، در پشت صحنه نیز فضایی شاد و پر از خنده دارد. بر اساس گزارش‌های منتشرشده، جریان فیلم‌برداری این اثر با سرگرمی و نشاط همراه است.",
-    "همچنین به حضور کادر بازیگران موفق در این پروژه اشاره شده است که روحیه‌ای گرم و صمیمی میان اعضای تیم تولید ایجاد کرده‌اند."
-   ],
-   "comparison": {
-    "agree": [
-     "سریال «گل‌ها و گناهان» از شبکه Kanal D پخش می‌شود.",
-     "پشت صحنه و مراحل فیلم‌برداری این سریال پر از خنده و سرگرمی است."
-    ],
-    "differ": [],
-    "unconfirmed": [
-     "حضور کادر بازیگران موفق و وجود روحیه تیمی صمیمی در پشت صحنه (تنها در منبع اول s1 ذکر شده است)."
-    ]
-   },
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "68cf80fef823",
-   "url": "https://www.sozcu.com.tr/unlu-dizi-yayin-akisindan-cikarildi-p374519",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Ünlü dizi yayın akışından çıkarıldı",
-   "snippet": "Star TV'nin yeni dizisi Başkalarının Hayatı da bu akşam ekrana gelmeyecek. Dizinin yeni bölümünün yayın tarihi belli old...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/10/baskalarininhayatijpg-WB_yIeig9EiK3Z_m5A_ptQ.jpg",
-   "video": null,
-   "published": "2026-10-31T07:07:22.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "baskalarinin-hayati"
-    ],
-    "people": [],
-    "networks": [
-     "star-tv"
-    ]
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/unlu-dizi-yayin-akisindan-cikarildi-p374519",
-     "title": "Ünlü dizi yayın akışından çıkarıldı",
-     "snippet": "Star TV'nin yeni dizisi Başkalarının Hayatı da bu akşam ekrana gelmeyecek. Dizinin yeni bölümünün yayın tarihi belli old...",
-     "published": "2026-10-31T07:07:22.000Z",
-     "titleFa": "سریال معروف از جدول پخش حذف شد"
-    }
-   ],
-   "images": [
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/10/baskalarininhayatijpg-WB_yIeig9EiK3Z_m5A_ptQ.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/10/baskalarininhayatijpg-WB_yIeig9EiK3Z_m5A_ptQ.jpg?w=1270&h=675&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/10/yeni-proje-20261031t090709800jpg-3Aj6Eww11kqyzpGXlT5Klw.jpg?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/10/6ae44b482b5d1e83439c3d16webp-Bh5bHC44TEiELcCoiFA1Mw.webp?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/10/habergorseli6ae5a61bf4678357b8b6c1c5png-QB3Te27hrky4NaUtfLwseA.png?w=320&h=248&mode=crop&scale=both"
-   ],
-   "mediaDone": true,
-   "titleFa": "سریال معروف از جدول پخش حذف شد",
-   "summaryFa": "قسمت جدید سریال «زندگی دیگران» امشب از شبکه استار تی‌وی پخش نخواهد شد. علت این تصمیم، بحران کاهش درآمدهای تبلیغاتی در تلویزیون اعلام شده است.",
-   "bodyFa": [
-    "قسمت جدید سریال «زندگی دیگران» محصول شبکه استار تی‌وی امشب به روی آنتن نخواهد رفت و از جدول پخش این شبکه کنار گذاشته شده است. بر اساس گزارش‌های منتشر شده، تاریخ پخش قسمت جدید این مجموعه مشخص شده و علت این تغییر در جدول پخش نیز فاش گردیده است.",
-    "بحران کاهش درآمدهای تبلیغاتی در شبکه های تلویزیونی همچنان بر جدول زمان‌بندی پخش سریال‌ها تاثیر می‌گذارد. پیش از این نیز پخش قسمت‌های جدید سریال‌هایی همچون «حلف»، «تو عشق من هستی»، «عشق احتمالی» و «شربت زغال‌اخته» به همین دلیل پیاپی لغو شده بود و اکنون این تصمیم در خصوص سریال «زندگی دیگران» نیز اتخاذ شده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "76426ac66e19",
-   "url": "https://www.milliyet.com.tr/magazin/serhatin-adaleti-sert-olacak-7691167",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Serhat’ın adaleti sert olacak!",
-   "snippet": "Kader’in (Yade Arayıcı) babası olduğunu öğrenen Serhat’a hayat veren Murat Yıldırım, son bölümdeki performansıyla izleyicileri gözyaşlarına boğmuştu. Yaşananların sorumlusu olarak gördüğü Berrak’ı (Oya Unustası) hapisten çıkarmak isteyen Serhat’ın, adaleti kendisinin sağlamak istediğinin sinyallerini veren fragman, büyük hesaplaşmanın habercisi oldu. Tansiyonun yükseldiği dizi, yeni bölümüyle bu akşam saat 20.00’da Kanal D’de.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6ae525cff15b2619d4a42119.jpg",
-   "video": null,
-   "published": "2026-10-31T04:01:42.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [
-     "murat-yildirim",
-     "oya-unustasi",
-     "yade-arayici"
-    ],
-    "networks": [
-     "kanal-d"
-    ]
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/serhatin-adaleti-sert-olacak-7691167",
-     "title": "Serhat’ın adaleti sert olacak!",
-     "snippet": "Kader’in (Yade Arayıcı) babası olduğunu öğrenen Serhat’a hayat veren Murat Yıldırım, son bölümdeki performansıyla izleyicileri gözyaşlarına boğmuştu. Yaşananların sorumlusu olarak gördüğü Berrak’ı (Oya Unustası) hapisten çıkarmak isteyen Serhat’ın, adaleti kendisinin sağlamak istediğinin sinyallerin",
-     "published": "2026-10-31T04:01:42.000Z",
-     "titleFa": "عدالت سرهات سخت خواهد بود!"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6ae525cff15b2619d4a42119.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6ae525cff15b2619d4a42119.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "جزئیات قسمت جدید سریال «گل‌ها و گناهان» و تصمیم سرهات برای اجرای عدالت",
-   "summaryFa": "سرهات با بازی مورات ییلدیریم پس از کشف راز پدری‌اش، درصدد اجرای شخصی عدالت است. او براک با بازی اویا اونوستاسی را مقصر رویدادها می‌داند و قصد دارد او را از زندان خارج کند.",
-   "bodyFa": [
-    "سریال تلویزیونی «گل‌ها و گناهان» محصول شبکه Kanal D در قسمت جدید خود شاهد تحولات مهمی خواهد بود. در قسمت‌های اخیر، شخصیت سرهات با بازی مورات ییلدیریم متوجه شد که پدر کادر (با بازی یاده آرایجی) است و بازی احساسی او مخاطبان را متأثر ساخت.",
-    "در ادامه داستان، سرهات شخصیتی به نام براک با بازی اویا اونوستاسی را مسئول اصلی اتفاقات رخ‌داده می‌داند. گزارش‌ها نشان می‌دهد که سرهات قصد دارد براک را از زندان خارج کند تا شخصاً عدالت را درباره او اجرا نماید."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "df1585981d8b",
-   "url": "https://www.sabah.com.tr/magazin/leyla-ve-lalin-gozleme-yapti-7691837",
-   "source": "sabah-magazin",
-   "sourceName": "Sabah",
-   "lang": "tr",
-   "title": "Leyla ve Lalin gözleme yaptı",
-   "snippet": "Ünlü oyuncu Sinem Kobal ile Kenan İmirzalıoğlu'nun kızları Leyla ve Lalin, mutfağa merak sardı. Geçtiğimiz aylarda ailece gittikleri bir tatilde gözlemecilerin yanına oturan kızlar hünerlerini gösterdi.... Devamı için tıklayınız",
-   "image": "https://iasbh.tmgrup.com.tr/e80a0e/1200/675/0/250/590/582?u=https://isbh.tmgrup.com.tr/sbh/2026/10/30/leyla-ve-lalin-gozleme-yapti-1793392419411.jpeg",
-   "video": null,
-   "published": "2026-10-30T20:33:57.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [
-     "kenan-imirzalioglu"
-    ],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sabah-magazin",
-     "name": "Sabah",
-     "url": "https://www.sabah.com.tr/magazin/leyla-ve-lalin-gozleme-yapti-7691837",
-     "title": "Leyla ve Lalin gözleme yaptı",
-     "snippet": "Ünlü oyuncu Sinem Kobal ile Kenan İmirzalıoğlu'nun kızları Leyla ve Lalin, mutfağa merak sardı. Geçtiğimiz aylarda ailece gittikleri bir tatilde gözlemecilerin yanına oturan kızlar hünerlerini gösterdi.... Devamı için tıklayınız",
-     "published": "2026-10-30T20:33:57.000Z",
-     "titleFa": "لیل و لالین gözleme درست کردند"
-    }
-   ],
-   "images": [
-    "https://iasbh.tmgrup.com.tr/e80a0e/1200/675/0/250/590/582?u=https://isbh.tmgrup.com.tr/sbh/2026/10/30/leyla-ve-lalin-gozleme-yapti-1793392419411.jpeg",
-    "https://iasbh.tmgrup.com.tr/390f04/60/60/0/0/162/162?u=https://isbh.tmgrup.com.tr/sbh/2020/01/24/1579856964090.jpg",
-    "https://iasbh.tmgrup.com.tr/4e6620/752/395/0/261/590/572?u=https://isbh.tmgrup.com.tr/sbh/2026/10/30/leyla-ve-lalin-gozleme-yapti-1793392419411.jpeg",
-    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
-    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png",
-    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/app-store-app.png"
-   ],
-   "mediaDone": true,
-   "titleFa": "پختن gözleme توسط دختران سینم کوبال و کنان ایمیرزالی‌اوغلو",
-   "summaryFa": "دختران سینم کوبال و کنان ایمیرزالی‌اوغلو به آشپزی علاقه‌مند شده‌اند. آنها در جریان یک تعطیلات خانوادگی برای پدر و مادر خود خمیر پهن کرده و gözleme پختند.",
-   "bodyFa": [
-    "سینم کوبال و کنان ایمیرزالی‌اوغلو که از بازیگران شناخته‌شده هستند، اخیراً شاهد علاقه‌مندی دختران خود یعنی لیلا و لالین به محیط آشپزخانه بوده‌اند.",
-    "بر اساس اطلاعات منتشرشده، این دو کودک در ماه‌های گذشته طی یک سفر خانوادگی در کنار افراد شاغل در زمینه پخت gözleme حضور یافته و مهارت‌های خود را در این زمینه به نمایش گذاشته‌اند.",
-    "لیلا و لالین همچنین برای والدین خود خمیر آماده کرده و gözleme پخته‌اند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "128af1ebf1fa",
-   "url": "https://www.sabah.com.tr/magazin/yerli-trinity-7691835",
-   "source": "sabah-magazin",
-   "sourceName": "Sabah",
-   "lang": "tr",
-   "title": "Yerli ‘Trinity’",
-   "snippet": "Oyuncu Hafsanur Sancaktutan, uzun saçlarına veda etti. Radikal bir karar alarak imaj değişikliğine giden oyuncu, saçlarını kısacık kestirdi. Saçlarını kulak hizasına kadar kestiren Sancaktutan, gözlük... Devamı için tıklayınız",
-   "image": "https://iasbh.tmgrup.com.tr/76db4a/1200/675/0/3/1185/668?u=https://isbh.tmgrup.com.tr/sbh/2026/10/30/yerli-trinity-1793392270852.jpeg",
-   "video": null,
-   "published": "2026-10-30T20:31:13.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [
-     "hafsanur-sancaktutan"
-    ],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sabah-magazin",
-     "name": "Sabah",
-     "url": "https://www.sabah.com.tr/magazin/yerli-trinity-7691835",
-     "title": "Yerli ‘Trinity’",
-     "snippet": "Oyuncu Hafsanur Sancaktutan, uzun saçlarına veda etti. Radikal bir karar alarak imaj değişikliğine giden oyuncu, saçlarını kısacık kestirdi. Saçlarını kulak hizasına kadar kestiren Sancaktutan, gözlük... Devamı için tıklayınız",
-     "published": "2026-10-30T20:31:13.000Z",
-     "titleFa": "ترینیتی داخلی"
-    }
-   ],
-   "images": [
-    "https://iasbh.tmgrup.com.tr/76db4a/1200/675/0/3/1185/668?u=https://isbh.tmgrup.com.tr/sbh/2026/10/30/yerli-trinity-1793392270852.jpeg",
-    "https://iasbh.tmgrup.com.tr/1d11db/752/395/0/27/1185/648?u=https://isbh.tmgrup.com.tr/sbh/2026/10/30/yerli-trinity-1793392270852.jpeg",
-    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
-    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png",
-    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/app-store-app.png",
-    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/appstrore-Qr.png"
-   ],
-   "mediaDone": true,
-   "titleFa": "تغییر چهره و کوتاه کردن موهای هفسانور سانجاک‌توتان",
-   "summaryFa": "هفسانور سانجاک‌توتان با تصمیمی رادیکال موهای بلند خود را کوتاه کرد و با ظاهر جدیدش در فضای مجازی توجه‌ها را به خود جلب کرد. انتشار تصاویری از او با موهای کوتاه و عینک در شبکه‌های اجتماعی بازتاب داشت.",
-   "bodyFa": [
-    "هفسانور سانجاک‌توتان، بازیگر ترکیه‌ای، دست به تغییر چهره‌ای اساسی زد و با موهای بلند خود خداحافظی کرد. او در تصمیمی ناگهانی موهایش را تا اندازه گوش‌ها کوتاه کرد و چهره تازه‌ای به خود گرفت.",
-    "این بازیگر با عینک و استایل جدیدش مقابل دوربین رفت و تصاویر آن را به اشتراک گذاشت که به سرعت در شبکه‌های اجتماعی مورد توجه کاربران قرار گرفت و بحث‌برانگیز شد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "3a7d6cc6b37d",
-   "url": "https://www.sabah.com.tr/magazin/gunesin-dogdugu-yer-tum-kategorilerde-birinci-oldu-7691825",
-   "source": "sabah-magazin",
-   "sourceName": "Sabah",
-   "lang": "tr",
-   "title": "‘Güneşin Doğduğu Yer’ tüm kategorilerde birinci oldu",
-   "snippet": "Perşembe günü yeni bölümüyle ekrana gelen 'Güneşin Doğduğu Yer', Fifty5 Blue tarafından alınan verilere göre gün içerisinde yayınlanan 100 programın yer aldığı reyting ölçümünde 'Tüm Kişiler' yüzde 6,46... Devamı için tıklayınız",
-   "image": "https://iasbh.tmgrup.com.tr/5bf99e/1200/675/0/13/877/506?u=https://isbh.tmgrup.com.tr/sbh/2026/10/30/gunesin-dogdugu-yer-tum-kategorilerde-birinci-oldu-1793391760028.jpeg",
-   "video": null,
-   "published": "2026-10-30T20:23:12.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "gunesin-dogdugu-yer"
-    ],
-    "people": [],
-    "networks": [
-     "atv"
-    ]
-   },
-   "sources": [
-    {
-     "source": "sabah-magazin",
-     "name": "Sabah",
-     "url": "https://www.sabah.com.tr/magazin/gunesin-dogdugu-yer-tum-kategorilerde-birinci-oldu-7691825",
-     "title": "‘Güneşin Doğduğu Yer’ tüm kategorilerde birinci oldu",
-     "snippet": "Perşembe günü yeni bölümüyle ekrana gelen 'Güneşin Doğduğu Yer', Fifty5 Blue tarafından alınan verilere göre gün içerisinde yayınlanan 100 programın yer aldığı reyting ölçümünde 'Tüm Kişiler' yüzde 6,46... Devamı için tıklayınız",
-     "published": "2026-10-30T20:23:12.000Z",
-     "titleFa": "«جایی که خورشید طلوع می‌کند» در همه رده‌ها رتبه اول را کسب کرد"
-    }
-   ],
-   "images": [
-    "https://iasbh.tmgrup.com.tr/5bf99e/1200/675/0/13/877/506?u=https://isbh.tmgrup.com.tr/sbh/2026/10/30/gunesin-dogdugu-yer-tum-kategorilerde-birinci-oldu-1793391760028.jpeg",
-    "https://iasbh.tmgrup.com.tr/07d23d/752/395/0/30/877/489?u=https://isbh.tmgrup.com.tr/sbh/2026/10/30/gunesin-dogdugu-yer-tum-kategorilerde-birinci-oldu-1793391760028.jpeg",
-    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
-    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png",
-    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/app-store-app.png",
-    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/appstrore-Qr.png"
-   ],
-   "mediaDone": true,
-   "titleFa": "«جایی که خورشید طلوع می‌کند» در تمامی رده‌های آمار بینندگان رتبه اول را کسب کرد",
-   "summaryFa": "قسمت جدید سریال «جایی که خورشید طلوع می‌کند» که روز پنجشنبه پخش شد، بر اساس آمارهای منتشرشده در صدر جدول رتبه‌بندی برنامه‌های تلویزیونی قرار گرفت.",
-   "bodyFa": [
-    "قسمت جدید سریال تلویزیونی «جایی که خورشید طلوع می‌کند» در روز پنجشنبه به روی آنتن رفت و توانست رتبه نخست آمار بینندگان را به خود اختصاص دهد. بر اساس اطلاعات ارائه‌شده از سوی موسسه سنجش Fifty5 Blue، این سریال در رقابت میان ۱۰۰ برنامه پخش‌شده در طول روز، مقام اول را به دست آورده است.",
-    "طبق آمارهای اعلام‌شده، این مجموعه در رده آمار کلی بینندگان توانست به نرخ بیننده ۶.۴۶ درصد و سهم پخش ۱۹.۷۹ درصد دست یابد. همچنین این سریال در رده مخاطبان AB نیز نرخ بیننده ۳.۹۵ درصد و سهم پخش ۱۳.۴۶ درصد را به ثبت رساند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "b030d6db05e6",
-   "url": "https://www.haberturk.com/magazin/devrim-ozkan-dan-ask-tesadufleri-sever-3-itirafi-3923807",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "Filmde kendi hayatından izler buldu",
-   "snippet": "Devrim Özkan, 'Aşk Tesadüfleri Sever 3' filminde canlandırdığı 'Mavi' karakteri ile kendi hayatı arasındaki benzerlikleri anlattı. Özkan, \"Mavi'nin hayatındaki Deniz'lerle benim hayatımdaki Deniz'ler çok fazla\" dedi",
-   "image": "https://im.haberturk.com/l/2026/10/30/ver1793379921/3923807/jpg/1920x1080",
-   "video": null,
-   "published": "2026-10-30T17:05:36.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [
-     "devrim-ozkan"
-    ],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/devrim-ozkan-dan-ask-tesadufleri-sever-3-itirafi-3923807",
-     "title": "Filmde kendi hayatından izler buldu",
-     "snippet": "Devrim Özkan, 'Aşk Tesadüfleri Sever 3' filminde canlandırdığı 'Mavi' karakteri ile kendi hayatı arasındaki benzerlikleri anlattı. Özkan, \"Mavi'nin hayatındaki Deniz'lerle benim hayatımdaki Deniz'ler çok fazla\" dedi",
-     "published": "2026-10-30T17:05:36.000Z",
-     "titleFa": "در فیلم نشانه‌هایی از زندگی خود پیدا کرد"
-    }
-   ],
-   "videos": [
-    {
-     "provider": "youtube",
-     "id": "B90IpRAypQM"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "دوریم اوزکان از شباهت‌های عجیب نقش جدیدش با زندگی واقعی خود گفت",
-   "summaryFa": "دوریم اوزکان، بازیگر فیلم «عشق تصادف‌ها را دوست دارد ۳»، از هم‌زمانی‌ها و شباهت‌های جالب میان شخصیت «ماوی» و زندگی شخصی‌اش پرده برداشت.",
-   "bodyFa": [
-    "دوریم اوزکان، بازیگر نقش «ماوی» در فیلم سینمایی «عشق تصادف‌ها را دوست دارد ۳»، از تصادف‌های عجیب و شباهت‌های احساسی بین زندگی شخصی‌اش و این پروژه سخن گفت. او اعلام کرد نخستین فیلمی که در سینما به تماشای آن نشسته، قسمت نخست همین مجموعه بوده و اکنون نخستین تجربه بازیگری او در سینما نیز با حضور در سومین قسمت آن رقم خورده است.",
-    "این بازیگر با اشاره به ابعاد دیگری از این شباهت‌ها توضیح داد که مادربزرگ شخصیت ماوی در داستان به بیماری آلزایمر مبتلاست؛ اتفاقی که در زندگی واقعی او نیز رخ داده بود. اوزکان درست در روزی که صحنه مربوط به دیدار با مادربزرگ را فیلم‌برداری می‌کردند، خبر درگذشت مادربزرگ خود را دریافت کرد. علاوه بر این، نام «دنیز» نقطه مشترک دیگری است، چرا که نام خواهر او دنیز است و نخستین تاتوی او نیز همین نام را دارد.",
-    "فیلم «عشق تصادف‌ها را دوست دارد ۳» محصول مشترک «بوجک فیلم» و «بنستا» است که با نقش‌آفرینی دوریم اوزکان و محمد گونسور در تاریخ ۲۰ نوامبر به روی پرده سینماها می‌رود. کارگردانی این اثر را ایپک سوراک انجام داده، عمر فاروق سوراک مدیر کارگردانی آن بوده و فیلم‌نامه آن توسط فوندا دندار نوشته شده است."
    ],
    "ai": true,
    "aiTries": 1
