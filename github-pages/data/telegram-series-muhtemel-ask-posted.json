@@ -343,7 +343,9 @@
     "news:0e14fce7a970",
     "pavaraghi:dubbed-8",
     "editorial:dubbed-35:0",
-    "slot:2026-12-08:0"
+    "slot:2026-12-08:0",
+    "editorial:dubbed-39:0",
+    "slot:2026-12-08:1"
   ],
   "contentHashes": [
     "7452641fdade7a791eef4f0d",
@@ -494,7 +496,8 @@
     "f87fa9c8a1bddb9fe22e26ee",
     "04f536696868ba94c773c53e",
     "869808ce4f90b563e81028fb",
-    "951a5eb0a2c01bf0e29571e7"
+    "951a5eb0a2c01bf0e29571e7",
+    "fb322c0f60ad6a73db8dceba"
   ],
   "lastSubjects": {
     "episode:1": "2026-11-09",
@@ -539,10 +542,10 @@
     "poll:partnership": "2026-11-26",
     "episode:16": "2026-12-07",
     "poll:actors": "2026-11-30",
-    "episode:18": "2026-12-04",
+    "episode:18": "2026-12-08",
     "episode:19": "2026-12-05"
   },
-  "updated": "2026-12-08T13:24:19.530Z",
+  "updated": "2026-12-08T19:28:55.495Z",
   "youtubeSources": {},
   "engagementReceipts": {
     "engagement:quiz:actor:ayca-aysin-turan": {
