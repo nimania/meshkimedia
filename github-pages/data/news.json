@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-07T20:34:50.413Z",
+ "updated": "2026-12-08T02:07:25.417Z",
  "items": [
+  {
+   "id": "d1e7d1fe16d5",
+   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/uzak-sehirin-76-bolumunde-neler-oldu-cihan-alya-icin-midyati-yakti-43405684",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Uzak Şehir'in 76. bölümünde neler oldu? Cihan, Alya için Midyat'ı yaktı!",
+   "snippet": "Kanal D’nin Ozan Akbaba, Sinem Ünsal, Gonca Cilasun, Müfit Kayacan, Sahra Şaş, Dilin Döğer, Atakan Özkaya, İlkay Kayku, Nazmi Kırık, Sinan Demirer, Zeynep Kankonde, Muttalip Müjdeci, Barış Yalçın, Burak Şafak, Mehmet Polat, Yunus Eski, Yaren Güldiken, Kuzey Gezer'i kadrosunda buluşturan, AyNA Yapım imzalı yeni dizisi Uzak Şehir 76. bölümü ile ekranlardaydı...",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b172a825b4c3821c6ce77fb.jpg",
+   "video": null,
+   "published": "2026-12-07T21:52:04.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "uzak-sehir"
+    ],
+    "people": [
+     "ozan-akbaba",
+     "sinem-unsal",
+     "mufit-kayacan",
+     "kuzey-gezer",
+     "atakan-ozkaya",
+     "gonca-cilasun",
+     "sahra-sas",
+     "dilin-doger",
+     "nazmi-kirik",
+     "ilkay-kayku"
+    ],
+    "networks": [
+     "kanal-d"
+    ]
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/uzak-sehirin-76-bolumunde-neler-oldu-cihan-alya-icin-midyati-yakti-43405684",
+     "title": "Uzak Şehir'in 76. bölümünde neler oldu? Cihan, Alya için Midyat'ı yaktı!",
+     "snippet": "Kanal D’nin Ozan Akbaba, Sinem Ünsal, Gonca Cilasun, Müfit Kayacan, Sahra Şaş, Dilin Döğer, Atakan Özkaya, İlkay Kayku, Nazmi Kırık, Sinan Demirer, Zeynep Kankonde, Muttalip Müjdeci, Barış Yalçın, Burak Şafak, Mehmet Polat, Yunus Eski, Yaren Güldiken, Kuzey Gezer'i kadrosunda buluşturan, AyNA Yapım ",
+     "published": "2026-12-07T21:52:04.000Z"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b172a825b4c3821c6ce77fb.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b172a825b4c3821c6ce77fb.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true
+  },
   {
    "id": "5c9b73c8a0e1",
    "url": "https://www.haberturk.com/magazin/sevdan-bir-ates-ten-yeni-tanitim-geldi-3933099",
@@ -498,6 +551,44 @@
    "aiTries": 1
   },
   {
+   "id": "38419feed460",
+   "url": "https://www.sozcu.com.tr/unlu-oyuncu-parasiz-kaldigi-gunlerde-yaptigi-isi-acikladi-p387584",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Ünlü oyuncu parasız kaldığı günlerde yaptığı işi açıkladı",
+   "snippet": "Beyin kanaması sonrası yeniden setlere dönen oyuncu Settar Tanrıöğen, kariyerinin ilk yıllarında yaşadığı ekonomik zorlu...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/bakarjpg-ftHFVDJLsUCgXyeFLI5peQ.jpg",
+   "video": null,
+   "published": "2026-12-07T15:39:46.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/unlu-oyuncu-parasiz-kaldigi-gunlerde-yaptigi-isi-acikladi-p387584",
+     "title": "Ünlü oyuncu parasız kaldığı günlerde yaptığı işi açıkladı",
+     "snippet": "Beyin kanaması sonrası yeniden setlere dönen oyuncu Settar Tanrıöğen, kariyerinin ilk yıllarında yaşadığı ekonomik zorlu...",
+     "published": "2026-12-07T15:39:46.000Z"
+    }
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/bakarjpg-ftHFVDJLsUCgXyeFLI5peQ.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/bakarjpg-ftHFVDJLsUCgXyeFLI5peQ.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/v16jpg-Jow-JdhmokKxzOsbp3J_AA.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/universite-ogrenci-ders-kitap-aa-125121webp-MNNAaQYKcUiQhT44qx5YpQ.webp?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b16ba42f4678357b8bd6fe5png-jVqtkK0nAkyG6r6NdzwgAQ.png?w=320&h=248&mode=crop&scale=both"
+   ],
+   "mediaDone": true
+  },
+  {
    "id": "7e6d6fdbf844",
    "url": "https://www.hurriyet.com.tr/kelebek/hayat/altin-kure-adaylari-aciklandi-43405214",
    "source": "hurriyet-kelebek",
@@ -899,7 +990,8 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/vahe-kilicarslan-kizini-kanadada-evlendirdi-duygularim-selale-7716200",
      "title": "Vahe Kılıçarslan kızını Kanada'da evlendirdi! 'Duygularım şelale'",
      "snippet": "Ünlü sunucu ve eski manken Vahe Kılıçarslan, kızı Audrean Melisa Kılıçarslan'ı Kanada'da evlendirdi.",
-     "published": "2026-12-07T10:58:32.000Z"
+     "published": "2026-12-07T10:58:32.000Z",
+     "titleFa": "واهه کیلیچ‌آرسلان دخترش را در کانادا به خانه بخت فرستاد! «احساساتم مانند آبشار است»"
     }
    ],
    "images": [
@@ -910,7 +1002,14 @@
     "https://static.milliyet.com.tr/images/common/_youtube.svg",
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "ازدواج دختر واهه کیلیچ‌آرسلان در کانادا",
+   "summaryFa": "واهه کیلیچ‌آرسلان، مجری سرشناس و مانکن سابق، دخترش ادرین ملیسا را در کانادا به خانه بخت فرستاد.",
+   "bodyFa": [
+    "واهه کیلیچ‌آرسلان، مجری مشهور و مانکن سابق، دختر خود ادرین ملیسا کیلیچ‌آرسلان را در کشور کانادا به خانه بخت فرستاد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "8c63df0e8b4c",
@@ -1076,7 +1175,7 @@
    "video": null,
    "published": "2026-12-07T09:53:29.000Z",
    "scope": "general",
-   "kind": "rumor",
+   "kind": "official",
    "entities": {
     "series": [],
     "people": [],
@@ -1089,10 +1188,20 @@
      "url": "https://www.haberturk.com/magazin/foto/ilker-kaleli-ile-yollari-ayrilan-sila-dan-kiskanclik-aciklamasi-3932920",
      "title": "Sıla'dan 'kıskançlık' açıklaması",
      "snippet": "Şarkıcı Sıla, İlker Kaleli ile 6 yıllık ilişkisini noktalamasının ardından çıkan iddialara yanıt verdi. Sıla, ayrılık kararını birlikte aldıklarını söyleyerek, 'kıskançlık' iddialarına yanıt verdi",
-     "published": "2026-12-07T09:53:29.000Z"
+     "published": "2026-12-07T09:53:29.000Z",
+     "titleFa": "توضیحات سیلا درباره ادعای «حسادت»"
     }
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "توضیحات سیلا درباره شایعات مربوط به جدایی از ایلکر کاللی",
+   "summaryFa": "سیلا، خواننده ترکیه، شایعات مطرح‌شده درباره جدایی‌اش از ایلکر کاللی به دلیل حسادت را تکذیب کرد. او تأکید کرد این تصمیم به صورت مشترک و با احترام متقابل گرفته شده است.",
+   "bodyFa": [
+    "سیلا گنج‌اوغلو، خواننده، و ایلکر کاللی، بازیگر، پس از ۶ سال به رابطه خود پایان دادند. سیلا در بیانیه‌ای کتبی اعلام کرد که این تصمیم با درک و احترام متقابل و به صورت مشترک اتخاذ شده است و آن‌ها تلاش می‌کنند این مسیر را با حساسیت و احترام پیش ببرند.",
+    "پس از انتشار خبر پایان این رابطه، ادعاهایی مبنی بر جدایی آن‌ها به دلیل «حسادت» مطرح شد. با این حال، سیلا در بازگشت از کنسرت آنکارا در فرودگاه استانبول در پاسخ به سوالات خبرنگاران، این ادعاها را به طور کامل رد کرد و گفت به هیچ وجه چنین موضوعی صحت ندارد.",
+    "او همچنین یادآور شد که تصمیم جدایی یک‌طرفه نبوده و احترام و علاقه او به ایلکر کاللی تغییر نکرده است و وی همواره به عنوان فردی مورد احترام و علاقه برای او باقی خواهد ماند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "a6bef40afaf4",
@@ -1219,9 +1328,27 @@
      "url": "https://www.hurriyet.com.tr/kelebek/magazin/emektar-oyuncu-yillanmis-evliligine-gozu-gibi-bakiyor-karim-hakkinda-ulu-orta-konusmam-diyordu-ilk-kez-iki-kelime-etti-43404450",
      "title": "Emektar oyuncu, yıllanmış evliliğine gözü gibi bakıyor... 'Karım hakkında ulu orta konuşmam' diyordu... İlk kez iki kelime etti",
      "snippet": "Aslına bakılırsa onlar Hollywood'un en uyumlu, en mutlu ve biraz da gizemli çiftlerinden... Uzun süren romantik ilişkilerini 2010 yılında evlilikle taçlandırdı ünlü çift. Katıldıkları etkinliklerde kelimenin tam anlamıyla aşk tablosu sergiliyorlar. Birbirlerinin gözünün içine bakıyorlar.",
-     "published": "2026-12-07T09:29:43.000Z"
+     "published": "2026-12-07T09:29:43.000Z",
+     "titleFa": "بازیگر پیشکسوت مراقب زندگی مشترک سالیان خود است... می‌گفت 'درباره همسرم علنی صحبت نمی‌کنم'... برای اولین بار سخن گفت"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b166d4f9a7be0d9c9fa7c0b.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b166d4f9a7be0d9c9fa7c0b.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true,
+   "titleFa": "اظهار نظر نادر بازیگر پیشکسوت هالیوود درباره زندگی مشترک و همسرش",
+   "summaryFa": "یک بازیگر پیشکسوت هالیوود که معمولاً از صحبت درباره همسرش در فضاهای عمومی خودداری می‌کرد، صحبت کوتاهی مطرح کرده است. این زوج در سال ۲۰۱۰ ازدواج کرده‌اند.",
+   "bodyFa": [
+    "بر اساس گزارش منتشرشده، یکی از زوج‌های هماهنگ و خوشبخت هالیوود که رابطه طولانی‌مدت خود را در سال ۲۰۱۰ به ازدواج تبدیل کردند، همواره تلاش کرده‌اند زندگی خصوصی خود را دور از حواشی نگه دارند. این بازیگر پیشکسوت پیش از این تأکید داشت که تمایلی ندارد در فضاهای عمومی درباره همسرش صحبت کند.",
+    "با این حال، این زوج در رویدادها و مراسم‌های مختلف حضور یافته و صمیمیت خود را نشان داده‌اند. طبق این گزارش، این بازیگر برای نخستین بار سخن کوتاهی درباره همسر و زندگی زناشویی‌اش بیان کرده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "d25c3552f556",
@@ -1254,7 +1381,8 @@
      "url": "https://www.sozcu.com.tr/sevdan-bir-ates-in-yildizi-taner-rumeli-den-esi-ceyda-asik-a-romantik-mesaj-p387467",
      "title": "Sevdan Bir Ateş'in yıldızı Taner Rumeli'den eşi Ceyda Aşık'a romantik mesaj",
      "snippet": "Sevilen oyuncu Taner Rumeli, geçtiğimiz yıl nikâh masasına oturduğu Ceyda Aşık ile birlikteliğinin 15'inci yılını kutlad...",
-     "published": "2026-12-07T09:12:46.000Z"
+     "published": "2026-12-07T09:12:46.000Z",
+     "titleFa": "پیام رومانتیک تانر رومه‌لی، ستاره سریال عشقت یک آتش است، به همسرش جیدا آشیک"
     }
    ],
    "images": [
@@ -1265,36 +1393,15 @@
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sahtepolistuzagidukkaninisattirip12milyonlirasinialdilarkapak9d8ce9c7bdcbd200jpg-syz-lLqmdkiRYz34ISpWnw.jpg?w=288&h=162&mode=crop&scale=both",
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/altinkasajpg-IRdbnyZFhE2voGQUTu2Erg.jpg?w=288&h=162&mode=crop&scale=both"
    ],
-   "mediaDone": true
-  },
-  {
-   "id": "72ba81dc2468",
-   "url": "https://www.hurriyet.com.tr/kelebek/hayat/oyuncu-acelya-akkoyun-vefat-eden-abisini-andi-biz-kardes-olmaya-devam-ediyoruz-43404614",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Oyuncu Açelya Akkoyun vefat eden abisini andı.... Biz kardeş olmaya devam ediyoruz",
-   "snippet": "Oyuncu Açelya Akkoyun, hayatını kaybeden abi Demokan Akkoyun'u vefatının birinci yıl dönümünde sosyal medya hesabından yaptığı paylaşımla andı.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b16776f5b4c3821c6ce7449.jpg",
-   "video": null,
-   "published": "2026-12-07T09:09:00.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/hayat/oyuncu-acelya-akkoyun-vefat-eden-abisini-andi-biz-kardes-olmaya-devam-ediyoruz-43404614",
-     "title": "Oyuncu Açelya Akkoyun vefat eden abisini andı.... Biz kardeş olmaya devam ediyoruz",
-     "snippet": "Oyuncu Açelya Akkoyun, hayatını kaybeden abi Demokan Akkoyun'u vefatının birinci yıl dönümünde sosyal medya hesabından yaptığı paylaşımla andı.",
-     "published": "2026-12-07T09:09:00.000Z"
-    }
-   ]
+   "mediaDone": true,
+   "titleFa": "پیام رومانتیک تانر رومه‌لی، بازیگر سریال عشقت یک آتش است، به همسرش جیدا آشیک",
+   "summaryFa": "تانر رومه‌لی پانزدهمین سالگرد رابطه خود با همسرش جیدا آشیک را جشن گرفت. او تصاویری از سفرشان به ایتالیا را در شبکه‌های اجتماعی به اشتراک گذاشت.",
+   "bodyFa": [
+    "تانر رومه‌لی، بازیگر نقش یامان در سریال «عشقت یک آتش است» که از شبکه شو تی‌وی پخش می‌شود، پانزدهمین سالگرد همراهی خود با همسرش جیدا آشیک را جشن گرفت. این زوج سال گذشته با یکدیگر ازدواج کرده بودند.",
+    "این بازیگر تصاویری از تعطیلات خود و همسرش در ایتالیا را به همراه نوشته‌ای رومانتیک در شبکه‌های اجتماعی منتشر کرد که این پست مورد توجه کاربران قرار گرفته است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "e47e6d945346",
@@ -1321,9 +1428,19 @@
      "url": "https://www.haberturk.com/magazin/ray-nicholson-dan-jack-nicholson-yorumu-babami-gururlandirabilmek-istiyorum-3932901",
      "title": "\"Babamı gururlandırabilmek istiyorum\"",
      "snippet": "Jack Nicholson, sağlık sorunları nedeniyle son yıllarda kameralardan uzak bir hayat yaşıyor. En yakınındaki insanlardan biri olan ve babasının izinden giderek oyunculuk yapan küçük oğlu Ray, \"Onu gururlandırabilmek istiyorum, çünkü bunu hak ediyor\" dedi",
-     "published": "2026-12-07T07:59:59.000Z"
+     "published": "2026-12-07T07:59:59.000Z",
+     "titleFa": "«بابamı gururlandırabilmek istiyorum»"
     }
-   ]
+   ],
+   "mediaDone": true,
+   "titleFa": "پسر جک نیکلسون درباره زندگی در سایه شهرت پدر و دغدغه‌هایش صحبت کرد",
+   "summaryFa": "ری نیکلسون، پسر کوچک جک نیکلسون، در گفتگو با رسانه‌ها از تأثیرات بزرگ شدن در میان شهرت و آگاهی از زمان کمتر خود با پدر مسنش سخ گفت. او همچنین ابراز امیدواری کرد که بتواند پدرش را سرافراز کند.",
+   "bodyFa": [
+    "جک نیکلسون، بازیگر سرشناس هالیوود، در سال‌های اخیر به دلیل مسائل مربوط به سلامتی خود ترجیح داده است به دور از دوربین‌ها زندگی کند. در همین حال، پسر ۳۴ ساله او ری که راه پدر را در عرصه بازیگری دنبال کرده است، در مصاحبه‌ای درباره ابعاد گوناگون بزرگ شدن در فضایی آکنده از شهرت و داشتن والدی مسن صحبت کرد.",
+    "ری نیکلسون اشاره کرد که به خوبی می‌دانسته به خاطر سن بالای پدرش، زمان کمتری نسبت به دوستان خود در کنار او خواهد داشت و این موضوع تأثیر عمیقی بر او گذاشته است. او همچنین پدرش را انسانی بسیار خاص توصیف کرده و بیان داشت که قصد دارد با فعالیت‌های هنری خود، او را سربلند و مفتخر سازد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "0e14fce7a970",
@@ -1399,9 +1516,27 @@
      "url": "https://www.sozcu.com.tr/tarihi-heykelle-dalga-gecmenin-bedeli-agir-oldu-filmdeki-25-saniyelik-goruntuye-dev-ceza-p387416",
      "title": "Tarihi heykelle dalga geçmenin bedeli ağır oldu: Filmdeki 25 saniyelik görüntüye dev ceza",
      "snippet": "Dünyaca ünlü oyuncu Ryan Reynolds'ın başrolünde yer aldığı \"6 Underground\" filmi, İtalya'nın simge eserlerinden Michelan...",
-     "published": "2026-12-07T07:33:04.000Z"
+     "published": "2026-12-07T07:33:04.000Z",
+     "titleFa": "بهای سنگین تمسخر مجسمه تاریخی: جریمه کلان برای تصویر ۲۵ ثانیه‌ای در فیلم"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/dsdsdsdpng-FTvnX4I7iUu00oYLAeF9Tg.PNG",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/dsdsdsdpng-FTvnX4I7iUu00oYLAeF9Tg.PNG?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sddsdsdxsxsdpng-xfH57TwXfEqsFHJbvD9PLw.PNG",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/10/borsajpg-aAd-V0crfk2-4upYBUnMDw.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/perdejpg-siTrwnsCbEyYDcfXBtkQ6A.jpg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "جریمه سنگین نقدی برای فیلم «۶ زیرزمینی» به دلیل شوخی با مجسمه داوود",
+   "summaryFa": "فیلم «۶ زیرزمینی» با بازی رایان رینولدز به خاطر صحنه‌ای که با مجسمه تاریخی داوود اثر میکل‌آنژ شوخی کرده بود، در ایتالیا جریمه شد. این فیلم به پرداخت ۴۲۰ هزار یورو محکوم شده است.",
+   "bodyFa": [
+    "فیلم «۶ زیرزمینی» که رایان رینولدز بازیگر مشهور نقش اصلی آن است، در ایتالیا با جریمه سنگینی روبه‌رو شد. علت این جریمه، وجود یک سکانس ۲۵ ثانیه‌ای در فیلم است که در آن با مجسمه معروف داوود، اثر تاریخی میکل‌آنژ، شوخی شده است.",
+    "بر اساس اطلاعات منتشر شده، این فیلم به دلیل این صحنه جنجالی به پرداخت ۴۲۰ هزار یورو (معادل تقریبی ۴۴۵ هزار دلار) محکوم شده است. پرونده این جریمه توسط وزارت فرهنگ ایتالیا دنبال شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "54142cfe1e63",
@@ -1428,38 +1563,27 @@
      "url": "https://www.sozcu.com.tr/neslihan-atagul-un-basrolunde-yer-aldigi-diziye-7-oyuncu-birden-katildi-p387419",
      "title": "Neslihan Atagül'ün başrolünde yer aldığı diziye 7 oyuncu birden katıldı",
      "snippet": "Neslihan Atagül, Halit Özgür Sarı ve Uğur Polat'ı buluşturan Kaderin Cilvesi dizisinde hazırlıklar sürüyor. Hüseyin Rahm...",
-     "published": "2026-12-07T07:30:01.000Z"
+     "published": "2026-12-07T07:30:01.000Z",
+     "titleFa": "پیوستن همزمان ۷ بازیگر به سریالی با نقش‌آفرینی نسلیهان آتاگول"
     }
-   ]
-  },
-  {
-   "id": "ada036a1c292",
-   "url": "https://www.hurriyet.com.tr/kelebek/hayat/usta-oyuncu-emin-olcaydan-haber-var-bugun-anjiyo-olacak-43404349",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Usta oyuncu Emin Olcay'dan haber var... Bugün anjiyo olacak!",
-   "snippet": "‘Kurtlar Vadisi’ dizisinde hayat verdiği ‘Ömer Baba’ karakteriyle geniş kitlelerin hafızasında yer edinen usta oyuncu Emin Olcay’dan üzücü haber geldi.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b165c6f5b4c3821c6ce7348.jpg",
-   "video": null,
-   "published": "2026-12-07T07:13:00.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/hayat/usta-oyuncu-emin-olcaydan-haber-var-bugun-anjiyo-olacak-43404349",
-     "title": "Usta oyuncu Emin Olcay'dan haber var... Bugün anjiyo olacak!",
-     "snippet": "‘Kurtlar Vadisi’ dizisinde hayat verdiği ‘Ömer Baba’ karakteriyle geniş kitlelerin hafızasında yer edinen usta oyuncu Emin Olcay’dan üzücü haber geldi.",
-     "published": "2026-12-07T07:13:00.000Z"
-    }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/neslihan-atagul-7-oyuncupng-Pe8mbPbNRUSNi6QKZYzXYg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/neslihan-atagul-7-oyuncupng-Pe8mbPbNRUSNi6QKZYzXYg.png?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/j453hjreghepng-ljO2VL5kaku23Dyt31kNLg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yesilcamin-yakisikli-jonu-cuneyt-arkinin-gercek-meslegi-ortaya-cikti-2jpg-YCrGxI9bKUetQC8aDuHCdQ.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/perdejpg-siTrwnsCbEyYDcfXBtkQ6A.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b16ba42f4678357b8bd6fe5png-jVqtkK0nAkyG6r6NdzwgAQ.png?w=320&h=248&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "پوستning تکمیل ترکیب بازیگران سریال «کادرین جیلوسی» با حضور ۷ چهره جدید",
+   "summaryFa": "آماده‌سازی برای سریال «کادرین جیلوسی» با بازی نسلیهان آتاگول، حالیت اوزگور ساری و اوغور پولات ادامه دارد. هفت بازیگر جدید به این پروژه اقتباسی پیوسته‌اند.",
+   "bodyFa": [
+    "آماده‌سازی‌ها برای سریال جدید «کادرین جیلوسی» که بر اساس اثری از حسین رحمی گورپینار ساخته می‌شود و نسلیهان آتاگول در آن نقش اصلی را بر عهده دارد، با سرعت ادامه دارد.",
+    "این پروژه که تهیه‌کنندگی آن را آی یاپیم بر عهده دارد و بازیگرانی چون حالیت اوزگور ساری و اوغور پولات را در کنار نسلیهان آتاگول گردهم آورده است، اکنون با پیوستن هفت بازیگر جدید و مشخص شدن نقش‌های آن‌ها وارد مرحله تازه‌ای از روند تولید شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "bb18478fde4b",
@@ -1528,9 +1652,19 @@
      "url": "https://www.haberturk.com/magazin/foto/serdar-ortac-in-eski-esi-chloe-loughnan-anne-oldu-3932881",
      "title": "Eski eşi anne oldu",
      "snippet": "Ünlü şarkıcı Serdar Ortaç'ın eski eşi İrlandalı model Chloe Loughnan, ilk kez anne olmanın mutluluğunu yaşadı. Loughnan, bebeğini kucağına almasının ardından ilk fotoğrafını da paylaştı",
-     "published": "2026-12-07T06:59:54.000Z"
+     "published": "2026-12-07T06:59:54.000Z",
+     "titleFa": "همسر سابق مادر شد"
     }
-   ]
+   ],
+   "mediaDone": true,
+   "titleFa": "همسر سابق سردار اورتاچ مادر شد",
+   "summaryFa": "کلو لافنان، مدل ایرلندی و همسر سابق خواننده معروف سردار اورتاچ، تولد اولین فرزند خود را اعلام کرد. او تصویر نوزادش را در شبکه‌های اجتماعی منتشر کرد.",
+   "bodyFa": [
+    "کلو لافنان، مدل ایرلندی که بین سال‌های ۲۰۱۴ تا ۲۰۱۹ با سردار اورتاچ، خواننده مشهور، ازدواج کرده بود، برای اولین بار مادر شد. او پس از به دنیا آوردن فرزندش، تصویری از نوزاد خود به نام لوئیس لافنان را منتشر کرد و نوشت که این «تمام قلب» او است.",
+    "این مدل ایرلندی پس از جدایی از اورتاچ، از سال ۲۰۲۳ با فرگوس هنسی، معمار، وارد رابطه شد و چندی پیش خبر بارداری خود را اعلام کرده بود. در دوران زندگی مشترک اورتاچ و لافنان، موضوع تمایل به داشتن فرزند حاشیه‌ساز شده بود و پس از طلاق نیز بحث‌های مربوط به نفقه و توقیف اموال در رسانه‌ها بازتاب داشت."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "674a2c687fa3",
@@ -1617,7 +1751,16 @@
    ],
    "mergedIds": [
     "084d639b9a4d"
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b1656d9545758672f57da96.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b1656d9545758672f57da96.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true
   },
   {
    "id": "aecac53b3533",
@@ -1644,9 +1787,27 @@
      "url": "https://www.sozcu.com.tr/yesilcam-in-yakisikli-jonu-cuneyt-arkin-in-gercek-meslegi-ortaya-cikti-p387395",
      "title": "Yeşilçam’ın yakışıklı jönü Cüneyt Arkın’ın gerçek mesleği ortaya çıktı",
      "snippet": "Türk sinemasında canlandırdığı cesur kahramanlar ve aksiyon dolu sahnelerle milyonların gönlünde taht kuran Cüneyt Arkın...",
-     "published": "2026-12-07T06:43:20.000Z"
+     "published": "2026-12-07T06:43:20.000Z",
+     "titleFa": "شغل واقعی جونیت آرکین، بازیگر جذاب یشیلچام مشخص شد"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yesilcamin-yakisikli-jonu-cuneyt-arkinin-gercek-meslegi-ortaya-cikti-2jpg-YCrGxI9bKUetQC8aDuHCdQ.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yesilcamin-yakisikli-jonu-cuneyt-arkinin-gercek-meslegi-ortaya-cikti-2jpg-YCrGxI9bKUetQC8aDuHCdQ.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yesilcamin-yakisikli-jonu-cuneyt-arkinin-gercek-meslegi-ortaya-ciktijpg-6oShZUf2bU_Wo9oR1mjvcA.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yesilcamin-yakisikli-jonu-cuneyt-arkinin-gercek-meslegi-ortaya-cikti-1jpg-C1RWRZljIEeBodDp8nmB9Q.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/10/dolunay-burcjpg-KYtIdoOUGUihDiMdJS0ISA.jpg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "مشخص شدن شغل واقعی جونیت آرکین پیش از ورود به سینما",
+   "summaryFa": "جونیت آرکین، بازیگر مطرح سینمای ترکیه با نام اصلی فخرالدین جۆرکلی‌باتیر، پیش از ورود به دنیای بازیگری در حوزه دیگری مشغول به کار بوده است. اخبار جدید به حرفه او قبل از حضور در مقابل دوربین پرداخته‌اند.",
+   "bodyFa": [
+    "جونیت آرکین که با بازی در نقش قهرمانان شجاع و صحنه‌های پرتحرک در سینمای ترکیه به شهرت و محبوبیت رسید، پیش از ورود به عرصه سینما و بازیگری در حوزه دیگری فعالیت می‌کرد. نام واقعی این بازیگر سرشناس فخرالدین جۆرکلی‌باتیر است.",
+    "بر اساس گزارش‌های خبری منتشرشده، حرفه و شغلی که او پیش از آشنایی با دوربین و ورود به دنیای تصویر به آن اشتغال داشت، بازتاب یافته است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "34a615ce683b",
@@ -1712,9 +1873,27 @@
      "url": "https://www.sozcu.com.tr/mehmet-gunsur-un-oglu-ali-gunsur-babasinin-izinde-hobi-olarak-basladi-simdi-italya-da-rol-aliyor-p387391",
      "title": "Mehmet Günsür'ün oğlu Ali Günsür babasının izinde: Hobi olarak başladı, şimdi İtalya'da rol alıyor",
      "snippet": "Oyuncu Mehmet Günsür'ün 20 yaşındaki oğlu Ali Günsür, üniversite eğitimini sürdürürken oyunculuğa da adım attı. Genç ism...",
-     "published": "2026-12-07T06:33:58.000Z"
+     "published": "2026-12-07T06:33:58.000Z",
+     "titleFa": "پسر مهمت گونسور، علی گونسور، در راه پدرش: با یک سرگرمی شروع شد، حالا در ایتالیا بازی می‌کند"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/mehmetgunsurjpg-Nmf0EjFht0WMnFYE1t1iPg.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/mehmetgunsurjpg-Nmf0EjFht0WMnFYE1t1iPg.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/j453hjreghepng-ljO2VL5kaku23Dyt31kNLg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/10/dolunay-burcjpg-KYtIdoOUGUihDiMdJS0ISA.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/zonguldak1jpg-No6r3ci6x0q-yJMAi8PlTA.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b16ba42f4678357b8bd6fe5png-jVqtkK0nAkyG6r6NdzwgAQ.png?w=320&h=248&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "ورود علی گونسور فرزند مهمت گونسور به دنیای بازیگری در ایتالیا",
+   "summaryFa": "علی گونسور، فرزند ۲۰ ساله مهمت گونسور، هم‌زمان با تحصیل در دانشگاه وارد عرصه بازیگری شده است. به گفته پدرش، او نخستین تجربیات خود را در سریالی در ایتالیا ایفا می‌کند.",
+   "bodyFa": [
+    "علی گونسور، فرزند ۲۰ ساله مهمت گونسور، بازیگر سرشناس، قدم در مسیر حرفه‌ای پدرش گذاشته و وارد دنیای بازیگری شده است. مهمت گونسور که در منطقه امینئونو مورد توجه خبرنگاران قرار گرفته بود، در سخنانی از ورود فرزندش به دنیای تصویر خبر داد.",
+    "به گفته مهمت گونسور، علی در حال حاضر مشغول ادامه تحصیلات دانشگاهی خود است و بازیگری را که در ابتدا به عنوان یک سرگرمی آغاز کرده بود، اکنون به صورت حرفه‌ای‌تر دنبال می‌کند. او اعلام کرد که فرزندش نخستین تجربیات بازیگری خود را پشت سر می‌گذارد و در سریالی که در کشور ایتالیا پخش می‌شود، به ایفای نقش پرداخته است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "c18decfeca56",
@@ -1728,7 +1907,7 @@
    "video": null,
    "published": "2026-12-07T05:45:32.000Z",
    "scope": "general",
-   "kind": "media",
+   "kind": "official",
    "entities": {
     "series": [],
     "people": [],
@@ -1741,9 +1920,19 @@
      "url": "https://www.haberturk.com/taner-rumeli-den-romantik-paylasim-her-gunune-sukrettigim-15-guzel-yil-3932861-magazin",
      "title": "\"Her gününe şükrettiğim 15 yıl!\"",
      "snippet": "Oyuncu Tamer Rumeli, geçtiğimiz yıl evlendiği Ceyda Aşık ile birlikteliğinin 15'inci yıl dönümünü romantik bir paylaşımla kutladı",
-     "published": "2026-12-07T05:45:32.000Z"
+     "published": "2026-12-07T05:45:32.000Z",
+     "titleFa": "۱۵ سالی که برای هر روزش شکرگزارم!"
     }
-   ]
+   ],
+   "mediaDone": true,
+   "titleFa": "پاسداشت پانزدهمین سالگرد رابطه تانر روملی و همسرش جیدا آشیک",
+   "summaryFa": "تانر روملی، بازیگر ترکیه‌ای، پانزدهمین سالگرد همراهی خود با همسرش جیدا آشیک را با انتشار ویدیویی از سفرشان به ایتالیا جشن گرفت.",
+   "bodyFa": [
+    "تانر روملی، بازیگر نقش «یامان» در سریال «عشقت یک آتش است» از شبکه شو تی‌وی، با انتشار پیامی در حساب کاربری خود در شبکه اجتماعی، پانزدهمین سالگرد رابطه با همسرش جیدا آشیک را تبریک گفت. این زوج که پس از مدتی طولانی رابطه عاشقانه سال گذشته ازدواج کرده بودند، این مناسبت را به صورت عمومی به اشتراک گذاشتند.",
+    "روملی برای این مناسبت ویدیویی از سفر قبلی خود و همسرش به خیابان‌های ونیز در ایتالیا را منتشر کرد و در توضیحات آن نوشت: «۱۵ سال... ۱۵ سال زیبایی که برای هر روزش شکرگزارم! به امید سال‌های بیشتر عشقم»."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "530147a0a915",
@@ -1770,9 +1959,27 @@
      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/sarkici-karsu-donmez-esim-benim-icin-kariyerine-ara-verdi-43404218",
      "title": "Şarkıcı Karsu Dönmez:Eşim benim için kariyerine ara verdi",
      "snippet": "Karsu, Hollandalı eşi Mike Schrama’nın kariyerine ara vererek kendisine destek olduğunu söyledi.",
-     "published": "2026-12-07T05:43:00.000Z"
+     "published": "2026-12-07T05:43:00.000Z",
+     "titleFa": "خواننده کارسو دونمز: همسرم به خاطر من به حرفه‌اش استراحت داد"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1647215b4c3821c6ce72bf.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1647215b4c3821c6ce72bf.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true,
+   "titleFa": "کارسو دونمز: همسرم به خاطر من به حرفه‌اش استراحت داد",
+   "summaryFa": "کارسو دونمز اعلام کرد همسر هلندی‌اش برای حمایت از او، مدتی از حرفه خود فاصله گرفته است.",
+   "bodyFa": [
+    "کارسو دونمز، خواننده، اعلام کرد که همسر هلندی‌اش، مایک شراما، برای پشتیبانی از او به فعالیت‌های شغلی خود استراحت داده است.",
+    "به گفته این خواننده، همسرش با ایجاد وقفه در مسیر کاری خود قصد دارد از حرفه و فعالیت‌های او حمایت کند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "2e71c8a996b6",
@@ -1942,7 +2149,16 @@
      "snippet": "Oyuncu İlker Kaleli ile 6 yıllık ilişkisini noktalayan şarkıcı Sıla, ayrılığın ardından ilk kez konuştu. Kıskançlık iddialarını kesin bir dille reddeden ünlü şarkıcı, ayrılık kararını birlikte aldıklarını söyledi ve ekledi: “Her zaman çok sevdiğim ve saydığım biri olarak kalacaktır şüphesiz.”",
      "published": "2026-12-07T04:39:00.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1638765b4c3821c6ce7241.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1638765b4c3821c6ce7241.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true
   },
   {
    "id": "1f6b528673ad",
@@ -1969,9 +2185,28 @@
      "url": "https://www.milliyet.com.tr/magazin/tasci-ve-teomandan-duet-7715799",
      "title": "Taşçı ve Teoman’dan düet",
      "snippet": "Bayhan Müzik organizasyonuyla gerçekleşen ve biletleri haftalar öncesinden tükenen konserlere Teoman konuk oldu. Taşçı, bu yıl yayımlanan ‘Teoman Şarkıları’ albümünde yeniden yorumladığı ‘Sus, Konuşma’yı birlikte söyledi. Teoman, “İşine çok özenen bir adam Tan. Siz zaten hayransınız, ben de hayranı ",
-     "published": "2026-12-07T04:01:40.000Z"
+     "published": "2026-12-07T04:01:40.000Z",
+     "titleFa": "هم‌خوانی تاشچی و تئومان"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b15d3e0540fd9a7c6cc206e.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b15d3e0540fd9a7c6cc206e.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "هم‌خوانی تان تاشچی و تئومان در کنسرت استانبول",
+   "summaryFa": "تان تاشچی در جریان اجرای پایانی تور کنسرت‌های خود در استانبول، میزبان تئومان بود. این دو خواننده ترانه‌ای مشترک را روی صحنه به اجرا درآوردند.",
+   "bodyFa": [
+    "تان تاشچی برای اجرای بخش پایانی تور کنسرت‌های خود با نام «Sende De Benden Var» که توسط شرکت «بایهان موزیک» برگزار شد، در استانبول به روی صحنه رفت. بلیت‌های این برنامه از هفته‌ها قبل به طور کامل فروخته شده بود.",
+    "در این رویداد، تئومان به عنوان خواننده مهمان حضور داشت و به همراه تاشچی ترانه «Sus, Konuşma» را دو نفره اجرا کرد. تاشچی این قطعه را در آلبوم «ترانه‌های تئومان» که امسال منتشر شده، بازخوانی کرده است.",
+    "تئومان نیز روی صحنه از سبک کاری تان تاشچی تمجید کرد و او را فردی بسیار با دقت و متعهد به کارش خواند و اشاره کرد که خودش هم از طرفداران او به شمار می‌رود."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "a850f7ddd0b6",
@@ -2045,9 +2280,28 @@
      "url": "https://www.milliyet.com.tr/magazin/sonu-20-yil-sonra-yazdi-7715797",
      "title": "Sonu 20 yıl sonra yazdı",
      "snippet": "Şarkıcının sözünü ve müziğini kendisinin yazdığı devam eseri, ‘Kalbime Gömdüm’, yayınlandı. Kırgız, müzikteki 20’ci yılında dinleyicisini yıllar önce bıraktığı yere götürüyor.",
-     "published": "2026-12-07T04:01:39.000Z"
+     "published": "2026-12-07T04:01:39.000Z",
+     "titleFa": "پایان کار پس از ۲۰ سال نوشته شد"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b15d357540fd9a7c6cc205d.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b15d357540fd9a7c6cc205d.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "پایان داستان ۲۰ ساله گوکچه کیرگیز با اثر جدیدش",
+   "summaryFa": "گوکچه کیرگیز ترانه و آهنگ جدید خود به نام «Kalbime Gömdüm» را منتشر کرد. این اثر ادامه قطعه «Kalbime Gömerim» است که در سال ۲۰۰۶ منتشر شده بود.",
+   "bodyFa": [
+    "گوکچه کیرگیز پس از گذشت ۲۰ سال از آغاز داستان ترانه معروف خود در سال ۲۰۰۶ با عنوان «Kalbime Gömerim»، اکنون پایان آن را نوشته است.",
+    "این خواننده اثر جدید خود را که شعر و آهنگ آن را شخصاً بر عهده داشته، با نام «Kalbime Gömdüm» روانه بازار کرده است.",
+    "انتشار این اثر همزمان با بیستمین سال فعالیت او در عرصه موسیقی است و شنوندگان را به فضای سال‌های گذشته بازمی‌گرداند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "0ea2f577c8e1",
@@ -2074,9 +2328,27 @@
      "url": "https://www.milliyet.com.tr/magazin/ilker-sevdigim-biri-olarak-kalacak-7715795",
      "title": "‘İlker, sevdiğim biri olarak kalacak’",
      "snippet": "Altı yıllık ilişkilerini geçtiğimiz günlerde bitiren şarkıcı, “Her zaman çok sevdiğim ve saydığım biri olarak kalacaktır şüphesiz” dedi. Sıla, kıskançlık nedeniyle ayrıldıkları yönündeki soruya ise, “Hayır, hayır, kesinlikle öyle bir şey söz konusu değil” diye cevap verdi. İstanbul Cahide’de sahne a",
-     "published": "2026-12-07T04:01:38.000Z"
+     "published": "2026-12-07T04:01:38.000Z",
+     "titleFa": "«İlker، sevdiğim biri olarak kalacak»"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b15d2fc540fd9a7c6cc2056.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b15d2fc540fd9a7c6cc2056.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "صحبت‌های Sıla درباره جدایی از İlker Kaleli",
+   "summaryFa": "خواننده معروف، Sıla، پس از پایان رابطه شش ساله خود با İlker Kaleli درباره او صحبت کرد. او شایعات مربوط به جدایی به دلیل حسادت را رد کرد.",
+   "bodyFa": [
+    "خواننده سرشناس، Sıla، اخیراً پس از پایان یافتن رابطه شش ساله خود با نامزد سابقش İlker Kaleli، درباره او اظهار نظر کرد. او تأکید کرد که Kaleli همواره به عنوان فردی که او را بسیار دوست دارد و به او احترام می‌گذارد در خاطرش باقی خواهد ماند.",
+    "همچنین Sıla در پاسخ به پرسشی درباره اینکه آیا جدایی آن‌ها به دلیل حسادت رخ داده است، این موضوع را به شدت تکذیب کرد و گفت که چنین چیزی به هیچ وجه صحت ندارد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "aa29449ce062",
@@ -2105,7 +2377,16 @@
      "snippet": "Oyuncu, “Bu geleceği şekillendirecek en önemli unsurlardan biri de gençlerin tarıma katılımı” dedi. Evgar, PepsiCo Türkiye’nin 5. Tarımda Pozitif Gelecek Sempozyumu kapsamında düzenlenen oturumda, tarımın geleceğini ve gençlerin üretime katılımını konuştu.",
      "published": "2026-12-07T04:01:37.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b15d2b4540fd9a7c6cc204e.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b15d2b4540fd9a7c6cc204e.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true
   },
   {
    "id": "28a16065e0ab",
@@ -2186,9 +2467,27 @@
      "url": "https://www.milliyet.com.tr/magazin/sekiz-kisiye-hayat-vermesi-olaganustu-7715790",
      "title": "‘Sekiz kişiye hayat vermesi olağanüstü’",
      "snippet": "MESUT YILMAZ - Organlarını bağışlayan oyuncu, “En az bir kişiyi bile etkileyebilirsem ne mutlu bana... İlk 18 yaşında ehliyetimi alınca organlarımı bağışladım. Birisinin beyin ölümü gerçekleştikten sonra toprağa gideceği yerde en az sekiz kişiye hayat vermesi olağanüstü bir şey. 18 yaşında kendi ins",
-     "published": "2026-12-07T04:01:35.000Z"
+     "published": "2026-12-07T04:01:35.000Z",
+     "titleFa": "«حیات‌بخشی به هشت نفر فوق‌العاده است»"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b15d17c540fd9a7c6cc2039.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b15d17c540fd9a7c6cc2039.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "اظهارات مهمت گونسور درباره اهدای عضو در روز جهانی قهوه ترک",
+   "summaryFa": "مهمت گونسور در روز جهانی قهوه ترک ضمن توزیع قهوه بین مردم، از تجربه اهدای اعضای بدن خود در ۱۸ سالگی سخن گفت. او نجات جان حداقل هشت نفر پس از مرگ مغزی را اتفاقی فوق‌العاده دانست.",
+   "bodyFa": [
+    "مهمت گونسور در ۵ دسامبر به مناسبت روز جهانی قهوه ترک، پشت پیشخوان قرار گرفت و به توزیع قهوه میان مردم پرداخت.",
+    "این بازیگر در حاشیه این رویداد اعلام کرد که در ۱۸ سالگی و هنگام دریافت گواهینامه رانندگی، اعضای بدن خود را اهدا کرده است. او اشاره کرد که اهدای عضو و حیات‌بخشی به حداقل هشت نفر پس از مرگ مغزی به جای زیر خاک رفتن اتفاقی فوق‌العاده است و ابراز امیدواری کرد که صحبت‌هایش بتواند دست‌کم یک نفر را تحت تأثیر قرار دهد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "3a5f6d5f151e",
@@ -2269,9 +2568,27 @@
      "url": "https://www.milliyet.com.tr/magazin/istanbulda-fenomen-sarkilar-7715787",
      "title": "İstanbul’da fenomen şarkılar",
      "snippet": "Rezervasyonları günler öncesinden dolan gecede sanatçı, ‘Rüya’, ‘İçimdeki Fırtına’, ‘Ateşle Oynama’ ve ‘Deli Divane’ gibi Türk pop müziğine damga vurmuş şarkılarını izleyenlerle bir ağızdan söyledi. Evgin, gecenin finalini tüm seyircilerin ayağa kalkarak eşlik ettiği ‘Etme Eyleme’ isimli şarkısıyla ",
-     "published": "2026-12-07T04:01:34.000Z"
+     "published": "2026-12-07T04:01:34.000Z",
+     "titleFa": "ترانه‌های پدیده‌گونه در استانبول"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b15d0f6540fd9a7c6cc202b.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b15d0f6540fd9a7c6cc202b.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "اجرای ارول اوگین در استانبول",
+   "summaryFa": "ارول اوگین در استانبول اجرایی داشت که بلیت‌های آن از روزها قبل رزرو شده بود. او ترانه‌های معروف خود را همراه با مخاطبان خواند.",
+   "bodyFa": [
+    "ارول اوگین، خواننده، در شهر استانبول به دیدار علاقه‌مندان موسیقی رفت. در این رویداد که بلیت‌های آن از پیش‌گفته‌شده و روزها قبل تکمیل شده بود، این هنرمند به اجرای آثار ماندگار موسیقی پاپ ترکیه پرداخت.",
+    "در این برنامه، آثاری همچون «رؤیا»، «ایچیمدکی فیرتینا»، «آتِشله اویناما» و «دلی دیوانه» هم‌صدا با حاضران خوانده شد و بخش پایانی اجرا نیز با ترانه «اتمه ایله‌مه» و همراهی ایستادهٔ تمامی مخاطبان به پایان رسید."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "6c3181ac106b",
@@ -2349,9 +2666,27 @@
      "url": "https://www.sabah.com.tr/magazin/bulent-ersoydan-nikah-esprisi-7716855",
      "title": "Bülent Ersoy’dan nikah esprisi",
      "snippet": "Türk sanat müziğinin Diva'sı Bülent Ersoy, uzun yıllardır danışmanlığını yapan ve \"manevi kızım\" dediği Arzu Acay ile Prof. Dr. İbrahim Adnan Saraçoğlu'nun kızları Tutku Saraçoğlu'nun Antalya'daki düğününe... Devamı için tıklayınız",
-     "published": "2026-12-06T19:53:52.000Z"
+     "published": "2026-12-06T19:53:52.000Z",
+     "titleFa": "شوخی درباره ازدواج از سوی بولنت ارسوی"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/5d0ca1/1200/675/0/440/1138/1080?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/bulent-ersoydan-nikah-esprisi-1796586791777.jpeg",
+    "https://iasbh.tmgrup.com.tr/2bcf48/60/60/229/0/1140/912?u=https://isbh.tmgrup.com.tr/sbh/2017/12/19/1513675598096.jpeg",
+    "https://iasbh.tmgrup.com.tr/72946e/752/395/0/461/1138/1058?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/bulent-ersoydan-nikah-esprisi-1796586791777.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/app-store-app.png"
+   ],
+   "mediaDone": true,
+   "titleFa": "شوخی جالب بولنت ارسوی درباره ازدواج در یک مراسم عروسی",
+   "summaryFa": "بولنت ارسوی، خواننده سرشناس، در مراسم عروسی دختر پروفسور ابراهیم عدنان ساراج‌اوغلو در آنتالیا شرکت کرد.",
+   "bodyFa": [
+    "بولنت ارسوی، چهره برجسته موسیقی هنری ترکیه که از او با عنوان «دیوا» یاد می‌شود، اخیراً در مراسم عروسی توکجو ساراج‌اوغلو، دختر پروفسور ابراهیم عدنان ساراج‌اوغلو، در شهر آنتالیا حضور یافت.",
+    "این مراسم عروسی برای ازدواج توکجو ساراج‌اوغلو با کرم، فعال حوزه گردشگری، برگزار شد. لازم به ذکر است که مراسم نامزدی این زوج در ماه اکتبر در ویلای شخصی بولنت ارسوی برگزار شده بود."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "8994d7219095",
@@ -2380,7 +2715,16 @@
      "snippet": "Sanatçı Özcan Deniz, önceki akşam Kıbrıs'ta sahne aldı. Sahnede konuşma yapan sanatçı, 35 yıllık sanat hayatı boyunca kendisini yalnız bırakmayan dinleyicilerine teşekkür etti. Deniz, kendisini dinlemeye... Devamı için tıklayınız",
      "published": "2026-12-06T19:51:20.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/3e1261/1200/675/0/4/1264/717?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/35-yil-boyunca-beraber-buyuduk-1796586612104.jpeg",
+    "https://iasbh.tmgrup.com.tr/2ba6f4/752/395/0/27/1264/693?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/35-yil-boyunca-beraber-buyuduk-1796586612104.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/app-store-app.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/appstrore-Qr.png"
+   ],
+   "mediaDone": true
   },
   {
    "id": "7a8a188ea76a",
@@ -2407,9 +2751,27 @@
      "url": "https://www.sabah.com.tr/magazin/ben-de-tanin-hayraniyim-7716846",
      "title": "‘Ben de Tan’ın hayranıyım’",
      "snippet": "Türkiye genelinde konser serisine devam eden Tan Taşçı, 'Sende de Benden Var' 2026 turnesinin finali için Maslak'ta sahne aldı. Kendisini dinlemeye gelenlere seslenen sanatçı, \"Özleşince daha güzel oluyor,... Devamı için tıklayınız",
-     "published": "2026-12-06T19:49:49.000Z"
+     "published": "2026-12-06T19:49:49.000Z",
+     "titleFa": "من هم طرفدار تان هستم"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/7e47c9/1200/675/0/89/996/648?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/1796586575244.jpeg",
+    "https://iasbh.tmgrup.com.tr/c9f789/752/395/0/109/996/631?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/1796586575244.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/app-store-app.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/appstrore-Qr.png"
+   ],
+   "mediaDone": true,
+   "titleFa": "اجرای فینال تور کنسرت‌های تن تاشچی در ماسلاک و حضور غافلگیرکننده تئومان",
+   "summaryFa": "تن تاشچی تور کنسرت‌های خود را در ماسلاک به پایان رساند و در این اجرا تئومان به عنوان سورپرایز شب روی صحنه رفت.",
+   "bodyFa": [
+    "تن تاشچی که به برگزاری تورهای کنسرت در سراسر ترکیه ادامه می‌دهد، برای فینال تور «سن ده ده بندن وار» در منطقه ماسلاک روی صحنه رفت. این هنرمند در جریان این برنامه با مخاطبان خود گفتگو کرد و از جمله گفت که دیدارها پس از دلتنگی زیبا می‌شود.",
+    "نکته جالب توجه در این کنسرت، حضور غافلگیرکننده تئومان روی صحنه به عنوان سورپرایز ویژه آن شب بود."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "7022dc085c69",
@@ -2436,9 +2798,27 @@
      "url": "https://www.sabah.com.tr/magazin/annesiyle-tren-yolculugu-yapti-7716844",
      "title": "Annesiyle tren yolculuğu yaptı",
      "snippet": "Oyuncu ve manken Burak Hakkı, annesi Gülsüm Hakkı ve teyzesi ile tren yolculuğu yaptı. Hafta sonu için Yüksek Hızlı Tren (YHT) ile Eskişehir'e giden aile, seyahatinden fotoğrafları paylaştı. Türkiye'nin... Devamı için tıklayınız",
-     "published": "2026-12-06T19:49:23.000Z"
+     "published": "2026-12-06T19:49:23.000Z",
+     "titleFa": "او با مادرش سفر با قطار انجام داد"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/1cf76d/1200/675/0/28/786/471?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/1796586517407.jpeg",
+    "https://iasbh.tmgrup.com.tr/97aab0/752/395/0/41/786/453?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/1796586517407.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/app-store-app.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/appstrore-Qr.png"
+   ],
+   "mediaDone": true,
+   "titleFa": "سفر قطار بوراک حق و خانواده اش به اسکی‌شهر",
+   "summaryFa": "بوراک حق، بازیگر و مدل، آخر هفته به همراه مادر و خاله خود با قطار سریع‌السیر به اسکی‌شهر سفر کرد. این خانواده تصاویری از سفر و حضور خود در این شهر را به اشتراک گذاختند.",
+   "bodyFa": [
+    "بوراک حق، بازیگر و مدل شناخته‌شده، به همراه مادرش گل‌سوم حق و خاله خود سفری با قطار داشت. این خانواده برای گذراندن آخر هفته با استفاده از قطار سریع‌السیر (YHT) راهی شهر اسکی‌شهر شدند.",
+    "آن‌ها تصاویری از این سفر را منتشر کردند. بر اساس گزارش‌ها، این بازیگر و مادرش در اسکی‌شهر که به ونیز ترکیه تشبیه می‌شود، توقف کوتاهی برای غذا داشتند و سپس در کوچه‌های تاریخی این شهر گشت و گذار کردند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "3c8b0755e4c2",
@@ -2509,9 +2889,27 @@
      "url": "https://www.sabah.com.tr/magazin/ilk-kez-bes-kisi-ciktilar-7716825",
      "title": "İlk kez beş kişi çıktılar",
      "snippet": "Dedublüman, Ankara'da konser verdi. 'Belki', 'Sakladığın Bir Şeyler Var', 'Sen Bilmezsin', 'Gamzedeyim Deva Bulmam' gibi şarkılarını seslendiren gruba hayranları da eşlik etti. Eşinin sağlık sorunları... Devamı için tıklayınız",
-     "published": "2026-12-06T19:29:51.000Z"
+     "published": "2026-12-06T19:29:51.000Z",
+     "titleFa": "برای نخستین بار پنج نفره روی صحنه رفتند"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/05c9cb/1200/675/0/54/1096/670?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/ilk-kez-bes-kisi-ciktilar-1796585363979.jpeg",
+    "https://iasbh.tmgrup.com.tr/133bc8/752/395/0/76/1096/652?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/ilk-kez-bes-kisi-ciktilar-1796585363979.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/app-store-app.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/appstrore-Qr.png"
+   ],
+   "mediaDone": true,
+   "titleFa": "اجرای کنسرت گروه ددوبلومان در آنکارا با پنج نفر",
+   "summaryFa": "گروه ددوبلومان در آنکارا به روی صحنه رفت و به دلیل مشکلات سلامتی همسر بسیم تالی، این گروه برای نخستین بار با پنج عضو اجرا کرد.",
+   "bodyFa": [
+    "گروه موسیقی ددوبلومان اخیراً در شهر آنکارا اجرایی زنده داشت و قطعات شناخته‌شده‌ای همچون «بلکی»، «ساکلاغین بیر شییلر وار»، «سن بیلمسین» و «گامزه‌دیم دوا بولمام» را برای طرفداران خود اجرا کرد که با همراهی حاضران در سالن روبه‌رو شد.",
+    "در این اجرا، بسیم تالی به دلیل مشکلات سلامتی همسرش غایب بود و به همین خاطر، گروه برای نخستین بار توانست با ترکیب پنج نفره در این کنسرت حاضر شود و به هنرنمایی بپردازد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "45963efe1e5d",
@@ -3181,7 +3579,7 @@
      "title": "Mehmet Ali Erbil'den kızı Yasmin'e 321 bin TL'lik doğum günü hediyesi",
      "snippet": "Ünlü şovmen Mehmet Ali Erbil'in kızı Yasmin Erbil, geçtiğimiz günlerde 31. yaşını kutladı. Doğum gününden kareleri sosyal medya hesabından takipçileriyle paylaşan Erbil, babasının kendisine aldığı hediyeyi de yayınladı. Ünlü ismin paylaşımında kullandığı not kadar hediyenin fiyatı da dikkat çekti.",
      "published": "2026-12-06T10:11:00.000Z",
-     "titleFa": "هدیه ۳۲۱ هزار لیره‌ای محمد علی اربیل به دخترش یاسمین برای تولدش"
+     "titleFa": "هدیه تولد ۳۲۱ هزار لیرتریه‌ای Mehmet Ali Erbil به دخترش Yasmin"
     },
     {
      "source": "haberturk-magazin",
@@ -3189,7 +3587,8 @@
      "url": "https://www.haberturk.com/magazin/foto/mehmet-ali-erbil-den-kizi-yasmin-e-luks-dogum-gunu-hediyesi-3932862",
      "title": "\"En iyi doğum günü hediyesi\"",
      "snippet": "Ünlü şovmen Mehmet Ali Erbil'in kızı Yasmin Erbil, 31'inci yaşını kutladı. Yasmin, babasının kendisine aldığı hediyeyi de yayınladı",
-     "published": "2026-12-07T06:02:09.000Z"
+     "published": "2026-12-07T06:02:09.000Z",
+     "titleFa": "«بهترین هدیه تولد»"
     }
    ],
    "images": [
@@ -3201,47 +3600,52 @@
     "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
    ],
    "mediaDone": true,
-   "titleFa": "هدیه ۳۲۱ هزار لیره‌ای محمد علی اربیل برای تولد ۳۱ سالگی دخترش یاسمین",
-   "summaryFa": "یاسمین اربیل تصاویری از جشن تولد ۳۱ سالگی خود و هدیه ۳۲۱ هزار لیره‌ای پدرش، محمد علی اربیل، را در شبکه‌های اجتماعی به اشتراک گذاشت.",
+   "titleFa": "هدیه گران‌قیمت Mehmet Ali Erbil به دخترش Yasmin",
+   "summaryFa": "Yasmin Erbil سی و یکمین سالگرد تولد خود را با حضور نزدیکانش جشن گرفت. او هدیه پدرش را در شبکه‌های اجتماعی به نمایش گذاشت.",
    "bodyFa": [
-    "یاسمین اربیل، دختر شومن مطرح ترکیه محمد علی اربیل، به تازگی سی و یکمین سالگرد تولد خود را جشن گرفته است. او تصاویری از جشن تولدش را در حساب کاربری خود در شبکه‌های اجتماعی با دنبال‌کنندگانش به اشتراک گذاشت و هدیه‌ای را که پدرش برای او خریداری کرده بود به نمایش گذاشت.",
-    "در این انتشار، علاوه بر یادداشتی که یاسمین در پست خود استفاده کرده، قیمت ۳۲۱ هزار لیره‌ای این هدیه تولد نیز توجه زیادی را به خود جلب کرده است."
+    "Yasmin Erbil، دختر Mehmet Ali Erbil شومن معروف، اخیراً تولد ۳۱ سالگی خود را جشن گرفت و تصاویر مربوط به این مراسم را با دنبال‌کنندگان خود به اشتراک گذاشت. در میان تصاویر منتشر شده، هدیه‌ای که پدرش برای او تهیه کرده بود توجه مخاطبان را به خود جلب کرد.",
+    "بر اساس اطلاعات منتشر شده، Yasmin Erbil کیف اهدایی پدرش را به نمایش گذاشت و برای آن از یادداشت «بهترین هدیه تولد» استفاده کرد. گزارش‌ها حاکی از آن است که قیمت این کیف تقریباً ۶ هزار و ۳۰۰ دلار معادل ۳۲۱ هزار لیر ترکیه است. همچنین در یکی از گزارش‌ها اشاره شده که Yiğit Poyraz، نامزد Yasmin Erbil نیز در این جشن حضور داشته است."
    ],
    "ai": true,
-   "aiTries": 1,
+   "aiTries": 2,
    "mergedIds": [
     "a559473cb444"
    ],
-   "regen": true
-  },
-  {
-   "id": "44ad48904c24",
-   "url": "https://www.haberturk.com/magazin/aleyna-kalaycioglu-ndan-sahne-iddialarina-yanit-3932717",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "Sahne iddialarına yanıt",
-   "snippet": "210 gün cezaevinde kaldıktan sonra tahliye edilen Aleyna Kalaycıoğlu, sahnelere döndüğü yönündeki iddialara ilişkin açıklama yaptı",
-   "image": "https://im.haberturk.com/l/2026/12/06/ver1796551024/3932717/jpg/1920x1080",
-   "video": null,
-   "published": "2026-12-06T09:59:23.000Z",
-   "scope": "general",
-   "kind": "rumor",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/aleyna-kalaycioglu-ndan-sahne-iddialarina-yanit-3932717",
-     "title": "Sahne iddialarına yanıt",
-     "snippet": "210 gün cezaevinde kaldıktan sonra tahliye edilen Aleyna Kalaycıoğlu, sahnelere döndüğü yönündeki iddialara ilişkin açıklama yaptı",
-     "published": "2026-12-06T09:59:23.000Z"
-    }
-   ]
+   "comparison": {
+    "agree": [
+     "Mehmet Ali Erbil یک هدیه برای تولد ۳۱ سالگی دخترش Yasmin Erbil خریده است.",
+     "قیمت هدیه ۳۲۱ هزار لیر ترکیه (حدود ۶۳۰۰ دلار) ذکر شده است."
+    ],
+    "differ": [
+     {
+      "topic": "حضور نامزد Yasmin Erbil در جشن تولد",
+      "views": [
+       {
+        "source": "hurriyet-kelebek",
+        "text": "به حضور Yiğit Poyraz اشاره‌ای نکرده است."
+       },
+       {
+        "source": "haberturk-magazin",
+        "text": "اعلام کرده است که Yiğit Poyraz نامزد Yasmin Erbil نیز در جشن تولد حضور داشته است."
+       }
+      ]
+     },
+     {
+      "topic": "اطلاعات خانوادگی",
+      "views": [
+       {
+        "source": "hurriyet-kelebek",
+        "text": "به جزئیات والدین اشاره نکرده است."
+       },
+       {
+        "source": "haberturk-magazin",
+        "text": "ذکر کرده است که Yasmin حاصل ازدواج Mehmet Ali Erbil و Nergis Kumbasar است."
+       }
+      ]
+     }
+    ],
+    "unconfirmed": []
+   }
   },
   {
    "id": "5ca596d2e2d3",
@@ -3317,7 +3721,16 @@
      "snippet": "Şarkıcı Soner Arıca, Bostancı Gösteri Merkezi'nde verdiği konserde annesi Altun Arıca'yı ve dayısı Kadir İnanır'ı unutma...",
      "published": "2026-12-06T07:59:23.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kadirinaniryegenijpg-CjYFVfFtx0u_P8W1QJFvEg.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kadirinaniryegenijpg-CjYFVfFtx0u_P8W1QJFvEg.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/trakya-3png-xNH8hqsCDUKxXjuedL_jYA.png?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/dunyanindortbiryaninakacirilaneserlerturkiyeyedonuyorkapak1c1462611e78cbf5jpg-He0L1Pajj0yF0kYh7l23MA.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b16ba42f4678357b8bd6fe5png-jVqtkK0nAkyG6r6NdzwgAQ.png?w=320&h=248&mode=crop&scale=both"
+   ],
+   "mediaDone": true
   },
   {
    "id": "0fcb95828072",
@@ -3734,7 +4147,7 @@
      "title": "Ünlü şarkıcı düğün videosunu satıp bir milyon dolar kazanacak",
      "snippet": "Kasım ayı biterken evlenen ünlü şarkıcının düğünü büyük bir gizlilikle gerçekleşmiş, basının alınmadığı bu düğüne sadece gelinle damadın aile üyeleri ve çok yakın dostları katılmıştı.",
      "published": "2026-12-06T05:50:29.000Z",
-     "titleFa": "خواننده معروف با فروش ویدئوی عروسی خود یک میلیون دلار کسب خواهد کرد"
+     "titleFa": "خواننده معروف ویدئوی عروسی خود را فروخته و یک میلیون دلار به دست خواهد آورد"
     },
     {
      "source": "sabah-magazin",
@@ -3742,7 +4155,8 @@
      "url": "https://www.sabah.com.tr/magazin/dugun-videosunu-satip-bir-milyon-dolar-kazanacak-7716842",
      "title": "Düğün videosunu satıp bir milyon dolar kazanacak",
      "snippet": "21 Kasım'da müzisyen Maxx Morando ile evlenen Miley Cyrus'ın, düğününü gizlice filme aldırdığı ve bu sayede büyük bir kazanç elde etmeye hazırlandığı iddia ediliyor. Kaynaklara göre, dijital yayın platformu... Devamı için tıklayınız",
-     "published": "2026-12-06T19:48:28.000Z"
+     "published": "2026-12-06T19:48:28.000Z",
+     "titleFa": "ویدئوی عروسی را فروخته و یک میلیون دلار به دست خواهد آورد"
     }
    ],
    "images": [
@@ -3754,18 +4168,41 @@
     "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
    ],
    "mediaDone": true,
-   "titleFa": "خواننده معروف با فروش ویدئوی عروسی خود یک میلیون دلار درآمد به دست خواهد آورد",
-   "summaryFa": "یک خواننده سرشناس که عروسی خود را به صورت کاملاً مخفیانه برگزار کرده بود، قصد دارد ویدئوی این مراسم را به قیمت یک میلیون دلار بفروشد.",
+   "titleFa": "فروش ویدئوی عروسی خواننده معروف و کسب درآمد یک میلیون دلاری",
+   "summaryFa": "گزارش‌ها حاکی از آن است که یک خواننده معروف با فروش ویدئوی مراسم عروسی خود مبلغ یک میلیون دلار به دست خواهد آورد. این مراسم با حضور خانواده و دوستان نزدیک برگزار شده بود.",
    "bodyFa": [
-    "مراسم ازدواج یک خواننده معروف در اواخر ماه نوامبر در مخفی‌کاری کامل و دور از چشم رسانه‌ها برگزار شد. در این جشن تنها اعضای خانواده و نزدیک‌ترین دوستان عروس و داماد حضور داشتند و خبرنگاران اجازه ورود پیدا نکردند.",
-    "بر اساس گزارش‌های منتشرشده، ادعا شده است که این هنرمند قصد دارد ویدئوی اختصاصی مراسم عروسی خود را به فروش برساند و از این طریق یک میلیون دلار کسب کند."
+    "بر اساس گزارش رسانه‌ها، یک خواننده مشهور که در اواخر ماه نوامبر با یک موسیقیدان ازدواج کرده است، قصد دارد ویدئوی مراسم عروسی خود را به فروش برساند. گفته می‌شود این هنرمند از این راه یک میلیون دلار درآمد کسب خواهد کرد.",
+    "مراسم ازدواج این زوج در سکوت خبری برگزار شده و خبرنگاران به آن راه نیافته بودند؛ به طوری که تنها اعضای خانواده و دوستان بسیار نزدیک عروس و داماد در آن حضور داشتند. منابع مختلف گزارش داده‌اند که مدیران یک پلتفرم پخش دیجیتال برای به دست آوردن حقوق پخش اختصاصی این تصاویر مبالغ سنگینی پرداخت می‌کنند."
    ],
    "ai": true,
-   "aiTries": 1,
+   "aiTries": 2,
    "mergedIds": [
     "8ceb1a17fb81"
    ],
-   "regen": true
+   "comparison": {
+    "agree": [
+     "یک خواننده معروف ویدئوی عروسی خود را می‌فروشد.",
+     "مبلغ این درآمد یک میلیون دلار است."
+    ],
+    "differ": [
+     {
+      "topic": "تاریخ و جزئیات عروسی",
+      "views": [
+       {
+        "source": "hurriyet-kelebek",
+        "text": "عروسی در اواخر ماه نوامبر و با حضور خانواده و دوستان نزدیک برگزار شده است."
+       },
+       {
+        "source": "sabah-magazin",
+        "text": "ازدواج در تاریخ ۲۱ نوامبر با موسیقیدانی به نام Maxx Morando صورت گرفته و Miley Cyrus عروس است."
+       }
+      ]
+     }
+    ],
+    "unconfirmed": [
+     "ادعا می‌شود که این مراسم به صورت مخفیانه فیلمبرداری شده و پلتفرم‌های دیجیتال به دنبال خرید حق پخش آن هستند."
+    ]
+   }
   },
   {
    "id": "2d62fff8e260",
@@ -4230,9 +4667,28 @@
      "url": "https://www.milliyet.com.tr/magazin/tatli-rekabetiyle-guldurecek-7715043",
      "title": "Tatlı rekabetiyle güldürecek",
      "snippet": "Arda Şef’le mutfağa giren oyuncu, çikolatalı karamelli tart yaptığı anlarda stüdyoda renkli görüntülere sahne olurken, ekranda kahkaha tufanı estiricek. Karadaş’ın, Türkmen’e verdiği cezayla tatlı bir rekabete imza attığı ‘Arda İle Omuz Omuza’ bugün saat 13.45’te Kanal D’de.",
-     "published": "2026-12-06T04:01:30.000Z"
+     "published": "2026-12-06T04:01:30.000Z",
+     "titleFa": "با رقابت شیرین خود باعث خنده خواهد شد"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b148463c00aca18cb4b42e9.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b148463c00aca18cb4b42e9.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "رقابت شیرین و سرگرم‌کننده در برنامه «آردا ایله اوmuz اوموژا»",
+   "summaryFa": "دریا کاراداش در برنامه آشپزی آردا تورکمن حاضر شد تا با پختن تارت شکلاتی و کاراملی لحظات سرگرم‌کننده‌ای را رقم بزند. این قسمت از برنامه امروز ساعت ۱۳:۴۵ از شبکه Kanal D پخش می‌شود.",
+   "bodyFa": [
+    "برنامه «آردا ایله اوmuz اوموژا» با اجرای آردا تورکمن در این هفته میزبان دریا کاراداش است. حضور این بازیگر در آشپزخانه و مراحل آماده‌سازی تارت شکلاتی و کاراملی فضای شاد و رنگارنگی را در استودیو ایجاد کرده است که پیش‌بینی می‌شود لبخند را به لبان بینندگان تلویزیون بیاورد.",
+    "در جریان این برنامه، رقابت شیرینی میان مهمان و مجری شکل می‌گیرد؛ به طوری که کاراداش مجازات یا جریمه‌ای برای تورکمن در نظر می‌گیرد تا این رقابت جنبه جذاب‌تری به خود بگیرد.",
+    "علاقه‌مندان می‌توانند این قسمت جذاب و پر از خنده را امروز ساعت ۱۳:۴۵ از طریق شبکه Kanal D تماشا کنند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "bbc1b130e61d",
@@ -4259,9 +4715,33 @@
      "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/demet-evgar-guvenmek-teslim-olmak-demek-ve-teslim-olma-hissi-cok-hafifletici-43402863",
      "title": "Demet Evgar: ‘Güvenmek teslim olmak demek ve teslim olma hissi çok hafifletici’ / Engin Günaydın: ‘Güvenmek insanı sağlıklı yapar, güvenmemek zihinsel rahatsızlık yaratabilir’",
      "snippet": "İkisi de ülkenin en yetenekli ve en gözde oyuncularından. Canlandırdıkları her karaktere bizi öyle inandırıyorlar ki büyüleniyoruz. Onlar ‘2 Aile Arasında’ filmi için yeniden bir arada. Biletleri önsatışlarda bile rekorlar kıran filmin başrol oyuncuları Demet Evgâr ve Engin Günaydın’la buluşuyoruz. ",
-     "published": "2026-12-06T04:00:00.000Z"
+     "published": "2026-12-06T04:00:00.000Z",
+     "titleFa": "دمت اوگار: «Güvenmek teslim olmak demek ve teslim olma hissi çok hafifletici» / Engin Günaydın: «Güvenmek insanı sağlıklı yapar, güvenmemek zihinsel rahatsızlık yaratabilir»"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1428e99a7be0d9c9fa7709.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1428e99a7be0d9c9fa7709.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "videos": [
+    {
+     "provider": "youtube",
+     "id": "es_mQqLsf30"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "گفتگو با دمت اوگار و انگین گونایدیْن درباره فیلم «میان دو خانواده»",
+   "summaryFa": "دمت اوگار و انگین گونایدیْن برای فیلم «میان دو خانواده» بار دیگر در کنار یکدیگر قرار گرفته‌اند. بلیت‌های این فیلم در پیش‌فروش رکوردشکنی کرده است.",
+   "bodyFa": [
+    "دمت اوگار و انگین گونایدیْن، از بازیگران برجسته و محبوب کشور، در گفتگویی درباره موضوع اعتماد نظر دادند. دمت اوگار اعتماد را به معنای تسلیم شدن دانست و این حس را بسیار سبک‌کننده توصیف کرد. از سوی دیگر، انگین گونایدیْن نیز بیان کرد که اعتماد کردن انسان را سالم نگه می‌دارد و عدم اعتماد می‌تواند به ناراحتی‌های ذهنی منجر شود.",
+    "این دو هنرمند بااستعداد که همواره مخاطبان را با نقش‌آفرینی‌های خود مجذوب می‌کنند، این بار برای فیلم سینمایی «میان دو خانواده» با یکدیگر همکاری کرده‌اند. استقبال از این اثر به گونه‌ای بوده است که بلیت‌های آن در مرحله پیش‌فروش موفق به ثبت رکوردهای تازه‌ای شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "b489088405c1",
@@ -4290,7 +4770,16 @@
      "snippet": "Sivil toplum yöneticisi, iletişimci ve artık ödüllü bir öykü yazarı... Füsun Aymergen ilk kitabı ‘Başka Bir Dünya Değil’le 81. Yunus Nadi Öykü Ödülü’nü kazandı. “Ödülü kazanmayı beklemiyordum” diyen yazarla bir araya geldik.",
      "published": "2026-12-06T04:00:00.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1428bf9a7be0d9c9fa7706.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1428bf9a7be0d9c9fa7706.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true
   },
   {
    "id": "e38c574d429c",
@@ -4317,9 +4806,27 @@
      "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/yarali-gozlerle-bakmak-istemedim-hayata-ve-afra-bir-kopru-olsun-istedim-43402900",
      "title": "‘Yaralı gözlerle bakmak istemedim hayata... Ve Afra bir köprü olsun istedim’",
      "snippet": "Birçoğumuz onu Mustafa Sandal’ın ‘Adı İntikamdı’ şarkısına yaptığı cover’la tanıdı. Ne kadar güzel bir sesi ve yorumu olduğundan bahsedildi. Şimdi ilk albümü ‘Araf’la karşımızda. Afra albümde Elif’in çocukluğundan başlayarak acısıyla, sevinçleriyle hikâyesini dile getiriyor. Elif kim mi? Yanıtı söyl",
-     "published": "2026-12-06T04:00:00.000Z"
+     "published": "2026-12-06T04:00:00.000Z",
+     "titleFa": "«نمی‌خواستم با چشم‌های زخمی به زندگی نگاه کنم... و خواستم آفرا پلی باشد»"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1428329a7be0d9c9fa76fd.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1428329a7be0d9c9fa76fd.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true,
+   "titleFa": "انتشار اولین آلبوم الیف با نام «آراف»",
+   "summaryFa": "الیف که با بازخوانی آهنگ مصطفی صندل شناخته شده بود، اکنون اولین آلبوم خود به نام «آراف» را منتشر کرده است.",
+   "bodyFa": [
+    "بسیاری از مخاطبان، الیف را با بازخوانی ترانه «Adı İntikamdı» اثر مصطفی صندل شناختند و از صدای زیبا و کیفیت اجرای او یاد کردند. اکنون این هنرمند با اولین آلبوم خود به نام «آraf» (آراف) به عرصه موسیقی بازگشته است.",
+    "در این آلبوم جدید، الیف داستان زندگی شخصیتی به نام الیف را از دوران کودکی، همراه با تمامی دردها و شادی‌هایش روایت می‌کند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "42cb8e28bacc",
@@ -4457,7 +4964,7 @@
    "video": null,
    "published": "2026-12-05T19:03:33.000Z",
    "scope": "general",
-   "kind": "media",
+   "kind": "official",
    "entities": {
     "series": [],
     "people": [],
@@ -4470,7 +4977,8 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/kizi-yazin-son-hali-paylasti-gizem-karacadan-duygusal-sozler-7715000",
      "title": "Kızı Yaz'ın son halini paylaştı! Gizem Karaca'dan duygusal sözler",
      "snippet": "Uzun süredir ekranlardan uzak kalan oyuncu Gizem Karaca, şu sıralar anneliğin tadını çıkarıyor. Sosyal medya paylaşımlarıyla adından söz ettiren Karaca, minik kızı Leyla Yaz'ın son halini duygusal sözlerle sevenlerinin beğenisine sundu.",
-     "published": "2026-12-05T19:03:33.000Z"
+     "published": "2026-12-05T19:03:33.000Z",
+     "titleFa": "عکس جدید دخترش یاز را به اشتراک گذاشت! جملات احساسی از گیزم کاراجا"
     }
    ],
    "images": [
@@ -4481,7 +4989,15 @@
     "https://static.milliyet.com.tr/images/common/_youtube.svg",
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "تصویر جدید دختر گیزم کاراجا و نوشته احساسی این بازیگر",
+   "summaryFa": "گیزم کاراجا که مدتی است از تلویزیون دور است، عکس جدیدی از دخترش لیلا یاز را با جملاتی احساسی در فضای مجازی به اشتراک گذاشت.",
+   "bodyFa": [
+    "بازیگر شناخته‌شده، گیزم کاراجا، که مدتی است در پروژه‌های تلویزیونی حضور ندارد، این روزها دوران مادری خود را سپری می‌کند.",
+    "او که همواره با پست‌های خود در شبکه‌های اجتماعی مورد توجه قرار می‌گیرد، اخیراً تصویری جدید از دختر کوچک خود، لیلا یاز، را همراه با جملاتی احساسی برای هوادارانش منتشر کرد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "5ac5b8b00446",
@@ -4605,7 +5121,16 @@
      "snippet": "Bir sanatçının üretim pratiğinin müze koleksiyonuna dahil edilmesi, yalnızca kişisel kariyerinde önemli bir eşik değil, aynı zamanda çağdaş sanat tarihindeki yerinin kurumsal hafızaya kaydedilmesi anlamına... Devamı için tıklayınız",
      "published": "2026-12-05T15:52:14.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/2ba7ec/0/0/0/0/481/286?u=https://isbh.tmgrup.com.tr/sbh/2026/12/05/cagatay-odabasin-25-yillik-sanat-yolculugu-devlet-koleksiyonunda-1796485875296.jpeg",
+    "https://iasbh.tmgrup.com.tr/ae82e0/1200/675/0/0/481/286?u=https://isbh.tmgrup.com.tr/sbh/2026/12/05/cagatay-odabasin-25-yillik-sanat-yolculugu-devlet-koleksiyonunda-1796485875296.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/2026/04/04/1775286965973.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v3/i/halkbank-ureten-turkiye.png?v=26816",
+    "https://isbh.tmgrup.com.tr/sbh/site/v3/i/ztk-1.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v3/i/ztk-2.png"
+   ],
+   "mediaDone": true
   },
   {
    "id": "2ee47d268571",
