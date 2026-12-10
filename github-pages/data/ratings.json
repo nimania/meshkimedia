@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:50:59.519Z",
+  "updatedAt": "2026-12-10T19:46:27.828Z",
   "metric": "Rating %",
   "windowDays": 120,
   "source": {
@@ -27,6 +27,233 @@
     }
   },
   "days": [
+    {
+      "date": "09.12.2026",
+      "weekday": "",
+      "hasNumbers": {
+        "total": true,
+        "ab": true,
+        "abc1": true
+      },
+      "categories": {
+        "total": [
+          {
+            "rank": 1,
+            "program": "LASK-FENERBAHCE UEFA SAMPIYONLAR LIGI KARSILASMASI",
+            "network": "TRT 1",
+            "rating": 11.37,
+            "share": 38.39
+          },
+          {
+            "rank": 2,
+            "program": "YERALTI",
+            "network": "NOW",
+            "rating": 10.3,
+            "share": 25.65
+          },
+          {
+            "rank": 3,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 6.33,
+            "share": 23.82
+          },
+          {
+            "rank": 4,
+            "program": "YERALTI (OZET)",
+            "network": "NOW",
+            "rating": 6.18,
+            "share": 15.74
+          },
+          {
+            "rank": 5,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 5.91,
+            "share": 37.08
+          },
+          {
+            "rank": 6,
+            "program": "SEVDAN BIR ATES",
+            "network": "SHOW TV",
+            "rating": 5.58,
+            "share": 14.34
+          },
+          {
+            "rank": 7,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 5.07,
+            "share": 14.68
+          },
+          {
+            "rank": 8,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 3.85,
+            "share": 11.24
+          },
+          {
+            "rank": 9,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 3.41,
+            "share": 9.97
+          },
+          {
+            "rank": 10,
+            "program": "SEVDAN BIR ATES (OZET)",
+            "network": "SHOW TV",
+            "rating": 3.39,
+            "share": 8.68
+          }
+        ],
+        "ab": [
+          {
+            "rank": 1,
+            "program": "LASK-FENERBAHCE UEFA SAMPIYONLAR LIGI KARSILASMASI",
+            "network": "TRT 1",
+            "rating": 12.74,
+            "share": 46.13
+          },
+          {
+            "rank": 2,
+            "program": "YERALTI",
+            "network": "NOW",
+            "rating": 7.76,
+            "share": 22.07
+          },
+          {
+            "rank": 3,
+            "program": "YERALTI (OZET)",
+            "network": "NOW",
+            "rating": 4.42,
+            "share": 13.27
+          },
+          {
+            "rank": 4,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 4.4,
+            "share": 35.54
+          },
+          {
+            "rank": 5,
+            "program": "SEVDAN BIR ATES",
+            "network": "SHOW TV",
+            "rating": 4.07,
+            "share": 11.85
+          },
+          {
+            "rank": 6,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.04,
+            "share": 14.88
+          },
+          {
+            "rank": 7,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 3.54,
+            "share": 18.93
+          },
+          {
+            "rank": 8,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 2.67,
+            "share": 10.07
+          },
+          {
+            "rank": 9,
+            "program": "HUKUMET KADIN (T.S)",
+            "network": "TRT 1",
+            "rating": 2.52,
+            "share": 7.26
+          },
+          {
+            "rank": 10,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 2.44,
+            "share": 7.26
+          }
+        ],
+        "abc1": [
+          {
+            "rank": 1,
+            "program": "LASK-FENERBAHCE UEFA SAMPIYONLAR LIGI KARSILASMASI",
+            "network": "TRT 1",
+            "rating": 13.4,
+            "share": 42.82
+          },
+          {
+            "rank": 2,
+            "program": "YERALTI",
+            "network": "NOW",
+            "rating": 10.74,
+            "share": 26.35
+          },
+          {
+            "rank": 3,
+            "program": "YERALTI (OZET)",
+            "network": "NOW",
+            "rating": 5.9,
+            "share": 15.43
+          },
+          {
+            "rank": 4,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 5.38,
+            "share": 36.46
+          },
+          {
+            "rank": 5,
+            "program": "SEVDAN BIR ATES",
+            "network": "SHOW TV",
+            "rating": 5.25,
+            "share": 13.21
+          },
+          {
+            "rank": 6,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 5.01,
+            "share": 15.6
+          },
+          {
+            "rank": 7,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 4.81,
+            "share": 20.86
+          },
+          {
+            "rank": 8,
+            "program": "SEVDAN BIR ATES (OZET)",
+            "network": "SHOW TV",
+            "rating": 3.18,
+            "share": 8.42
+          },
+          {
+            "rank": 9,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 3.01,
+            "share": 9.54
+          },
+          {
+            "rank": 10,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 2.99,
+            "share": 9.47
+          }
+        ]
+      }
+    },
     {
       "date": "08.12.2026",
       "weekday": "",
