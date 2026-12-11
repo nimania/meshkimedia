@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T14:24:39.413904+00:00",
+  "generatedAt": "2026-12-11T09:12:15.740665+00:00",
   "mode": "discovery-only-no-auto-publication",
   "firstPriority": "tuzlu-kahve",
   "totalExistingOriginalEpisodes": 81,
   "processedThisRun": [
-    "sevdan-bir-ates:5",
-    "tuzlu-kahve:1",
-    "tuzlu-kahve:2",
-    "tuzlu-kahve:3"
+    "sevdigim-sensin:1",
+    "tuzlu-kahve:4",
+    "tuzlu-kahve:5",
+    "tuzlu-kahve:6"
   ],
   "episodes": [
     {
@@ -112,7 +112,7 @@
       "seriesSlug": "tuzlu-kahve",
       "seriesTitle": "قهوهٔ شور",
       "originalEpisode": 4,
-      "checkedAt": "2026-11-28T07:42:12.660730+00:00",
+      "checkedAt": "2026-12-11T09:12:15.740665+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -144,7 +144,7 @@
       "seriesSlug": "tuzlu-kahve",
       "seriesTitle": "قهوهٔ شور",
       "originalEpisode": 5,
-      "checkedAt": "2026-11-28T07:42:12.660730+00:00",
+      "checkedAt": "2026-12-11T09:12:15.740665+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -176,7 +176,7 @@
       "seriesSlug": "tuzlu-kahve",
       "seriesTitle": "قهوهٔ شور",
       "originalEpisode": 6,
-      "checkedAt": "2026-11-28T07:42:12.660730+00:00",
+      "checkedAt": "2026-12-11T09:12:15.740665+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -2384,7 +2384,7 @@
       "seriesSlug": "sevdigim-sensin",
       "seriesTitle": "تو همانی که دوستش دارم",
       "originalEpisode": 1,
-      "checkedAt": "2026-11-27T21:12:44.114646+00:00",
+      "checkedAt": "2026-12-11T09:12:15.740665+00:00",
       "languagesToTry": [
         "tr",
         "fa",
