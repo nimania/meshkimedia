@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:46:27.828Z",
+  "updatedAt": "2026-12-11T10:18:35.931Z",
   "metric": "Rating %",
   "windowDays": 120,
   "source": {
@@ -27,6 +27,233 @@
     }
   },
   "days": [
+    {
+      "date": "10.12.2026",
+      "weekday": "",
+      "hasNumbers": {
+        "total": true,
+        "ab": true,
+        "abc1": true
+      },
+      "categories": {
+        "total": [
+          {
+            "rank": 1,
+            "program": "BAYER LEVERKUSEN-BESIKTAS UEFA AVRUPA LIGI KARSILASMASI",
+            "network": "TRT 1",
+            "rating": 8.58,
+            "share": 35.41
+          },
+          {
+            "rank": 2,
+            "program": "TRABZONSPOR-JABLONEC UEFA AVRUPA KONFERANS LIGI KARSILASMASI",
+            "network": "TRT 1",
+            "rating": 8.28,
+            "share": 21.45
+          },
+          {
+            "rank": 3,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 6.6,
+            "share": 25.46
+          },
+          {
+            "rank": 4,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 5.66,
+            "share": 37.86
+          },
+          {
+            "rank": 5,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 4.5,
+            "share": 13.73
+          },
+          {
+            "rank": 6,
+            "program": "UEFA AVRUPA KONFERANS LIGI MAC OZEL",
+            "network": "TRT 1",
+            "rating": 4.49,
+            "share": 12.77
+          },
+          {
+            "rank": 7,
+            "program": "SEVDIGIM SENSIN",
+            "network": "STAR TV",
+            "rating": 4.28,
+            "share": 11.78
+          },
+          {
+            "rank": 8,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.19,
+            "share": 12.7
+          },
+          {
+            "rank": 9,
+            "program": "GUNESIN DOGDUGU YER",
+            "network": "ATV",
+            "rating": 4.11,
+            "share": 11.33
+          },
+          {
+            "rank": 10,
+            "program": "GUNESIN DOGDUGU YER (OZET)",
+            "network": "ATV",
+            "rating": 3.09,
+            "share": 8.47
+          }
+        ],
+        "ab": [
+          {
+            "rank": 1,
+            "program": "BAYER LEVERKUSEN-BESIKTAS UEFA AVRUPA LIGI KARSILASMASI",
+            "network": "TRT 1",
+            "rating": 9.87,
+            "share": 44.77
+          },
+          {
+            "rank": 2,
+            "program": "TRABZONSPOR-JABLONEC UEFA AVRUPA KONFERANS LIGI KARSILASMASI",
+            "network": "TRT 1",
+            "rating": 9.35,
+            "share": 27.01
+          },
+          {
+            "rank": 3,
+            "program": "UEFA AVRUPA KONFERANS LIGI MAC OZEL",
+            "network": "TRT 1",
+            "rating": 5.88,
+            "share": 19.31
+          },
+          {
+            "rank": 4,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 3.79,
+            "share": 34.52
+          },
+          {
+            "rank": 5,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 3.63,
+            "share": 18.55
+          },
+          {
+            "rank": 6,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 3.47,
+            "share": 13
+          },
+          {
+            "rank": 7,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 3.02,
+            "share": 11.46
+          },
+          {
+            "rank": 8,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3,
+            "share": 8.8
+          },
+          {
+            "rank": 9,
+            "program": "GUNESIN DOGDUGU YER",
+            "network": "ATV",
+            "rating": 2.88,
+            "share": 8.9
+          },
+          {
+            "rank": 10,
+            "program": "GUNESIN DOGDUGU YER (OZET)",
+            "network": "ATV",
+            "rating": 2.26,
+            "share": 7.16
+          }
+        ],
+        "abc1": [
+          {
+            "rank": 1,
+            "program": "BAYER LEVERKUSEN-BESIKTAS UEFA AVRUPA LIGI KARSILASMASI",
+            "network": "TRT 1",
+            "rating": 9.48,
+            "share": 38.2
+          },
+          {
+            "rank": 2,
+            "program": "TRABZONSPOR-JABLONEC UEFA AVRUPA KONFERANS LIGI KARSILASMASI",
+            "network": "TRT 1",
+            "rating": 8.64,
+            "share": 22.87
+          },
+          {
+            "rank": 3,
+            "program": "UEFA AVRUPA KONFERANS LIGI MAC OZEL",
+            "network": "TRT 1",
+            "rating": 5.4,
+            "share": 15.68
+          },
+          {
+            "rank": 4,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 5.23,
+            "share": 23.22
+          },
+          {
+            "rank": 5,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 5,
+            "share": 36.76
+          },
+          {
+            "rank": 6,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 3.93,
+            "share": 12.91
+          },
+          {
+            "rank": 7,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 3.93,
+            "share": 13
+          },
+          {
+            "rank": 8,
+            "program": "GUNESIN DOGDUGU YER",
+            "network": "ATV",
+            "rating": 3.45,
+            "share": 9.66
+          },
+          {
+            "rank": 9,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.38,
+            "share": 9.05
+          },
+          {
+            "rank": 10,
+            "program": "SEVDIGIM SENSIN",
+            "network": "STAR TV",
+            "rating": 3.29,
+            "share": 9.22
+          }
+        ]
+      }
+    },
     {
       "date": "09.12.2026",
       "weekday": "",
