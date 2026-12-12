@@ -357,7 +357,10 @@
     "editorial:dubbed-36:0",
     "slot:2026-12-11:0",
     "news:5f1e42f09d1f",
-    "pavaraghi:original-11"
+    "pavaraghi:original-11",
+    "engagement:quiz:actor:ozgur-berber",
+    "engagement-day:2026-12-12",
+    "slot:2026-12-12:3"
   ],
   "contentHashes": [
     "7452641fdade7a791eef4f0d",
@@ -538,7 +541,7 @@
     "actor:selen-domac": "2026-11-28",
     "actor:melisa-berberoglu": "2026-12-02",
     "actor:tugay-erdogan": "2026-12-05",
-    "actor:ozgur-berber": "2026-10-31",
+    "actor:ozgur-berber": "2026-12-12",
     "poll:kadir": "2026-11-02",
     "episode:3": "2026-11-13",
     "episode:4": "2026-11-14",
@@ -566,7 +569,7 @@
     "episode:18": "2026-12-08",
     "episode:19": "2026-12-09"
   },
-  "updated": "2026-12-12T04:22:37.147Z",
+  "updated": "2026-12-12T20:05:37.650Z",
   "youtubeSources": {},
   "engagementReceipts": {
     "engagement:quiz:actor:ayca-aysin-turan": {
@@ -736,6 +739,13 @@
       "url": "https://t.me/ehtemalaneshgheh/180",
       "poll_id": "5810187691664345803",
       "date": "2026-12-05"
+    },
+    "engagement:quiz:actor:ozgur-berber": {
+      "channel": "@ehtemalaneshgheh",
+      "message_id": 201,
+      "url": "https://t.me/ehtemalaneshgheh/201",
+      "poll_id": "5832570527180392598",
+      "date": "2026-12-12"
     }
   }
 }
