@@ -1,6 +1,768 @@
 {
- "updated": "2026-12-11T10:18:37.884Z",
+ "updated": "2026-12-12T00:14:51.444Z",
  "items": [
+  {
+   "id": "275b00cb70d9",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/hadisenin-beyaz-kurku-olay-oldu-pozlariyla-instagrami-salladi-7719993",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Hadise'nin beyaz kürkü olay oldu! Pozlarıyla Instagram'ı salladı",
+   "snippet": "Son dönemin popüler isimlerinden Hadise, paylaşımlarıyla adından söz ettirmeye devam ediyor. Ünlü şarkıcının kürklü pozları beğeni yağmuruna tutuldu.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1c46c7b569aad4af8c05fd.jpg",
+   "video": null,
+   "published": "2026-12-11T19:01:27.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/hadisenin-beyaz-kurku-olay-oldu-pozlariyla-instagrami-salladi-7719993",
+     "title": "Hadise'nin beyaz kürkü olay oldu! Pozlarıyla Instagram'ı salladı",
+     "snippet": "Son dönemin popüler isimlerinden Hadise, paylaşımlarıyla adından söz ettirmeye devam ediyor. Ünlü şarkıcının kürklü pozları beğeni yağmuruna tutuldu.",
+     "published": "2026-12-11T19:01:27.000Z",
+     "titleFa": "پالتوی سفید هادیسه جنجال‌ساز شد! او با عکس‌هایش اینستاگرام را تکان داد"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b1c46c7b569aad4af8c05fd.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b1c46c7b569aad4af8c05fd.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "پست اینستاگرامی جدید هادیسه با پالتوی سفید",
+   "summaryFa": "هادیسه، خواننده مشهور، با انتشار تصاویری با پالتوی خز سفید در صفحه اینستاگرام خود توجه مخاطبان را جلب کرد. این تصاویر با استقبال و پسند فراوانی از سوی کاربران روبه‌رو شد.",
+   "bodyFa": [
+    "هادیسه، یکی از چهره‌های محبوب و پرمخاطب این روزها، همچنان با انتشار تصاویر و پست‌های جدید در صفحه شخصی خود در اینستاگرام جلب توجه می‌کند.",
+    "او اخیراً عکس‌هایی با پالتوی خز سفید به اشتراک گذاشته است که این تصاویر به سرعت با استقبال و پسند فراوان هوادارانش در فضای مجازی مواجه شد."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "065300345055",
+   "url": "https://www.haberturk.com/magazin/foto/hande-subasi-ve-yigit-karakoc-roma-da-evlendi-3934310",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "Ünlü oyuncu evlendi",
+   "snippet": "Ünlü oyuncu Hande Subaşı ile iş insanı Yiğit Karakoç, ailelerinin ve yakın dostlarının katıldığı törenle Roma’da dünyaevine girdi",
+   "image": "https://im.haberturk.com/l/2026/12/11/ver1797009693/3934310/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-11T18:57:23.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/foto/hande-subasi-ve-yigit-karakoc-roma-da-evlendi-3934310",
+     "title": "Ünlü oyuncu evlendi",
+     "snippet": "Ünlü oyuncu Hande Subaşı ile iş insanı Yiğit Karakoç, ailelerinin ve yakın dostlarının katıldığı törenle Roma’da dünyaevine girdi",
+     "published": "2026-12-11T18:57:23.000Z",
+     "titleFa": "بازیگر مشهور ازدواج کرد"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "ازp ازدواج هande سubaşı با yiğit karakoç در رم",
+   "summaryFa": "هانده سوباشی، بازیگر سرشناس و برنده مسابقه میس ترکیه ۲۰۰۵، با ییغیت کاراکوچ، فعال حوزه کسب‌وکار، در شهر رم ازدواج کرد. این زوج پس از مراسم در رم، برای ماه عسل راهی توسکانی خواهند شد.",
+   "bodyFa": [
+    "هانده سوباشی، بازیگر مشهور و برنده جایزه اول میس ترکیه در سال ۲۰۰۵، رابطه خود با ییغیت کاراکوچ، چهره تجاری، را رسمی کرد. این زوج طی مراسمی در شهر رم ایتالیا و با حضور خانواده‌ها و دوستان نزدیک خود پیمان زناشویی بستند.",
+    "تصاویر و لحظات شادی این مراسم توسط مهمانان در شبکه‌های اجتماعی منتشر شد. طبق اطلاعات به دست آمده، آن‌ها پس از برگزاری جشن در رم، برنامه‌ریزی کرده‌اند تا برای تعطیلات کوتاه ماه عسل به منطقه توسکانی سفر کنند.",
+    "لازم به ذکر است که هانده سوباشی پیش‌تر در ماه اوت ۲۰۱۲ با جان تورسان ازدواج کرده بود که آن ازدواج نیز در مارس ۲۰۱۶ به جدایی توافقی ختم شده بود."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "b478173126f6",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/nilperi-sahinkayadan-ic-isitan-paylasim-cocuk-yaparim-diye-kazak-ormus-7719926",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Nilperi Şahinkaya'dan iç ısıtan paylaşım! 'Çocuk yaparım diye kazak örmüş'",
+   "snippet": "Dizilerin aranılan yüzlerinden oyuncu Nilperi Şahinkaya, 91 yaşındaki babaannesiyle yaptığı paylaşımla dikkat çekti. Ünlü isim, beğeni toplayan karesine ''Babaannem belki çocuk yaparım diye kazak örmüş'' notunu düştü.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1c29c4b569aad4af8c0528.jpg",
+   "video": null,
+   "published": "2026-12-11T16:51:10.000Z",
+   "scope": "dizi",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/nilperi-sahinkayadan-ic-isitan-paylasim-cocuk-yaparim-diye-kazak-ormus-7719926",
+     "title": "Nilperi Şahinkaya'dan iç ısıtan paylaşım! 'Çocuk yaparım diye kazak örmüş'",
+     "snippet": "Dizilerin aranılan yüzlerinden oyuncu Nilperi Şahinkaya, 91 yaşındaki babaannesiyle yaptığı paylaşımla dikkat çekti. Ünlü isim, beğeni toplayan karesine ''Babaannem belki çocuk yaparım diye kazak örmüş'' notunu düştü.",
+     "published": "2026-12-11T16:51:10.000Z",
+     "titleFa": "پست صمیمی نیلپری شاهین‌کایا؛ 'شاید بچه‌دار شوم برایم ژاکت بافته است'"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b1c29c4b569aad4af8c0528.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b1c29c4b569aad4af8c0528.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "انتشار تصویری از نیلپری شاهین‌کایا در کنار مادربزرگ ۹۱ ساله‌اش",
+   "summaryFa": "نیلپری شاهین‌کایا با انتشار عکسی در کنار مادربزرگ ۹۱ ساله‌اش، توجه کاربران را جلب کرد. او اشاره کرد که مادربزرگش به امید بچه‌دار شدن او، ژاکتی بافته است.",
+   "bodyFa": [
+    "نیلپری شاهین‌کایا، بازیگر شناخته‌شده سریال‌های ترکیه‌ای، تصویری مشترک با مادربزرگ ۹۱ ساله خود در شبکه‌های اجتماعی به اشتراک گذاشت که با استقبال مخاطبان روبه‌رو شد.",
+    "او در توضیحات این عکس به شوخی و صمیمیت نوشت که مادربزرگش با این احتمال که او شاید در آینده بچه‌دار شود، برای فرزند احتمالی‌اش ژاکت بافته است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "e89c11fa277e",
+   "url": "https://www.milliyet.com.tr/magazin/daha-17ye-odul-yagmuru-suruyor-7719906",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Daha 17'ye ödül yağmuru sürüyor",
+   "snippet": "Törende \"Yılın Dizisi\" seçilen yapımın ödülünü yapımcı Efe İrvül ve Pastel Film Genel Yönetmeni Emre Kabakuşak öğrencilerin elinden aldı. Dizinin başrol oyuncuları Çağan Efe Ak \"Yılın Çıkış Yapan Erkek Oyuncusu\", Ceren Ayruk ise \"Yılın Çıkış Yapan Kadın Oyuncusu\" ödülüne layık görülürken; ikili aynı zamanda \"Yılın Dizi Çifti\" ödülünü de kucakladı. “HARİKA BİR ANLAMI VAR” Çağan Efe Ak ödülünü alırken duygularını, “Bu ödül benim için çok özel. Çünkü annemin üniversite yılları bu kampüste geçti. Ha",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1c2037b569aad4af8c04d0.jpg",
+   "video": null,
+   "published": "2026-12-11T16:20:56.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "daha-17"
+    ],
+    "people": [
+     "cagan-efe-ak",
+     "ceren-ayruk"
+    ],
+    "networks": [
+     "kanal-d"
+    ]
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/daha-17ye-odul-yagmuru-suruyor-7719906",
+     "title": "Daha 17'ye ödül yağmuru sürüyor",
+     "snippet": "Törende \"Yılın Dizisi\" seçilen yapımın ödülünü yapımcı Efe İrvül ve Pastel Film Genel Yönetmeni Emre Kabakuşak öğrencilerin elinden aldı. Dizinin başrol oyuncuları Çağan Efe Ak \"Yılın Çıkış Yapan Erkek Oyuncusu\", Ceren Ayruk ise \"Yılın Çıkış Yapan Kadın Oyuncusu\" ödülüne layık görülürken; ikili aynı",
+     "published": "2026-12-11T16:20:56.000Z",
+     "titleFa": "باران جوایز برای هنوز ۱۷ سالشه ادامه دارد"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b1c2037b569aad4af8c04d0.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b1c2037b569aad4af8c04d0.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "درخشش و ادامه موفقیت‌های سریال «هنوز ۱۷ سالشه» در کسب جوایز",
+   "summaryFa": "سریال «هنوز ۱۷ سالشه» در جوایز دانشجویی دانشگاه کادیر هاس عنوان سریال سال را به دست آورد. بازیگران نقش اصلی این اثر نیز موفق به کسب جوایز بازیگران نوظهور سال شدند.",
+   "bodyFa": [
+    "سریال تلویزیونی «هنوز ۱۷ سالشه» که از شبکه کانال دی پخش می‌شود، در مراسم جوایز «مدیا آل» دانشگاه کادیر هاس به عنوان «سریال سال» انتخاب شد. در این برنامه، افه ایروول، تهیه‌کننده مجموعه، به همراه امره کاباکوشاک، مدیر کل پاستل فیلم، جایزه این بخش را از دانشجویان تحویل گرفتند.",
+    "در بخش بازیگری نیز بازیگران نقش اصلی این سریال مورد تقدیر قرار گرفتند؛ چاغان افه آک موفق شد جایزه «بازیگر مرد نوظهور سال» را از آن خود کند و جرن آیروک نیز جایزه «بازیگر زن نوظهور سال» را کسب کرد."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "ccae72d39438",
+   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/hande-unsal-ta-kendisi-evde-seyit-onbasi-gibiyim-43410856",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Hande Ünsal Ta Kendisi || Evde Seyit Onbaşı gibiyim",
+   "snippet": "Türk pop müziğinin yeni nesil en başarılı söz yazarı, bestecilerinden ve yorumcularından Hande Ünsal, arka arkaya yayınladığı hit şarkılarına bir yenisini daha ekledi. Hande Ünsal, yeni şarkısı “Amman Aman” ile yine adından söz ettiriyor. Niran Ünsal gibi tanınmış bir sanatçının kızı olmanın getirdiği beklentilere rağmen Hande Ünsal, kendi müzikal kimliğini oluşturmayı başardı. Yalnızca yorumculuğuyla değil, söz yazarlığı ve besteciliğiyle de Türk pop müziğinde kendine özgü bir yer edindi. İşte ",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1c0e4d2e3f29d06ac17809.jpg",
+   "video": null,
+   "published": "2026-12-11T14:54:23.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/hande-unsal-ta-kendisi-evde-seyit-onbasi-gibiyim-43410856",
+     "title": "Hande Ünsal Ta Kendisi || Evde Seyit Onbaşı gibiyim",
+     "snippet": "Türk pop müziğinin yeni nesil en başarılı söz yazarı, bestecilerinden ve yorumcularından Hande Ünsal, arka arkaya yayınladığı hit şarkılarına bir yenisini daha ekledi. Hande Ünsal, yeni şarkısı “Amman Aman” ile yine adından söz ettiriyor. Niran Ünsal gibi tanınmış bir sanatçının kızı olmanın getirdi",
+     "published": "2026-12-11T14:54:23.000Z",
+     "titleFa": "هانده اونصال همان است که هست || در خانه مانند سید اون‌باشی هستم"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1c0e4d2e3f29d06ac17809.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1c0e4d2e3f29d06ac17809.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
+   ],
+   "videos": [
+    {
+     "provider": "youtube",
+     "id": "-sul0Cgdzgg"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "انتشار آهنگ جدید هانده اونصال به نام «آمان آمان»",
+   "summaryFa": "هانده اونصال، خواننده و آهنگساز موسیقی پاپ ترکیه، با انتشار قطعه جدید خود به نام «آمان آمان» دوباره توجه مخاطبان را به خود جلب کرد.",
+   "bodyFa": [
+    "هانده اونصال، که به عنوان یکی از موفق‌ترین ترانه‌سراها، آهنگسازان و خوانندگان نسل جدید موسیقی پاپ ترکیه شناخته می‌شود، اثر هیت جدیدی را به کارنامه هنری خود اضافه کرده است.",
+    "این هنرمند که دختر خواننده معروف، نیران اونصال است، این بار با آهنگ جدید خود با عنوان «آمان آمان» مطرح شده و نامش در رسانه‌ها بر سر زبان‌ها افتاده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "b6ffae5c8765",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/masterchefte-konuk-juri-krizi-eyyup-canin-sozleri-mehmet-sefi-sinirlendirdi-7719805",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "MasterChef'te konuk jüri krizi! Eyyüp Can'ın sözleri Mehmet Şef'i sinirlendirdi",
+   "snippet": "MasterChef Türkiye'nin yeni bölüm fragmanına Eyyüp Can'ın konuk jüri tepkisi damga vurdu. Konuk jürilerin yer aldığı oyunlarda yemek yapmayacağını açıklayan yarışmacıya Mehmet Şef sert tepki gösterdi.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1c06f5593a0c3b3e4939c4.jpg",
+   "video": null,
+   "published": "2026-12-11T14:24:11.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "masterchef-turkiye"
+    ],
+    "people": [],
+    "networks": [
+     "tv8"
+    ]
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/masterchefte-konuk-juri-krizi-eyyup-canin-sozleri-mehmet-sefi-sinirlendirdi-7719805",
+     "title": "MasterChef'te konuk jüri krizi! Eyyüp Can'ın sözleri Mehmet Şef'i sinirlendirdi",
+     "snippet": "MasterChef Türkiye'nin yeni bölüm fragmanına Eyyüp Can'ın konuk jüri tepkisi damga vurdu. Konuk jürilerin yer aldığı oyunlarda yemek yapmayacağını açıklayan yarışmacıya Mehmet Şef sert tepki gösterdi.",
+     "published": "2026-12-11T14:24:11.000Z",
+     "titleFa": "بحران داور مهمان در مسترشف! سخنان ایوب جان، مهمت شف را عصبانی کرد"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b1c06f5593a0c3b3e4939c4.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b1c06f5593a0c3b3e4939c4.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "بحران داور مهمان در مسترشف ترکیه و عصبانیت مهمت شف از سخنان ایوب جان",
+   "summaryFa": "در تیزر قسمت جدید مسترشف ترکیه، اعلام ایوب جان مبنی بر آشپزی نکردن در حضور داوران مهمان، خشم و واکنش تند مهمت شف را به همراه داشت.",
+   "bodyFa": [
+    "تیزر تبلیغاتی قسمت جدید برنامه «مسترشف ترکیه» از بروز تنش میان یکی از شرکت‌کنندگان و هیئت داوران خبر می‌دهد. در این ویدیو، اظهارات ایوب جان در اعتراض به حضور داوران مهمان توجه‌ها را به خود جلب کرده است.",
+    "این مسابقه‌دهنده اعلام کرده است در بازی‌ها و مراحلی که داوران مهمان حضور دارند حاضر به آشپزی نخواهد بود. این اظهارنظر با واکنش شدید و تند مهمت شف مواجه شده و فضای پرتنشی را در استودیو ایجاد کرده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "d227018c8fd7",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/survivor-berna-keklikler-evleniyor-fenomen-sevgilisinin-teklifine-evet-dedi-7719776",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Survivor Berna Keklikler evleniyor! Fenomen sevgilisinin teklifine 'evet' dedi",
+   "snippet": "Survivor'da sevgilisine duyduğu özlemi \"Ben ilk defa aşık oldum\" sözleriyle anlatan Berna Keklikler, yaklaşık beş yıldır birlikte olduğu Arubalı fenomen Gil Croes'ten evlilik teklifi aldı. Ünlü çift, mutluluklarını romantik karelerle duyurdu.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1bfe83593a0c3b3e49397c.jpg",
+   "video": null,
+   "published": "2026-12-11T13:47:12.000Z",
+   "scope": "general",
+   "kind": "official",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/survivor-berna-keklikler-evleniyor-fenomen-sevgilisinin-teklifine-evet-dedi-7719776",
+     "title": "Survivor Berna Keklikler evleniyor! Fenomen sevgilisinin teklifine 'evet' dedi",
+     "snippet": "Survivor'da sevgilisine duyduğu özlemi \"Ben ilk defa aşık oldum\" sözleriyle anlatan Berna Keklikler, yaklaşık beş yıldır birlikte olduğu Arubalı fenomen Gil Croes'ten evlilik teklifi aldı. Ünlü çift, mutluluklarını romantik karelerle duyurdu.",
+     "published": "2026-12-11T13:47:12.000Z",
+     "titleFa": "برنا ککلیکلر از سوروایور ازدواج می‌کند! او به پیشنهاد دوست‌پسر چهره‌اش «بله» گفت"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b1bfe83593a0c3b3e49397c.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b1bfe83593a0c3b3e49397c.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "برنا ککلیکلر، چهره مسابقه سوروایور، با پیشنهاد ازدواج گیل کروس موافقت کرد",
+   "summaryFa": "برنا ککلیکلر به پیشنهاد ازدواج دوست‌پسر خود، گیل کروس، پاسخ مثبت داد. این زوج که حدود پنج سال است با هم هستند، خوشحالی خود را با انتشار عکس‌های رمانتیک اعلام کردند.",
+   "bodyFa": [
+    "برنا ککلیکلر، از شرکت‌کنندگان مطرح مسابقه «سوروایور»، پیشنهاد ازدواج گیل کروس، چهره سرشناس اهل آروبا را پذیرفت و به آن پاسخ مثبت داد. این زوج حدود پنج سال است که با یکدیگر رابطه عاطفی دارند.",
+    "ککلیکلر پیش از این در طول حضورش در سوروایور با ابراز دلتنگی برای پارتنرش عنوان کرده بود که برای نخستین بار در زندگی‌اش عاشق شده است. این زوج سرشناس با انتشار تصاویر رمانتیک مشترک، خبر تصمیم خود برای ازدواج را رسماً با مخاطبان به اشتراک گذاشتند."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "543a68879edc",
+   "url": "https://www.hurriyet.com.tr/kelebek/magazin/sinemanin-yildizlari-artik-tvde-para-basiyor-bir-diziden-bolum-basina-milyonlar-kazanan-insan-emekli-olur-mu-hic-43410713",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Sinemanın yıldızları artık TV'de para basıyor... Bir diziden bölüm başına milyonlar kazanan insan emekli olur mu hiç!",
+   "snippet": "Onlar sadece sinema perdesinde değil TV ekranında da hayranlarıyla buluşan yıldızlar...",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1bfe6e9a08a601f67d1a25.jpg",
+   "video": null,
+   "published": "2026-12-11T13:43:00.000Z",
+   "scope": "dizi",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/magazin/sinemanin-yildizlari-artik-tvde-para-basiyor-bir-diziden-bolum-basina-milyonlar-kazanan-insan-emekli-olur-mu-hic-43410713",
+     "title": "Sinemanın yıldızları artık TV'de para basıyor... Bir diziden bölüm başına milyonlar kazanan insan emekli olur mu hiç!",
+     "snippet": "Onlar sadece sinema perdesinde değil TV ekranında da hayranlarıyla buluşan yıldızlar...",
+     "published": "2026-12-11T13:43:00.000Z",
+     "titleFa": "ستارگان سینما اکنون در تلویزیون کسب درآمد می‌کنند... آیا کسی که از هر قسمت یک سریال میلیون‌ها کسب می‌کند هرگز بازنشسته می‌شود!"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1bfe6e9a08a601f67d1a25.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1bfe6e9a08a601f67d1a25.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
+   ],
+   "mediaDone": true,
+   "titleFa": "ستارگان سینما اکنون در تلویزیون درآمد هنگفتی کسب می‌کنند",
+   "summaryFa": "ستارگان سینما علاوه بر پرده سینما، در صفحه تلویزیون نیز با طرفداران خود دیدار می‌کنند. دریافت دستمزدهای میلیونی برای هر قسمت از سریال‌ها درآمد بالایی برای آن‌ها به همراه دارد.",
+   "bodyFa": [
+    "بازیگران برجسته سینما این روزها علاوه بر پرده سینما، در پرده تلویزیون نیز با علاقه‌مندان و طرفداران خود ملاقات می‌کنند.",
+    "بر اساس اطلاعات منتشرشده، این ستارگان با حضور در سریال‌های تلویزیونی، برای هر قسمت درآمدهای میلیونی کسب کرده و سود بالایی به دست می‌آورند."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "db3e1efbacf9",
+   "url": "https://www.hurriyet.com.tr/kelebek/magazin/sekizinci-cocugunu-73-yasinda-kucagina-almisti-onunla-birlikte-bir-yil-daha-gecti-iyi-ki-dogdun-sampiyon-43409125",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Sekizinci çocuğunu 73 yaşında kucağına almıştı... Onunla birlikte bir yıl daha geçti: İyi ki doğdun şampiyon!",
+   "snippet": "Ünlüler arasında çok sayıda çocuk sahibi olmak üstelik bunun bir bölümünü de belli bir yaşın üzerinde yapmak artık sıradan bir olay.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1be4bd9a08a601f67d1946.jpg",
+   "video": null,
+   "published": "2026-12-11T12:52:00.000Z",
+   "scope": "dizi",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/magazin/sekizinci-cocugunu-73-yasinda-kucagina-almisti-onunla-birlikte-bir-yil-daha-gecti-iyi-ki-dogdun-sampiyon-43409125",
+     "title": "Sekizinci çocuğunu 73 yaşında kucağına almıştı... Onunla birlikte bir yıl daha geçti: İyi ki doğdun şampiyon!",
+     "snippet": "Ünlüler arasında çok sayıda çocuk sahibi olmak üstelik bunun bir bölümünü de belli bir yaşın üzerinde yapmak artık sıradan bir olay.",
+     "published": "2026-12-11T12:52:00.000Z",
+     "titleFa": "Sekizinci çocuğunu 73 yaşında kucağına almıştı... Onunla birlikte bir yıl daha geçti: İyi ki doğdun şampiyon!"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1be4bd9a08a601f67d1946.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1be4bd9a08a601f67d1946.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
+   ],
+   "mediaDone": true,
+   "titleFa": "گرفتن هشتمین فرزند در ۷۳ سالگی و گذشت یک سال دیگر",
+   "summaryFa": "چهره‌های مشهور گاهی در سنین بالاتر صاحب فرزند می‌شوند که این موضوع در میان آن‌ها عادی شده است.",
+   "bodyFa": [
+    "در میان افراد مشهور، داشتن فرزندان متعدد و حتی تجربه‌ آن در سنین بالاتر، امروزه به رویدادی عادی تبدیل شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "1cd0739a6552",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/melike-sahinden-oglu-ali-robin-ile-istanbul-pozu-7719741",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Melike Şahin'den oğlu Ali Robin ile İstanbul pozu",
+   "snippet": "Ekim ayında ilk kez anne olmanın mutluluğunu yaşayan şarkıcı Melike Şahin, oğlu Ali Robin ile yeni bir kare paylaştı. Boğaz Köprüsü'nü arkasına alan ünlü şarkıcı, oğluyla İstanbul hatırası pozu verdi.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1beed8593a0c3b3e49390c.jpg",
+   "video": null,
+   "published": "2026-12-11T12:39:26.000Z",
+   "scope": "general",
+   "kind": "official",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/melike-sahinden-oglu-ali-robin-ile-istanbul-pozu-7719741",
+     "title": "Melike Şahin'den oğlu Ali Robin ile İstanbul pozu",
+     "snippet": "Ekim ayında ilk kez anne olmanın mutluluğunu yaşayan şarkıcı Melike Şahin, oğlu Ali Robin ile yeni bir kare paylaştı. Boğaz Köprüsü'nü arkasına alan ünlü şarkıcı, oğluyla İstanbul hatırası pozu verdi.",
+     "published": "2026-12-11T12:39:26.000Z",
+     "titleFa": "پز ملike شاهین با پسرش علی رابین در استانبول"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b1beed8593a0c3b3e49390c.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b1beed8593a0c3b3e49390c.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "تصویر جدید ملike شاهین با پسرش علی رابین در استانبول",
+   "summaryFa": "ملike شاهین، خواننده‌ای که در ماه اکتبر برای اولین بار مادر شد، عکس جدیدی از خود در کنار پسرش علی رابین منتشر کرد. او این تصویر یادگاری را در استانبول و در حالی که پل بسفر در پس‌زمینه آن قرار دارد، به اشتراک گذاشت.",
+   "bodyFa": [
+    "ملike شاهین، خواننده معروف که در ماه اکتبر سال جاری تجربه اولین مادری خود را به دست آورد، اخیراً عکس جدیدی همراه با پسرش علی رابین در فضای مجازی منتشر کرده است.",
+    "در این تصویر، این خواننده شناخته‌شده در شهر استانبول و در پس‌زمینه‌ای که پل بسفر دیده می‌شود، پوزی به عنوان یادگاری با فرزندش گرفته است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "4cf7923915ad",
+   "url": "https://www.sozcu.com.tr/sohretin-zirvesindeki-isim-huzuru-memleketinde-ariyor-bad-bunny-nin-porto-riko-yla-kopmayan-bagi-p388823",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Şöhretin zirvesindeki isim huzuru memleketinde arıyor: Bad Bunny'nin Porto Riko'yla kopmayan bağı",
+   "snippet": "Dünyanın en büyük sahnelerinde milyonlara sesleniyor, küresel müzik listelerini altüst ediyor, Hollywood'da adından söz ...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/badbunysjpg-EUOLUDOfY0O1ucqpeRuIpg.jpg",
+   "video": null,
+   "published": "2026-12-11T12:19:02.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/sohretin-zirvesindeki-isim-huzuru-memleketinde-ariyor-bad-bunny-nin-porto-riko-yla-kopmayan-bagi-p388823",
+     "title": "Şöhretin zirvesindeki isim huzuru memleketinde arıyor: Bad Bunny'nin Porto Riko'yla kopmayan bağı",
+     "snippet": "Dünyanın en büyük sahnelerinde milyonlara sesleniyor, küresel müzik listelerini altüst ediyor, Hollywood'da adından söz ...",
+     "published": "2026-12-11T12:19:02.000Z",
+     "titleFa": "شهرتین زیرвесиنده‌کی ایسیم huzuru مملکه‌تینده آریور: Bad Bunny'نین Porto Riko'yla کوپ‌مان باغی"
+    }
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/badbunysjpg-EUOLUDOfY0O1ucqpeRuIpg.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/badbunysjpg-EUOLUDOfY0O1ucqpeRuIpg.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/bad-bunnyyjpg-lhco4RHUbku_vnMEdqKEqg.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/bad-bunnysjpg-WQ-FUp4xTEOaqr5MvuRrxg.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/bad-bunnyy-1jpg-0T2sWDSz2UOKtsvWnVO_BA.jpg"
+   ],
+   "mediaDone": true,
+   "titleFa": "پوrtо رikо vо پیوند عمیق آن با بad bunny در اوج شهرت",
+   "summaryFa": "bad bunny با وجود فعالیت در بزرگترین صحنه‌های جهانی و هالیوود، همچنان به دنبال آرامش و زندگی ساده در زادگاه خود است.",
+   "bodyFa": [
+    "bad bunny در حال حاضر در اوج شهرت جهانی قرار دارد و با اجراهای پرمخاطب، حضور در هالیوود و شکستن رکوردهای مختلف در دنیای موسیقی شناخته می‌شود. با این حال، او ترجیح می‌دهد فراتر از این زرق و برق‌ها، آرامش را در زادگاه خود و در میان خیابان‌های آشنا پیدا کند."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "b85656d454c1",
+   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ozel-jetinden-korumalarina-her-seyini-sevgilisinin-emrine-verdi-kendinden-gecti-artik-sanki-aski-icin-yasiyor-o-beni-43410563",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Özel jetinden korumalarına her şeyini sevgilisinin emrine verdi… Kendinden geçti artık sanki aşkı için yaşıyor: O beni bırakmasın yeter!",
+   "snippet": "Dışarıdan bakıldığında Kylie Jenner, Timothee Chalamet’in yanında biraz \"yabancı\" duran bir figür gibi görünüyor; ünlü milyarder iş kadını Kylie kırmızı halılarda pek boy göstermeyen, iddialara göre Tom Holland tarafından görmezden gelinen, sevgilisinin kız kardeşi ve \"Dune\" filmindeki rol arkadaşı Zendaya tarafından dışlandığı söylenen bir reality şov yıldızı.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1be8ce2e3f29d06ac177a6.jpg",
+   "video": null,
+   "published": "2026-12-11T12:13:00.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ozel-jetinden-korumalarina-her-seyini-sevgilisinin-emrine-verdi-kendinden-gecti-artik-sanki-aski-icin-yasiyor-o-beni-43410563",
+     "title": "Özel jetinden korumalarına her şeyini sevgilisinin emrine verdi… Kendinden geçti artık sanki aşkı için yaşıyor: O beni bırakmasın yeter!",
+     "snippet": "Dışarıdan bakıldığında Kylie Jenner, Timothee Chalamet’in yanında biraz \"yabancı\" duran bir figür gibi görünüyor; ünlü milyarder iş kadını Kylie kırmızı halılarda pek boy göstermeyen, iddialara göre Tom Holland tarafından görmezden gelinen, sevgilisinin kız kardeşi ve \"Dune\" filmindeki rol arkadaşı ",
+     "published": "2026-12-11T12:13:00.000Z",
+     "titleFa": "از جت شخصی تا محافظان، همه‌چیز را در اختیار معشوقش گذاشت... انگار از خود بی‌خود شده و دیگر فقط برای عشقش زندگی می‌کند: او فقط مرا رها نکند کافی است!"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1be8ce2e3f29d06ac177a6.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1be8ce2e3f29d06ac177a6.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
+   ],
+   "mediaDone": true,
+   "titleFa": "رابطه کایلی جننر و تیموتی شالامی در رسانه‌ها",
+   "summaryFa": "گزارشی درباره رابطه کایلی جننر و تیموتی شالامی و جایگاه او در کنار این بازیگر منتشر شد.",
+   "bodyFa": [
+    "بر اساس گزارش‌های رسانه‌ای، کایلی جننر، بانوی تاجر میلیاردر، در کنار تیموتی شالامی به عنوان چهره‌ای ناهمگون به نظر می‌رسد. در این گزارش‌ها ادعا شده است که او کمتر در فرش‌های قرمز حضور می‌یابد و حتی ادعاهایی درباره نادیده گرفته شدن او توسط تام هولند مطرح شده است.",
+    "این مطلب همچنین به روابط پیرامونی و بازیگران مرتبط با این چهره‌ها از جمله خواهر تیموتی و هم‌بازی او در فیلم «Dune» اشاره می‌کند و جزئیاتی از این رابطه را بازگو می‌نماید."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "53f09100f21c",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/yasemin-kay-allendan-esiyle-ask-dolu-paylasim-erdal-kaya-yorum-yapmadan-gecmedi-7719708",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Yasemin Kay Allen'dan eşiyle aşk dolu paylaşım! Erdal Kaya yorum yapmadan geçmedi",
+   "snippet": "Ocak ayında eski FBI ajanı Erdal Kaya ile Las Vegas'ta dünyaevine giren oyuncu Yasemin Kay Allen, eşiyle çıktığı yemekten romantik kareler paylaştı. Kaya'nın eşine yaptığı \"Nefesim\" yorumu dikkat çekti.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1be4da593a0c3b3e49382c.jpg",
+   "video": null,
+   "published": "2026-12-11T11:57:12.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/yasemin-kay-allendan-esiyle-ask-dolu-paylasim-erdal-kaya-yorum-yapmadan-gecmedi-7719708",
+     "title": "Yasemin Kay Allen'dan eşiyle aşk dolu paylaşım! Erdal Kaya yorum yapmadan geçmedi",
+     "snippet": "Ocak ayında eski FBI ajanı Erdal Kaya ile Las Vegas'ta dünyaevine giren oyuncu Yasemin Kay Allen, eşiyle çıktığı yemekten romantik kareler paylaştı. Kaya'nın eşine yaptığı \"Nefesim\" yorumu dikkat çekti.",
+     "published": "2026-12-11T11:57:12.000Z",
+     "titleFa": "اشتراک‌گذاری عاشقانه یاسمین کای آلن با همسرش! اردال کایا بی‌تفاوت نماند"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b1be4da593a0c3b3e49382c.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b1be4da593a0c3b3e49382c.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "تصاویر رمانتیک یاسمین کای آلن و همسرش و کامنت اردال کایا",
+   "summaryFa": "یاسمین کای آلن عکس‌های عاشقانه‌ای از خود و همسرش اردال کایا منتشر کرد. اردال کایا نیز در کامنت این پست او را «نفس» خطاب کرد.",
+   "bodyFa": [
+    "یاسمین کای آلن، بازیگر سینما و تلویزیون، تصاویر جدید و رمانتیکی از قرار شام دونفره خود با همسرش اردال کایا (مامور سابق اف‌بی‌آی) را در صفحه مجازی خود به اشتراک گذاشت.",
+    "این زوج در ماه ژانویه در لاس وگاس با یکدیگر ازدواج کرده بودند. انتشار این تصاویر عاشقانه با واکنش اردال کایا همراه شد که در بخش نظرات، همسرش را با کلمه «نفسیم» (نفس من) خطاب قرار داد که این کامنت مورد توجه کاربران قرار گرفت."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "d3c9d1ce63bf",
+   "url": "https://www.milliyet.com.tr/magazin/ayca-erturan-karakuyu-derin-gizemli-ve-tahmin-edilemez-7719685",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Ayça Erturan: Karakuyu derin, gizemli ve tahmin edilemez",
+   "snippet": "HABER MERKEZİ - Oyunculuk kariyerine başladığı kanal olan Kanal D’ye yeniden dönmenin kendisi için ayrı bir anlam taşıdığını belirten Ayça Erturan, “Kanal D’ye dönmek çok iyi geldi. Çünkü yıllar önce Çok Güzel Hareketler’le başladığım yer burası” sözleriyle heyecanını paylaştı. İlginizi Çekebilir “SENARYOYU OKUYUNCA ‘EYVAH!’ DEDİM” Karakuyu’nun senaryosunu ilk okuduğunda büyük bir merak duyduğunu anlatan Erturan, Gülsüm karakterinin kendisini ilk andan itibaren etkilediğini söyledi. Karakterin ç",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1bdac8593a0c3b3e4937b3.jpg",
+   "video": null,
+   "published": "2026-12-11T11:13:44.000Z",
+   "scope": "general",
+   "kind": "official",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": [
+     "kanal-d"
+    ]
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/ayca-erturan-karakuyu-derin-gizemli-ve-tahmin-edilemez-7719685",
+     "title": "Ayça Erturan: Karakuyu derin, gizemli ve tahmin edilemez",
+     "snippet": "HABER MERKEZİ - Oyunculuk kariyerine başladığı kanal olan Kanal D’ye yeniden dönmenin kendisi için ayrı bir anlam taşıdığını belirten Ayça Erturan, “Kanal D’ye dönmek çok iyi geldi. Çünkü yıllar önce Çok Güzel Hareketler’le başladığım yer burası” sözleriyle heyecanını paylaştı. İlginizi Çekebilir “S",
+     "published": "2026-12-11T11:13:44.000Z",
+     "titleFa": "آیچا ار图ران: کاراکویو عمیق، مرموز و غیرقابل پیش‌بینی است"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b1bdac8593a0c3b3e4937b3.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b1bdac8593a0c3b3e4937b3.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "اظهارات آیچا ار图ران درباره سریال جدید «کاراکویو» و بازگشت به کانال د",
+   "summaryFa": "آیچا ار图ران بازیگر سریال «کاراکویو» از احساس خود درباره بازگشت به کانال د و ویژگی‌های نقش گلسوم صحبت کرد. او فضای سریال را عمیق، مرموز و غیرقابل پیش‌بینی توصیف کرد.",
+   "bodyFa": [
+    "آیچا ار图ران که در سریال جدید «کاراکویو» نقش شخصیتی به نام گلسوم را بر عهده دارد، در آستانه پخش این مجموعه در روز پنجشنبه ۱۷ دسامبر، درباره حضور خود در این اثر و بازگشت به کانال د توضیحاتی ارائه داد.",
+    "او با ابراز خوشحالی از بازگشت به کانالی که فعالیت بازیگری‌اش را سال‌ها پیش با برنامه «چوک گوزل هارکتلر» در آن آغاز کرده بود، تاکید کرد که این بازگشت برایش معنای ویژه‌ای دارد.",
+    "ار图ران همچنین درباره فضای سریال «کاراکویو» به نکات جالبی اشاره کرد و این اثر را دنیایی عمیق، مرموز و غیرقابل پیش‌بینی دانست که به گفته او، جذابیت‌های خاص خود را دارد."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "c3d24224ba7c",
+   "url": "https://www.sozcu.com.tr/ido-tatlises-in-evine-gelen-dogalgaz-faturasi-sosyal-medyayi-salladi-p388793",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "İdo Tatlıses'in evine gelen doğalgaz faturası sosyal medyayı salladı",
+   "snippet": "İbrahim Tatlıses'in oğlu olan şarkıcı İdo Tatlıses, İstanbul'daki villasına gelen doğalgaz faturasını sosyal medya hesab...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yeni-proje-20261211t135003271png-12qbmocmGUuvgLLDCb3cXA.png",
+   "video": null,
+   "published": "2026-12-11T10:51:45.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/ido-tatlises-in-evine-gelen-dogalgaz-faturasi-sosyal-medyayi-salladi-p388793",
+     "title": "İdo Tatlıses'in evine gelen doğalgaz faturası sosyal medyayı salladı",
+     "snippet": "İbrahim Tatlıses'in oğlu olan şarkıcı İdo Tatlıses, İstanbul'daki villasına gelen doğalgaz faturasını sosyal medya hesab...",
+     "published": "2026-12-11T10:51:45.000Z",
+     "titleFa": "قبض گاز آمده به خانه ایدو تاتلیسس شبکه‌های اجتماعی را تکان داد"
+    }
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yeni-proje-20261211t135003271png-12qbmocmGUuvgLLDCb3cXA.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yeni-proje-20261211t135003271png-12qbmocmGUuvgLLDCb3cXA.png?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ido56jpg-_aTaCa8RLEaDlpQ1GXtsyA.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ido33webp-r-Qdnajli0apFXgTfDFTJg.webp",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/j453hjreghepng-ljO2VL5kaku23Dyt31kNLg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/651jpg-YTnI1iUJvkOqSgW6rA-keg.jpg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "انتشار قبض گاز ۲۶ هزار لیرودی ویلای ایدو تاتلیسس در رسانه‌های اجتماعی",
+   "summaryFa": "ایدو تاتلیسس، خواننده و فرزند ابراهیم تاتلیسس، تصویر قبض گاز ۲۶ هزار لیری ویلای خود در استانبول را در حساب مجازی‌اش منتشر کرد. او به این رقم بالا واکنش طنزآمیز نشان داد.",
+   "bodyFa": [
+    "ایدو تاتلیسس، خواننده ۳۴ ساله و پسر خواننده معروف ابراهیم تاتلیسس، با انتشار تصویر قبض گاز ویلای خود در شهر استانبول در شبکه‌های اجتماعی توجه کاربران را به خود جلب کرد.",
+    "این خواننده برای قبض گاز ۲۶ هزار لیر تومانی (لیر) خود عبارت «این طور نمی‌میرم، موشک پرتاب کنید» را به عنوان کامنت به کار برد که بازتاب زیادی در فضای مجازی داشت."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "08e19c4df9e4",
+   "url": "https://www.hurriyet.com.tr/kelebek/magazin/14-yil-nasil-da-gecip-gitmis-herkes-seni-andi-angelina-43410471",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "14 yıl nasıl da geçip gitmiş... Herkes seni andı Angelina!",
+   "snippet": "Oscar törenleri, Hollywood'un açık ara en ışıltılı gecesi... Dağıtılan ödüller, kazananlar ve kaybedenler bir yana işin bir de kırmızı halı kısmı var ki orası tam görülmeye değer.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1bddab2e3f29d06ac17717.jpg",
+   "video": null,
+   "published": "2026-12-11T10:50:00.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/magazin/14-yil-nasil-da-gecip-gitmis-herkes-seni-andi-angelina-43410471",
+     "title": "14 yıl nasıl da geçip gitmiş... Herkes seni andı Angelina!",
+     "snippet": "Oscar törenleri, Hollywood'un açık ara en ışıltılı gecesi... Dağıtılan ödüller, kazananlar ve kaybedenler bir yana işin bir de kırmızı halı kısmı var ki orası tam görülmeye değer.",
+     "published": "2026-12-11T10:50:00.000Z",
+     "titleFa": "۱۴ سال چگونه گذشت... همه تو را یاد کردند آنجلینا!"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1bddab2e3f29d06ac17717.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1bddab2e3f29d06ac17717.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
+   ],
+   "mediaDone": true,
+   "titleFa": "گذشت ۱۴ سال از مراسم اسکار و یادآوری آن",
+   "summaryFa": "مراسم اسکار به عنوان درخشان‌ترین شب هالیوود علاوه بر جوایز، بخش جذاب و دیدنی فرش قرمز را نیز به همراه دارد.",
+   "bodyFa": [
+    "مراسم اسکار به عنوان درخشان‌ترین و پرجلوه‌ترین رویداد هالیوود شناخته می‌شود که در کنار تمامی جوایز اهدا شده و بردها و باخت‌ها، بخش فرش قرمز آن نیز همواره توجه مخاطبان را به خود جلب می‌کند و دیدنی است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
   {
    "id": "daea734107ea",
    "url": "https://www.sozcu.com.tr/final-yapan-dizi-son-bolumuyle-3-u-bile-goremedi-maclar-zirvedeyken-diziler-ilk-6-ya-giremedi-p388770",
@@ -49,6 +811,46 @@
    "aiTries": 1
   },
   {
+   "id": "2ab53d21af74",
+   "url": "https://www.haberturk.com/magazin/foto/jennifer-lopez-in-sirri-topuklu-ayakkabi-3934187",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "Meğer sırrı topuklu ayakkabıymış!",
+   "snippet": "Yaşına rağmen sahnede enerjik dans gösterileri sergilemekten kaçınmayan Jennifer Lopez, yorgunluğa yeni düşmemesinin, kalça ve dizlerinin ağrımadan üst üste gösteriler yapmasının sırrını açıkladı",
+   "image": "https://im.haberturk.com/l/2026/12/11/ver1796982605/3934187/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-11T09:50:09.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/foto/jennifer-lopez-in-sirri-topuklu-ayakkabi-3934187",
+     "title": "Meğer sırrı topuklu ayakkabıymış!",
+     "snippet": "Yaşına rağmen sahnede enerjik dans gösterileri sergilemekten kaçınmayan Jennifer Lopez, yorgunluğa yeni düşmemesinin, kalça ve dizlerinin ağrımadan üst üste gösteriler yapmasının sırrını açıkladı",
+     "published": "2026-12-11T09:50:09.000Z",
+     "titleFa": "مگر راز آن کفش پاشنه‌بلند بود!"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "راز انرژی جنیفر لوپز در سنین بالا کشف شد",
+   "summaryFa": "جنیفر لوپز در گفتگو با میشل اوباما فاش کرد که استفاده از کفش‌های پاشنه‌بلند راز حفظ انرژی و جلوگیری از درد مفاصل در زمان اجراهای پرانرژی صحنه‌ای است. اوباما از توانایی بدنی او شگفت‌زده شد.",
+   "bodyFa": [
+    "جنیفر لوپز، خواننده و هنرمند شناخته‌شده، در گفتگویی با میشل اوباما در یک پادکست، راز توانایی و انرژی بالای خود را برای اجراهای سنگین و پرتحرک در سن ۵۷ سالگی توضیح داد. او برخلاف انتظار همگان، پوشیدن کفش‌های پاشنه‌بلند را عامل اصلی سلامت و عدم درد در زانوها و لگن خود هنگام بالا و پایین پریدن روی صحنه عنوان کرد.",
+    "میشل اوباما که هم‌سن لوپز است، پس از تماشای فیلم کنسرت او، از اینکه لوپز بدون احساس درد در ناحیه لگن می‌رقصد ابراز شگفتی کرد. در حالی که اوباما از این ادعا بسیار تعجب کرده بود، لوپز اصرار داشت که کفش‌های پاشنه‌بلند به شدت در این زمینه به او کمک می‌کنند و زانوهایش برخلاف انتظارش هرگز درد نمی‌گیرند.",
+    "با وجود این احساس آمادگی در لاس‌وگاس، لوپز پیش‌تر در تابستان از لحظات ترسناک خستگی مفرط خود گفته بود؛ از جمله زمانی که پس از سه ماه کار بی‌وقفه به دلیل از پا درآمدن و خستگی شدید در بیمارستان بستری شده بود."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
    "id": "d965a7832d1e",
    "url": "https://www.milliyet.com.tr/magazin/galeri/igne-iplige-dondu-masterchef-gamzenin-son-halini-goren-taniyamadi-7719593",
    "source": "milliyet-magazin",
@@ -78,7 +880,16 @@
      "title": "İğne ipliğe döndü! MasterChef Gamze'nin son halini gören tanıyamadı",
      "snippet": "MasterChef Türkiye'nin eski yarışmacılarından Gamze Tosun, uzun bir aranın ardından yeniden ekranlara geldi. Ünlü şefin verdiği kilolarla geçirdiği değişim dikkat çekti.",
      "published": "2026-12-11T09:32:20.000Z",
-     "titleFa": "مثل نخ باریک شد! کسانی که آخرین چهره گامزه از مسترشف را دیدند او را نشناختند"
+     "titleFa": "مثل دوک لاغر شد! هر کس ظاهر جدید غمزه مسترشف را دید او را نشناخت"
+    },
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/masterchef-gamze-nin-son-halini-gorenler-taniyamiyor-zayiflama-sirri-merak-uyandirdi-p388828",
+     "title": "MasterChef Gamze'nin son halini görenler tanıyamıyor: Zayıflama sırrı merak uyandırdı",
+     "snippet": "MasterChef Türkiye'nin eski yarışmacısı Gamze Tosun, verdiği kilolarla görenleri şaşırtmıştı. “Nasıl zayıfladın?” sorula...",
+     "published": "2026-12-11T12:35:04.000Z",
+     "titleFa": "کسانی که ظاهر جدید غمزه مسترشف را می‌بینند نمی‌توانند او را بشناسند: راز لاغری او کنجکاوی‌ها را برانگیخت"
     }
    ],
    "images": [
@@ -90,14 +901,28 @@
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
    "mediaDone": true,
-   "titleFa": "تغییر ظاهر چشمگیر گامزه توسون، شرکت‌کننده سابق مسترشف ترکیه پس از کاهش وزن",
-   "summaryFa": "گامزه توسون، از شرکت‌کنندگان سابق مسترشف ترکیه، پس از مدتی دوری دوباره در تلویزیون حضور یافت. کاهش وزن شدید و تغییر ظاهر او توجه مخاطبان را جلب کرده است.",
+   "titleFa": "تغییر چهره چشمگیر غمزه توسون، شرکت‌کننده سابق مسترشف ترکیه پس از کاهش وزن",
+   "summaryFa": "غمزه توسون، شرکت‌کننده سابق برنامه مسترشف ترکیه، پس از مدتی غیبت با کاهش وزن چشمگیر به تلویزیون بازگشت. ظاهر جدید او توجه بینندگان را به خود جلب کرده است.",
    "bodyFa": [
-    "گامزه توسون، یکی از شرکت‌کنندگان سابق برنامه مسترشف ترکیه، پس از وقفه و مدتی دوری از رسانه‌ها مجدداً در صفحات تلویزیون ظاهر شد.",
-    "حضور تازه این سرآشپز سرشناس با کاهش وزن چشمگیر او همراه بود و تغییر چهره وی پس از این کاهش وزن، توجه بینندگان را به خود جلب کرد."
+    "غمزه توسون، از شرکت‌کنندگان سابق برنامه «مسترشف ترکیه»، پس از مدتی طولانی دوباره در صفحه تلویزیون ظاهر شده است. کاهش وزن چشمگیر و تغییر چهره قابل توجه این سرآشپز پس از بازگشت، بازتاب زیادی داشته و تعجب بینندگان را به همراه داشته است؛ به‌طوری‌که بسیاری از مخاطبان اعلام کرده‌اند در نگاه اول او را نشناخته‌اند.",
+    "طبق گزارش‌های مطرح‌شده، توسون که سابقه رقابت در فصل ۲۰۲۲ مسترشف ترکیه و سپس حضور در مسابقات دوره «آل استار» را داشته، در قسمت اخیر این برنامه پس از وقفه‌ای طولانی دوباره مقابل تماشاگران حاضر شده است. به دنبال بازگشت او و شکل‌گیری پرسش‌های متعدد پیرامون چگونگی لاغر شدنش، وی با انتشار پستی در حساب شبکه اجتماعی خود به این کنجکاوی‌ها پاسخ داده است."
    ],
    "ai": true,
-   "aiTries": 1
+   "aiTries": 2,
+   "mergedIds": [
+    "a302a4979e12"
+   ],
+   "comparison": {
+    "agree": [
+     "غمزه توسون، شرکت‌کننده سابق مسابقه مسترشف ترکیه، پس از وقفه‌ای طولانی دوباره به تلویزیون بازگشته است.",
+     "کاهش وزن چشمگیر و تغییر چهره این سرآشپز موجب جلب توجه و شگفتی مخاطبان شده است."
+    ],
+    "differ": [],
+    "unconfirmed": [
+     "پاسخ دادن غمزه توسون به کنجکاوی‌ها درباره چگونگی لاغر شدنش از طریق شبکه‌های اجتماعی.",
+     "حضور غمزه توسون در فصل ۲۰۲۲ مسترشف ترکیه و رقابت او در دوره آل استار."
+    ]
+   }
   },
   {
    "id": "b717f38b1ad8",
@@ -881,7 +1706,7 @@
    "video": null,
    "published": "2026-12-11T04:49:21.000Z",
    "scope": "general",
-   "kind": "rumor",
+   "kind": "media",
    "entities": {
     "series": [],
     "people": [],
@@ -894,7 +1719,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/hayat/marka-davasi-sil-bastan-43409938",
      "title": "Marka davası sil baştan",
      "snippet": "‘KALBİME Gömerim O Zaman’ şarkısıyla tanınan Gökçe Kırgız Durukan’ın, ismini kullanarak haksız kazanç elde ettiği iddiasıyla Gökçe Kırgız Taner’e açtığı davada yerel mahkemenin verdiği karar bozuldu.",
-     "published": "2026-12-11T04:49:21.000Z"
+     "published": "2026-12-11T04:49:21.000Z",
+     "titleFa": "دعوای نام تجاری از نو آغاز شد"
     }
    ],
    "images": [
@@ -905,7 +1731,15 @@
     "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
     "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "پرvنده دعوای حقوقی بر سر نام تجاری از نو بررسی می شود",
+   "summaryFa": "حکم دادگاه بدوی در پرونده شکایت گوکچه قیرقیز دوروکان علیه گوکچه قیرقیز تانر نقض شد. این دعوا مربوط به ادعای استفاده از نام برای کسب درآمد غیرقانونی است.",
+   "bodyFa": [
+    "حکم دادگاه بدوی در پرونده اختلاف بر سر استفاده از نام تجاری میان دو نفر با نام های مشابه صادر شد. این پرونده توسط گوکچه قیرقیز دوروکان، خواننده آهنگ معروف «قلبم را آن زمان دفن می‌کنم»، علیه گوکچه قیرقیز تانر تشکیل شده است.",
+    "شاکی ادعا کرده است که طرف مقابل با استفاده از نام او به کسب درآمد غیرقانونی پرداخته است. پس از رسیدگی های اولیه و صدور حکم در دادگاه بدوی، این رأی در مراحل بعدی نقض شد و پرونده برای بررسی مجدد به جریان افتاده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "92e68d355fcf",
@@ -937,7 +1771,7 @@
      "title": "‘Nebahat Çehre kadınsa biz neyiz?’",
      "snippet": "Nebahat Çehre, ‘Zarafet Masası’ programının ilk bölümünde ‘Aşk-ı Memnu’ dizisinde kızını oynayan Nur Fettahoğlu’nu ağırladı. Oyuncu, Çehre’nin “Aşk-ı Memnu’da unutamadığın bir an var mı?” sorusuna, “Sizi gördüğüm gün... ‘Nebahat Çehre kadınsa biz neyiz?’ dedim. Öyle bir girdiniz ki hepimiz bakakaldı",
      "published": "2026-12-11T04:34:53.000Z",
-     "titleFa": "«اگر نباهت چهره زن است، پس ما چیستیم؟»"
+     "titleFa": "«اگر نباهت چهره زن است، پس ما چه هستیم؟»"
     },
     {
      "source": "hurriyet-kelebek",
@@ -946,11 +1780,31 @@
      "title": "Ünlü oyuncu ilk karşılaştıkları anı anlattı: 'Nebahat Çehre kadınsa biz neyiz'",
      "snippet": "Kanal D’nin fenomen dizisi ‘Aşk-ı Memnu’da anne-kızı canlandıran Nebahat Çehre ve Nur Fettahoğlu bir araya geldi. Usta sanatçıya övgüler yağdıran Fettahoğlu, dizi setinde onu ilk gördüğü anı “İlk seni gördüğüm günü unutmuyorum. ‘Nebahat Çehre kadınsa biz neyiz?’ dedim. Öyle bir girdin ki hepimiz bak",
      "published": "2026-12-11T06:26:15.000Z",
-     "titleFa": "بازیگر سرشناس از نخستین لحظه روبرو شدن گفت: «اگر نباهت چهره زن است، پس ما چیستیم؟»"
+     "titleFa": "بازیگر سرشناس از لحظه اولین دیدارشان گفت: «اگر نباهت چهره زن است، پس ما چه هستیم»"
+    },
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/foto/nur-fettahoglu-nebahat-cehre-kadinsa-biz-neyiz-3934329",
+     "title": "\"Nebahat Çehre kadınsa biz neyiz?\"",
+     "snippet": "Oyuncu Nur Fettahoğlu, Nebahat Çehre'yi ilk gördüğü anı anlatarak usta oyuncuya duyduğu hayranlığı dile getirdi. Fettahoğlu, \"Nebahat Çehre'yi gördüğüm günü asla unutmuyorum. 'Nebahat Çehre kadınsa biz neyiz?' dedim\" ifadelerini kullandı",
+     "published": "2026-12-11T18:46:39.000Z",
+     "titleFa": "«اگر نباهت چهره زن است، پس ما چه هستیم؟»"
+    },
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/nur-fettahoglu-nebahat-cehre-kadinsa-biz-neyiz-p388884",
+     "title": "Nur Fettahoğlu: Nebahat Çehre kadınsa biz neyiz?",
+     "snippet": "Oyuncu Nur Fettahoğlu, usta sanatçı Nebahat Çehre’yi ilk gördüğü anı unutamadığını belirterek duyduğu hayranlığı dile ge...",
+     "published": "2026-12-11T20:38:32.000Z",
+     "titleFa": "نور فتاحی‌اوغلو: اگر نباهت چهره زن است، پس ما چه هستیم؟"
     }
    ],
    "mergedIds": [
-    "095cd5d46aeb"
+    "095cd5d46aeb",
+    "10c65b6fcc55",
+    "5bc3f56161de"
    ],
    "images": [
     "https://image.milimaj.com/i/milliyet/75/460x340/6b1b2e64b569aad4af8bff65.jpg",
@@ -961,37 +1815,28 @@
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
    "mediaDone": true,
-   "titleFa": "دیدار بازیگران سریال «عشق ممنوع» و خاطره‌بازی نور فتاح‌اوغلو از تمجید نباهت چهره",
-   "summaryFa": "نور فتاح‌اوغلو در دیداری با نباهت چهره، خاطره نخستین مواجهه خود با او در ست سریال «عشق ممنوع» را بازگو کرد. او با ستایش زیبایی و وقار این بازیگر پیشکسوت، از شگفت‌زدگی خود و دیگر عوامل در آن روز سخن گفت.",
+   "titleFa": "تمجید نور فتاحی‌اوغلو از نباهت چهره: «اگر نباهت چهره زن است، پس ما چه هستیم؟»",
+   "summaryFa": "نور فتاحی‌اوغلو در برنامه «میز ظرافت» نباهت چهره از اولین مواجهه خود با این بازیگر پیشکسوت یاد کرد. او به تمجید از جذابیت و اخلاق حرفه‌ای او در سریال «عشق ممنوع» پرداخت.",
    "bodyFa": [
-    "نور فتاح‌اوغلو و نباهت چهره، بازیگرانی که در سریال پرطرفدار «عشق ممنوع» نقش مادر و دختر را ایفا می‌کردند، بار دیگر با یکدیگر دیدار کردند. این تجدید دیدار در نخستین قسمت از برنامه‌ای با عنوان «میز ظرافت» (Zarafet Masası) صورت گرفت که نباهت چهره میزبانی آن را بر عهده داشت و نور فتاح‌اوغلو به عنوان مهمان در آن حضور یافت.",
-    "در جریان این گفتگو، نباهت چهره از همکار سابق خود پرسید که آیا خاطره فراموش‌نشدنی از دوران بازی در سریال «عشق ممنوع» دارد یا خیر. نور فتاح‌اوغلو در پاسخ، به روز نخست مواجهه با او در ست فیلم‌برداری اشاره کرد و به تمجید از حضور پرابهت وی پرداخت.",
-    "فتاح‌اوغلو بیان کرد که وقتی نباهت چهره در روز اول وارد مجموعه شد، نحوه ورودش به گونه‌ای بود که همگی خیره و شگفت‌زده ماندند. او یادآور شد که در آن لحظه با خود گفته است: «اگر نباهت چهره زن است، پس ما چیستیم؟» و بدین ترتیب ستایش خود را نسبت به این ستاره سینما و تلویزیون ابراز کرد."
+    "نور فتاحی‌اوغلو و نباهت چهره که سابقه همکاری در سریال‌های موفقی چون «عشق ممنوع» و «حریم سلطان» را دارند، در برنامه‌ای با عنوان «میز ظرافت» با اجرای نباهت چهره گرد هم آمدند و به گفت‌وگو پرداختند.",
+    "فتاحی‌اوغلو در این برنامه با مرور خاطرات کاری مشترک، از اولین روز دیدار خود با نباهت چهره سخن گفت و تأکید کرد که جذابیت و حضور او در صحنه به قدری چشمگیر بود که با خود گفته بود: «اگر نباهت چهره زن است، پس ما چه هستیم؟». او همچنین از پشتکار نباهت چهره در دوران فیلم‌برداری «عشق ممنوع» تقدیر کرد و یادآور شد که او حتی با وجود شکستن دندانش در صحنه فیلم‌برداری، بازی را متوقف نکرد و پس از درست کردن دندان مجدداً به صحنه بازگشت.",
+    "نباهت چهره نیز در جریان این گفت‌وگو به تفاوت شرایط فیلم‌سازی امروزی با دوران سینمای یشیلچام اشاره کرد و از سختی‌ها، کمبود امکانات مالی و نبود مکان برای تعویض لباس در آن دوره سخن گفت."
    ],
    "comparison": {
     "agree": [
-     "نور فتاح‌اوغلو و نباهت چهره که در سریال «عشق ممنوع» نقش مادر و دختر را بازی می‌کردند، با یکدیگر دیدار کرده‌اند.",
-     "نور فتاح‌اوغلو خاطره اولین روز دیدارش با نباهت چهره در ست سریال را نقل کرده و از ابراز شگفتی خود با جمله «اگر نباهت چهره زن است، پس ما چیستیم؟» سخن گفته است."
+     "نور فتاحی‌اوغلو و نباهت چهره که در سریال عشق ممنوع نقش مادر و دختر را ایفا کرده بودند، در یک برنامه گرد هم آمدند.",
+     "فتاحی‌اوغلو با تمجید از نباهت چهره گفت که در اولین دیدار با خود گفته است: «اگر نباهت چهره زن است، پس ما چه هستیم؟»."
     ],
-    "differ": [
-     {
-      "topic": "جزئیات محل دیدار و پخش سریال",
-      "views": [
-       {
-        "source": "milliyet-magazin",
-        "text": "این گفتگو را مربوط به قسمت اول برنامه «Zarafet Masası» به میزبانی نباهت چهره دانسته است."
-       },
-       {
-        "source": "hurriyet-kelebek",
-        "text": "نام برنامه را ذکر نکرده اما یادآور شده که سریال «عشق ممنوع» از شبکه Kanal D پخش می‌شده است."
-       }
-      ]
-     }
-    ],
-    "unconfirmed": []
+    "differ": [],
+    "unconfirmed": [
+     "شکستن دندان نباهت چهره در صحنه عشق ممنوع و ادامه بازی او با همان وضعیت پیش از رفتن به دندانپزشکی (تنها در خبرترک ذکر شده است).",
+     "اظهارات نباهت چهره درباره دشواری‌های دوران یشیلچام و نبود جا برای تعویض لباس (تنها در خبرترک و به صورت ناقص در سوزجو ذکر شده است).",
+     "دیدگاه نور فتاحی‌اوغلو مبنی بر مخالفت با عمل‌های زیبایی (تنها در خبرترک به آن اشاره شده است).",
+     "اشاره به سن ۸۲ سالگی نباهت چهره (تنها در خبرترک ذکر شده است)."
+    ]
    },
    "ai": true,
-   "aiTries": 1
+   "aiTries": 2
   },
   {
    "id": "02632e49f063",
@@ -1004,7 +1849,7 @@
    "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1b2ec9b569aad4af8bff6d.jpg",
    "video": null,
    "published": "2026-12-11T04:01:49.000Z",
-   "scope": "dizi",
+   "scope": "general",
    "kind": "media",
    "entities": {
     "series": [],
@@ -1235,7 +2080,8 @@
      "url": "https://www.milliyet.com.tr/magazin/akalindan-alemde-teksin-pozlari-7719235",
      "title": "Akalın’dan ‘Alemde Teksin’ pozları",
      "snippet": "Safa Gülsoy’un objektifine poz veren sanatçının, fotoğraflardaki göbek kası takipçilerinin dikkatinden kaçmadı. Sözü ve müziği Ersay Üner’e ait ‘Alemde Teksin’le 18 Aralık’ta albümünün açılışını yapmaya hazırlanan Akalın’a, beğeni ve yorum yağdı.",
-     "published": "2026-12-11T04:01:45.000Z"
+     "published": "2026-12-11T04:01:45.000Z",
+     "titleFa": "عکس‌های «Alemde Teksin» از آکالین"
     }
    ],
    "images": [
@@ -1246,7 +2092,15 @@
     "https://static.milliyet.com.tr/images/common/_youtube.svg",
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "تصاویر جدید دمت آکالین برای ترانه «Alemde Teksin»",
+   "summaryFa": "دمت آکالین برای اولین تک‌آهنگ آلبوم جدید خود مقابل دوربین صفا گل‌سوی قرار گرفت. این تصاویر که عضلات شکم این هنرمند را نشان می‌دهد، توجه هواداران را به خود جلب کرد.",
+   "bodyFa": [
+    "دمت آکالین خود را آماده می‌کند تا در تاریخ ۱۸ دسامبر با انتشار ترانه «Alemde Teksin» که شعر و آهنگ آن متعلق به ارسای اونر است، آلبوم جدید خود را به مناسبت سی‌امین سالگرد فعالیت هنری‌اش افتتاح کند.",
+    "این هنرمند برای تک‌آهنگ مذکور جلوی دوربین عکاس، صفا گل‌سوی، رفته است. عضلات شکم دمت آکالین در عکس‌های ثبت‌شده مورد توجه دنبال‌کنندگان او قرار گرفته و با استقبال و نظرات زیادی از سوی هواداران مواجه شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "948cbc966e6c",
@@ -1345,7 +2199,7 @@
    "video": null,
    "published": "2026-12-11T04:00:00.000Z",
    "scope": "linked",
-   "kind": "rumor",
+   "kind": "media",
    "entities": {
     "series": [],
     "people": [
@@ -1360,7 +2214,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/hayat/aska-devam-43409616",
      "title": "Aşka devam",
      "snippet": "Ayrılık iddiasıyla gündeme gelen İdris Aybirdi ve Seray Kaya, Etiler’de birlikte görüntülendi.",
-     "published": "2026-12-11T04:00:00.000Z"
+     "published": "2026-12-11T04:00:00.000Z",
+     "titleFa": "ادامه عشق"
     },
     {
      "source": "sozcu-magazin",
@@ -1368,7 +2223,8 @@
      "url": "https://www.sozcu.com.tr/ayrilik-kisa-surdu-aska-devam-p388647",
      "title": "Ayrılık kısa sürdü: Aşka devam",
      "snippet": "Bir süredir ayrıldıkları konuşulan oyuncu Seray Kaya ve iş insanı İdris Aybirdi, Etiler'de birlikte görüntülendi. İlişki...",
-     "published": "2026-12-11T05:39:29.000Z"
+     "published": "2026-12-11T05:39:29.000Z",
+     "titleFa": "جدایی کوتاه بود: ادامه عشق"
     }
    ],
    "mergedIds": [
@@ -1381,6 +2237,62 @@
     "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
     "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
     "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
+   ],
+   "mediaDone": true,
+   "titleFa": "دیده شدن سرای کایا و ادریس آی‌بیردی در کنار هم پس از شایعات جدایی",
+   "summaryFa": "بازیگر سرای کایا و ادریس آی‌بیردی که مدتی شایعه جدایی‌شان مطرح بود، در منطقه اتیلر همراه یکدیگر دیده شدند. خروج هم‌زمان آن‌ها از یک محل توجه رسانه‌ها را جلب کرده است.",
+   "bodyFa": [
+    "بازیگر سرای کایا و ادریس آی‌بیردی که پیش از این ادعاهایی درباره پایان رابطه عاشقانه آن‌ها مطرح شده بود، به تازگی در منطقه اتیلر دیده شده‌اند.",
+    "طبق گزارش‌های منتشر شده، این دو از یک مکان با هم خارج شدند. همچنین اشاره شده که پاسخ کوتاه سرای کایا به پرسش‌های خبرنگاران در این رویداد، توجه‌ها را به خود جلب کرده است."
+   ],
+   "comparison": {
+    "agree": [
+     "سرای کایا و ادریس آی‌بیردی پس از مطرح شدن شایعات جدایی، در منطقه اتیلر با هم دیده شده‌اند."
+    ],
+    "differ": [],
+    "unconfirmed": [
+     "ادعای پایان یافتن رابطه این زوج پیش از این دیدار.",
+     "ارائه پاسخ کوتاه از سوی سرای کایا به خبرنگاران."
+    ]
+   },
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "ec2af4f2a229",
+   "url": "https://www.milliyet.com.tr/magazin/abdli-sarkici-ve-soz-yazari-don-mclean-hayatini-kaybetti-american-pie-ile-hafizalara-kazinmisti-7719313",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Şarkıcı ve söz yazarı Don McLean hayatını kaybetti: 'American Pie' ile hafızalara kazınmıştı",
+   "snippet": "Don McLean'in menajeri tarafından yapılan açıklamada sanatçının kalbinin durmasının ardından 81 yaşında yaşamını yitirdiği belirtildi. Açıklamada, \"Don bir söz yazarından daha fazlası, bir müzik dehasıydı. Tarzı ve şarkı üretme yaklaşımı benzersizdi.\" ifadeleri kullanıldı. Don McLean'in uzun soluklu kariyerinde \"American Pie\"ın yanı sıra \"Castles in the Air\" ve \"Vincent\" gibi şarkıları da başarı yakalamıştı. Ankara Valiliği duyurdu: Okullar yarın tatil edildi Son dakika! Rize'de 6 gündür aranan ",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1b34feb569aad4af8bffce.jpg",
+   "video": null,
+   "published": "2026-12-10T23:26:14.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/abdli-sarkici-ve-soz-yazari-don-mclean-hayatini-kaybetti-american-pie-ile-hafizalara-kazinmisti-7719313",
+     "title": "Şarkıcı ve söz yazarı Don McLean hayatını kaybetti: 'American Pie' ile hafızalara kazınmıştı",
+     "snippet": "Don McLean'in menajeri tarafından yapılan açıklamada sanatçının kalbinin durmasının ardından 81 yaşında yaşamını yitirdiği belirtildi. Açıklamada, \"Don bir söz yazarından daha fazlası, bir müzik dehasıydı. Tarzı ve şarkı üretme yaklaşımı benzersizdi.\" ifadeleri kullanıldı. Don McLean'in uzun soluklu",
+     "published": "2026-12-10T23:26:14.000Z"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b1b34feb569aad4af8bffce.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b1b34feb569aad4af8bffce.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
    "mediaDone": true
   },
@@ -12646,184 +13558,6 @@
    }
   },
   {
-   "id": "5ca596d2e2d3",
-   "url": "https://www.sozcu.com.tr/birce-akalay-in-unlu-olmadan-onceki-meslegi-sasirtti-16-yasinda-baslamis-p387179",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Birce Akalay'ın ünlü olmadan önceki mesleği şaşırttı: 16 yaşında çalışmaya başladı",
-   "snippet": "Fatih Altaylı'nın programına konuk olan Birce Akalay, 16 yaşında çalışmaya başladığını ve oyunculuk öncesinde yaptığı iş...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/birceakalay16yasjpg-P-mNvQzob0SBfcR6pC0a6Q.jpg",
-   "video": null,
-   "published": "2026-12-06T09:30:03.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/birce-akalay-in-unlu-olmadan-onceki-meslegi-sasirtti-16-yasinda-baslamis-p387179",
-     "title": "Birce Akalay'ın ünlü olmadan önceki mesleği şaşırttı: 16 yaşında çalışmaya başladı",
-     "snippet": "Fatih Altaylı'nın programına konuk olan Birce Akalay, 16 yaşında çalışmaya başladığını ve oyunculuk öncesinde yaptığı iş...",
-     "published": "2026-12-06T09:30:03.000Z",
-     "titleFa": "شغل بیرجه آکالای قبل از مشهور شدن باعث شگفتی شد: او کار را از ۱۶ سالگی آغاز کرد"
-    }
-   ],
-   "images": [
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/birceakalay16yasjpg-P-mNvQzob0SBfcR6pC0a6Q.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/birceakalay16yasjpg-P-mNvQzob0SBfcR6pC0a6Q.jpg?w=1270&h=675&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/birceakalay-genclikjpg-kwJikiBVTkeqzIpBr0fJLw.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/birceakalayyjpg-olHuRAPS00Gy8eUywapRRw.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/togg-icjpg-Dtqz2yhrsUeRM4an1YUKkg.jpg?w=288&h=162&mode=crop&scale=both"
-   ],
-   "mediaDone": true,
-   "titleFa": "صحبت‌های بیرجه آکالای درباره شروع به کار در ۱۶ سالگی و زندگی شخصی‌اش",
-   "summaryFa": "بیرجه آکالای در برنامه فاتح آلتایلی اعلام کرد که کار کردن را از ۱۶ سالگی آغاز کرده است. این بازیگر همچنین به سوالی درباره احتمال ازدواج مجدد پاسخ داد.",
-   "bodyFa": [
-    "بیرجه آکالای، بازیگر مطرح، با حضور در برنامه فاتح آلتایلی درباره سوابق شغلی خود پیش از ورود به عرصه بازیگری صحبت کرد. او در این گفتگو اعلام کرد که فعالیت کاری خود را از ۱۶ سالگی آغاز کرده و پیش از شهرت، مشغول به کارهای دیگری بوده است.",
-    "در این برنامه همچنین به رابطه حدوداً سه ساله او با هاکان کورتاش اشاره شد. آکالای در پاسخ به سوالی درباره احتمال ازدواج مجدد، پاسخی داد که توجه مخاطبان را به خود جلب کرد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "5cab5464f279",
-   "url": "https://www.sozcu.com.tr/kadir-inanir-in-sarkici-yegeni-soner-arica-dan-yurek-burkan-anma-annesini-ve-dayisini-3-gun-arayla-p387151",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Kadir İnanır'ın şarkıcı yeğeni Soner Arıca'dan yürek burkan anma: Annesini ve dayısını 3 gün arayla kaybetmişti",
-   "snippet": "Şarkıcı Soner Arıca, Bostancı Gösteri Merkezi'nde verdiği konserde annesi Altun Arıca'yı ve dayısı Kadir İnanır'ı unutma...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kadirinaniryegenijpg-CjYFVfFtx0u_P8W1QJFvEg.jpg",
-   "video": null,
-   "published": "2026-12-06T07:59:23.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/kadir-inanir-in-sarkici-yegeni-soner-arica-dan-yurek-burkan-anma-annesini-ve-dayisini-3-gun-arayla-p387151",
-     "title": "Kadir İnanır'ın şarkıcı yeğeni Soner Arıca'dan yürek burkan anma: Annesini ve dayısını 3 gün arayla kaybetmişti",
-     "snippet": "Şarkıcı Soner Arıca, Bostancı Gösteri Merkezi'nde verdiği konserde annesi Altun Arıca'yı ve dayısı Kadir İnanır'ı unutma...",
-     "published": "2026-12-06T07:59:23.000Z"
-    }
-   ],
-   "images": [
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kadirinaniryegenijpg-CjYFVfFtx0u_P8W1QJFvEg.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kadirinaniryegenijpg-CjYFVfFtx0u_P8W1QJFvEg.jpg?w=1270&h=675&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/trakya-3png-xNH8hqsCDUKxXjuedL_jYA.png?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/dunyanindortbiryaninakacirilaneserlerturkiyeyedonuyorkapak1c1462611e78cbf5jpg-He0L1Pajj0yF0kYh7l23MA.jpg?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b16ba42f4678357b8bd6fe5png-jVqtkK0nAkyG6r6NdzwgAQ.png?w=320&h=248&mode=crop&scale=both"
-   ],
-   "mediaDone": true
-  },
-  {
-   "id": "0fcb95828072",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/ebru-gundesin-milyonluk-koleksiyonu-12-mikrofonu-servet-degerinde-7715239",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Ebru Gündeş'in milyonluk koleksiyonu! 12 mikrofonu servet değerinde",
-   "snippet": "Sahne tarzı ve şıklığıyla sık sık gündeme gelen Ebru Gündeş, bu kez milyonluk mikrofon koleksiyonuyla dikkat çekti. Konserlerinde kıyafetlerinin rengine göre mikrofon seçen ünlü şarkıcının 12 özel mikrofondan oluşan koleksiyonunun milyonlarca lira olduğu belirtildi.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1513585b0d8f2b27245150.jpg",
-   "video": null,
-   "published": "2026-12-06T07:51:56.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/ebru-gundesin-milyonluk-koleksiyonu-12-mikrofonu-servet-degerinde-7715239",
-     "title": "Ebru Gündeş'in milyonluk koleksiyonu! 12 mikrofonu servet değerinde",
-     "snippet": "Sahne tarzı ve şıklığıyla sık sık gündeme gelen Ebru Gündeş, bu kez milyonluk mikrofon koleksiyonuyla dikkat çekti. Konserlerinde kıyafetlerinin rengine göre mikrofon seçen ünlü şarkıcının 12 özel mikrofondan oluşan koleksiyonunun milyonlarca lira olduğu belirtildi.",
-     "published": "2026-12-06T07:51:56.000Z",
-     "titleFa": "کلکسیون میلیونی ابرو گوندش! ۱۲ میکروفون او به اندازه یک ثروت ارزش دارد"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1513585b0d8f2b27245150.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1513585b0d8f2b27245150.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "ماجرای کلکسیون گران‌قیمت میکروفون‌های ابرو گوندش",
-   "summaryFa": "ابرو گوندش با مجموعه ۱۲ تایی میکروفون‌های اختصاصی خود که بر اساس رنگ لباس‌هایش در کنسرت‌ها انتخاب می‌کند، خبرساز شده است. گفته می‌شود این کلکسیون میلیون‌ها لیر ارزش دارد.",
-   "bodyFa": [
-    "ابرو گوندش، خواننده برجسته ترکیه‌ای که همواره با سبک پوشش و شیک‌پوشی‌اش در صحنه اجرا مورد توجه رسانه‌ها قرار می‌گیرد، این بار با کلکسیون میکروفون‌های گران‌قیمتش خبرساز شده است.",
-    "بر اساس گزارش‌های منتشرشده، این هنرمند مجموعه‌ای ویژه شامل ۱۲ میکروفون اختصاصی دارد و در کنسرت‌های خود، میکروفون‌ها را متناسب با رنگ لباس‌هایش انتخاب می‌کند. گفته می‌شود ارزش این کلکسیون ویژه به میلیون‌ها لیر می‌رسد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "c247cb5f5d0b",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/cem-beleviden-evlilik-itirafi-dugun-icin-tarih-verdi-7715236",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Cem Belevi'den evlilik itirafı! Düğün için tarih verdi",
-   "snippet": "Şarkıcı ve oyuncu Cem Belevi, Kozyatağı'nda sahne aldığı gecede özel hayatına ilişkin samimi açıklamalarda bulundu. Şarkıcı ve oyuncu Cem Belevi, önceki akşam Kozyatağı'nda sahne aldı.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b150ee05b0d8f2b27245139.jpg",
-   "video": null,
-   "published": "2026-12-06T07:31:20.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/cem-beleviden-evlilik-itirafi-dugun-icin-tarih-verdi-7715236",
-     "title": "Cem Belevi'den evlilik itirafı! Düğün için tarih verdi",
-     "snippet": "Şarkıcı ve oyuncu Cem Belevi, Kozyatağı'nda sahne aldığı gecede özel hayatına ilişkin samimi açıklamalarda bulundu. Şarkıcı ve oyuncu Cem Belevi, önceki akşam Kozyatağı'nda sahne aldı.",
-     "published": "2026-12-06T07:31:20.000Z",
-     "titleFa": "اعتراف جم بلوی درباره ازدواج! او برای عروسی تاریخ داد"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b150ee05b0d8f2b27245139.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b150ee05b0d8f2b27245139.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "اظهارات جم بلوی درباره ازدواج و تاریخ عروسی",
-   "summaryFa": "جم بلوی، خواننده و بازیگر، در جریان اجرای اخیر خود در کوزیاتاقی درباره زندگی شخصی و برنامه ازدواجش صحبت کرد.",
-   "bodyFa": [
-    "جم بلوی، خواننده و بازیگر شناخته‌شده، در جریان اجرایی که در منطقه کوزیاتاقی داشت، توضیحاتی صمیمانه درباره زندگی شخصی خود ارائه کرد. بر اساس گزارش‌های منتشرشده، او در این برنامه درباره موضوع ازدواج سخن گفته و تاریخی را برای مراسم عروسی خود مشخص کرده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
    "id": "7f60b987de0a",
    "url": "https://www.sozcu.com.tr/final-karari-alan-dizi-ab-kategorisinde-zirveye-oturdu-cumartesi-reytinglerinde-siralama-sasirtti-p387141",
    "source": "sozcu-magazin",
@@ -12874,53 +13608,6 @@
    "bodyFa": [
     "نتایج رتبه‌بندی آمار بینندگان تلویزیونی مربوط به روز شنبه ۵ دسامبر ۲۰۲۶ اعلام شد. در رقابت میان سریال‌های «گل‌ها و گناهان»، «کوه دل» و «زندگی دیگران»، رتبه‌بندی‌های متفاوتی در دسته‌های بینندگان Total و ABC1 به دست آمده است.",
     "نکته قابل توجه در این آمارها، صدرنشینی سریالی در گروه بینندگان AB است که پیشتر تصمیم به پایان آن گرفته شده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "c839464d25fd",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/14-kilo-verdi-sarkici-laradan-gulduren-paylasim-cocuk-reyonuna-gideyim-7715227",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "14 kilo verdi! Şarkıcı Lara'dan güldüren paylaşım: 'Çocuk reyonuna gideyim'",
-   "snippet": "Geçirdiği estetik operasyonlar ve verdiği 14 kiloyla son dönemde sık sık gündeme gelen şarkıcı Lara, bu kez eski kıyafetleriyle gündem oldu. Dolabını karıştıran ünlü isim, hiçbir kıyafetinin üzerine olmaması üzerine \"Ben en iyisi gidip kendime çocuk reyonundan kıyafet alayım\" diyerek takipçilerini güldürdü.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b150a2e5b0d8f2b27245110.jpg",
-   "video": null,
-   "published": "2026-12-06T07:11:31.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/14-kilo-verdi-sarkici-laradan-gulduren-paylasim-cocuk-reyonuna-gideyim-7715227",
-     "title": "14 kilo verdi! Şarkıcı Lara'dan güldüren paylaşım: 'Çocuk reyonuna gideyim'",
-     "snippet": "Geçirdiği estetik operasyonlar ve verdiği 14 kiloyla son dönemde sık sık gündeme gelen şarkıcı Lara, bu kez eski kıyafetleriyle gündem oldu. Dolabını karıştıran ünlü isim, hiçbir kıyafetinin üzerine olmaması üzerine \"Ben en iyisi gidip kendime çocuk reyonundan kıyafet alayım\" diyerek takipçilerini g",
-     "published": "2026-12-06T07:11:31.000Z",
-     "titleFa": "۱۴ کیلو وزن کم کرد! پست خنده‌دار خواننده لارا: 'بهتر است به بخش کودکان بروم'"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b150a2e5b0d8f2b27245110.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b150a2e5b0d8f2b27245110.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "کاهش وزن ۱۴ کیلویی لارا و شوخی او با لباس‌های قدیمی‌اش",
-   "summaryFa": "لارا، خواننده شناخته‌شده، پس از عمل‌های زیبایی و کاهش ۱۴ کیلوگرم وزن متوجه شد هیچ‌یک از لباس‌های قدیمی‌اش اندازه‌اش نیستند. او با لحنی طنزآمیز گفت شاید مجبور شود از بخش کودکان لباس بخرد.",
-   "bodyFa": [
-    "لارا، خواننده ترکیه‌ای که اخیرًا به دلیل انجام عمل‌های زیبایی و کاهش ۱۴ کیلوگرم وزن در صدر اخبار رسانه‌ها قرار گرفته بود، این بار با انتشار پیامی درباره کمد لباس‌هایش توجه مخاطبان را جلب کرد.",
-    "او هنگام بررسی لباس‌های قدیمی خود متوجه شد که هیچ‌کدام دیگر اندازه‌اش نیستند. این خواننده با لحنی شوخ‌طبعانه خطاب به دنبال‌کنندگانش اعلام کرد که شاید بهتر باشد برای تهیه لباس به بخش کودکان مراجعه کند."
    ],
    "ai": true,
    "aiTries": 1
@@ -12979,98 +13666,6 @@
    "aiTries": 1
   },
   {
-   "id": "7e153f00a428",
-   "url": "https://www.haberturk.com/magazin/foto/batman-in-kara-sovalye-filmindeki-motosikleti-567-bin-sterline-satildi-3932682",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "Batman'in motoruna rekor fiyat",
-   "snippet": "Batman filmi için, gerçek hayatta da kullanılabilecek şekilde üretilen, yarış lastikleriyle donatılmış motosiklet, 567 bin sterline (yaklaşık 37 milyon 42 bin TL) alıcı buldu",
-   "image": "https://im.haberturk.com/l/2026/12/06/ver1796540767/3932682/jpg/1920x1080",
-   "video": null,
-   "published": "2026-12-06T07:06:56.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/foto/batman-in-kara-sovalye-filmindeki-motosikleti-567-bin-sterline-satildi-3932682",
-     "title": "Batman'in motoruna rekor fiyat",
-     "snippet": "Batman filmi için, gerçek hayatta da kullanılabilecek şekilde üretilen, yarış lastikleriyle donatılmış motosiklet, 567 bin sterline (yaklaşık 37 milyon 42 bin TL) alıcı buldu",
-     "published": "2026-12-06T07:06:56.000Z",
-     "titleFa": "قیمت رکوردشکن برای موتورسیکلت بتمن"
-    }
-   ],
-   "videos": [
-    {
-     "provider": "youtube",
-     "id": "vbeEQ6ka6sM"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "فروش موتورسیکلت فیلم بتمن به قیمت ۵۶۷ هزار پوند در حراجی لندن",
-   "summaryFa": "موتورسیکلت معروف «بت‌پاد» از فیلم سینمایی شوالیه تاریکی به قیمت ۵۶۷ هزار پوند در حراجی لندن فروخته شد. در این حراجی همچنین لباس بتمن رکورد قیمت جدیدی ثبت کرد.",
-   "bodyFa": [
-    "موتورسیکلت سفارشی «بت‌پاد» که برای فیلم سینمایی «شوالیه تاریکی» (۲۰۰۸) به کارگردانی کریستوفر نولان ساخته شده بود، در حراجی زنده «پراپ‌استور» در لندن به قیمت ۵۶۷ هزار پوند (حدود ۳۷ میلیون لیر) به فروش رسید. این وسیله که به لاستیک‌های مسابقه‌ای مجهز است، یکی از شش موتورسیکلت ساخته‌شده برای این اثر بود و در صحنه تعقیب و گریز بتمن با بازی کریستین بیل و جوکر با بازی هیث لجر به کار رفته بود.",
-    "این موتورسیکلت که در فیلم «شوالیه تاریکی برمی‌خیزد» (۲۰۱۲) نیز به نمایش درآمد، در روز افتتاحیه حراجی بالاترین قیمت را به خود اختصاص داد. خریدار این وسیله را در حالی تحویل گرفت که غیرقابل حرکت بود، زیرا مایعات آن تخلیه شده و قطعاتی نظیر باتری، مخزن سوخت و کنترل‌های گاز از روی آن باز شده بودند.",
-    "در این حراجی علاوه بر موتورسیکلت، لباس بتمن که کریستین بیل در فیلم «بتمن آغاز می‌کند» بر تن داشت، فراتر از پیش‌بینی‌ها به قیمت ۳۷۸ هزار پوند فروخته شد. طبق اعلام موسسه حراجی، این رقم رکورد جهانی جدیدی برای فروش لباس یک ابرقهرمان فیلم در حراجی‌ها محسوب می‌شود."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "d3e9b3ca3274",
-   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/senaryo-cok-onemli-sevmezsem-oynamam-43403218",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Aliye Uzunatağan: Senaryo çok önemli sevmezsem oynamam",
-   "snippet": "Aliye Uzunatağan, Hülya Koçyiğit’in sunduğu ‘Film Gibi Hayatlar’ programına konuk oldu.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1501495b4c3821c6ce6e4c.jpg",
-   "video": null,
-   "published": "2026-12-06T06:32:00.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/senaryo-cok-onemli-sevmezsem-oynamam-43403218",
-     "title": "Aliye Uzunatağan: Senaryo çok önemli sevmezsem oynamam",
-     "snippet": "Aliye Uzunatağan, Hülya Koçyiğit’in sunduğu ‘Film Gibi Hayatlar’ programına konuk oldu.",
-     "published": "2026-12-06T06:32:00.000Z",
-     "titleFa": "عالیه اوزوناتاقان: فیلم‌نامه بسیار مهم است، اگر دوستش نداشته باشم بازی نمی‌کنم"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1501495b4c3821c6ce6e4c.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1501495b4c3821c6ce6e4c.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
-   ],
-   "mediaDone": true,
-   "titleFa": "عالیه اوزوناتاقان: فیلم‌نامه بسیار مهم است و اگر آن را دوست نداشته باشم بازی نمی‌کنم",
-   "summaryFa": "عالیه اوزوناتاقان مهمان برنامه تلویزیونی «زندگی‌های مثل فیلم» شد. او در این گفتگو بر اهمیت نقش فیلم‌نامه در انتخاب کارهایش تاکید کرد.",
-   "bodyFa": [
-    "عالیه اوزوناتاقان در برنامه تلویزیونی «زندگی‌های مثل فیلم» به میزبانی و اجرای هولیا کوچ‌ییغیت حضور پیدا کرده است. این بازیگر در بخشی از صحبت‌های خود تاکید کرد که کیفیت فیلم‌نامه برای او اهمیت بالایی دارد و اگر فیلم‌نامه‌ای را دوست نداشته باشد، بازی در آن نقش را نخواهد پذیرفت."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
    "id": "ecb0aba7678f",
    "url": "https://www.sozcu.com.tr/iki-dizinin-final-yaptigi-gun-yayinlanacak-onur-tuna-nin-yeni-dizisinin-tarihi-belli-oldu-p387102",
    "source": "sozcu-magazin",
@@ -13120,136 +13715,6 @@
    "aiTries": 1
   },
   {
-   "id": "ba628f9a3421",
-   "url": "https://www.hurriyet.com.tr/kelebek/magazin/unlu-sarkici-dugun-videosunu-satip-bir-milyon-dolar-kazanacak-43403201",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Ünlü şarkıcı düğün videosunu satıp bir milyon dolar kazanacak",
-   "snippet": "Kasım ayı biterken evlenen ünlü şarkıcının düğünü büyük bir gizlilikle gerçekleşmiş, basının alınmadığı bu düğüne sadece gelinle damadın aile üyeleri ve çok yakın dostları katılmıştı.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b14f7a22e3f29d06ac153e6.jpg",
-   "video": null,
-   "published": "2026-12-06T05:50:29.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/magazin/unlu-sarkici-dugun-videosunu-satip-bir-milyon-dolar-kazanacak-43403201",
-     "title": "Ünlü şarkıcı düğün videosunu satıp bir milyon dolar kazanacak",
-     "snippet": "Kasım ayı biterken evlenen ünlü şarkıcının düğünü büyük bir gizlilikle gerçekleşmiş, basının alınmadığı bu düğüne sadece gelinle damadın aile üyeleri ve çok yakın dostları katılmıştı.",
-     "published": "2026-12-06T05:50:29.000Z",
-     "titleFa": "خواننده معروف ویدئوی عروسی خود را فروخته و یک میلیون دلار به دست خواهد آورد"
-    },
-    {
-     "source": "sabah-magazin",
-     "name": "Sabah",
-     "url": "https://www.sabah.com.tr/magazin/dugun-videosunu-satip-bir-milyon-dolar-kazanacak-7716842",
-     "title": "Düğün videosunu satıp bir milyon dolar kazanacak",
-     "snippet": "21 Kasım'da müzisyen Maxx Morando ile evlenen Miley Cyrus'ın, düğününü gizlice filme aldırdığı ve bu sayede büyük bir kazanç elde etmeye hazırlandığı iddia ediliyor. Kaynaklara göre, dijital yayın platformu... Devamı için tıklayınız",
-     "published": "2026-12-06T19:48:28.000Z",
-     "titleFa": "ویدئوی عروسی را فروخته و یک میلیون دلار به دست خواهد آورد"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b14f7a22e3f29d06ac153e6.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b14f7a22e3f29d06ac153e6.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
-   ],
-   "mediaDone": true,
-   "titleFa": "فروش ویدئوی عروسی خواننده معروف و کسب درآمد یک میلیون دلاری",
-   "summaryFa": "گزارش‌ها حاکی از آن است که یک خواننده معروف با فروش ویدئوی مراسم عروسی خود مبلغ یک میلیون دلار به دست خواهد آورد. این مراسم با حضور خانواده و دوستان نزدیک برگزار شده بود.",
-   "bodyFa": [
-    "بر اساس گزارش رسانه‌ها، یک خواننده مشهور که در اواخر ماه نوامبر با یک موسیقیدان ازدواج کرده است، قصد دارد ویدئوی مراسم عروسی خود را به فروش برساند. گفته می‌شود این هنرمند از این راه یک میلیون دلار درآمد کسب خواهد کرد.",
-    "مراسم ازدواج این زوج در سکوت خبری برگزار شده و خبرنگاران به آن راه نیافته بودند؛ به طوری که تنها اعضای خانواده و دوستان بسیار نزدیک عروس و داماد در آن حضور داشتند. منابع مختلف گزارش داده‌اند که مدیران یک پلتفرم پخش دیجیتال برای به دست آوردن حقوق پخش اختصاصی این تصاویر مبالغ سنگینی پرداخت می‌کنند."
-   ],
-   "ai": true,
-   "aiTries": 2,
-   "mergedIds": [
-    "8ceb1a17fb81"
-   ],
-   "comparison": {
-    "agree": [
-     "یک خواننده معروف ویدئوی عروسی خود را می‌فروشد.",
-     "مبلغ این درآمد یک میلیون دلار است."
-    ],
-    "differ": [
-     {
-      "topic": "تاریخ و جزئیات عروسی",
-      "views": [
-       {
-        "source": "hurriyet-kelebek",
-        "text": "عروسی در اواخر ماه نوامبر و با حضور خانواده و دوستان نزدیک برگزار شده است."
-       },
-       {
-        "source": "sabah-magazin",
-        "text": "ازدواج در تاریخ ۲۱ نوامبر با موسیقیدانی به نام Maxx Morando صورت گرفته و Miley Cyrus عروس است."
-       }
-      ]
-     }
-    ],
-    "unconfirmed": [
-     "ادعا می‌شود که این مراسم به صورت مخفیانه فیلمبرداری شده و پلتفرم‌های دیجیتال به دنبال خرید حق پخش آن هستند."
-    ]
-   }
-  },
-  {
-   "id": "2d62fff8e260",
-   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/munir-ozkulun-kizi-guner-ozkul-telif-davasini-kazandi-43403194",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Münir Özkul’un kızı Güner Özkul telif davasını kazandı",
-   "snippet": "Yeşilçam’ın usta sanatçısı Münir Özkul’un kızı Güner Özkul, babasının başrolünü üstlendiği ‘Hayatım Sana Feda’, ‘Kızlar Sınıfı’ ve ‘Deliye Her Gün Bayram’ isimli filmlerin televizyon kanallarında ve internet ortamında yayınlandığı iddiasıyla Burç Film’e dava açtı.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b14f09a5b4c3821c6ce6e21.jpg",
-   "video": null,
-   "published": "2026-12-06T05:20:00.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/munir-ozkulun-kizi-guner-ozkul-telif-davasini-kazandi-43403194",
-     "title": "Münir Özkul’un kızı Güner Özkul telif davasını kazandı",
-     "snippet": "Yeşilçam’ın usta sanatçısı Münir Özkul’un kızı Güner Özkul, babasının başrolünü üstlendiği ‘Hayatım Sana Feda’, ‘Kızlar Sınıfı’ ve ‘Deliye Her Gün Bayram’ isimli filmlerin televizyon kanallarında ve internet ortamında yayınlandığı iddiasıyla Burç Film’e dava açtı.",
-     "published": "2026-12-06T05:20:00.000Z",
-     "titleFa": "گوئنر اوزکول، دختر منیر اوزکول، برنده پرونده حقوق مؤلف شد"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b14f09a5b4c3821c6ce6e21.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b14f09a5b4c3821c6ce6e21.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
-   ],
-   "mediaDone": true,
-   "titleFa": "پیروزی دختر منیر اوزکول در پرونده حقوق مؤلف چند فیلم قدیمی",
-   "summaryFa": "گوئنر اوزکول، دختر بازیگر پیشکسوت سینمای یشیلچام منیر اوزکول، در شکایت حقوقی خود علیه شرکت «بورچ فیلم» پیروز شد.",
-   "bodyFa": [
-    "گوئنر اوزکول، دختر منیر اوزکول از هنرمندان سرشناس سینمای یشیلچام، در پرونده شکایت حقوقی خود درباره حق پخش آثار پدرش به پیروزی رسید. این اقدام حقوقی پس از پخش غیرمجاز آثار این بازیگر در بسترهای رسانه‌ای انجام شد.",
-    "بر اساس اطلاعات منتشرشده، این شکایت علیه شرکت «بورچ فیلم» تنظیم شده بود. گوئنر اوزکول مدعی بود که این شرکت، فیلم‌های سینمایی «Hayatım Sana Feda»، «Kızlar Sınıfı» و «Deliye Her Gün Bayram» با نقش‌آفرینی منیر اوزکول را بدون مجوز در شبکه های تلویزیونی و فضای اینترنتی پخش کرده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
    "id": "730e39887524",
    "url": "https://www.sozcu.com.tr/rahimcan-kapkap-in-cocukluk-hikayesi-duygulandirdi-11-yasinda-pazarda-calismis-p387085",
    "source": "sozcu-magazin",
@@ -13294,53 +13759,6 @@
    "bodyFa": [
     "رحیم‌جان کاپ‌کاپ با شرکت در برنامه «İbrahim Selim ile Bu Gece» به بیان خاطراتی از زندگی خود پرداخت و از چالش‌ها و سختی‌های دوران کودکی‌اش صحبت کرد. او اعلام کرد که از همان سال‌های نخستین زندگی‌اش وارد بازار کار شده است.",
     "این بازیگر اظهار داشت که در سن ۱۱ سالگی در بازار مشغول به کار بوده و تصریح کرد روزهایی را که بلافاصله پس از پایان جلسه آزمون به محل کار خود می‌رفت، هرگز فراموش نمی‌کند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "32bb2842ebc4",
-   "url": "https://www.hurriyet.com.tr/kelebek/hayat/eski-sevgiliden-dost-olmaz-eski-dosttan-sevgili-olur-43403190",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Eski sevgiliden dost olmaz eski dosttan sevgili olur!",
-   "snippet": "Tiyatrokare, 35’inci yılını İngiliz yazar Noël Coward’ın zamansız başyapıtı “Özel Hayatlar” ile kutluyor. 8 Aralık’ta Baba Sahne’de perde açacak oyunu provalara devam eden başrol oyuncuları Kerem Atabeyoğlu, Rojda Demirer, Meral Asiltürk ve Barış Aytaç’la konuştuk.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b14eb4c5b4c3821c6ce6def.jpg",
-   "video": null,
-   "published": "2026-12-06T04:58:00.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/hayat/eski-sevgiliden-dost-olmaz-eski-dosttan-sevgili-olur-43403190",
-     "title": "Eski sevgiliden dost olmaz eski dosttan sevgili olur!",
-     "snippet": "Tiyatrokare, 35’inci yılını İngiliz yazar Noël Coward’ın zamansız başyapıtı “Özel Hayatlar” ile kutluyor. 8 Aralık’ta Baba Sahne’de perde açacak oyunu provalara devam eden başrol oyuncuları Kerem Atabeyoğlu, Rojda Demirer, Meral Asiltürk ve Barış Aytaç’la konuştuk.",
-     "published": "2026-12-06T04:58:00.000Z",
-     "titleFa": "از معشوق سابق دوست ساخته نمی‌شود، اما از دوست قدیمی معشوق ساخته می‌شود!"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b14eb4c5b4c3821c6ce6def.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b14eb4c5b4c3821c6ce6def.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
-   ],
-   "mediaDone": true,
-   "titleFa": "اجرای نمایش «زندگی‌های خصوصی» به مناسبت ۳۵ سالگی گروه «تیاتروکاره»",
-   "summaryFa": "گروه تئاتر «تیاتروکاره» سی و پنجمین سال فعالیت خود را با اجرای نمایشنامه «زندگی‌های خصوصی» اثر نوئل کاوارد در سالن «بابا صحنه» جشن می‌گیرد.",
-   "bodyFa": [
-    "گروه تئاتر «تیاتروکاره» سی و پنجمین سالگرد تأسیس خود را با اجرای نمایشنامه «زندگی‌های خصوصی» اثر نوئل کاوارد، نویسنده بریتانیایی، جشن می‌گیرد. این اثر نمایشی قرار است از تاریخ ۸ دسامبر در سالن «بابا صحنه» روی صحنه برود.",
-    "در حال حاضر تمرینات این نمایش ادامه دارد و بازیگران نقش‌های اصلی آن شامل کرم آتا‌بی‌اوغلو، روژدا دمیرر، مارال اصیل‌ترک و باریش آیتاچ در این پروژه حضور دارند."
    ],
    "ai": true,
    "aiTries": 1
@@ -13396,195 +13814,6 @@
    "bodyFa": [
     "پیش‌نمایش جدید سریال مورد توجه «هنوز ۱۷ سالشه» (Daha 17) از شبکه کانال دی (Kanal D)، صحنه‌هایی احساسی و مورد انتظار از پیوند دوباره شخصیت‌ها را به تصویر کشیده است. در این تیزر، تئومان با بازی آتا یاشات پس از باخبر شدن از حقایق، برادر بزرگترش آراس با بازی چاغان افه آک را در آغوش می‌گیرد که نشانه‌ای از در پیش بودن قسمتی پر از احساس برای مخاطبان است.",
     "در بخش دیگری از این تصاویر، دنیز با بازی هلین الورن خطاب به او می‌گوید که موضوع درباره دمیر یا تئومان بودن او نیست، بلکه هر دو آن‌قدر آسیب‌دیده و زخمی هستند که نمی‌توانند کنار یکدیگر قرار بگیرند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "c6eb2e489fdc",
-   "url": "https://www.milliyet.com.tr/magazin/ayrilik-sonrasi-bazen-dedi-7715051",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Ayrılık sonrası ‘Bazen’ dedi",
-   "snippet": "İlker Kaleli ile altı yıllık ilişkisini geçtiğimiz günlerde noktalayan sanatçının imaj değişikliği hayranlarının gözünden kaçmadı. Bronz teni ve siyah deri mini elbisesiyle dikkat çeken şarkıcı, 15 yıl sonra yeniden düzenlediği ‘Bazen’ şarkısını da ilk kez söyledi. Performansıyla beğeni toplayan Sıla’nın, ayrılık sonrası çıktığı ilk sahnede “Yarın öbür gün aşkın adı değişir yazık olur. Her çarpıntıya koşarsan kalbin yorulur” sözlerinin yer aldığı parçayı seslendirmesi manidar bulundu.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1485e9c00aca18cb4b431a.jpg",
-   "video": null,
-   "published": "2026-12-06T04:01:34.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/ayrilik-sonrasi-bazen-dedi-7715051",
-     "title": "Ayrılık sonrası ‘Bazen’ dedi",
-     "snippet": "İlker Kaleli ile altı yıllık ilişkisini geçtiğimiz günlerde noktalayan sanatçının imaj değişikliği hayranlarının gözünden kaçmadı. Bronz teni ve siyah deri mini elbisesiyle dikkat çeken şarkıcı, 15 yıl sonra yeniden düzenlediği ‘Bazen’ şarkısını da ilk kez söyledi. Performansıyla beğeni toplayan Sıl",
-     "published": "2026-12-06T04:01:34.000Z",
-     "titleFa": "«گاهی» پس از جدایی"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1485e9c00aca18cb4b431a.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1485e9c00aca18cb4b431a.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "کنسرت سیلا گنچ‌اوغلو در آنکارا و اجرای ترانه «گاهی» پس از جدایی از ایلکر کاللی",
-   "summaryFa": "سیلا گنچ‌اوغلو در آخرین کنسرت سال خود در آنکارا، ترانه «گاهی» را پس از ۱۵ سال با تنظیمی جدید اجرا کرد. این خواننده به تازگی به رابطه شش‌ساله خود با ایلکر کاللی پایان داده است.",
-   "bodyFa": [
-    "سیلا گنچ‌اوغلو، خواننده سرشناس، آخرین کنسرت سال خود را در شهر آنکارا برگزار کرد. تغییر استایل او با پوست برنزه و لباس چرمی مشکی مورد توجه و جلب نظر طرفدارانش قرار گرفت.",
-    "او در این کنسرت، ترانه «گاهی» (Bazen) را که پس از ۱۵ سال دوباره تنظیم کرده است، برای نخستین بار اجرا کرد. این اجرا مدتی پس از پایان دادن به رابطه شش‌ساله‌اش با ایلکر کاللی صورت گرفت.",
-    "بر اساس گزارش منتشرشده، عملکرد و اجرای این خواننده روی صحنه با استقبال و پسند حاضران مواجه شده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "39380508dd7f",
-   "url": "https://www.milliyet.com.tr/magazin/3-bin-kisiyle-tek-ses-oldu-7715049",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "3 bin kişiyle tek ses oldu",
-   "snippet": "35 kişilik özel orkestrasıyla Ankaralı hayranlarının karşısına çıkan sanatçı, başrolünde oynadığı Yeşilçam filmlerinin hafızalara kazınan şarkılarını salonu dolduran izleyicilerle bir ağızdan seslendirdi.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1485abc00aca18cb4b4312.jpg",
-   "video": null,
-   "published": "2026-12-06T04:01:33.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/3-bin-kisiyle-tek-ses-oldu-7715049",
-     "title": "3 bin kişiyle tek ses oldu",
-     "snippet": "35 kişilik özel orkestrasıyla Ankaralı hayranlarının karşısına çıkan sanatçı, başrolünde oynadığı Yeşilçam filmlerinin hafızalara kazınan şarkılarını salonu dolduran izleyicilerle bir ağızdan seslendirdi.",
-     "published": "2026-12-06T04:01:33.000Z",
-     "titleFa": "هم‌صدا شدن با ۳ هزار نفر"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1485abc00aca18cb4b4312.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1485abc00aca18cb4b4312.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "اجرای پرجوش امر سایین در آنکارا با همراهی سه هزار مخاطب",
-   "summaryFa": "امر سایین در یک کنسرت با بلیت‌های از پیش فروخته‌شده در آنکارا، ترانه‌های خاطره‌انگیز فیلم‌های یشیل‌چام را با همراهی سه هزار نفر از هوادارانش اجرا کرد.",
-   "bodyFa": [
-    "امر سایین، هنرمند محبوب، در سالن ATO Congresium آنکارا روی صحنه رفت و اجرایی پرمخاطب را به نمایش گذاشت. بلیت‌های این کنسرت از یک هفته پیش از برگزاری به طور کامل به فروش رفته بود.",
-    "این هنرمند با همراهی یک ارکستر ویژه ۳۵ نفری، ترانه‌های به یادماندنی فیلم‌های یشیل‌چام را که در حافظه‌ها ماندگار شده‌اند، اجرا کرد و حاضران در سالن نیز در خواندن این ترانه‌ها با او هم‌صدا شدند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "6785775617b8",
-   "url": "https://www.milliyet.com.tr/magazin/gorucu-usulune-de-varim-7715048",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "‘Görücü usulüne de varım’",
-   "snippet": "Aşk hayatına ara vererek, müzbin bekarlar arasına adını yazdıran şarkıcı, “Annem evlenmemi istiyor ama hayatımda kimse yok. Görücü usulüne de çok okeyim. O işi anneme bırakıyorum” sözleriyle dikkat çekti. Gazino konseptini Sahne17’ye taşıyan Belevi, geçtiğimiz günlerde aynı sahneyi paylaştığı Yıldız Tilbe hakkında, “Mikrofonu verdiği anı unutamıyorum. Onunla düet yapmak en büyük hayalim” dedi.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b148570c00aca18cb4b430a.jpg",
-   "video": null,
-   "published": "2026-12-06T04:01:33.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/gorucu-usulune-de-varim-7715048",
-     "title": "‘Görücü usulüne de varım’",
-     "snippet": "Aşk hayatına ara vererek, müzbin bekarlar arasına adını yazdıran şarkıcı, “Annem evlenmemi istiyor ama hayatımda kimse yok. Görücü usulüne de çok okeyim. O işi anneme bırakıyorum” sözleriyle dikkat çekti. Gazino konseptini Sahne17’ye taşıyan Belevi, geçtiğimiz günlerde aynı sahneyi paylaştığı Yıldız",
-     "published": "2026-12-06T04:01:33.000Z",
-     "titleFa": "«Görücü usulüne de varım»"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b148570c00aca18cb4b430a.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b148570c00aca18cb4b430a.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "جم Belevi از تمایل خود برای ازدواج و انتخاب همسر به روش سنتی گفت",
-   "summaryFa": "جم Belevi اعلام کرد که در حال حاضر کسی در زندگی‌اش نیست، اما مادرش اصرار بر ازدواج دارد. او همچنین اشاره کرد که برای ازدواج سال ۲۰۲۷ را در نظر دارد.",
-   "bodyFa": [
-    "جم Belevi، خواننده ترکیه‌ای، در اظهارات جدید خود درباره زندگی عاطفی‌اش صحبت کرد و اعلام کرد که در حال حاضر مجرد است و کسی در زندگی او حضور ندارد. با این حال، او اشاره کرد که مادرش تمایل دارد او ازدواج کند.",
-    "این خواننده همچنین عنوان کرد که با ازدواج به روش سنتی و با معرفی خانواده مشکلی ندارد و این کار را به مادرش سپرده است. علاوه بر این، او سال ۲۰۲۷ را به عنوان زمان مناسب برای ازدواج نشان داد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "fbfb9184c8e9",
-   "url": "https://www.milliyet.com.tr/magazin/basarinin-sirri-yasatmakta-sakli-7715047",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "‘Başarının sırrı yaşatmakta saklı’",
-   "snippet": "Kendine özgü yorumuyla konserlerinde duygu fırtınası estiren grup, “Şarkıları seslendirirken yeniden yaşatmak çok önemli. Bir anda hüzünlü bir aşk hikâyesinin içine çekip, birkaç dakika sonra ritmi yükselterek salonu coşturmak asıl başarı” dedi.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b148531c00aca18cb4b4300.jpg",
-   "video": null,
-   "published": "2026-12-06T04:01:32.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/basarinin-sirri-yasatmakta-sakli-7715047",
-     "title": "‘Başarının sırrı yaşatmakta saklı’",
-     "snippet": "Kendine özgü yorumuyla konserlerinde duygu fırtınası estiren grup, “Şarkıları seslendirirken yeniden yaşatmak çok önemli. Bir anda hüzünlü bir aşk hikâyesinin içine çekip, birkaç dakika sonra ritmi yükselterek salonu coşturmak asıl başarı” dedi.",
-     "published": "2026-12-06T04:01:32.000Z",
-     "titleFa": "«راز موفقیت در زنده نگه‌داشتن نهفته است»"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b148531c00aca18cb4b4300.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b148531c00aca18cb4b4300.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "گروه روباتو: راز موفقیت در زنده نگه‌داشتن احساس ترانه‌ها نهفته است",
-   "summaryFa": "اعضای گروه روباتو راز موفقیت و اجرای صحنه‌ای خود را لمس احساسات مختلف موسیقی و همراه کردن مخاطب با این حس‌ها توصیف کردند.",
-   "bodyFa": [
-    "گروه موسیقی روباتو، که با اجراهای خاص خود شناخته می‌شود، موفقیت‌های صحنه‌ای‌اش را توصیف کرده و بیان کرد که گوش دادن به آثار این گروه صرفاً تماشای یک کنسرت معمولی نیست، بلکه لمس تمام احساساتی است که موسیقی در خود دارد.",
-    "به گفته این گروه، نکته بسیار مهم هنگام خواندن ترانه‌ها، جان بخشیدن دوباره به آن‌ها است. روباتو موفقیت اصلی را در این دانست که بتوانند مخاطبان را در یک لحظه وارد ماجرایی عاشقانه و غم‌انگیز کنند و تنها چند دقیقه بعد، با بالا بردن ریتم موسیقی، شور و هیجان را در سالن اجرا به راه بیندازند."
    ],
    "ai": true,
    "aiTries": 1
@@ -40501,244 +40730,6 @@
    "bodyFa": [
     "برنامه محبوب «اسرا ارول ایله وار مسین یوک مسون» از شبکه ATV با پخش قسمت چهل و پنجم خود مخاطبان را پای تلویزیون میخکوب کرد. در این قسمت، نوریه یازار، مادری ۳۳ ساله از شهر یوزگات که با دو پسرش روزگار می‌گذراند، به رقابت پرداخت.",
     "در این شب پرهیجان که توجه بینندگان را به خود جلب کرد، این شرکت‌کننده تلاش کرد تا با تصمیم‌گیری درست و برای آینده فرزندانش، کمترین ریسک را بکند و مبلغی از جعبه مسابقه به دست آورد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "d697b3692340",
-   "url": "https://www.hurriyet.com.tr/kelebek/hayat/sektor-bunu-konusuyor-tasin-altina-elini-kim-koyacak-43366423",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Sektör bunu konuşuyor... Taşın altına elini kim koyacak?",
-   "snippet": "Televizyon dünyasında yaşanan reklam krizi dizi sektörünü de vurdu. Kanalların ekim ayında elde ettiği reklam gelirleri son 30 yılın en düşük seviyesine gerilerken, birçok dizinin yeni bölümü geçen hafta ekrana gelmedi.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6aec12c2242372ca50174e85.jpg",
-   "video": null,
-   "published": "2026-11-05T05:25:00.000Z",
-   "scope": "dizi",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/hayat/sektor-bunu-konusuyor-tasin-altina-elini-kim-koyacak-43366423",
-     "title": "Sektör bunu konuşuyor... Taşın altına elini kim koyacak?",
-     "snippet": "Televizyon dünyasında yaşanan reklam krizi dizi sektörünü de vurdu. Kanalların ekim ayında elde ettiği reklam gelirleri son 30 yılın en düşük seviyesine gerilerken, birçok dizinin yeni bölümü geçen hafta ekrana gelmedi.",
-     "published": "2026-11-05T05:25:00.000Z",
-     "titleFa": "بخش بزرگی از صنعت درباره این موضوع صحبت می‌کند... چه کسی دستش را زیر سنگ می‌گذارد؟"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6aec12c2242372ca50174e85.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6aec12c2242372ca50174e85.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3728",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3728",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3728",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3728"
-   ],
-   "mediaDone": true,
-   "titleFa": "ب بحران تبلیغات در صنعت تلویزیون و تاثیر آن بر سریال‌ها",
-   "summaryFa": "درآمدهای تبلیغاتی شبکه‌های تلویزیونی در ماه اکتبر به پایین‌ترین سطح در ۳۰ سال اخیر رسید و پخش قسمت‌های جدید بسیاری از سریال‌ها متوقف شد.",
-   "bodyFa": [
-    "بحران تبلیغات در دنیای تلویزیون به صنعت سریال‌سازی نیز آسیب جدی وارد کرده است.",
-    "بر اساس گزارش‌ها، درآمدهای تبلیغاتی شبکه‌ها در ماه اکتبر به پایین‌ترین میزان خود در سی سال گذشته تنزل یافته است.",
-    "به دلیل این وضعیت بحرانی، پخش قسمت‌های جدید بسیاری از سریال‌ها هفته گذشته متوقف شد و روی آنتن نرفت."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "e74fb11800e5",
-   "url": "https://www.milliyet.com.tr/magazin/degisim-donusumde-bulustular-7694553",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "‘Değişim/Dönüşüm’de buluştular",
-   "snippet": "Kanal D’nin fenomen dizisi ‘Uzak Şehir’ dizisinin oyuncuları Atakan Özkaya ve Dilin Döğer, geceye birlikte katıldı. İki oyuncunun toplam 22 farklı karaktere hayat verdiği yapımın sonunda Esen ve Eryiğit, seyirciler tarafından uzun süre ayakta alkışlandı.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6aebb2b76672e030495279b3.jpg",
-   "video": null,
-   "published": "2026-11-05T04:01:47.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "uzak-sehir"
-    ],
-    "people": [
-     "atakan-ozkaya",
-     "dilin-doger"
-    ],
-    "networks": [
-     "kanal-d"
-    ]
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/degisim-donusumde-bulustular-7694553",
-     "title": "‘Değişim/Dönüşüm’de buluştular",
-     "snippet": "Kanal D’nin fenomen dizisi ‘Uzak Şehir’ dizisinin oyuncuları Atakan Özkaya ve Dilin Döğer, geceye birlikte katıldı. İki oyuncunun toplam 22 farklı karaktere hayat verdiği yapımın sonunda Esen ve Eryiğit, seyirciler tarafından uzun süre ayakta alkışlandı.",
-     "published": "2026-11-05T04:01:47.000Z",
-     "titleFa": "«تغییر/تحول» به هم رسیدند"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6aebb2b76672e030495279b3.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6aebb2b76672e030495279b3.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "حضور بازیگران سریال شهر دور در پروسه نمایشی جدید",
-   "summaryFa": "آتاکان اوزکایا و دیلین دوئر، بازیگران سریال «شهر دور»، در مراسم افتتاحیه نمایش «تغییر/تحول» شرکت کردند. این نمایش با بازی تیموچین اسن و فوندا اریییت در استانبول روی صحنه رفت.",
-   "bodyFa": [
-    "پرایم‌یر نمایش «تغییر/تحول» با نقش‌آفرینی تیموچین اسن و فوندا اریییت در مرکز زورلو PSM استانبول برگزار شد. این رویداد هنری توجه چهره‌های مختلفی را به خود جلب کرد.",
-    "آتاکان اوزکایا و دیلین دوئر، از بازیگران سریال محبوب «شهر دور» (Uzak Şehir)، به طور مشترک در این مراسم حضور یافتند و این اثر را تماشا کردند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "0b92b48d1fd5",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/masterchef-turkiyede-sadi-ve-ayse-kavgasi-sadi-yarismadan-diskalifiye-mi-oldu-7694428",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "MasterChef Türkiye’de Şadi ve Ayşe kavgası! Şadi yarışmadan diskalifiye mi oldu?",
-   "snippet": "MasterChef Türkiye yarışmasında tansiyonun yükseldiği anlarda Şadi ve Ayşe birbirine girdi. Mehmet Şef, iki yarışmacıyı stüdyodan göndererek kavgaya müdahale etti. Yaşanan olay sonrası Şadi'nin MasterChef'ten diskalifiye edildiği iddia edildi. Peki, Şadi yarışmadan diskalifiye mi oldu? İşte detaylar...",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6aeb80626672e03049527944.jpg",
-   "video": null,
-   "published": "2026-11-04T21:21:04.000Z",
-   "scope": "linked",
-   "kind": "rumor",
-   "entities": {
-    "series": [
-     "masterchef-turkiye"
-    ],
-    "people": [],
-    "networks": [
-     "tv8"
-    ]
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/masterchef-turkiyede-sadi-ve-ayse-kavgasi-sadi-yarismadan-diskalifiye-mi-oldu-7694428",
-     "title": "MasterChef Türkiye’de Şadi ve Ayşe kavgası! Şadi yarışmadan diskalifiye mi oldu?",
-     "snippet": "MasterChef Türkiye yarışmasında tansiyonun yükseldiği anlarda Şadi ve Ayşe birbirine girdi. Mehmet Şef, iki yarışmacıyı stüdyodan göndererek kavgaya müdahale etti. Yaşanan olay sonrası Şadi'nin MasterChef'ten diskalifiye edildiği iddia edildi. Peki, Şadi yarışmadan diskalifiye mi oldu? İşte detaylar",
-     "published": "2026-11-04T21:21:04.000Z",
-     "titleFa": "درگیری شادی و عایشه در مسترشف ترکیه! آیا شادی از مسابقه دیسکالیفه شد؟"
-    },
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/masterchef-apar-topar-yayin-akisindan-cikarildi-sadi-ve-ayse-kavgasi-mi-patlak-verdi-p376171",
-     "title": "MasterChef apar topar yayın akışından çıkarıldı: Şadi ve Ayşe kavgası mı patlak verdi?",
-     "snippet": "MasterChef Türkiye'nin 4 Kasım tarihli bölümü için fragman yayınlanmasına rağmen yarışma dün akşam ekranlara gelmedi. Ya...",
-     "published": "2026-11-05T05:32:16.000Z",
-     "titleFa": "مسترشف به‌طور ناگهانی از جدول پخش خارج شد: آیا درگیری شادی و عایشه رخ داده است؟"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6aeb80626672e03049527944.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6aeb80626672e03049527944.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "mergedIds": [
-    "4d547aa9b625"
-   ],
-   "titleFa": "درگیری شادی و عایشه در مسترشف ترکیه و ادعای حذف مسابقه از جدول پخش",
-   "summaryFa": "بر اساس گزارش‌ها، در جریان مسابقه مسترشف ترکیه تنش میان شادی و عایشه بالا گرفت و محمد شف هر دو را از استودیو اخراج کرد. این در حالی است که ادعاهایی درباره حذف برنامه از جدول پخش و احتمال اخراج شادی مطرح شده است.",
-   "bodyFa": [
-    "در برنامه مسترشف ترکیه تنش شدیدی میان دو شرکت‌کننده به نام‌های شادی و عایشه رخ داد و با بالا گرفتن درگیری، محمد شف با فرستادن آن‌ها به بیرون از استودیو مداخله کرد.",
-    "به دنبال این رویداد، گزارش شد که برنامه‌ای که قرار بود برای تاریخ ۴ نوامبر پخش شود، با وجود انتشار آنونس، از جدول پخش شبانه حذف شد و روی آنتن نرفت.",
-    "همچنین ادعاها و شایعاتی درباره اینکه تصمیم به لغو پخش برنامه به دلیل درگیری شادی و عایشه بوده و احتمال دارد شادی از مسابقه دیسکالیفه شده باشد، در میان رسانه‌ها مطرح شده است که البته این موارد در حد ادعا و شایعه است."
-   ],
-   "comparison": {
-    "agree": [
-     "درگیری میان شادی و عایشه در مسابقه مسترشف ترکیه رخ داده است.",
-     "ادعاهایی درباره دیسکالیفه شدن شادی مطرح شده است."
-    ],
-    "differ": [
-     {
-      "topic": "وضعیت پخش برنامه در تلویزیون",
-      "views": [
-       {
-        "source": "milliyet-magazin",
-        "text": "به جزئیات درگیری و اخراج موقت شرکت‌کنندگان توسط محمد شف اشاره کرده است."
-       },
-       {
-        "source": "sozcu-magazin",
-        "text": "گزارش داده است که با وجود انتشار آنونس برای تاریخ ۴ نوامبر، برنامه دیشب روی آنتن نرفته و از جدول پخش خارج شده است."
-       }
-      ]
-     }
-    ],
-    "unconfirmed": [
-     "ادعای دیسکالیفه شدن شادی از مسابقه.",
-     "ادعای اینکه لغو پخش برنامه به دلیل درگیری این دو شرکت‌کننده بوده است."
-    ]
-   },
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "3d8e36184090",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/pinar-denizden-33-yas-kutlamasi-nasil-girersen-oyle-gidermis-7694497",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Pınar Deniz'den 33. yaş kutlaması! 'Nasıl girersen öyle gidermiş'",
-   "snippet": "Dizilerin aranılan isimlerinden oyuncu Pınar Deniz, 33. yaşına merhaba dedi. Ünlü isim, sosyal medyadan paylaştığı doğum günü mesajına ''Sevgili 33! Nasıl girersen öyle gidermiş. Yap şovunu'' notunu düştü.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6aeb919d6672e0304952796c.jpg",
-   "video": null,
-   "published": "2026-11-04T20:14:40.000Z",
-   "scope": "dizi",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/pinar-denizden-33-yas-kutlamasi-nasil-girersen-oyle-gidermis-7694497",
-     "title": "Pınar Deniz'den 33. yaş kutlaması! 'Nasıl girersen öyle gidermiş'",
-     "snippet": "Dizilerin aranılan isimlerinden oyuncu Pınar Deniz, 33. yaşına merhaba dedi. Ünlü isim, sosyal medyadan paylaştığı doğum günü mesajına ''Sevgili 33! Nasıl girersen öyle gidermiş. Yap şovunu'' notunu düştü.",
-     "published": "2026-11-04T20:14:40.000Z",
-     "titleFa": "جشن ۳۳ سالگی از سوی پینار دنیز! «چطور وارد شوی، همان‌طور پیش می‌رود»"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6aeb919d6672e0304952796c.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6aeb919d6672e0304952796c.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "جشن تولد ۳۳ سالگی پینار دنیز",
-   "summaryFa": "پینار دنیز، بازیگر شناخته‌شده، با انتشار پیامی در شبکه‌های اجتماعی ورود خود به ۳۳ سالگی را جشن گرفت. او در این پیام تولد جمله «چطور وارد شوی، همان‌طور پیش می‌رود» را به اشتراک گذاشت.",
-   "bodyFa": [
-    "پینار دنیز، یکی از بازیگران پرطرفدار سریال‌ها، وارد ۳۳ سالگی خود شد و این رویداد را در فضای مجازی بازتاب داد.",
-    "این بازیگر معروف در پیام اینستاگرامی خود نوشت: «سی و سه عزیز! می‌گویند هر طور وارد شوی، همان‌طور هم پیش می‌رود. شو خود را اجرا کن.»"
    ],
    "ai": true,
    "aiTries": 1
