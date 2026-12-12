@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:18:35.931Z",
+  "updatedAt": "2026-12-12T19:49:02.142Z",
   "metric": "Rating %",
   "windowDays": 120,
   "source": {
@@ -27,6 +27,233 @@
     }
   },
   "days": [
+    {
+      "date": "11.12.2026",
+      "weekday": "",
+      "hasNumbers": {
+        "total": true,
+        "ab": true,
+        "abc1": true
+      },
+      "categories": {
+        "total": [
+          {
+            "rank": 1,
+            "program": "TASACAK BU DENIZ",
+            "network": "TRT 1",
+            "rating": 11.23,
+            "share": 30.94
+          },
+          {
+            "rank": 2,
+            "program": "KIZILCIK SERBETI",
+            "network": "SHOW TV",
+            "rating": 6.95,
+            "share": 18.46
+          },
+          {
+            "rank": 3,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 6.67,
+            "share": 24.33
+          },
+          {
+            "rank": 4,
+            "program": "TASACAK BU DENIZ (OZET)",
+            "network": "TRT 1",
+            "rating": 6.09,
+            "share": 15.92
+          },
+          {
+            "rank": 5,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 5.8,
+            "share": 36.99
+          },
+          {
+            "rank": 6,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.36,
+            "share": 12.82
+          },
+          {
+            "rank": 7,
+            "program": "KIZILCIK SERBETI (OZET)",
+            "network": "SHOW TV",
+            "rating": 4.15,
+            "share": 10.84
+          },
+          {
+            "rank": 8,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 4.12,
+            "share": 12.2
+          },
+          {
+            "rank": 9,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 3.21,
+            "share": 9.49
+          },
+          {
+            "rank": 10,
+            "program": "VAHSETIN CAGRISI (Y.S)",
+            "network": "ATV",
+            "rating": 2.94,
+            "share": 7.54
+          }
+        ],
+        "ab": [
+          {
+            "rank": 1,
+            "program": "TASACAK BU DENIZ",
+            "network": "TRT 1",
+            "rating": 9.76,
+            "share": 28.74
+          },
+          {
+            "rank": 2,
+            "program": "KIZILCIK SERBETI",
+            "network": "SHOW TV",
+            "rating": 6.8,
+            "share": 19.43
+          },
+          {
+            "rank": 3,
+            "program": "TASACAK BU DENIZ (OZET)",
+            "network": "TRT 1",
+            "rating": 5.83,
+            "share": 17.05
+          },
+          {
+            "rank": 4,
+            "program": "KIZILCIK SERBETI (OZET)",
+            "network": "SHOW TV",
+            "rating": 4.4,
+            "share": 12.83
+          },
+          {
+            "rank": 5,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 3.87,
+            "share": 33.31
+          },
+          {
+            "rank": 6,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 3.74,
+            "share": 13.43
+          },
+          {
+            "rank": 7,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 3.68,
+            "share": 18.33
+          },
+          {
+            "rank": 8,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 2.73,
+            "share": 9.94
+          },
+          {
+            "rank": 9,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 2.65,
+            "share": 7.81
+          },
+          {
+            "rank": 10,
+            "program": "IDDIALARIN AKSINE",
+            "network": "TRT 1",
+            "rating": 2.55,
+            "share": 8.47
+          }
+        ],
+        "abc1": [
+          {
+            "rank": 1,
+            "program": "TASACAK BU DENIZ",
+            "network": "TRT 1",
+            "rating": 11.15,
+            "share": 30.26
+          },
+          {
+            "rank": 2,
+            "program": "KIZILCIK SERBETI",
+            "network": "SHOW TV",
+            "rating": 7.27,
+            "share": 19.15
+          },
+          {
+            "rank": 3,
+            "program": "TASACAK BU DENIZ (OZET)",
+            "network": "TRT 1",
+            "rating": 6.08,
+            "share": 16.72
+          },
+          {
+            "rank": 4,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 5.27,
+            "share": 37.27
+          },
+          {
+            "rank": 5,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 5.27,
+            "share": 22.36
+          },
+          {
+            "rank": 6,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.54,
+            "share": 14.55
+          },
+          {
+            "rank": 7,
+            "program": "KIZILCIK SERBETI (OZET)",
+            "network": "SHOW TV",
+            "rating": 4.53,
+            "share": 12.45
+          },
+          {
+            "rank": 8,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 3.76,
+            "share": 12.21
+          },
+          {
+            "rank": 9,
+            "program": "VAHSETIN CAGRISI (Y.S)",
+            "network": "ATV",
+            "rating": 2.9,
+            "share": 7.71
+          },
+          {
+            "rank": 10,
+            "program": "IDDIALARIN AKSINE",
+            "network": "TRT 1",
+            "rating": 2.83,
+            "share": 8.44
+          }
+        ]
+      }
+    },
     {
       "date": "10.12.2026",
       "weekday": "",
