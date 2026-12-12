@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:49:02.966Z",
+ "updated": "2026-12-12T22:56:53.141Z",
  "items": [
   {
    "id": "a46aa0df4ddd",
@@ -1259,6 +1259,53 @@
    "aiTries": 1
   },
   {
+   "id": "83211f61595f",
+   "url": "https://www.hurriyet.com.tr/kelebek/hayat/isin-karaca-everest-dagindaki-cadir-gibiydim-zayiflamaya-karar-verdim-43411175",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Işın Karaca: Everest Dağı'ndaki çadır gibiydim, zayıflamaya karar verdim",
+   "snippet": "Işın Karaca, kilo verme kararını eşi Can Yapıcıoğlu’yla birlikte aldıklarını açıkladı. Geçmişte 120-130 kiloya çıktığını söyleyen şarkıcı, değişim kararını nasıl verdiğini şu sözlerle anlattı: “Bir televizyon programında kendimi çok güzel zannediyordum. Bir gün o fotoğrafa baktım. Yeşil giymiştim. Everest Dağı’ndaki çadır gibi duruyordum. Kendimi artık öyle görmek istemedim.”",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1cebf90b0ee21195c6a8f7.jpg",
+   "video": null,
+   "published": "2026-12-12T06:39:57.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/hayat/isin-karaca-everest-dagindaki-cadir-gibiydim-zayiflamaya-karar-verdim-43411175",
+     "title": "Işın Karaca: Everest Dağı'ndaki çadır gibiydim, zayıflamaya karar verdim",
+     "snippet": "Işın Karaca, kilo verme kararını eşi Can Yapıcıoğlu’yla birlikte aldıklarını açıkladı. Geçmişte 120-130 kiloya çıktığını söyleyen şarkıcı, değişim kararını nasıl verdiğini şu sözlerle anlattı: “Bir televizyon programında kendimi çok güzel zannediyordum. Bir gün o fotoğrafa baktım. Yeşil giymiştim. E",
+     "published": "2026-12-12T06:39:57.000Z",
+     "titleFa": "ایشین کاراجا: شبیه چادر در کوه اورست بودم، تصمیم به کاهش وزن گرفتم"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1cebf90b0ee21195c6a8f7.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1cebf90b0ee21195c6a8f7.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
+   ],
+   "mediaDone": true,
+   "titleFa": "ایشین کاراجا: شبیه چادری در کوه اورست بودم، تصمیم به کاهش وزن گرفتم",
+   "summaryFa": "ایشین کاراجا اعلام کرد که به همراه همسرش تصمیم به کاهش وزن گرفته است. او گفت که در گذشته وزنش به ۱۲۰ تا ۱۳۰ کیلوگرم رسیده بود.",
+   "bodyFa": [
+    "ایشین کاراجا، خواننده، اعلام کرد که تصمیم به کاهش وزن را همراه با همسرش، جان یاپیجی‌اوغلو، گرفته است. او با بیان اینکه در گذشته وزنش به ۱۲۰ تا ۱۳۰ کیلوگرم رسیده بود، از چگونگی اتخاذ این تصمیم سخن گفت.",
+    "کاراجا توضیح داد که با دیدن عکسی از حضور خود در یک برنامه تلویزیونی با لباس سبز، در حالی که پیش‌تر تصور می‌کرد بسیار زیبا به نظر می‌رسد، وضعیت خود را به چادری در کوه اورست تشبیه کرد و همین موضوع انگیزه او برای تصمیم‌گیری در جهت کاهش وزن شد."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
    "id": "a08404736f82",
    "url": "https://www.milliyet.com.tr/magazin/galeri/hande-subasi-romada-evlendi-gelinligiyle-goz-kamastirdi-7720198",
    "source": "milliyet-magazin",
@@ -2086,6 +2133,53 @@
    "bodyFa": [
     "با نزدیک شدن به سال نو، پیشنهاد می‌شود به جای هدیه‌های کلاسیک و همیشگی، قطعاتی ویژه و متناسب با علاقه‌مندی‌های شخصی افراد تهیه شود. مجموعه‌های طراحان مستقل، کتاب‌های هنری، اکسسوری‌ها و لوازم تزئینی خاص از جمله گزینه‌های مناسب در این زمینه هستند.",
     "در همین راستا، هیئت داوران این گزارش ۱۰ نشانی و جایگزین برتر را برای افرادی که به دنبال خرید هدیه سال نو هستند معرفی کرده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "1c5de485dd06",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/evinde-yangin-cikmisti-lilya-irem-salman-korku-dolu-anlari-ilk-kez-anlatti-7720026",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Evinde yangın çıkmıştı! Lilya İrem Salman korku dolu anları ilk kez anlattı",
+   "snippet": "Oyuncu Lilya İrem Salman, katıldığı özel bir davette görüntülendi. Ünlü isim, evinde çıkan yangınla ilgili yaşadıklarını anlattı.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1c62b4b569aad4af8c06c6.jpg",
+   "video": null,
+   "published": "2026-12-11T20:56:45.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/evinde-yangin-cikmisti-lilya-irem-salman-korku-dolu-anlari-ilk-kez-anlatti-7720026",
+     "title": "Evinde yangın çıkmıştı! Lilya İrem Salman korku dolu anları ilk kez anlattı",
+     "snippet": "Oyuncu Lilya İrem Salman, katıldığı özel bir davette görüntülendi. Ünlü isim, evinde çıkan yangınla ilgili yaşadıklarını anlattı.",
+     "published": "2026-12-11T20:56:45.000Z",
+     "titleFa": "خانه‌اش آتش گرفته بود! لیلیا ایرم سلمان برای نخستین بار از لحظات پر از ترس گفت"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b1c62b4b569aad4af8c06c6.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b1c62b4b569aad4af8c06c6.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "روایت لیلیا ایرم سلمان از لحظات دلهره‌آور آتش‌سوزی در خانه‌اش",
+   "summaryFa": "لیلیا ایرم سلمان، بازیگر ترک، در یک مراسم خصوصی درباره حادثه آتش‌سوزی خانه‌اش و لحظات ترسناکی که پشت سر گذاشته صحبت کرد.",
+   "bodyFa": [
+    "لیلیا ایرم سلمان، بازیگر شناخته‌شده، به‌تازگی در یک مراسم خصوصی در مقابل دوربین رسانه‌ها قرار گرفت و برای نخستین بار درباره اتفاقی که در خانه‌اش رخ داده بود توضیحاتی ارائه داد.",
+    "این بازیگر به حادثه آتش‌سوزی در خانه خود اشاره کرد و از لحظات پر از ترس و دلهره‌ای که در جریان این اتفاق تجربه کرده بود سخن گفت."
    ],
    "ai": true,
    "aiTries": 1
@@ -3224,6 +3318,53 @@
    "summaryFa": "مراسم اسکار به عنوان درخشان‌ترین شب هالیوود علاوه بر جوایز، بخش جذاب و دیدنی فرش قرمز را نیز به همراه دارد.",
    "bodyFa": [
     "مراسم اسکار به عنوان درخشان‌ترین و پرجلوه‌ترین رویداد هالیوود شناخته می‌شود که در کنار تمامی جوایز اهدا شده و بردها و باخت‌ها، بخش فرش قرمز آن نیز همواره توجه مخاطبان را به خود جلب می‌کند و دیدنی است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "8140dfccf4ba",
+   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/bu-kadar-buyuk-bir-sohret-olacagini-hayal-bile-edemezdi-odedigi-bedel-cok-agir-oldu-20-yillik-evliligi-bitti-3-oglu-43410276",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Bu kadar büyük bir şöhret olacağını hayal bile edemezdi… Ödediği bedel çok ağır oldu: 20 yıllık evliliği bitti, 3 oğlu artık yanında değil!",
+   "snippet": "Son birkaç yıldır her yerde onun yüzünü görmek mümkün… Mütevazı şekilde başladığı kariyerinde en büyük çıkışını yakalayan, sadece sinemada değil ekranda da yıldızı parlayan ünlü oyuncu şöhretini de servetini de katlamış durumda.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1bbbd72e3f29d06ac17524.jpg",
+   "video": null,
+   "published": "2026-12-11T10:14:20.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/bu-kadar-buyuk-bir-sohret-olacagini-hayal-bile-edemezdi-odedigi-bedel-cok-agir-oldu-20-yillik-evliligi-bitti-3-oglu-43410276",
+     "title": "Bu kadar büyük bir şöhret olacağını hayal bile edemezdi… Ödediği bedel çok ağır oldu: 20 yıllık evliliği bitti, 3 oğlu artık yanında değil!",
+     "snippet": "Son birkaç yıldır her yerde onun yüzünü görmek mümkün… Mütevazı şekilde başladığı kariyerinde en büyük çıkışını yakalayan, sadece sinemada değil ekranda da yıldızı parlayan ünlü oyuncu şöhretini de servetini de katlamış durumda.",
+     "published": "2026-12-11T10:14:20.000Z",
+     "titleFa": "او حتی تصور چنین شهرت بزرگی را نمی‌کرد… بهایی که پرداخت بسیار سنگین بود: پایان ازدواج ۲۰ ساله و ۳ پسری که دیگر در کنارش نیستند!"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1bbbd72e3f29d06ac17524.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1bbbd72e3f29d06ac17524.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
+   ],
+   "mediaDone": true,
+   "titleFa": "بهای سنگین شهرت برای یک بازیگر معروف؛ پایان زندگی مشترک ۲۰ ساله و دوری از فرزندان",
+   "summaryFa": "بر اساس گزارش‌ها، بازیگری سرشناس که به شهرت و ثروت فراوانی رسیده، با فروپاشی زندگی مشترک ۲۰ ساله خود روبه‌رو شده و سه پسرش نیز دیگر در کنار او نیستند.",
+   "bodyFa": [
+    "بر اساس گزارش منتشرشده، این بازیگر سرشناس که کار خود را در فضایی متواضعانه آغاز کرده بود، در سال‌های اخیر توانسته است با درخشش در سینما و تلویزیون به اوج موفقیت، شهرت و ثروت دست یابد.",
+    "با این حال، این موفقیت بزرگ پیامدهای تلخی برای زندگی خانوادگی او داشته و به جدایی پس از بیست سال زندگی مشترک و دوری سه فرزند پسرش از او منجر شده است."
    ],
    "ai": true,
    "aiTries": 1
@@ -9868,9 +10009,27 @@
      "url": "https://www.milliyet.com.tr/magazin/sarkilarini-doktorlarla-soyledi-7717627",
      "title": "Şarkılarını doktorlarla söyledi",
      "snippet": "Dansçıları ve ekibiyle hazırladığı hareketli performansıyla tempoyu yükselten Tepe, “Ülkemiz sağlık konusunda çok iyi. Sağlık çalışanlarımız iyi ki varlar. Umarım bu gece yorgunluğunuzu atarsınız” diyerek, eğlence dolu bir konsere imza attı.",
-     "published": "2026-12-09T04:01:39.000Z"
+     "published": "2026-12-09T04:01:39.000Z",
+     "titleFa": "او ترانه‌هایش را با پزشکان خواند"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b188826a268b6089390a9d8.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b188826a268b6089390a9d8.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "اجرای گوکهان تپه در کنگره پزشکی آنتالیا",
+   "summaryFa": "گوکهان تپه در جریان یک کنگره پزشکی در آنتالیا برای پزشکانی از سراسر ترکیه به اجرای کنسرت پرداخت. او در این برنامه از تلاش‌های کادر درمان قدردانی کرد.",
+   "bodyFa": [
+    "گوکهان تپه در چارچوب یک کنگره پزشکی که در آنتالیا برگزار شد، با پزشکانی که از سراسر ترکیه در این همایش گرد هم آمده بودند دیدار کرد و به همراه گروه و رقصندگانش برنامه‌ای پرانرژی را به روی صحنه برد.",
+    "این هنرمند در جریان اجرای خود با تمجید از وضعیت بهداشت و درمان در ترکیه و قدردانی از زحمات کادر سلامت، ابراز امیدواری کرد که این کنسرت بتواند لحظات شادی را برای پزشکان رقم بزند و خستگی آن‌ها را برطرف کند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "3b55bb3be2f4",
@@ -9897,49 +10056,26 @@
      "url": "https://www.hurriyet.com.tr/kelebek/hayat/odul-gecesi-43407030",
      "title": "Ödül gecesi",
      "snippet": "GQ Men Of The Year önceki akşam Tersane İstanbul’da düzenlendi.",
-     "published": "2026-12-09T04:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "343c8237e7ba",
-   "url": "https://www.haberturk.com/magazin/bkm-nin-kurucu-ortagi-necati-akpinar-hayatini-kaybetti-3933134",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "Necati Akpınar hayatını kaybetti",
-   "snippet": "Beşiktaş Kültür Merkezi'nin (BKM) kurucu ortağı ve yapımcı Necati Akpınar, 64 yaşında hayata veda etti. Akpınar'ın vefatı sanat dünyasını yasa boğdu. Akpınar'ın cenaze törenine dair detaylar açıklandı",
-   "image": "https://im.haberturk.com/l/2026/12/08/ver1796730692/3933134/jpg/1920x1080",
-   "video": null,
-   "published": "2026-12-08T21:01:41.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/bkm-nin-kurucu-ortagi-necati-akpinar-hayatini-kaybetti-3933134",
-     "title": "Necati Akpınar hayatını kaybetti",
-     "snippet": "Beşiktaş Kültür Merkezi'nin (BKM) kurucu ortağı ve yapımcı Necati Akpınar, 64 yaşında hayata veda etti. Akpınar'ın vefatı sanat dünyasını yasa boğdu. Akpınar'ın cenaze törenine dair detaylar açıklandı",
-     "published": "2026-12-08T21:01:41.000Z"
-    },
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/hosca-kal-ihtiyar-necati-akpinar-hayatini-kaybetti-7717636",
-     "title": "Hoşça kal ihtiyar! Necati Akpınar hayatını kaybetti",
-     "snippet": "Beşiktaş Kültür Merkezi’nin (BKM) kurucu ortağı ve yapımcı Necati Akpınar (64), hayatını kaybetti. BKM’nin sosyal medya hesaplarından yapılan açıklamada, “Acımız tarifsiz... Kurucu ortağımız, canımız, yol gösterenimiz, ağabeyimiz Necati Akpınar’ı kaybetmenin derin üzüntüsü içindeyiz. Ailesinin, seve",
-     "published": "2026-12-09T04:01:45.000Z"
+     "published": "2026-12-09T04:00:00.000Z",
+     "titleFa": "شب جایزه"
     }
    ],
-   "mergedIds": [
-    "5deacaa49b0f"
-   ]
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b18ddbf2e3f29d06ac162b4.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b18ddbf2e3f29d06ac162b4.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true,
+   "titleFa": "برگزاری مراسم جایزه مردان سال GQ در استانبول",
+   "summaryFa": "م مراسم جایزه مردان سال GQ در شب گذشته در ترسان استانبول برگزار شد.",
+   "bodyFa": [
+    "مراسم سالانه «مردان سال GQ» در شب گذشته در منطقه ترسان استانبول برگزار شد و این رویداد توجه علاقه‌مندان به دنیای هنر و سرگرمی را به خود جلب کرد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "baf919913693",
@@ -10338,10 +10474,20 @@
      "url": "https://www.haberturk.com/magazin/necati-akpinarin-vefatinin-ardindan-yilmaz-erdogana-taziye-ziyareti-3933358",
      "title": "Taziye ziyareti",
      "snippet": "BKM'nin kurucu ortaklarından yapımcı Necati Akpınar'ın vefatının ardından sanat dünyasından ünlü isimler, yakın dostu ve ortağı Yılmaz Erdoğan'ın Levent'teki evine giderek taziyelerini iletti",
-     "published": "2026-12-08T18:09:48.000Z"
+     "published": "2026-12-08T18:09:48.000Z",
+     "titleFa": "بازدید تسلیت"
     }
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "درگذشت نجاتی آکپینار، تهیه‌کننده و هم‌بنیان‌گذار BKM",
+   "summaryFa": "پس از درگذشت نجاتی آکپینار، چهره‌های سرشناس هنری برای تسلیت به خانه یلماز اردوغان رفتند. مراسم بدرقه و تدفین او اعلام شد.",
+   "bodyFa": [
+    "نجاتی آکپینار، تهیه‌کننده و یکی از بنیان‌گذاران مرکز فرهنگی بشیکتاش (BKM)، در سن ۶۴ سالگی درگذشت. انتشار خبر درگذشت او جامعه هنری را در شوک و اندوه فرو برد.",
+    "به دنبال این واقعه، چهره‌های سرشناس دنیای هنر و سینما از جمله جم یلماز، دمت آکباغ، رضا کوجاوغلو، احمد ممتاز تایلان، ارسین کورکوت و آتاکان چلیک برای ابراز همدردی و تسلیت به خانه یلماز اردوغان، دوست نزدیک و شریک چندین ساله آکپینار در منطقه لونت رفتند.",
+    "مراسم بدرقه برای نجاتی آکپینار ساعت ۱۰:۰۰ صبح در مرکز فرهنگی بشیکتاش برگزار خواهد شد. همچنین نماز جنازه پس از نماز ظهر در مسجد بارباروس هایرتین پاشا در لونت اقامه و پیکر وی در گورستان زنجیرلیکویو به خاک سپرده می‌شود."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "63a39fed24c6",
@@ -10368,7 +10514,8 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/ali-robin-buyuyor-melike-sahin-ve-minik-oglundan-yeni-kareler-7717477",
      "title": "Ali Robin büyüyor! Melike Şahin ve minik oğlundan yeni kareler",
      "snippet": "Şarkıcı Melike Şahin, şu sıralar ilk kez anne olmanın sevincini yaşıyor. Ünlü isim, beğeni toplayan paylaşımlarına bir yenisini daha ekledi. Çiçeği burnunda taze anne, minik oğlu Ali Robin'in son halini Instagram'dan sevenlerinin beğenisine sundu.",
-     "published": "2026-12-08T16:41:31.000Z"
+     "published": "2026-12-08T16:41:31.000Z",
+     "titleFa": "علی روبین در حال بزرگ شدن است! تصاویر جدید ملیکه شاهین و پسر خردسالش"
     }
    ],
    "images": [
@@ -10379,7 +10526,15 @@
     "https://static.milliyet.com.tr/images/common/_youtube.svg",
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "تصاویر جدید ملیکه شاهین همراه با پسر خردسالش علی روبین",
+   "summaryFa": "ملیکه شاهین، خواننده سرشناس، تصاویر جدیدی از پسر کوچک خود علی روبین را در شبکه اجتماعی منتشر کرد.",
+   "bodyFa": [
+    "ملیکه شاهین، خواننده مطرح، که این روزها اولین تجربه مادر شدن را سپری می‌کند، تصاویر جدیدی از خود و فرزندش را با مخاطبانش به اشتراک گذاشته است.",
+    "این هنرمند با انتشار عکسی از آخرین وضعیت پسر خردسالش به نام «علی روبین» در صفحه اینستاگرام خود، توجه علاقه‌مندانش را جلب کرده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "320f9909d5d3",
@@ -10553,9 +10708,27 @@
      "url": "https://www.sabah.com.tr/yazarlar/gunaydin/hakan-uc/2026/12/09/organizatorler-bilet-komisyonlarina-isyan-ediyor",
      "title": "Organizatörler, bilet komisyonlarına isyan ediyor",
      "snippet": "Dört bin kişilik bir konser düşünün. Organizatör sanatçıya avans veriyor, salonu tutuyor, sahneyi kuruyor, reklamı yapıyor. Bilet satılmazsa zararı o karşılıyor. Biletleme şirketi ise satılan her biletten... Devamı için tıklayınız",
-     "published": "2026-12-08T15:48:43.000Z"
+     "published": "2026-12-08T15:48:43.000Z",
+     "titleFa": "برگزارکنندگان به کمیسیون‌های بلیت اعتراض دارند"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/143229/0/0/0/0/487/147?u=https://isbh.tmgrup.com.tr/sbh/2026/12/08/organizatorler-bilet-komisyonlarina-isyan-ediyor-1796744851153.jpeg",
+    "https://iasbh.tmgrup.com.tr/430a59/1200/675/0/0/487/147?u=https://isbh.tmgrup.com.tr/sbh/2026/12/08/organizatorler-bilet-komisyonlarina-isyan-ediyor-1796744851153.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/2026/04/04/1775286965973.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v3/i/halkbank-ureten-turkiye.png?v=26857",
+    "https://isbh.tmgrup.com.tr/sbh/site/v3/i/ztk-1.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v3/i/ztk-2.png"
+   ],
+   "mediaDone": true,
+   "titleFa": "اعتراض برگزارکنندگان به کمیسیون‌های بلیت‌فروشی",
+   "summaryFa": "برگزارکنندگان کنسرت از دریافت کمیسیون بلیت‌فروشی گلایه می‌کنند، در حالی که تمام هزینه‌ها و ریسک‌های مالی بر عهده خود آن‌هاست.",
+   "bodyFa": [
+    "در این گزارش به مشکلات و دغدغه‌های برگزارکنندگان کنسرت‌ها پرداخته شده است. فرآیند برگزاری یک کنسرت شامل پیش‌پرداخت به هنرمند، اجاره سالن، برپایی صحنه و هزینه‌های تبلیغات است که تمامی این مسئولیت‌ها و خطرات مالی در صورت عدم فروش بلیت، بر عهده برگزارکننده قرار دارد.",
+    "در این میان، شرکت‌های بلیت‌فروشی از هر بلیت فروخته‌شده کمیسیون دریافت می‌کنند، بدون اینکه در ریسک‌های مالی و اجرایی کنسرت شریک باشند. این وضعیت نارضایتی برگزارکنندگان را به همراه داشته است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "d2557e7ab93f",
@@ -10769,58 +10942,6 @@
    ],
    "ai": true,
    "aiTries": 1
-  },
-  {
-   "id": "592157af6bcb",
-   "url": "https://www.haberturk.com/magazin/ozcan-alper-kazim-koyuncu-nun-ruhu-hep-bizimleydi-3933309",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "\"Kazım Koyuncu'nun ruhu hep bizimleydi\"",
-   "snippet": "Kazım Koyuncu'nun hayatını konu alan 'Kazım: Yarım Kalan' filminin tanıtımı gerçekleştirildi. Filmde ünlü müzisyeni canlandıran Cem Yiğit Üzümoğlu, rolü için 19 kilo verdiğini ve hazırlık sürecini anlattı. Yönetmen Özcan Alper ve oyuncular da film hakkındaki görüşlerini paylaştı",
-   "image": "https://im.haberturk.com/l/2026/12/08/ver1796737380/3933309/jpg/1920x1080",
-   "video": null,
-   "published": "2026-12-08T13:47:32.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/ozcan-alper-kazim-koyuncu-nun-ruhu-hep-bizimleydi-3933309",
-     "title": "\"Kazım Koyuncu'nun ruhu hep bizimleydi\"",
-     "snippet": "Kazım Koyuncu'nun hayatını konu alan 'Kazım: Yarım Kalan' filminin tanıtımı gerçekleştirildi. Filmde ünlü müzisyeni canlandıran Cem Yiğit Üzümoğlu, rolü için 19 kilo verdiğini ve hazırlık sürecini anlattı. Yönetmen Özcan Alper ve oyuncular da film hakkındaki görüşlerini paylaştı",
-     "published": "2026-12-08T13:47:32.000Z",
-     "titleFa": "روح کاظم کویونجو همیشه با ما بود"
-    },
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/hayat/kazimin-ruhu-hep-bizimleydi-43407502",
-     "title": "Kazım’ın ruhu hep bizimleydi",
-     "snippet": "Karadeniz müziğinin unutulmaz ismi Kazım Koyuncu’nun hayatını konu alan ‘Kazım: Yarım Kalan’ filminin basın toplantısı önceki gün Kulis Maslak’ta gerçekleşti.",
-     "published": "2026-12-09T08:22:00.000Z"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "معruفی فیلم جدید درباره زندگی کاظم کویونجو",
-   "summaryFa": "مراسم معرفی فیلم «کاظم: نیمه‌تمام» با موضوع زندگی کاظم کویونجو برگزار شد. این فیلم قرار است در تاریخ ۱ ژانویه اکران شود.",
-   "bodyFa": [
-    "مراسم معرفی فیلم «کاظم: نیمه‌تمام» که به زندگی کاظم کویونجو، خواننده فقید، می‌پردازد، روز گذشته برگزار شد. کارگردانی این اثر بر عهده اوزجان آلپر است و جم ییغیت اوزوموغلو نقش کاظم کویونجو را ایفا می‌کند. همچنین بازیگرانی همچون فیکرت کوشکام، آیچا بینگول، شیفانور گول و دیگران در این فیلم حضور دارند و پایان فیلمبرداری آن اعلام شده است.",
-    "اوزجان آلپر، کارگردان فیلم، در این مراسم از دوستی خود با کاظم کویونجو از دوران دانشگاه گفت و ابراز امیدواری کرد که صمیمیت فیلم به مخاطبان منتقل شود. جم ییغیت اوزوموغلو نیز درباره نقش خود توضیح داد که برای این پروژه ۱۹ کیلوگرم وزن کم کرده و مراحل آماده‌سازی سختی را به همراه تشکیل یک گروه موسیقی پشت سر گذاشته است.",
-    "انتظار می‌رود این فیلم در تاریخ ۱ ژانویه در سینماها اکران شود."
-   ],
-   "ai": true,
-   "aiTries": 1,
-   "mergedIds": [
-    "dd44c56242e5"
-   ],
-   "regen": true
   },
   {
    "id": "0a5b94807757",
@@ -11082,46 +11203,6 @@
      "حضور برک باقی‌اوغلو در این سفر که تنها در منبع اول ذکر شده است."
     ]
    }
-  },
-  {
-   "id": "db82a287e019",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/necati-akpinara-unlu-isimlerden-veda-babamiz-gitti-7717090",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Necati Akpınar'a ünlü isimlerden veda! 'Babamız gitti'",
-   "snippet": "Beşiktaş Kültür Merkezi'nin (BKM) kurucu ortaklarından yapımcı Necati Akpınar, 64 yaşında hayatını kaybetti. Sanat dünyasını yasa boğan acı haberin ardından ünlü isimlerden peş peşe veda mesajları geldi.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b17c9fca268b6089390a454.jpg",
-   "video": null,
-   "published": "2026-12-08T09:33:06.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/necati-akpinara-unlu-isimlerden-veda-babamiz-gitti-7717090",
-     "title": "Necati Akpınar'a ünlü isimlerden veda! 'Babamız gitti'",
-     "snippet": "Beşiktaş Kültür Merkezi'nin (BKM) kurucu ortaklarından yapımcı Necati Akpınar, 64 yaşında hayatını kaybetti. Sanat dünyasını yasa boğan acı haberin ardından ünlü isimlerden peş peşe veda mesajları geldi.",
-     "published": "2026-12-08T09:33:06.000Z"
-    },
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/foto/sanat-dunyasinin-agabeyi-necati-akpinar-a-veda-yurek-yakan-detay-3933447",
-     "title": "Necati Akpınar'a veda",
-     "snippet": "Dün hayatını kaybeden Beşiktaş Kültür Merkezi'nin (BKM) kurucu ortağı ve yapımcı Necati Akpınar, son yolculuğuna uğurlandı. Akpınar'ın cenazesine pek çok ünlü isim katıldı",
-     "published": "2026-12-09T11:48:55.000Z"
-    }
-   ],
-   "mergedIds": [
-    "1fc649fe4333"
-   ]
   },
   {
    "id": "5d3147864e9d",
@@ -11450,35 +11531,6 @@
    "aiTries": 1
   },
   {
-   "id": "1b4869d832a5",
-   "url": "https://www.hurriyet.com.tr/kelebek/magazin/unlu-yildiz-iki-aydir-evlat-acisiyla-yaniyor-bana-nasil-oldugumu-sormayin-eski-ben-gitti-paramparca-oldum-43406003",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Ünlü yıldız tek oğlunun ölüm acısıyla yanıp kavruldu... 'Sakın nasıl olduğumu sormayın... Eski ben gitti, artık paramparçayım'",
-   "snippet": "\"Oğlumun ölümünün üzerinden iki aydan fazla zaman geçti. Henüz anlamlı sözler bulabilmiş değilim. Ama gerçek bir şey söylemek istiyorum: Bu çok acımasız... Kendimi paramparça olmuş hissediyorum.\"",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b17bd9c9a7be0d9c9fa81c7.jpg",
-   "video": null,
-   "published": "2026-12-08T08:52:03.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/magazin/unlu-yildiz-iki-aydir-evlat-acisiyla-yaniyor-bana-nasil-oldugumu-sormayin-eski-ben-gitti-paramparca-oldum-43406003",
-     "title": "Ünlü yıldız tek oğlunun ölüm acısıyla yanıp kavruldu... 'Sakın nasıl olduğumu sormayın... Eski ben gitti, artık paramparçayım'",
-     "snippet": "\"Oğlumun ölümünün üzerinden iki aydan fazla zaman geçti. Henüz anlamlı sözler bulabilmiş değilim. Ama gerçek bir şey söylemek istiyorum: Bu çok acımasız... Kendimi paramparça olmuş hissediyorum.\"",
-     "published": "2026-12-08T08:52:03.000Z"
-    }
-   ]
-  },
-  {
    "id": "1632f7208dc8",
    "url": "https://www.hurriyet.com.tr/kelebek/hayat/afrika-donusu-43406129",
    "source": "hurriyet-kelebek",
@@ -11635,7 +11687,7 @@
    "video": null,
    "published": "2026-12-08T08:22:00.000Z",
    "scope": "general",
-   "kind": "media",
+   "kind": "official",
    "entities": {
     "series": [],
     "people": [],
@@ -11648,7 +11700,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/hayat/fotograflari-sildiler-ilker-kaleli-sessizligini-bozdu-43406018",
      "title": "Fotoğrafları sildiler... İlker Kaleli sessizliğini bozdu!",
      "snippet": "Şarkıcı Sıla ile yaklaşık 7 yıl süren ilişkisini noktalayan oyuncu İlker Kaleli, ayrılığın ardından ilk kez konuştu. Bir ödül töreninde gazetecilerin sorularını yanıtlayan Kaleli, biten ilişkilerinin ardından aralarında herhangi bir husumet olmadığını söyledi",
-     "published": "2026-12-08T08:22:00.000Z"
+     "published": "2026-12-08T08:22:00.000Z",
+     "titleFa": "عکس‌ها را پاک کردند... ایلкер کاللی سکوت خود را شکست!"
     }
    ],
    "images": [
@@ -11659,7 +11712,15 @@
     "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
     "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "پakoش کردن عکس‌ها و سکوت‌شکنی ایلкер کاللی پس از جدایی از سیلا",
+   "summaryFa": "بازیگر ایلкер کاللی پس از پایان رابطه هفت ساله خود با خواننده سیلا، برای نخستین بار در جریان یک مراسم جایزه صحبت کرد. او تأیید کرد که هیچ‌گونه خصومتی میان آن‌ها پس از جدایی وجود ندارد.",
+   "bodyFa": [
+    "بازیگر معروف ایلкер کاللی پس از پایان یافتن رابطه عاشقانه خود با سیلا که حدود هفت سال به طول انجامیده بود، برای اولین بار در برابر رسانه‌ها سکوت خود را شکست. این بازیگر در حاشیه یک مراسم اهدای جایزه به پرسش‌های خبرنگاران پاسخ داد.",
+    "کاللی در صحبت‌های خود روشن کرد که با وجود پایان یافتن این رابطه طولانی‌مدت، هیچ‌گونه دلخوری یا دشمنی میان او و سیلا وجود ندارد. این اظهارات پس از آن مطرح شد که پاک شدن عکس‌های مشترک آن‌ها در فضای مجازی توجه هواداران را به خود جلب کرده بود."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "4175d922138d",
@@ -11673,7 +11734,7 @@
    "video": null,
    "published": "2026-12-08T08:12:08.000Z",
    "scope": "general",
-   "kind": "media",
+   "kind": "official",
    "entities": {
     "series": [],
     "people": [],
@@ -11686,10 +11747,20 @@
      "url": "https://www.haberturk.com/magazin/harrison-ford-oldugumde-emekliye-ayrilmis-olacagim-3933209",
      "title": "\"Öldüğümde emekliye ayrılmış olacağım\"",
      "snippet": "Uzun sinema kariyerine sahip olan Harrison Ford, çalışmaktan yılmıyor. 84 yaşındaki aktör, \"Öldüğümde emekliye ayrılmış olacağım\" sözleriyle dikkat çekti",
-     "published": "2026-12-08T08:12:08.000Z"
+     "published": "2026-12-08T08:12:08.000Z",
+     "titleFa": "«Öldüğümde emekliye ayrılmış olacağım»"
     }
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "هarrison ford: وقتی بمیرم بازنشسته خواهم شد",
+   "summaryFa": "هاریسون فورد در واکنش به سوالی درباره آینده کاری‌اش اعلام کرد که قصد بازنشستگی ندارد. این بازیگر ۸۴ ساله تاکید کرد که کار کردن و همکارانش را بسیار دوست دارد.",
+   "bodyFa": [
+    "هarrison ford، بازیگر باسابقه سینما که ۸۴ سال سن دارد، در جریان شرکت در مراسم گالا پایلی ۲۰۲۶ درباره آینده حرفه‌ای خود صحبت کرد. او با اشاره به اینکه قصد کنار گذاشتن بازیگری را ندارد، جمله جالب «وقتی بمیرم بازنشسته خواهم شد» را به زبان آورد.",
+    "این بازیگر در پاسخ به این پرسش که آیا نسبت به دوران کاری خود احساساتی است یا خیر، توضیح داد که هر روز با علاقه به سر کار می‌رود و عاشق حرفه خود، همکارانش و سناریوهایی است که روی آن‌ها کار می‌کند.",
+    "فورد که کارنامه هنری طولانی‌مدتی دارد، نخستین نقش خود را در سال ۱۹۶۶ ایفا کرد و در سال ۱۹۷۷ با فیلم «جنگ ستارگان» به شهرت رسید. او در بیش از ۸۰ فیلم و سریال حضور داشته و آخرین فعالیت‌های تلویزیونی او شامل سریال‌های «1923» و «Shrinking» می‌شود."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "5d7af3644449",
@@ -11716,7 +11787,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/stil/leman-samdan-istanbula-ozel-konser-43406081",
      "title": "Leman Sam'dan İstanbul'a özel konser",
      "snippet": "Sevilen müzisyen Leman Sam, uzun bir aranın ardından vereceği özel konserle müzikseverlerle buluşmaya hazırlanıyor.",
-     "published": "2026-12-08T08:11:51.000Z"
+     "published": "2026-12-08T08:11:51.000Z",
+     "titleFa": "کنسرت ویژه از لمان سام برای استانبول"
     }
    ],
    "images": [
@@ -11727,7 +11799,15 @@
     "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
     "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "کنسرت ویژه لمان سام در استانبول",
+   "summaryFa": "لمن سام، موسیقیدان محبوب، خود را آماده می‌کند تا پس از وقفه‌ای طولانی با اجرای یک کنسرت ویژه به دیدار علاقه‌مندان به موسیقی برود.",
+   "bodyFa": [
+    "لمن سام، موسیقیدان محبوب و شناخته‌شده، در پی آن است که پس از مدتی دوری و پس از وقفه‌ای طولانی، روی صحنه برود و در شهر استانبول برای طرفداران خود به اجرا بپردازد.",
+    "این رویداد به عنوان یک کنسرت ویژه برنامه‌ریزی شده است و علاقه‌مندان به موسیقی این فرصت را خواهند داشت تا پس از مدت‌ها شاهد اجرای زنده این هنرمند باشند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "43367568a867",
@@ -11754,9 +11834,27 @@
      "url": "https://www.hurriyet.com.tr/kelebek/stil/duman-20-aralikta-volkswagen-arenada-sahne-alacak-43406059",
      "title": "Duman, 20 Aralık’ta Volkswagen Arena’da sahne alacak",
      "snippet": "Türk rock müziğinin sevilen gruplarından Duman, 20 Aralık gecesi Volkswagen Arena’da müzikseverlerle buluşmaya hazırlanıyor. Sahne enerjisi ve yıllardır dillerden düşmeyen şarkılarıyla geniş bir dinleyici kitlesine sahip olan grup, İstanbul’da unutulmaz bir konsere imza atacak.",
-     "published": "2026-12-08T08:08:37.000Z"
+     "published": "2026-12-08T08:08:37.000Z",
+     "titleFa": "دودمان در ۲۰ آذر در ولکس‌واگن آرنا روی صحنه خواهد رفت"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b17baed5b4c3821c6ce7b08.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b17baed5b4c3821c6ce7b08.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true,
+   "titleFa": "گpوه دودمان در ولکس‌واگن آرنا روی صحنه می‌رود",
+   "summaryFa": "گروه موسیقی راک «دودمان» در تاریخ ۲۰ آذر در ولکس‌واگن آرنا به اجرای برنامه می‌پردازد.",
+   "bodyFa": [
+    "گروه موسیقی راک «دودمان» که طرفداران زیادی دارد، خود را آماده می‌کند تا در تاریخ ۲۰ آذر در ولکس‌واگن آرنا با دوستداران موسیقی دیدار کند.",
+    "این گروه با انرژی روی صحنه و ترانه‌های ماندگار خود که سال‌هاست بر سر زبان‌ها جاری است، قرار است یک اجرای فراموش‌نشدنی را در استانبول رقم بزند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "172bc1d34cb7",
@@ -11783,9 +11881,20 @@
      "url": "https://www.haberturk.com/magazin/foto/dolunay-soysert-in-adinin-gectigi-ihanet-davasinda-yeni-gelisme-3933165",
      "title": "Yasak aşkı kardeşi ifşa etti",
      "snippet": "Bir danışmanlık şirketinin sahibi olan Aydın Erdem ve 20 yıllık eşi Beyhan Erdem arasındaki 50 milyon TL'lik zina davasında yeni gelişmeler yaşandı. Duruşmaya mazeret bildirerek katılmayan oyuncu Dolunay Soysert'in tanık olarak dinlenilmesinden vazgeçilirken, Aydın Erdem'in kardeşi Ayşe Erdem yasak ",
-     "published": "2026-12-08T07:24:28.000Z"
+     "published": "2026-12-08T07:24:28.000Z",
+     "titleFa": "افشای عشق ممنوعه توسط برادر"
     }
-   ]
+   ],
+   "mediaDone": true,
+   "titleFa": "تحولات جدید در پرونده طلاق و دعوای زنای ۵۰ میلیون لیره‌ای آیدین و بیهان اردم",
+   "summaryFa": "در پرونده دعوای ۵۰ میلیون لیره‌ای آیدین اردم و همسرش، شهادت تولونای سویسرت لغو شد. همچنین خواهر آیدین اردم ادعاهایی درباره رابطه پنهانی برادرش مطرح کرده است.",
+   "bodyFa": [
+    "در پرونده جنجالی میان آیدین اردم، صاحب یک شرکت مشاوره، و همسر ۲۰ ساله‌اش بیهان اردم که بر سر ۵۰ میلیون لیره جریان دارد، تحولات تازه‌ای رخ داده است.",
+    "در جریان این پرونده، دادگاه تصمیم گرفت شهادت تولونای سویسرت، بازیگر ترکیه‌ای که با ارائه مدرک موجه در دادگاه حاضر نشده بود، را از دستور کار خارج کند.",
+    "از سوی دیگر، عایشه اردم، خواهر آیدین اردم، ادعاهایی را درباره رابطه پنهانی برادرش مطرح کرده و به افشاگری پرداخته است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "b9284fc9ae92",
@@ -11799,7 +11908,7 @@
    "video": null,
    "published": "2026-12-08T07:18:31.000Z",
    "scope": "general",
-   "kind": "media",
+   "kind": "official",
    "entities": {
     "series": [],
     "people": [],
@@ -11812,9 +11921,27 @@
      "url": "https://www.sozcu.com.tr/ilker-kaleli-sila-ile-biten-iliskisi-hakkinda-ilk-kez-konustu-hakkini-verdik-p387733",
      "title": "İlker Kaleli, Sıla ile biten ilişkisi hakkında ilk kez konuştu: 'Hakkını verdik'",
      "snippet": "Şarkıcı Sıla ile yaklaşık 7 yıl süren ilişkisini noktalayan oyuncu İlker Kaleli, ayrılığın ardından sessizliğini bozdu. ...",
-     "published": "2026-12-08T07:18:31.000Z"
+     "published": "2026-12-08T07:18:31.000Z",
+     "titleFa": "İlker Kaleli، Sıla ile biten ilişkisi hakkında ilk kez konuştu: 'Hakkını verdik'"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ilkerkalelijpg-5Nw1EF_FB0S1ErNEWPSItQ.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ilkerkalelijpg-5Nw1EF_FB0S1ErNEWPSItQ.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kirmizipng-8ov5i0P6xEGZQq7VCqCv2g.png?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/78jpg-5xdf-G-w6U_M351gAjU6dw.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ronaldonunogluna3yilliksozlesmeplanigeliri900bineuroyubulabilir6b1d5c40f4678357b8be5775png-_5SRaHPGvkurQzHzibez1w.png?w=320&h=248&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "ایلکر کالیلی برای اولین بار درباره پایان رابطه خود با Sıla صحبت کرد",
+   "summaryFa": "ایلکر کالیلی پس از جدایی از Sıla در یک مراسم اهدای جایزه سکوت خود را شکست. او درباره رابطه هفت ساله خود اظهاراتی داشت.",
+   "bodyFa": [
+    "ایلکر کالیلی، بازیگر، پس از پایان رابطه حدوداً هفت ساله خود با Sıla، خواننده، برای نخستین بار سکوتش را شکست و درباره این جدایی صحبت کرد.",
+    "این بازیگر که معمولاً زندگی خصوصی خود را دور از چشم رسانه‌ها نگه می‌دارد، نظرات خود را در یک مراسم اهدای جایزه بیان کرد و سخنان او توجه زیادی را به خود جلب نمود."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "a9519744bc5c",
@@ -11841,9 +11968,20 @@
      "url": "https://www.haberturk.com/magazin/protestodan-sonra-tom-cruise-a-ilk-altin-kure-adayligi-3933174",
      "title": "Protestodan sonra ilk adaylık",
      "snippet": "Tom Cruise, protesto amacıyla üç ödülünü iade etmesinden beş yıl sonra Altın Küre Ödülü için yeniden aday gösterildi",
-     "published": "2026-12-08T07:09:48.000Z"
+     "published": "2026-12-08T07:09:48.000Z",
+     "titleFa": "Protestodan sonra ilk adaylık"
     }
-   ]
+   ],
+   "mediaDone": true,
+   "titleFa": "نامزدی دوباره تام کروز برای جایزه گلدن گلوب پس از پنج سال",
+   "summaryFa": "تام کروز پنج سال پس از پس دادن جوایز خود در اعتراض به سازمان برگزارکننده، دوباره برای جایزه گلدن گلوب نامزد شد. او این نامزدی را برای بازی در فیلم «دیگر» به دست آورده است.",
+   "bodyFa": [
+    "تام کروز، بازیگر آمریکایی، پس از گذشت پنج سال از اقدام اعتراضی خود در پس دادن سه جایزه گلدن گلوب، بار دیگر در میان نامزدهای این جوایز جای گرفت. با اعلام فهرست نامزدها در روز گذشته، کروز توانست نهمین نامزدی دوران حرفه‌ای خود و نخستین نامزدی‌اش را از سال ۲۰۰۹ تاکنون به ثبت برساند.",
+    "این هنرمند ۶۴ ساله به خاطر نقش‌آفرینی در فیلم کمدی یا موزیکال «دیگر» در بخش بهترین بازیگر مرد نامزد شده است. او در این بخش با بازیگرانی همچون جان مالکوویچ، رایان گاسلینگ، ست روگن، آنتونی ایپولیتو و یورا بوریسوف رقابت می‌کند. همچنین الخاندرو گونزالس ایناریتو، کارگردان فیلم «دیگر»، نیز در بخش بهترین کارگردانی نامزد دریافت جایزه شد.",
+    "تام کروز پس از انتشار فهرست نامزدها با انتشار پیامی ضمن تبریک به کارگردان و سایر نامزدها، از گلدن گلوب برای این توجه تشکر کرد و ابراز امیدواری نمود که شبی خاطره‌انگیز در کنار دیگر هنرمندان رقم بخورد. این نامزدی در حالی رخ می‌دهد که کروز در سال ۲۰۲۱ و در پی انتقادات به کمبود تنوع در انجمن مطبوعات خارجی هالیوود، جوایز پیشین خود را بازگردانده بود."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "cbf33f3800a5",
@@ -11870,9 +12008,27 @@
      "url": "https://www.sozcu.com.tr/susuz-yaz-in-kotu-abisi-erol-tas-in-gercek-meslegi-ortaya-cikti-p387713",
      "title": "Susuz Yaz’ın kötü abisi Erol Taş’ın gerçek mesleği ortaya çıktı",
      "snippet": "Türk edebiyatı ve sinemasının ölümsüz eseri Susuz Yaz, televizyon ekranlarında yeniden izleyiciyle buluşurken, 1964 yapı...",
-     "published": "2026-12-08T06:38:26.000Z"
+     "published": "2026-12-08T06:38:26.000Z",
+     "titleFa": "شغل واقعی ارول داش، برادر بدذات «سوسوز یاز»، مشخص شد"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/susuz-yazin-kotu-abisi-erol-tasin-gercek-meslegi-ortaya-ciktijpg-VvOMs1Ai6UGjB4D_KURt0Q.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/susuz-yazin-kotu-abisi-erol-tasin-gercek-meslegi-ortaya-ciktijpg-VvOMs1Ai6UGjB4D_KURt0Q.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/susuz-yazin-kotu-abisi-erol-tasin-gercek-meslegi-ortaya-cikti-1jpg-YZ6azAu18ECyeRgyai69vA.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kizilcik-serbetine-veda-eden-oyuncunun-yeni-dizisi-belli-oldupng-qNcL106pKU2YqYHzmBXjGQ.png?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/levhajpg-g7zqAYnTAU2avj_H2xxE4Q.jpg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "شغل واقعی ارول داش، بازیگر نقش منفی فیلم «سوسوز یاز»، مشخص شد",
+   "summaryFa": "با پخش مجدد فیلم کلاسیک «سوسوز یاز»، حرفه ارول داش پیش از ورود به عرصه سینما مورد توجه قرار گرفته است.",
+   "bodyFa": [
+    "با بازگشت اثر ماندگار «سوسوز یاز» به روی آنتن تلویزیون، ارول داش، بازیگر برجسته نقش‌های منفی در سینمای ترکیه که در فیلم محصول ۱۹۶۴ ایگرگ نقش «کوجاباش عثمان» را بر عهده داشت، بار دیگر مورد توجه رسانه‌ها قرار گرفته است.",
+    "در پی این بازپخش، جزئیاتی درباره حرفه واقعی این بازیگر فقید پیش از ورودش به دنیای بازیگری و سینما مطرح شده و توجه مخاطبان را به خود جلب کرده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "31107e127b43",
@@ -11994,7 +12150,16 @@
    ],
    "mergedIds": [
     "bb99afe22c96"
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b179c1b2e3f29d06ac15a2e.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b179c1b2e3f29d06ac15a2e.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true
   },
   {
    "id": "981b1bcc7d29",
@@ -12070,9 +12235,27 @@
      "url": "https://www.hurriyet.com.tr/kelebek/magazin/hamile-sevgilisini-baskasi-icin-terk-etmenin-bedelini-odedi-simdi-kendini-cocuklarina-adadi-43404929",
      "title": "Hamile sevgilisini başkası için terk etmenin bedelini ödedi... Şimdi kendini çocuklarına adadı",
      "snippet": "Onların aşkı başlangıçta magazin dünyasına bomba gibi düşmüştü... Bunun tek nedeni ikisinin de çok ünlü olması değildi üstelik...",
-     "published": "2026-12-08T05:46:56.000Z"
+     "published": "2026-12-08T05:46:56.000Z",
+     "titleFa": "Hamile sevgilisini başkası için terk etmenin bedelini ödedi... Şimdi kendini çocuklarına adadı"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b169d9f9a7be0d9c9fa7cdf.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b169d9f9a7be0d9c9fa7cdf.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3842",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3842"
+   ],
+   "mediaDone": true,
+   "titleFa": "تاثیر روابط و زندگی شخصی چهره‌های مشهور بر دنیای مجلات",
+   "summaryFa": "رابطه عاشقانه دو فرد مشهور در دنیای مجلات سر و صدا به پا کرد. این گزارش به بررسی ابعاد مختلف این ماجرا می‌پردازد.",
+   "bodyFa": [
+    "در دنیای مجلات و اخبار زرد، گاهی اوقات روابط عاطفی افراد مشهور توجه زیادی را به خود جلب می‌کند. ارتباط میان دو چهره شناخته‌شده از همان ابتدا با بازتاب‌های گسترده‌ای در رسانه‌ها همراه بود و دلیل آن تنها شهرت هر یک از آن‌ها به شمار نمی‌رفت.",
+    "این گزارش به ابعاد مختلفی از زندگی شخصی چهره‌های مشهور پرداخته و بازتاب آن را در رسانه‌ها بررسی می‌کند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "f6892ca0e181",
@@ -12086,7 +12269,7 @@
    "video": null,
    "published": "2026-12-08T05:40:32.000Z",
    "scope": "general",
-   "kind": "media",
+   "kind": "official",
    "entities": {
     "series": [],
     "people": [],
@@ -12099,9 +12282,20 @@
      "url": "https://www.haberturk.com/magazin/foto/birce-akalay-unlu-olmadan-onceki-meslegini-acikladi-3933118",
      "title": "Ünlü olmadan önceki mesleğini açıkladı",
      "snippet": "Ünlü olmadan önceki hayatına dair samimi açıklamalarda bulunan oyuncu Birce Akalay, çalışma hayatına 16 yaşında bilgisayar pazarlayarak adım attığını söyledi",
-     "published": "2026-12-08T05:40:32.000Z"
+     "published": "2026-12-08T05:40:32.000Z",
+     "titleFa": "او شغل خود را قبل از معروف شدن فاش کرد"
     }
-   ]
+   ],
+   "mediaDone": true,
+   "titleFa": "برce آکالای درباره شغل خود پیش از شهرت صحبت کرد",
+   "summaryFa": "بازیگر معروف، بیرجه آکالای، در اظهاراتی صمیمی از دوران پیش از شهرت و شروع کار خود در ۱۶ سالگی گفت. او همچنین درباره مسائل مختلفی از جمله رابطه اش با هکان کورتاش و نگاهش به ازدواج توضیحاتی داد.",
+   "bodyFa": [
+    "بیرجه آکالای، بازیگر سرشناس، در گفتگو با فاتح آلتایلی در برنامه «صحبتهای یکشنبه» جزئیاتی درباره زندگی پیش از شهرت، عشق به تئاتر، رابطه اش با همکارش هکان کورتاش و دیدگاهش نسبت به ازدواج را به اشتراک گذاشت.",
+    "این بازیگر اعلام کرد که کار کردن را از سنین پایین و از ۱۶ سالگی با بازاریابی رایانه در تابستان‌ها برای کسب پول توجیبی آغاز کرده است. او همچنین به مقام سوم خود در مسابقه زیبایی ترکیه اشاره کرده و توضیح داد که به دلیل علاقه‌اش به تئاتر، مدلینگ را تنها پله‌ای برای یادگیری کار در تلویزیون می‌دانسته است.",
+    "آکالای در پاسخ به سوالی درباره برنامه‌های ازدواج با هکان کورتاش که حدود سه سال است با او رابطه دارد، بیان کرد که پاسخ قطعی ندارد و گرچه خودش فکر نمی‌کند، اما نمی‌تواند بگوید هرگز رخ نخواهد داد. او همچنین به تاثیر فضای مجازی پرداخت و ابراز عقیده کرد که افراد در فضای مجازی بسیار بی‌رحم‌تر شده‌اند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "ddd70f829632",
@@ -12128,9 +12322,27 @@
      "url": "https://www.milliyet.com.tr/magazin/evden-kovulmak-beni-ben-yapti-7716682",
      "title": "‘Evden kovulmak beni ben yaptı’",
      "snippet": "MESUT YILMAZ - İstanbul Marmara Forum’da söyleşi gerçekleştiren oyuncu, “O dönem ‘Oyuncu olacağım’ diye çıldırıyordum. Hayatın zorluklarını görmek için evden ayrıldım. Annem ve babamın kararı beni ben yaptı. Bunları çocuklarıma da öğretmeye çalışıyorum. Çünkü gerçekleri görürlerse hayata daha da haz",
-     "published": "2026-12-08T04:01:40.000Z"
+     "published": "2026-12-08T04:01:40.000Z",
+     "titleFa": "«اخراج از خانه مرا ساخت»"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b173a45b569aad4af8bed88.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b173a45b569aad4af8bed88.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "اظهارات ویلما الیس درباره ترک خانه در ۱۷ سالگی",
+   "summaryFa": "ویلما الیس در یک گفت‌وگو عنوان کرد که پس از ابراز تمایل برای بازیگری، در سن ۱۷ سالگی توسط مادرش از خانه فرستده شده است. او معتقد است این تصمیم والدینش او را ساخته است.",
+   "bodyFa": [
+    "ویلما الیس بازیگر شناخته‌شده، در جریان یک گفت‌وگو در مارمارا فروم استانبول، اعتراف جالب توجهی درباره دوران جوانی خود مطرح کرد. او توضیح داد که در سن ۱۷ سالگی به دلیل اشتیاق فراوان برای ورود به عرصه بازیگری و تمایل به تجربه سختی‌های زندگی، با تصمیم پدر و مادرش از خانه جدا شده است.",
+    "این بازیگر تاکید کرد که این تصمیم خانواده‌اش نقش مهمی در شکل‌گیری شخصیت او داشته و تلاش می‌کند این اصول را به فرزندان خود نیز آموزش دهد تا با درک واقعیت‌ها، آمادگی بهتری برای مواجهه با زندگی داشته باشند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "a8d8f1be5692",
@@ -12159,7 +12371,8 @@
      "url": "https://www.milliyet.com.tr/magazin/susuz-yaz-degisen-yillar-degismeyen-hikaye-7716678",
      "title": "‘Susuz Yaz’ Değişen yıllar değişmeyen hikâye",
      "snippet": "Türk edebiyatının ve sinemasının unutulmaz eserlerinden ‘Susuz Yaz’, Kanal D ile yeni bir döneme kapı araladı. Urla’da bir mahkeme koridorunda duyulan davadan doğan hikâye, şimdi Çukurova’nın tozlu tarlalarına taşındı. Necati Cumalı’nın kaleminden Metin Erksan’ın kamerasına uzanan eser, televizyon e",
-     "published": "2026-12-08T04:01:39.000Z"
+     "published": "2026-12-08T04:01:39.000Z",
+     "titleFa": "«تابستان بی آب»؛ سال‌های متغیر، داستان تغییرناپذیر"
     },
     {
      "source": "hurriyet-kelebek",
@@ -12167,12 +12380,53 @@
      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/degisen-yillar-degismeyen-hikaye-43405751",
      "title": "Değişen yıllar değişmeyen hikaye! 70 sayfalık bir hikâyeden büyük evrene...",
      "snippet": "Türk edebiyatının ve sinemasının unutulmaz eserlerinden ‘Susuz Yaz’, Kanal D ile yeni bir döneme kapı araladı. Urla’da bir mahkeme koridorunda duyulan davadan doğan hikâye, şimdi Çukurova’nın tozlu tarlalarına taşındı. Necati Cumalı’nın kaleminden Metin Erksan’ın kamerasına uzanan eser, televizyon e",
-     "published": "2026-12-08T04:48:00.000Z"
+     "published": "2026-12-08T04:48:00.000Z",
+     "titleFa": "سال‌های متغیر و داستان تغییرناپذیر! از داستانی ۷۰ صفحه‌ای تا یک جهان بزرگ..."
     }
    ],
    "mergedIds": [
     "e4f021bda8a6"
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b1739a8b569aad4af8bed81.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b1739a8b569aad4af8bed81.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "«تابستان بی آب» در راه تلویزیون از طریق شبکه Kanal D",
+   "summaryFa": "اثر ماندگار «تابستان بی آب» نوشته نجات کومالی و با اقتباس‌های قبلی متین ارکسان، این بار قرار است در شبکه Kanal D بازآفرینی شود و به تلویزیون بیاید.",
+   "bodyFa": [
+    "اثر جاودانه ادبیات و سینمای ترکیه یعنی «تابستان بی آب» با همکاری شبکه Kanal D وارد دوره تازه‌ای می‌شود و قرار است در قالب تلویزیونی جان بگیرد.",
+    "این داستان که ریشه در یک پرونده قضایی در راهروهای دادگاهی در اورلا دارد، اکنون به مزارع غبارآلود چوکورووا منتقل شده است. این اثر که از قلم نجات کومالی آغاز و به دوربین متین ارکسان رسیده بود، اکنون راهی صفحه تلویزیون می‌شود."
+   ],
+   "comparison": {
+    "agree": [
+     "اثر «تابستان بی آب» از ادبیات و سینمای ترکیه با شبکه Kanal D وارد دوره جدیدی می‌شود.",
+     "داستان از راهروهای دادگاه در اورلا سرچشمه گرفته و به مزارع چوکورووا منتقل شده است.",
+     "این اثر متعلق به قلم نجات کومالی و دوربین متین ارکسان است."
+    ],
+    "differ": [
+     {
+      "topic": "عنوان مقاله",
+      "views": [
+       {
+        "source": "milliyet-magazin",
+        "text": "«Susuz Yaz» Değişen yıllar değişmeyen hikâye"
+       },
+       {
+        "source": "hurriyet-kelebek",
+        "text": "Değişen yıllar değişmeyen hikaye! 70 sayfalık bir hikâyeden büyük evrene..."
+       }
+      ]
+     }
+    ],
+    "unconfirmed": []
+   },
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "e31bed909c3f",
@@ -12212,7 +12466,16 @@
    ],
    "mergedIds": [
     "1f3b8665c077"
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b1738d9b569aad4af8bed78.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b1738d9b569aad4af8bed78.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true
   },
   {
    "id": "7dee80662c75",
@@ -12670,9 +12933,27 @@
      "url": "https://www.sabah.com.tr/magazin/en-buyuk-hediye-ailem-7717396",
      "title": "En büyük hediye ailem",
      "snippet": "Galatasaraylı futbolcu Davinson Sanchez'in eşi Daniela Reynad, 30 yaşına girdi. Ünlü futbolcu eşi için doğum günü kutlaması organize etti. Daniela'nım tüm arkadaşlarını davet eden Sanchez, minik oğluna... Devamı için tıklayınız",
-     "published": "2026-12-07T17:01:07.000Z"
+     "published": "2026-12-07T17:01:07.000Z",
+     "titleFa": "بزرگترین هدیه خانواده من است"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/d3b97c/1200/675/0/48/906/558?u=https://isbh.tmgrup.com.tr/sbh/2026/12/07/en-buyuk-hediye-ailem-1796662854230.jpeg",
+    "https://iasbh.tmgrup.com.tr/7ae4c7/752/395/0/63/906/540?u=https://isbh.tmgrup.com.tr/sbh/2026/12/07/en-buyuk-hediye-ailem-1796662854230.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/app-store-app.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/appstrore-Qr.png"
+   ],
+   "mediaDone": true,
+   "titleFa": "جشن تولد ۳۰ سالگی همسر داوینسون سانچز",
+   "summaryFa": "دانیلا ریناد، همسر داوینسون سانچز فوتبالیست گاتاسرای، جشن تولد سی سالگی خود را با حضور دوستانش برگزار کرد. سانچز همچنین با هدیه دادن یک دسته گل توسط پسر کوچکشان به همسرش، لحظات احساسی را رقم زد.",
+   "bodyFa": [
+    "دانیلا ریناد، همسر داوینسون سانچز، بازیکن تیم فوتبال گالاتاسرای، وارد سن سی سالگی شد. به همین مناسبت، این فوتبالیست شناخته‌شده یک مراسم جشن تولد برای همسرش تدارک دید و تمامی دوستان او را به این مهمانی دعوت کرد.",
+    "در جریان این جشن، سانچز ترتیب داد تا پسر کوچکش یک دسته گل رز را به دانیلا تقدیم کند. این اقدام و لحظات احساسی آن باعث شد تا دانیلا واکنش نشان داده و بیان کند که این موضوع بهترین هدیه برای او بوده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "436ff269c1d7",
@@ -12733,7 +13014,7 @@
    "video": null,
    "published": "2026-12-07T16:05:41.000Z",
    "scope": "general",
-   "kind": "rumor",
+   "kind": "media",
    "entities": {
     "series": [],
     "people": [],
@@ -12746,9 +13027,27 @@
      "url": "https://www.sabah.com.tr/magazin/performans-sarkicisiyim-playback-yapmam-7717367",
      "title": "‘Performans şarkıcısıyım playback yapmam’",
      "snippet": "BETÜL Demir, sanat hayatının 20. yılını Bostancı'da verdiği konserle kutladı. Konseri ünlüler de izledi. Gazeteçilerle konuşan Demir \"Sanki 5 yıl geçmiş gibi, 20 yıl su gibi aktı. Kulisim çiçek yağmuruna... Devamı için tıklayınız",
-     "published": "2026-12-07T16:05:41.000Z"
+     "published": "2026-12-07T16:05:41.000Z",
+     "titleFa": "«خواننده اجرایی هستم و لب‌خوانی نمی‌کنم»"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/7a7e81/1200/675/0/60/519/352?u=https://isbh.tmgrup.com.tr/sbh/2026/12/07/performans-sarkicisiyim-playback-yapmam-1796659428210.jpeg",
+    "https://iasbh.tmgrup.com.tr/32f469/752/395/0/70/519/343?u=https://isbh.tmgrup.com.tr/sbh/2026/12/07/performans-sarkicisiyim-playback-yapmam-1796659428210.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/2026/12/07/performans-sarkicisiyim-playback-yapmam-1796659470776.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/app-store-app.png"
+   ],
+   "mediaDone": true,
+   "titleFa": "بتول دمیر بیستمین سال فعالیت هنری خود را در بستانجی جشن گرفت",
+   "summaryFa": "بتول دمیر بیستمین سالگرد فعالیت هنری‌اش را با برگزاری کنسرتی در بستانجی جشن گرفت. او در میان خبرنگاران از تحقق آرزوهای دوران کودکی‌اش سخن گفت.",
+   "bodyFa": [
+    "بتول دمیر، خواننده ترکیه‌ای، بیستمین سال حضور خود در عرصه هنر را با یک کنسرت در منطقه بستانجی جشن گرفت. این رویداد با استقبال افراد مشهور نیز روبه‌رو شد و چهره‌های سرشناسی در میان تماشاگران حضور داشتند.",
+    "دمیر پس از اجرا در گفتگو با خبرنگاران ابراز داشت که بیستمین سال فعالیتش مانند آب روان سپری شده و احساس می‌کند تنها پنج سال گذشته است. او همچنین افزود که اتاق گریم او پر از گل شده و زندگی کردن در رویای بتولِ پنج ساله بسیار لذت‌بخش است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "499c41840d73",
@@ -12796,35 +13095,6 @@
    ],
    "ai": true,
    "aiTries": 1
-  },
-  {
-   "id": "309e393b262b",
-   "url": "https://www.sabah.com.tr/yazarlar/gunaydin/cankurt/2026/12/08/en-agir-yarali-yelda-guralmis",
-   "source": "sabah-magazin",
-   "sourceName": "Sabah",
-   "lang": "tr",
-   "title": "En ağır yaralı Yelda Güral’mış",
-   "snippet": "Geçen hafta Mecidiyeköy'de meydana gelen ve 11 kişinin yaralandığı trafik kazasının görüntülerini basında veya sosyal medyada görmüşsünüzdür. O yaralılardan biri de sosyetenin ünlü ismi Yelda Güral'dı. ... Devamı için tıklayınız",
-   "image": "https://iasbh.tmgrup.com.tr/9b1184/0/0/0/0/476/689?u=https://isbh.tmgrup.com.tr/sbh/2026/12/07/en-agir-yarali-yelda-guralmis-1796658155434.jpeg",
-   "video": null,
-   "published": "2026-12-07T15:46:39.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sabah-magazin",
-     "name": "Sabah",
-     "url": "https://www.sabah.com.tr/yazarlar/gunaydin/cankurt/2026/12/08/en-agir-yarali-yelda-guralmis",
-     "title": "En ağır yaralı Yelda Güral’mış",
-     "snippet": "Geçen hafta Mecidiyeköy'de meydana gelen ve 11 kişinin yaralandığı trafik kazasının görüntülerini basında veya sosyal medyada görmüşsünüzdür. O yaralılardan biri de sosyetenin ünlü ismi Yelda Güral'dı. ... Devamı için tıklayınız",
-     "published": "2026-12-07T15:46:39.000Z"
-    }
-   ]
   },
   {
    "id": "74e5310d9207",
@@ -12925,7 +13195,7 @@
    "video": null,
    "published": "2026-12-07T15:41:10.000Z",
    "scope": "general",
-   "kind": "media",
+   "kind": "official",
    "entities": {
     "series": [],
     "people": [],
@@ -12938,9 +13208,27 @@
      "url": "https://www.sabah.com.tr/magazin/koyden-sehre-donus-7717350",
      "title": "Köyden şehre dönüş",
      "snippet": "KEREM Görsev, Nişantaşı görüntülendi. Uzun zamandır Bodrum'da yaşayan sanatçı, \"Artık Bodrum'da yaşamak istemiyorum. İstanbul'u özledim. İşim gücüm burada... Müzik sektöründe her şey İstanbul'da\" dedi.... Devamı için tıklayınız",
-     "published": "2026-12-07T15:41:10.000Z"
+     "published": "2026-12-07T15:41:10.000Z",
+     "titleFa": "بازگشت از روستا به شهر"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/89cc39/1200/675/0/3/300/172?u=https://isbh.tmgrup.com.tr/sbh/2026/12/07/koyden-sehre-donus-1796658066983.jpeg",
+    "https://iasbh.tmgrup.com.tr/8c4f12/752/395/0/10/300/168?u=https://isbh.tmgrup.com.tr/sbh/2026/12/07/koyden-sehre-donus-1796658066983.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/app-store-app.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/appstrore-Qr.png"
+   ],
+   "mediaDone": true,
+   "titleFa": "بازگشت کرم گورْسِو از بودروم به استانبول",
+   "summaryFa": "کرم گورْسِو، هنرمندی که مدت‌ها در بودروم زندگی می‌کرد، اعلام کرد که دیگر نمی‌خواهد آنجا بماند و دلتنگ استانبول شده است. او دلیل این تصمیم را داشتن کار و زندگی و همچنین جریان داشتن تمام فعالیت‌های صنعت موسیقی در استانبول عنوان کرد.",
+   "bodyFa": [
+    "کرم گورْسِو اخیراً در منطقه نیشانتاشی دیده شد. این هنرمند که مدت زیادی در بودروم سکونت داشت، درباره تصمیم خود برای ترک آن منطقه توضیحاتی ارائه داد و اشاره کرد که دیگر تمایلی به ادامه زندگی در بودروم ندارد.",
+    "گورْسِو با بیان اینکه دلتنگ استانبول شده است، تأکید کرد که کار و بار و تمام فعالیت‌های مربوط به صنعت موسیقی در استانبول جریان دارد و به همین دلیل او ترجیح می‌دهد در این شهر زندگی کند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "38419feed460",
@@ -12967,7 +13255,8 @@
      "url": "https://www.sozcu.com.tr/unlu-oyuncu-parasiz-kaldigi-gunlerde-yaptigi-isi-acikladi-p387584",
      "title": "Ünlü oyuncu parasız kaldığı günlerde yaptığı işi açıkladı",
      "snippet": "Beyin kanaması sonrası yeniden setlere dönen oyuncu Settar Tanrıöğen, kariyerinin ilk yıllarında yaşadığı ekonomik zorlu...",
-     "published": "2026-12-07T15:39:46.000Z"
+     "published": "2026-12-07T15:39:46.000Z",
+     "titleFa": "بازیگر مشهور از کاری که در روزهای بی‌روپول بودن انجام می‌داد پرده برداشت"
     }
    ],
    "images": [
@@ -12978,7 +13267,15 @@
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/universite-ogrenci-ders-kitap-aa-125121webp-MNNAaQYKcUiQhT44qx5YpQ.webp?w=288&h=162&mode=crop&scale=both",
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b16ba42f4678357b8bd6fe5png-jVqtkK0nAkyG6r6NdzwgAQ.png?w=320&h=248&mode=crop&scale=both"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "ستار تنری‌اورن از سختی‌های مالی دوران جوانی خود گفت",
+   "summaryFa": "بازیگر مشهور، ستار تنری‌اورن، از مشکلات اقتصادی سال‌های نخست فعالیت حرفه‌ای خود و فروش ساندویچ کوفته برای گذران زندگی پرده برداشت. او پس از پشت سر گذاشتن خونریزی مغزی بار دیگر به پروژه‌های تلویزیونی بازگشته است.",
+   "bodyFa": [
+    "ستار تنری‌اورن، بازیگر سرشناسی که پس از عارضه خونریزی مغزی توانسته است به صحنه‌های فیلمبرداری بازگردد، در تازه‌ترین اظهارات خود به بازگویی مشکلات مالی و اقتصادی دوران آغازین فعالیت هنری‌اش پرداخت.",
+    "این بازیگر اشاره کرد که در آن سال‌ها درآمد حاصل از حرفه بازیگری پاسخگوی هزینه‌های زندگی‌اش نبوده است. به همین خاطر، او با گرفتن قرض از برادرش اقدام به خرید یک مینی‌بوس کرده و برای تامین معاش خود به فروش نان و کوفته روی آورده بود."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "7e6d6fdbf844",
@@ -13306,6 +13603,53 @@
    "bodyFa": [
     "مخاطبان سریال محبوب «زیرزمین» این هفته شاهد یک تغییر و خداحافظی غیرمنتظره در ترکیب بازیگران این مجموعه خواهند بود. اکین مرت دایماز، بازیگری که ایفاگر نقش فرهاد خان‌اوغلو در این سریال است، با قسمتی که این هفته روی آنتن می‌رود به کار خود در این پروژه پایان می‌دهد.",
     "این مجموعه تلویزیونی که پخش آن از سال گذشته آغاز شده است، در حال حاضر دومین فصل خود را سپری می‌کند و توانسته در رتبه‌بندی میزان بینندگان عملکرد موفقی به نمایش بگذارد. خبر جدایی اکین مرت دایماز بر اساس گزارش بیرسن التونتاش منتشر شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "8c63df0e8b4c",
+   "url": "https://www.dailysabah.com/arts/reviews/steps-offers-new-animated-take-on-cinderella-story",
+   "source": "dailysabah-arts",
+   "sourceName": "Daily Sabah",
+   "lang": "en",
+   "title": "‘Steps’ offers new animated take on Cinderella story",
+   "snippet": "The animated film \"Steps,\" directed by John Ripa and Alyce Tzue, has just been released on Netflix. The film is set in a fictional, France-inspired kingdom called Alouette, meaning...",
+   "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/07/473690.png",
+   "video": null,
+   "published": "2026-12-07T10:52:41.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "dailysabah-arts",
+     "name": "Daily Sabah",
+     "url": "https://www.dailysabah.com/arts/reviews/steps-offers-new-animated-take-on-cinderella-story",
+     "title": "‘Steps’ offers new animated take on Cinderella story",
+     "snippet": "The animated film \"Steps,\" directed by John Ripa and Alyce Tzue, has just been released on Netflix. The film is set in a fictional, France-inspired kingdom called Alouette, meaning...",
+     "published": "2026-12-07T10:52:41.000Z",
+     "titleFa": "انیمیشن «استپز» روایت پویانمایی جدیدی از داستان سیندرلا ارائه می‌دهد"
+    }
+   ],
+   "images": [
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/07/473690.png",
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/07/thumbs/1200x675/473690.jpg",
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/images/menu_items/LkKGaG.jpg",
+    "https://idsb.tmgrup.com.tr/ly/theme_dailysabah/images/ds-tv.png",
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/07/thumbs/1200x675/473690.jpg?v=1796651555",
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/2020/03/20/thumbs/398x208/26198.jpg?v=1584695403"
+   ],
+   "mediaDone": true,
+   "titleFa": "انیمیشن جدید «استپز» با روایتی نو از داستان سیندرلا منتشر شد",
+   "summaryFa": "انیمیشن جدید «استپز» به کارگردانی جان ریپا و آلیس تسو از طریق نتفلیکس پخش شد. این اثر داستان آشنای سیندرلا را از زاویه دید خواهرخوانده او روایت می‌کند.",
+   "bodyFa": [
+    "انیمیشن سینمایی جدیدی به نام «استپز» (Steps) به کارگردانی مشترک جان ریپا و آلیس تسو به تازگی در پلتفرم نتفلیکس منتشر شده است. این اثر نگاهی تازه به داستان کلاسیک و آشنای سیندرلا دارد.",
+    "ماجراهای این فیلم در پادشاهی خیالی و الهام‌گرفته از فرانسه به نام آلوئت جریان دارد و تمرکز اصلی آن بر روی شخصیت خواهرخوانده سیندرلا است که در داستان‌های سنتی معمولاً به عنوان شخصیتی منفی شناخته می‌شود. این انیمیشن به بررسی موضوعاتی همچون خواهرانه می‌پردازد."
    ],
    "ai": true,
    "aiTries": 1
