@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:03:30.343388+00:00",
+  "generatedAt": "2026-12-13T13:20:59.620671+00:00",
   "mode": "discovery-only-no-auto-publication",
   "firstPriority": "tuzlu-kahve",
   "totalExistingOriginalEpisodes": 81,
   "processedThisRun": [
-    "uzak-sehir:1",
-    "abi:21",
-    "abi:22",
-    "abi:23"
+    "uzak-sehir:65",
+    "alti-ustu-istanbul:1",
+    "anne-yarisi:1",
+    "ask-ve-taht:1"
   ],
   "episodes": [
     {
@@ -400,7 +400,7 @@
       "seriesSlug": "alti-ustu-istanbul",
       "seriesTitle": "بالا و پایین استانبول",
       "originalEpisode": 1,
-      "checkedAt": "2026-11-29T20:27:44.848831+00:00",
+      "checkedAt": "2026-12-13T13:20:59.620671+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -432,7 +432,7 @@
       "seriesSlug": "anne-yarisi",
       "seriesTitle": "نیمهٔ مادر",
       "originalEpisode": 1,
-      "checkedAt": "2026-11-29T20:27:44.848831+00:00",
+      "checkedAt": "2026-12-13T13:20:59.620671+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -464,7 +464,7 @@
       "seriesSlug": "ask-ve-taht",
       "seriesTitle": "عشق و تخت",
       "originalEpisode": 1,
-      "checkedAt": "2026-11-29T20:27:44.848831+00:00",
+      "checkedAt": "2026-12-13T13:20:59.620671+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -2480,7 +2480,7 @@
       "seriesSlug": "uzak-sehir",
       "seriesTitle": "شهر دور",
       "originalEpisode": 65,
-      "checkedAt": "2026-11-29T07:19:19.259864+00:00",
+      "checkedAt": "2026-12-13T13:20:59.620671+00:00",
       "languagesToTry": [
         "tr",
         "fa",
