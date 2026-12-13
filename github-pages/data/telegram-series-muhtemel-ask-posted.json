@@ -361,7 +361,9 @@
     "engagement:quiz:actor:ozgur-berber",
     "engagement-day:2026-12-12",
     "slot:2026-12-12:3",
-    "pavaraghi:original-12"
+    "pavaraghi:original-12",
+    "editorial:original-19:3",
+    "slot:2026-12-13:0"
   ],
   "contentHashes": [
     "7452641fdade7a791eef4f0d",
@@ -523,7 +525,8 @@
     "3a931fe603da9e12594f4961",
     "accf996507b5a9641c71fb67",
     "fd5786d441a5b0ba6a377040",
-    "6e4bdfea1a722411bde0203a"
+    "6e4bdfea1a722411bde0203a",
+    "0cba5c57a8f2cd9c4b8beeb0"
   ],
   "lastSubjects": {
     "episode:1": "2026-11-09",
@@ -569,9 +572,9 @@
     "episode:16": "2026-12-10",
     "poll:actors": "2026-11-30",
     "episode:18": "2026-12-08",
-    "episode:19": "2026-12-09"
+    "episode:19": "2026-12-13"
   },
-  "updated": "2026-12-12T23:00:36.559Z",
+  "updated": "2026-12-13T08:59:50.467Z",
   "youtubeSources": {},
   "engagementReceipts": {
     "engagement:quiz:actor:ayca-aysin-turan": {
