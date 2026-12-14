@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:49:02.142Z",
+  "updatedAt": "2026-12-14T15:43:08.276Z",
   "metric": "Rating %",
   "windowDays": 120,
   "source": {
@@ -27,6 +27,460 @@
     }
   },
   "days": [
+    {
+      "date": "13.12.2026",
+      "weekday": "",
+      "hasNumbers": {
+        "total": true,
+        "ab": true,
+        "abc1": true
+      },
+      "categories": {
+        "total": [
+          {
+            "rank": 1,
+            "program": "OMUR USTA",
+            "network": "NOW",
+            "rating": 8.48,
+            "share": 21.19
+          },
+          {
+            "rank": 2,
+            "program": "DAHA 17",
+            "network": "KANAL D",
+            "rating": 7.03,
+            "share": 18.15
+          },
+          {
+            "rank": 3,
+            "program": "TESKILAT",
+            "network": "TRT 1",
+            "rating": 4.51,
+            "share": 11.31
+          },
+          {
+            "rank": 4,
+            "program": "OMUR USTA (OZET)",
+            "network": "NOW",
+            "rating": 4.46,
+            "share": 11.03
+          },
+          {
+            "rank": 5,
+            "program": "DENIZ URAS ILE NOW ANA HABER HAFTA SONU",
+            "network": "NOW",
+            "rating": 4.37,
+            "share": 11.98
+          },
+          {
+            "rank": 6,
+            "program": "DAHA 17 (OZET)",
+            "network": "KANAL D",
+            "rating": 3.97,
+            "share": 9.81
+          },
+          {
+            "rank": 7,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.09,
+            "share": 8.44
+          },
+          {
+            "rank": 8,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 2.69,
+            "share": 7.43
+          },
+          {
+            "rank": 9,
+            "program": "KANAL D ANA HABER",
+            "network": "KANAL D",
+            "rating": 2.54,
+            "share": 6.97
+          },
+          {
+            "rank": 10,
+            "program": "TESKILAT (OZET)",
+            "network": "TRT 1",
+            "rating": 2.45,
+            "share": 6.05
+          }
+        ],
+        "ab": [
+          {
+            "rank": 1,
+            "program": "OMUR USTA",
+            "network": "NOW",
+            "rating": 8.11,
+            "share": 22.42
+          },
+          {
+            "rank": 2,
+            "program": "DAHA 17",
+            "network": "KANAL D",
+            "rating": 4.58,
+            "share": 13.1
+          },
+          {
+            "rank": 3,
+            "program": "DENIZ URAS ILE NOW ANA HABER HAFTA SONU",
+            "network": "NOW",
+            "rating": 4.39,
+            "share": 13.67
+          },
+          {
+            "rank": 4,
+            "program": "OMUR USTA (OZET)",
+            "network": "NOW",
+            "rating": 4.01,
+            "share": 11.35
+          },
+          {
+            "rank": 5,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.72,
+            "share": 11.3
+          },
+          {
+            "rank": 6,
+            "program": "TESKILAT",
+            "network": "TRT 1",
+            "rating": 3.37,
+            "share": 9.32
+          },
+          {
+            "rank": 7,
+            "program": "DAHA 17 (OZET)",
+            "network": "KANAL D",
+            "rating": 2.59,
+            "share": 7.32
+          },
+          {
+            "rank": 8,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 2.08,
+            "share": 6.52
+          },
+          {
+            "rank": 9,
+            "program": "SURVIVOR 2027 SECMELER",
+            "network": "TV8",
+            "rating": 1.76,
+            "share": 5.28
+          },
+          {
+            "rank": 10,
+            "program": "HABER ONU",
+            "network": "SHOW TV",
+            "rating": 1.69,
+            "share": 6.12
+          }
+        ],
+        "abc1": [
+          {
+            "rank": 1,
+            "program": "OMUR USTA",
+            "network": "NOW",
+            "rating": 9.35,
+            "share": 22.89
+          },
+          {
+            "rank": 2,
+            "program": "DAHA 17",
+            "network": "KANAL D",
+            "rating": 5.98,
+            "share": 15.1
+          },
+          {
+            "rank": 3,
+            "program": "OMUR USTA (OZET)",
+            "network": "NOW",
+            "rating": 4.83,
+            "share": 12.27
+          },
+          {
+            "rank": 4,
+            "program": "DENIZ URAS ILE NOW ANA HABER HAFTA SONU",
+            "network": "NOW",
+            "rating": 4.68,
+            "share": 13.35
+          },
+          {
+            "rank": 5,
+            "program": "TESKILAT",
+            "network": "TRT 1",
+            "rating": 4.21,
+            "share": 10.34
+          },
+          {
+            "rank": 6,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.7,
+            "share": 9.94
+          },
+          {
+            "rank": 7,
+            "program": "DAHA 17 (OZET)",
+            "network": "KANAL D",
+            "rating": 3.06,
+            "share": 7.77
+          },
+          {
+            "rank": 8,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 2.2,
+            "share": 6.32
+          },
+          {
+            "rank": 9,
+            "program": "TESKILAT (OZET)",
+            "network": "TRT 1",
+            "rating": 1.95,
+            "share": 4.94
+          },
+          {
+            "rank": 10,
+            "program": "KANAL D ANA HABER",
+            "network": "KANAL D",
+            "rating": 1.93,
+            "share": 5.52
+          }
+        ]
+      }
+    },
+    {
+      "date": "12.12.2026",
+      "weekday": "",
+      "hasNumbers": {
+        "total": true,
+        "ab": true,
+        "abc1": true
+      },
+      "categories": {
+        "total": [
+          {
+            "rank": 1,
+            "program": "GULLER VE GUNAHLAR",
+            "network": "KANAL D",
+            "rating": 6.1,
+            "share": 16.01
+          },
+          {
+            "rank": 2,
+            "program": "GONUL DAGI",
+            "network": "TRT 1",
+            "rating": 4.93,
+            "share": 12.95
+          },
+          {
+            "rank": 3,
+            "program": "DENIZ URAS ILE NOW ANA HABER HAFTA SONU",
+            "network": "NOW",
+            "rating": 4.18,
+            "share": 11.97
+          },
+          {
+            "rank": 4,
+            "program": "BASKALARININ HAYATI",
+            "network": "STAR TV",
+            "rating": 4.13,
+            "share": 10.89
+          },
+          {
+            "rank": 5,
+            "program": "GULLER VE GUNAHLAR (OZET)",
+            "network": "KANAL D",
+            "rating": 3.86,
+            "share": 10.04
+          },
+          {
+            "rank": 6,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.1,
+            "share": 8.56
+          },
+          {
+            "rank": 7,
+            "program": "GONUL DAGI (OZET)",
+            "network": "TRT 1",
+            "rating": 3.05,
+            "share": 7.92
+          },
+          {
+            "rank": 8,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 2.88,
+            "share": 8.27
+          },
+          {
+            "rank": 9,
+            "program": "GULDUR GULDUR SHOW OZET",
+            "network": "SHOW TV",
+            "rating": 2.71,
+            "share": 7.21
+          },
+          {
+            "rank": 10,
+            "program": "KANAL D ANA HABER",
+            "network": "KANAL D",
+            "rating": 2.68,
+            "share": 7.66
+          }
+        ],
+        "ab": [
+          {
+            "rank": 1,
+            "program": "BASKALARININ HAYATI",
+            "network": "STAR TV",
+            "rating": 3.41,
+            "share": 10.28
+          },
+          {
+            "rank": 2,
+            "program": "GONUL DAGI",
+            "network": "TRT 1",
+            "rating": 3.39,
+            "share": 10.18
+          },
+          {
+            "rank": 3,
+            "program": "GULDUR GULDUR SHOW OZET",
+            "network": "SHOW TV",
+            "rating": 3.35,
+            "share": 10.45
+          },
+          {
+            "rank": 4,
+            "program": "DENIZ URAS ILE NOW ANA HABER HAFTA SONU",
+            "network": "NOW",
+            "rating": 3.29,
+            "share": 11.37
+          },
+          {
+            "rank": 5,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.15,
+            "share": 9.92
+          },
+          {
+            "rank": 6,
+            "program": "GULDUR GULDUR SHOW",
+            "network": "SHOW TV",
+            "rating": 3.11,
+            "share": 9.16
+          },
+          {
+            "rank": 7,
+            "program": "GULLER VE GUNAHLAR",
+            "network": "KANAL D",
+            "rating": 2.65,
+            "share": 7.96
+          },
+          {
+            "rank": 8,
+            "program": "KIM MILYONER OLMAK ISTER",
+            "network": "ATV",
+            "rating": 2.15,
+            "share": 6.46
+          },
+          {
+            "rank": 9,
+            "program": "GONUL DAGI (OZET)",
+            "network": "TRT 1",
+            "rating": 2.01,
+            "share": 6.01
+          },
+          {
+            "rank": 10,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 1.74,
+            "share": 6.05
+          }
+        ],
+        "abc1": [
+          {
+            "rank": 1,
+            "program": "GULLER VE GUNAHLAR",
+            "network": "KANAL D",
+            "rating": 5.02,
+            "share": 13.2
+          },
+          {
+            "rank": 2,
+            "program": "GONUL DAGI",
+            "network": "TRT 1",
+            "rating": 4.43,
+            "share": 11.69
+          },
+          {
+            "rank": 3,
+            "program": "DENIZ URAS ILE NOW ANA HABER HAFTA SONU",
+            "network": "NOW",
+            "rating": 4.37,
+            "share": 13.31
+          },
+          {
+            "rank": 4,
+            "program": "BASKALARININ HAYATI",
+            "network": "STAR TV",
+            "rating": 3.87,
+            "share": 10.24
+          },
+          {
+            "rank": 5,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.53,
+            "share": 9.79
+          },
+          {
+            "rank": 6,
+            "program": "GULLER VE GUNAHLAR (OZET)",
+            "network": "KANAL D",
+            "rating": 3.35,
+            "share": 9.03
+          },
+          {
+            "rank": 7,
+            "program": "GULDUR GULDUR SHOW OZET",
+            "network": "SHOW TV",
+            "rating": 3.01,
+            "share": 8.37
+          },
+          {
+            "rank": 8,
+            "program": "GULDUR GULDUR SHOW",
+            "network": "SHOW TV",
+            "rating": 2.78,
+            "share": 7.25
+          },
+          {
+            "rank": 9,
+            "program": "GONUL DAGI (OZET)",
+            "network": "TRT 1",
+            "rating": 2.74,
+            "share": 7.37
+          },
+          {
+            "rank": 10,
+            "program": "KANAL D ANA HABER",
+            "network": "KANAL D",
+            "rating": 2.42,
+            "share": 7.36
+          }
+        ]
+      }
+    },
     {
       "date": "11.12.2026",
       "weekday": "",
