@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:40:10.692Z",
+ "updated": "2026-12-14T01:00:09.428Z",
  "items": [
   {
    "id": "d9a9ce9c9356",
@@ -197,7 +197,8 @@
      "url": "https://www.milliyet.com.tr/magazin/mustafa-topaloglundan-terorsuz-turkiye-icin-ozel-sarki-bahceliye-hediye-etti-7720876",
      "title": "Mustafa Topaloğlu'ndan 'Terörsüz Türkiye' için özel şarkı! Bahçeli'ye hediye etti",
      "snippet": "Topaloğlu, çeşitli ziyaretler için geldiği İzmir'de sözü ve müziği kendisine ait yeni şarkısı \"Gerçek\" hakkında açıklamalarda bulundu. Asırlardır bir arada yaşayan, kardeş toplumun bölünmek istendiğini belirten Topaloğlu, \"Bu belirsiz, büyük kavganın nedenini aradığımda bir şey buldum, bizi bölmek, ",
-     "published": "2026-12-13T12:16:49.000Z"
+     "published": "2026-12-13T12:16:49.000Z",
+     "titleFa": "ترانه ویژه مصطفی توپال‌اوغلو برای «ترکیه بدون ترور»! آن را به باغچلی تقدیم کرد"
     }
    ],
    "images": [
@@ -208,7 +209,15 @@
     "https://static.milliyet.com.tr/images/common/_youtube.svg",
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "ترانه ویژه مصطفی توپال‌اوغلو برای «ترکیه بدون ترور» و تقدیم آن به دولت باغچلی",
+   "summaryFa": "مصطفی توپال‌اوغلو ترانه جدیدی با شعر و موسیقی خودش در حمایت از هدف «ترکیه بدون ترور» آماده کرد و آن را به دولت باغچلی تقدیم نمود.",
+   "bodyFa": [
+    "بر اساس گزارش منتشرشده، مصطفی توپال‌اوغلو، خواننده، قطعه جدیدی به نام «گرچک» (حقیقت) ساخته است که ترانه‌سرایی و آهنگسازی آن بر عهده خودش بوده و آن را با هدف اعلام پشتیبانی از مسیر «ترکیه بدون ترور» آماده کرده و به دولت باغچلی، رهبر حزب حرکت ملی (MHP)، هدیه داده است.",
+    "توپال‌اوغلو که برای انجام چند دیدار به ازمیر رفته بود، در توضیح انگیزه ساخت این قطعه به همزیستی قرن‌ها در کنار یکدیگر اشاره کرد و گفت تلاشی برای تفرقه‌افکنی در این جامعه برادرانه وجود دارد و هدف اصلی این نزاع‌ها ایجاد شکاف میان مردم است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "3077c14ee2fb",
@@ -539,44 +548,6 @@
    ],
    "ai": true,
    "aiTries": 1
-  },
-  {
-   "id": "fcaaf67cebba",
-   "url": "https://www.sozcu.com.tr/selami-sahin-in-uc-konseri-birden-iptal-edildi-p389202",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Selami Şahin'in üç konseri birden iptal edildi: Sağlık durumuyla ilgili açıklama yapıldı",
-   "snippet": "Usta sanatçı Selami Şahin'in aralık ayında gerçekleştirmesi planlanan üç konseri iptal edildi. Bülent Ersoy'la aynı sahn...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/selami-sahinjpg-ImErbx4mSk6G4xMi1uz8hA.jpg",
-   "video": null,
-   "published": "2026-12-13T09:56:02.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/selami-sahin-in-uc-konseri-birden-iptal-edildi-p389202",
-     "title": "Selami Şahin'in üç konseri birden iptal edildi: Sağlık durumuyla ilgili açıklama yapıldı",
-     "snippet": "Usta sanatçı Selami Şahin'in aralık ayında gerçekleştirmesi planlanan üç konseri iptal edildi. Bülent Ersoy'la aynı sahn...",
-     "published": "2026-12-13T09:56:02.000Z"
-    }
-   ],
-   "images": [
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/selami-sahinjpg-ImErbx4mSk6G4xMi1uz8hA.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/selami-sahinjpg-ImErbx4mSk6G4xMi1uz8hA.jpg?w=1270&h=675&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-goruntusu-20261213-113838png-csFqyhpq70iYPANh4z11OQ.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/selami-sahinnnjpg-n7fM4xkaaU6521kkXbLHaA.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-goruntusu-20261213-125530png-BilkUXRtM0KJRAoojHLnPA.png"
-   ],
-   "mediaDone": true
   },
   {
    "id": "4a49e003e9cd",
@@ -1972,7 +1943,8 @@
      "url": "https://www.sabah.com.tr/magazin/yangini-ucuz-atlattim-7721094",
      "title": "‘Yangını ucuz atlattım’",
      "snippet": "Genç oyuncu Lilya İrem Salman, geçtiğimiz ay yaşadığı korkunç olayı ilk kez anlattı. Önceki gün bir davette görüntülenen oyuncu, \"Odamda makyaj yapıyordum, birden etraf kararmaya başladı. Daha sonra bir... Devamı için tıklayınız",
-     "published": "2026-12-13T01:14:42.000Z"
+     "published": "2026-12-13T01:14:42.000Z",
+     "titleFa": "«آتش‌سوزی را به‌خیر گذراندم»"
     }
    ],
    "images": [
@@ -1983,7 +1955,15 @@
     "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png",
     "https://isbh.tmgrup.com.tr/sbh/site/v5/i/app-store-app.png"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "لیلیا ایرم سلمان از تجربه حادثه آتش‌سوزی ماه گذشته گفت",
+   "summaryFa": "لیلیا ایرم سلمان، بازیگر جوان، برای نخستین بار از حادثه آتش‌سوزی ماه گذشته سخن گفت و اعلام کرد این اتفاق را به‌خیر گذرانده است.",
+   "bodyFa": [
+    "لیلیا ایرم سلمان، بازیگر جوان، به‌تازگی در حاشیه یک مراسم درباره حادثه ترسناکی که ماه گذشته تجربه کرده بود برای نخستین بار صحبت کرد و گفت این آتش‌سوزی را به‌خیر گذرانده است.",
+    "این بازیگر در شرح ماجرا اظهار داشت زمانی که در اتاقش مشغول آرایش بوده، ناگهان فضای اطراف رو به تاریکی رفته است. او سپس متوجه بوی سوختگی شده و پس از بررسی، شعله‌های آتشی را مشاهده کرده که به‌سرعت در حال گسترش و بزرگ‌تر شدن بوده‌اند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "69f92b65e37c",
@@ -14563,6 +14543,53 @@
    "bodyFa": [
     "مخاطبان سریال محبوب «زیرزمین» این هفته شاهد یک تغییر و خداحافظی غیرمنتظره در ترکیب بازیگران این مجموعه خواهند بود. اکین مرت دایماز، بازیگری که ایفاگر نقش فرهاد خان‌اوغلو در این سریال است، با قسمتی که این هفته روی آنتن می‌رود به کار خود در این پروژه پایان می‌دهد.",
     "این مجموعه تلویزیونی که پخش آن از سال گذشته آغاز شده است، در حال حاضر دومین فصل خود را سپری می‌کند و توانسته در رتبه‌بندی میزان بینندگان عملکرد موفقی به نمایش بگذارد. خبر جدایی اکین مرت دایماز بر اساس گزارش بیرسن التونتاش منتشر شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "8c63df0e8b4c",
+   "url": "https://www.dailysabah.com/arts/reviews/steps-offers-new-animated-take-on-cinderella-story",
+   "source": "dailysabah-arts",
+   "sourceName": "Daily Sabah",
+   "lang": "en",
+   "title": "‘Steps’ offers new animated take on Cinderella story",
+   "snippet": "The animated film \"Steps,\" directed by John Ripa and Alyce Tzue, has just been released on Netflix. The film is set in a fictional, France-inspired kingdom called Alouette, meaning...",
+   "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/07/473690.png",
+   "video": null,
+   "published": "2026-12-07T10:52:41.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "dailysabah-arts",
+     "name": "Daily Sabah",
+     "url": "https://www.dailysabah.com/arts/reviews/steps-offers-new-animated-take-on-cinderella-story",
+     "title": "‘Steps’ offers new animated take on Cinderella story",
+     "snippet": "The animated film \"Steps,\" directed by John Ripa and Alyce Tzue, has just been released on Netflix. The film is set in a fictional, France-inspired kingdom called Alouette, meaning...",
+     "published": "2026-12-07T10:52:41.000Z",
+     "titleFa": "«استپس» نگاهی انیمیشنی و جدید به داستان سیندرلا ارائه می‌دهد"
+    }
+   ],
+   "images": [
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/07/473690.png",
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/07/thumbs/1200x675/473690.jpg",
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/images/menu_items/LkKGaG.jpg",
+    "https://idsb.tmgrup.com.tr/ly/theme_dailysabah/images/ds-tv.png",
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/07/thumbs/1200x675/473690.jpg?v=1796651555",
+    "https://idsb.tmgrup.com.tr/ly/uploads/images/2020/03/20/thumbs/398x208/26198.jpg?v=1584695403"
+   ],
+   "mediaDone": true,
+   "titleFa": "انتشار انیمیشن جدید «استپس» با نگاهی متفاوت به داستان سیندرلا در نتفلیکس",
+   "summaryFa": "انیمیشن جدید «استپس» به کارگردانی جان ریپا و آلیس زو در نتفلیکس منتشر شد. این فیلم داستان آشنای سیندرلا را از زاویه دید ناخواهری او روایت می‌کند.",
+   "bodyFa": [
+    "انیمیشن سینمایی «استپس» به کارگردانی جان ریپا و آلیس زو به‌تازگی از پلتفرم نتفلیکس منتشر شده است. داستان این فیلم در سرزمینی خیالی و الهام‌گرفته از کشور فرانسه به نام «آلوئت» جریان دارد.",
+    "این انیمیشن با بازنگری در افسانه قدیمی سیندرلا، قصه را از نگاه ناخواهری او که همواره شرور تصور می‌شد روایت کرده و به موضوع خواهرانه می‌پردازد."
    ],
    "ai": true,
    "aiTries": 1
