@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:49:28.303Z",
+  "updatedAt": "2026-12-17T13:14:06.964Z",
   "metric": "Rating %",
   "windowDays": 120,
   "source": {
@@ -27,6 +27,233 @@
     }
   },
   "days": [
+    {
+      "date": "16.12.2026",
+      "weekday": "",
+      "hasNumbers": {
+        "total": true,
+        "ab": true,
+        "abc1": true
+      },
+      "categories": {
+        "total": [
+          {
+            "rank": 1,
+            "program": "YERALTI",
+            "network": "NOW",
+            "rating": 9.96,
+            "share": 25.06
+          },
+          {
+            "rank": 2,
+            "program": "SEVDAN BIR ATES",
+            "network": "SHOW TV",
+            "rating": 6.3,
+            "share": 16.92
+          },
+          {
+            "rank": 3,
+            "program": "YERALTI (OZET)",
+            "network": "NOW",
+            "rating": 6.21,
+            "share": 15.97
+          },
+          {
+            "rank": 4,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 6.17,
+            "share": 39.44
+          },
+          {
+            "rank": 5,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 6.01,
+            "share": 22.75
+          },
+          {
+            "rank": 6,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 5.05,
+            "share": 14.7
+          },
+          {
+            "rank": 7,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 4.12,
+            "share": 12.03
+          },
+          {
+            "rank": 8,
+            "program": "VAR MISIN YOK MUSUN",
+            "network": "ATV",
+            "rating": 3.59,
+            "share": 9.57
+          },
+          {
+            "rank": 9,
+            "program": "SEVDAN BIR ATES (OZET)",
+            "network": "SHOW TV",
+            "rating": 3.32,
+            "share": 8.57
+          },
+          {
+            "rank": 10,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 3.16,
+            "share": 9.24
+          }
+        ],
+        "ab": [
+          {
+            "rank": 1,
+            "program": "YERALTI",
+            "network": "NOW",
+            "rating": 7.97,
+            "share": 23.57
+          },
+          {
+            "rank": 2,
+            "program": "SEVDAN BIR ATES",
+            "network": "SHOW TV",
+            "rating": 5.34,
+            "share": 16.56
+          },
+          {
+            "rank": 3,
+            "program": "YERALTI (OZET)",
+            "network": "NOW",
+            "rating": 4.33,
+            "share": 13.13
+          },
+          {
+            "rank": 4,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 4.14,
+            "share": 35.45
+          },
+          {
+            "rank": 5,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.11,
+            "share": 15.01
+          },
+          {
+            "rank": 6,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 3.35,
+            "share": 17.65
+          },
+          {
+            "rank": 7,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.07,
+            "share": 10
+          },
+          {
+            "rank": 8,
+            "program": "SEVDAN BIR ATES (OZET)",
+            "network": "SHOW TV",
+            "rating": 2.33,
+            "share": 7.1
+          },
+          {
+            "rank": 9,
+            "program": "LINGO TURKIYE",
+            "network": "TRT 1",
+            "rating": 2.2,
+            "share": 10.02
+          },
+          {
+            "rank": 10,
+            "program": "HUKUMET KADIN 2 (T.S)",
+            "network": "TRT 1",
+            "rating": 2.18,
+            "share": 6.4
+          }
+        ],
+        "abc1": [
+          {
+            "rank": 1,
+            "program": "YERALTI",
+            "network": "NOW",
+            "rating": 10.77,
+            "share": 26.92
+          },
+          {
+            "rank": 2,
+            "program": "YERALTI (OZET)",
+            "network": "NOW",
+            "rating": 6.36,
+            "share": 16.92
+          },
+          {
+            "rank": 3,
+            "program": "SEVDAN BIR ATES",
+            "network": "SHOW TV",
+            "rating": 6.1,
+            "share": 16.19
+          },
+          {
+            "rank": 4,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 5.67,
+            "share": 38.08
+          },
+          {
+            "rank": 5,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.98,
+            "share": 15.75
+          },
+          {
+            "rank": 6,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 4.65,
+            "share": 20.95
+          },
+          {
+            "rank": 7,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.4,
+            "share": 9.54
+          },
+          {
+            "rank": 8,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 3.11,
+            "share": 9.87
+          },
+          {
+            "rank": 9,
+            "program": "SEVDAN BIR ATES (OZET)",
+            "network": "SHOW TV",
+            "rating": 3.02,
+            "share": 8.07
+          },
+          {
+            "rank": 10,
+            "program": "VAR MISIN YOK MUSUN",
+            "network": "ATV",
+            "rating": 2.58,
+            "share": 6.83
+          }
+        ]
+      }
+    },
     {
       "date": "15.12.2026",
       "weekday": "",
