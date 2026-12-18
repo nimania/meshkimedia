@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:14:06.964Z",
+  "updatedAt": "2026-12-18T09:42:20.701Z",
   "metric": "Rating %",
   "windowDays": 120,
   "source": {
@@ -27,6 +27,233 @@
     }
   },
   "days": [
+    {
+      "date": "17.12.2026",
+      "weekday": "",
+      "hasNumbers": {
+        "total": true,
+        "ab": true,
+        "abc1": true
+      },
+      "categories": {
+        "total": [
+          {
+            "rank": 1,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 6.8,
+            "share": 42.18
+          },
+          {
+            "rank": 2,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 5.87,
+            "share": 23.03
+          },
+          {
+            "rank": 3,
+            "program": "KARAKUYU",
+            "network": "KANAL D",
+            "rating": 5.63,
+            "share": 14.06
+          },
+          {
+            "rank": 4,
+            "program": "KIZILYILDIZ-TRABZONSPOR UEFA AVRUPA KONFERANS LIGI KARSILASMASI",
+            "network": "TRT 1",
+            "rating": 5.38,
+            "share": 19.93
+          },
+          {
+            "rank": 5,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 4.93,
+            "share": 14.49
+          },
+          {
+            "rank": 6,
+            "program": "GUNESLI GUNLER",
+            "network": "TRT 1",
+            "rating": 4.77,
+            "share": 11.9
+          },
+          {
+            "rank": 7,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.55,
+            "share": 13.32
+          },
+          {
+            "rank": 8,
+            "program": "GUNESIN DOGDUGU YER",
+            "network": "ATV",
+            "rating": 4.5,
+            "share": 11.87
+          },
+          {
+            "rank": 9,
+            "program": "SEVDIGIM SENSIN",
+            "network": "STAR TV",
+            "rating": 4.33,
+            "share": 11.57
+          },
+          {
+            "rank": 10,
+            "program": "SHOW ANA HABER",
+            "network": "SHOW TV",
+            "rating": 3.27,
+            "share": 9.64
+          }
+        ],
+        "ab": [
+          {
+            "rank": 1,
+            "program": "KIZILYILDIZ-TRABZONSPOR UEFA AVRUPA KONFERANS LIGI KARSILASMASI",
+            "network": "TRT 1",
+            "rating": 5.4,
+            "share": 21.5
+          },
+          {
+            "rank": 2,
+            "program": "GUNESLI GUNLER",
+            "network": "TRT 1",
+            "rating": 4.62,
+            "share": 12.77
+          },
+          {
+            "rank": 3,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 4.52,
+            "share": 36.57
+          },
+          {
+            "rank": 4,
+            "program": "KARAKUYU",
+            "network": "KANAL D",
+            "rating": 3.95,
+            "share": 11
+          },
+          {
+            "rank": 5,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 3.91,
+            "share": 14.07
+          },
+          {
+            "rank": 6,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 3.46,
+            "share": 17.81
+          },
+          {
+            "rank": 7,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.28,
+            "share": 9.78
+          },
+          {
+            "rank": 8,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 3.03,
+            "share": 10.95
+          },
+          {
+            "rank": 9,
+            "program": "GUNESIN DOGDUGU YER",
+            "network": "ATV",
+            "rating": 2.53,
+            "share": 7.17
+          },
+          {
+            "rank": 10,
+            "program": "KARAKUYU (TKR)",
+            "network": "KANAL D",
+            "rating": 2.32,
+            "share": 8.73
+          }
+        ],
+        "abc1": [
+          {
+            "rank": 1,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 6.28,
+            "share": 40.03
+          },
+          {
+            "rank": 2,
+            "program": "KIZILYILDIZ-TRABZONSPOR UEFA AVRUPA KONFERANS LIGI KARSILASMASI",
+            "network": "TRT 1",
+            "rating": 5.54,
+            "share": 19.88
+          },
+          {
+            "rank": 3,
+            "program": "GUNESLI GUNLER",
+            "network": "TRT 1",
+            "rating": 5.52,
+            "share": 13.48
+          },
+          {
+            "rank": 4,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 5,
+            "share": 21.93
+          },
+          {
+            "rank": 5,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.92,
+            "share": 15.14
+          },
+          {
+            "rank": 6,
+            "program": "KARAKUYU",
+            "network": "KANAL D",
+            "rating": 4.81,
+            "share": 11.83
+          },
+          {
+            "rank": 7,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 4.07,
+            "share": 12.58
+          },
+          {
+            "rank": 8,
+            "program": "GUNESIN DOGDUGU YER",
+            "network": "ATV",
+            "rating": 3.89,
+            "share": 9.84
+          },
+          {
+            "rank": 9,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.28,
+            "share": 8.73
+          },
+          {
+            "rank": 10,
+            "program": "SEVDIGIM SENSIN",
+            "network": "STAR TV",
+            "rating": 3.27,
+            "share": 8.37
+          }
+        ]
+      }
+    },
     {
       "date": "16.12.2026",
       "weekday": "",
