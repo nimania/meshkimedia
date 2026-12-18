@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:50:11.269Z",
+ "updated": "2026-12-18T02:23:28.616Z",
  "items": [
   {
    "id": "f92f360a89be",
@@ -26,7 +26,8 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/aylin-mavi-7-yasinda-hande-ercelden-yegenine-duygusal-dogum-gunu-mesaji-7723975",
      "title": "Aylin Mavi 7 yaşında! Hande Erçel'den yeğenine duygusal doğum günü mesajı",
      "snippet": "Oyuncu Hande Erçel'in ilk göz ağrısı yeğeni Aylin Mavi 7 yaşına girdi. Ünlü isim, Instagram hesabından yazdığı duygu yüklü doğum günü mesajıyla yeğeninin yeni yaşını kutladı.",
-     "published": "2026-12-17T20:42:00.000Z"
+     "published": "2026-12-17T20:42:00.000Z",
+     "titleFa": "آیلین ماوی ۷ ساله است! پیام احساسی هانده ارچل برای برادرزاده‌اش"
     }
    ],
    "images": [
@@ -37,7 +38,15 @@
     "https://static.milliyet.com.tr/images/common/_youtube.svg",
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "تبریک احساسی هانده ارچل به مناسبت تولد هفت سالگی برادرزاده‌اش",
+   "summaryFa": "آیلین mavi، برادرزاده هانده ارچل، هفت ساله شد. بازیگر معروف این تولد را با پیامی احساسی در اینستاگرام تبریک گفت.",
+   "bodyFa": [
+    "آیلین mavi، برادرزاده بازیگر معروف هانده ارچل، وارد هفت سالگی شد.",
+    "این بازیگر شناخته‌شده به همین مناسبت پیامی پر از احساس در حساب اینستاگرام خود منتشر کرد و تولد او را تبریک گفت."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "f37518f31f91",
@@ -89,44 +98,6 @@
    "aiTries": 1
   },
   {
-   "id": "fae425edad05",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/gizem-karaca-ve-kizi-salgin-kurbani-oldu-iki-gundur-atesler-icinde-bebegim-7723952",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Gizem Karaca ve kızı salgın kurbanı oldu! 'İki gündür ateşler içinde bebeğim'",
-   "snippet": "Anne olduktan sonra ekranlara ara veren oyuncu Gizem Karaca, sosyal medyadan yaptığı paylaşımla covid olduklarını açıkladı. Karaca, minik kızı Leyla Yaz'ın ateşler içinde olduğunu belirtti.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b2424ea593a0c3b3e49540c.jpg",
-   "video": null,
-   "published": "2026-12-17T18:12:41.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/gizem-karaca-ve-kizi-salgin-kurbani-oldu-iki-gundur-atesler-icinde-bebegim-7723952",
-     "title": "Gizem Karaca ve kızı salgın kurbanı oldu! 'İki gündür ateşler içinde bebeğim'",
-     "snippet": "Anne olduktan sonra ekranlara ara veren oyuncu Gizem Karaca, sosyal medyadan yaptığı paylaşımla covid olduklarını açıkladı. Karaca, minik kızı Leyla Yaz'ın ateşler içinde olduğunu belirtti.",
-     "published": "2026-12-17T18:12:41.000Z"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b2424ea593a0c3b3e49540c.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b2424ea593a0c3b3e49540c.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true
-  },
-  {
    "id": "478ac6dd5bb8",
    "url": "https://www.milliyet.com.tr/magazin/galeri/dugunden-gunler-sonra-uctular-derya-ulug-ve-asil-gok-ciftinin-balayi-rotasi-belli-oldu-7723943",
    "source": "milliyet-magazin",
@@ -151,7 +122,8 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/dugunden-gunler-sonra-uctular-derya-ulug-ve-asil-gok-ciftinin-balayi-rotasi-belli-oldu-7723943",
      "title": "Düğünden günler sonra uçtular! Derya Uluğ ve Asil Gök çiftinin balayı rotası belli oldu",
      "snippet": "Şarkıcı Derya Uluğ ve eşi Asil Gök, dünyaevine girdikten günler sonra balayına gitti. Çiftin romantik paylaşımları sonrası hangi ülkede oldukları ortaya çıktı.",
-     "published": "2026-12-17T17:16:02.000Z"
+     "published": "2026-12-17T17:16:02.000Z",
+     "titleFa": "روزها پس از عروسی پرواز کردند! مقصد ماه عسل دریا اولو و اصیل گوک زوج مشخص شد"
     },
     {
      "source": "sozcu-magazin",
@@ -159,7 +131,8 @@
      "url": "https://www.sozcu.com.tr/dugunden-haftalar-sonra-balayina-ciktilar-derya-ulug-ile-asil-gok-un-balayi-rotasi-belli-oldu-p390549",
      "title": "Düğünden haftalar sonra balayına çıktılar: Derya Uluğ ile Asil Gök'ün balayı rotası belli oldu",
      "snippet": "Ünlü şarkıcı Derya Uluğ, 10 yıldır aşk yaşadığı müzisyen Asil Gök ile 25 Kasım'da hayatını birleştirmişti. Çiçeği burnun...",
-     "published": "2026-12-17T19:46:19.000Z"
+     "published": "2026-12-17T19:46:19.000Z",
+     "titleFa": "هفته‌ها پس از عروسی به ماه عسل رفتند: مقصد ماه عسل دریا اولو و اصیل گوک مشخص شد"
     }
    ],
    "mergedIds": [
@@ -173,7 +146,52 @@
     "https://static.milliyet.com.tr/images/common/_youtube.svg",
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "مقصد ماه عسل دریا اولو و اصیل گوک مشخص شد",
+   "summaryFa": "خواننده معروف دریا اولو و همسرش اصیل گوک چند روز پس از ازدواج به ماه عسل رفتند. مشخص شد که مقصد این زوج شهر میامی در ایالات متحده آمریکا بوده است.",
+   "bodyFa": [
+    "خواننده دریا اولو و همسرش اصیل گوک پس از گذشت مدتی از ازدواج خود به ماه عسل رفته‌اند. این زوج که به دلیل برنامه کاری و کنسرت‌ها نتوانستند بلافاصله پس از عروسی به سفر بروند، تصاویر و لحظات عاشقانه خود را در شبکه‌های اجتماعی به اشتراک گذاشته‌اند.",
+    "با انتشار این تصاویر مشخص شد که مقصد ماه عسل این زوج شهر میامی در ایالات متحده آمریکا بوده است. از نکات جالب توجه این سفر، لحظات سرگرم‌کننده آن‌ها به همراه راکون‌ها بوده که مورد توجه دنبال‌کنندگان قرار گرفته است."
+   ],
+   "comparison": {
+    "agree": [
+     "دریا اولو و اصیل گوک به ماه عسل رفته‌اند.",
+     "انتشار تصاویر عاشقانه این زوج در شبکه‌های اجتماعی باعث مشخص شدن مقصد ماه عسل آن‌ها شده است."
+    ],
+    "differ": [
+     {
+      "topic": "زمان گذشت فاصله میان عروسی و شروع ماه عسل",
+      "views": [
+       {
+        "source": "milliyet-magazin",
+        "text": "روزها پس از ازدواج به ماه عسل رفتند."
+       },
+       {
+        "source": "sozcu-magazin",
+        "text": "هفته‌ها پس از عروسی (۲۵ نوامبر) و به دلیل برنامه فشرده کنسرت‌ها با تاخیر به ماه عسل رفتند."
+       }
+      ]
+     },
+     {
+      "topic": "تعیین دقیق مکان ماه عسل در خبر",
+      "views": [
+       {
+        "source": "milliyet-magazin",
+        "text": "فقط اشاره می‌کند که از روی پست‌های عاشقانه مشخص شد در چه کشوری هستند."
+       },
+       {
+        "source": "sozcu-magazin",
+        "text": "به صراحت اعلام می‌کند که مقصد شهر میامی در ایالات متحده آمریکا بوده و به جزئیات دیگری مانند راکون‌ها اشاره می‌کند."
+       }
+      ]
+     }
+    ],
+    "unconfirmed": [
+     "جزئیات مربوط به رابطه ۱۰ ساله پیش از ازدواج و تاریخ دقیق ۲۵ نوامبر تنها در یکی از منابع ذکر شده است."
+    ]
+   },
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "0350baadd219",
@@ -227,7 +245,7 @@
    "video": null,
    "published": "2026-12-17T16:02:02.000Z",
    "scope": "general",
-   "kind": "media",
+   "kind": "official",
    "entities": {
     "series": [],
     "people": [],
@@ -240,9 +258,19 @@
      "url": "https://www.haberturk.com/magazin/foto/derya-ulug-ve-asil-gok-un-miami-balayi-3935804",
      "title": "Balayı albümü",
      "snippet": "Ünlü şarkıcı Derya Uluğ, eşi Asil Gök ile Miami'de geçirdiği balayı tatilinden kareleri sosyal medya hesabından paylaştı",
-     "published": "2026-12-17T16:02:02.000Z"
+     "published": "2026-12-17T16:02:02.000Z",
+     "titleFa": "آلبوم ماه عسل"
     }
-   ]
+   ],
+   "mediaDone": true,
+   "titleFa": "انتشار تصاویر ماه عسل دریا اولوغ و آسیل گوک در میامی",
+   "summaryFa": "دریا اولوغ و همسرش آسیل گوک تصاویری از سفر ماه عسل خود به میامی را در صفحه اجتماعی‌شان منتشر کردند. این زوج پس از ازدواج در ۲۵ نوامبر، برای تعطیلات به آمریکا رفته بودند.",
+   "bodyFa": [
+    "خواننده مشهور، دریا اولوغ، که اخیراً در تاریخ ۲۵ نوامبر با همکار موسیقیدان خود آسیل گوک پس از ده سال رابطه ازدواج کرده است، عکس‌هایی از تعطیلات ماه عسل خود در شهر میامی را با هوادارانش به اشتراک گذاشت.",
+    "این زوج جوان پس از پشت سر گذاشتن دوران پرمشغله مراسم عروسی، برای استراحت و گذراندن تعطیلات راهی میامی شدند. تصاویر منتشر شده توسط این خواننده ۴۰ ساله، لحظات شاد و رومانتیک این سفر را به تصویر کشیده و با استقبال و نظرات مثبت کاربران شبکه‌های اجتماعی روبرو شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "def25de1aecc",
@@ -269,9 +297,27 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/atinada-romantik-tatil-seda-sayan-ve-esi-caglar-okten-ask-tazeledi-7723927",
      "title": "Atina'da romantik tatil! Seda Sayan ve eşi Çağlar Ökten aşk tazeledi",
      "snippet": "Şarkıcı Seda Sayan ve eşi Çağlar Ökten'in mutlu evliliği devam ediyor. Sık sık seyahate çıkan ikilinin yeni durağı Atina oldu. Yunanistan'da romantik anlar yaşayan ikili, aşk dolu pozlarını Instagram'dan takipçileriyle paylaştı.",
-     "published": "2026-12-17T15:44:24.000Z"
+     "published": "2026-12-17T15:44:24.000Z",
+     "titleFa": "تعطیلات رمانتیک در آتن! صفا سایان و همسرش چاغلار اوکتن عشق را تازه کردند"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b24031e593a0c3b3e4953ce.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b24031e593a0c3b3e4953ce.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "تعطیلات رمانتیک در آتن؛ صفا سایان و همسرش چاغلار اوکتن",
+   "summaryFa": "خواننده صفا سایان و همسرش چاغلار اوکتن برای سفر به آتن رفته و تصاویری از لحظات رمانتیک خود را در اینستاگرام به اشتراک گذاشتند. این زوج همچنان به سفرهای خود ادامه می‌دهند.",
+   "bodyFa": [
+    "خواننده مشهور صفا سایان و همسرش چاغلار اوکتن که زندگی مشترک شادی دارند، مقصد جدیدی را برای سفر خود انتخاب کردند. این زوج این بار به آتن در یونان سفر کرده‌اند.",
+    "آن‌ها لحظات رمانتیک و پر از عشقی را در یونان تجربه کرده و تصاویر مربوط به این سفر را در صفحه اینستاگرام خود با فالوورهایشان به اشتراک گذاشته‌اند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "08dd286ecc44",
@@ -298,9 +344,33 @@
      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/anne-babami-bir-arada-gordugumu-hatirlamiyorum-43417829",
      "title": "Anne babamı bir arada gördüğümü hatırlamıyorum",
      "snippet": "Türk pop müziğinin sevilen isimlerinden Bahadır Tatlıöz, Emrindeyim şarkısı ile Ta Kendisi konuğumuz oldu. Başarılı şarkıcı, hayranlarıyla ilginç anılarını bizlerle paylaştı ve çocukluğuna dair bilinmeyenleri anlattı. Herkese keyifli izlemeler...",
-     "published": "2026-12-17T14:24:59.000Z"
+     "published": "2026-12-17T14:24:59.000Z",
+     "titleFa": "یادش نمی‌آید پدر و مادرش را کنار هم دیده باشد"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b23f08d9a7be0d9c9fac3b0.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b23f08d9a7be0d9c9fac3b0.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "videos": [
+    {
+     "provider": "youtube",
+     "id": "z8TWUzTLYp8"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "بهادیر تاتلی‌اوز در برنامه «تا کندیسی» حضور یافت",
+   "summaryFa": "بهادیر تاتلی‌اوز، خواننده محبوب موسیقی پاپ، مهمان برنامه «تا کندیسی» شد و درباره خاطرات جالب و دوران کودکی خود صحبت کرد.",
+   "bodyFa": [
+    "بهادیر تاتلی‌اوز، یکی از چهره‌های محبوب موسیقی پاپ ترکیه، با آهنگ «امرین‌داییم» مهمان برنامه «تا کندیسی» شد.",
+    "این خواننده موفق در جریان حضور خود در این برنامه، خاطرات جالبی را با طرفدارانش به اشتراک گذاشت و ناگفته‌هایی از دوران کودکی خود را بازگو کرد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "e26ea5e60e4c",
@@ -327,9 +397,27 @@
      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/annesinden-bosanmak-icin-akla-karayi-secmisti-evliliginin-en-guzel-hatirasini-takti-koluna-unlu-oyuncunun-gururu-43415854",
      "title": "Annesinden boşanmak için akla karayı seçmişti. Evliliğinin en güzel hatırasını taktı koluna... Ünlü oyuncunun gururu",
      "snippet": "Bu güzeller güzeli genç kızın annesi ve babası birlikte rol aldıkları bir yapımın setinde tanışmıştı. Kalpleri birbirlerine aktı ve evlendiler. Aşklarının meyvesi de bu genç kız oldu.",
-     "published": "2026-12-17T14:14:20.000Z"
+     "published": "2026-12-17T14:14:20.000Z",
+     "titleFa": "Annesinden boşanmak için akla karayı seçmişti. Evliliğinin en güzel hatırasını taktı koluna... Ünlü oyuncunun gururu"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b223fa9052c311acfb5dfb7.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b223fa9052c311acfb5dfb7.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true,
+   "titleFa": "خاطره ازدواج و پیشینه خانوادگی یک بازیگر مشهور",
+   "summaryFa": "پدر و مادر این بازیگر مشهور در جریان همکاری در یک پروژه با یکدیگر آشنا شده و ازدواج کرده بودند. این دختر جوان حاصل آن عشق است.",
+   "bodyFa": [
+    "در این گزارش به پیشینه خانوادگی یک بازیگر مشهور و دختر جوان او پرداخته شده است. پدر و مادر این دختر در پشت صحنه و در جریان یک تولید مشترک با یکدیگر آشنا شده بودند.",
+    "این آشنایی به ازدواج انجامید و حاصل این پیوند، دختری جوان است که اکنون مورد توجه قرار گرفته و یادآور خاطرات آن دوران است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "d89c6e540b10",
@@ -407,9 +495,27 @@
      "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/2026ya-muzikli-isiltili-veda-43417750",
      "title": "2026’ya müzikli, ışıltılı veda",
      "snippet": "Bu hafta Mert Demir ve Yaşar yılbaşı konserlerinde sevenleriyle buluşacak. İstanbul Devlet Senfoni Orkestrası da ‘Yeni Yıl Konseri’ için sahneye çıkacak. Atölye önerimizse ‘Işıklı Yılbaşı Kurabiye Evi’ yapmak.",
-     "published": "2026-12-17T14:07:57.000Z"
+     "published": "2026-12-17T14:07:57.000Z",
+     "titleFa": "وداعی موزیکال و پرنور با سال ۲۰۲۶"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b23ecb1640bbb504c80d3ba.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b23ecb1640bbb504c80d3ba.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true,
+   "titleFa": "برنامه‌های کنسرت‌ها و رویدادهای ویژه برای سال نو",
+   "summaryFa": "در این هفته مرت دمیر و یاشار در کنسرت‌های سال نو با طرفداران خود دیدار خواهند کرد. همچنین ارکستر سمفونی دولتی استانبول برای اجرای «کنسرت سال نو» روی صحنه می‌رود.",
+   "bodyFa": [
+    "در هفته جاری، رویدادها و برنامه‌های متنوعی برای سال نو تدارک دیده شده است که شامل اجراهای زنده موسیقی می‌شود. مرت دمیر و یاشار از جمله هنرمندانی هستند که در کنسرت‌های سال نو به دیدار طرفداران خود می‌روند.",
+    "علاوه بر این اجراها، ارکستر سمفونی دولتی استانبول نیز به همین مناسبت «کنسرت سال نو» خود را روی صحنه خواهد برد. در کنار این برنامه‌های موسیقایی، فعالیت‌های جانبی دیگری مانند ساخت «خانه بیسکویتی سال نو نورانی» به عنوان پیشنهاد کارگاهی مطرح شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "6b0f8a95d38d",
@@ -436,7 +542,8 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/begum-onerden-esine-ask-dolu-sozler-babaligina-kurban-olurum-7723846",
      "title": "Begüm Öner'den eşine aşk dolu sözler! 'Babalığına kurban olurum'",
      "snippet": "İlk kez anne olmanın mutluluğunu yaşayan oyuncu Begüm Öner, sosyal medya hesabından eşi Ceyhun Fersoy ile bir karesini paylaştı. Ünlü oyuncunun eşine yönelik sevgi dolu sözleri dikkat çekti.",
-     "published": "2026-12-17T13:57:26.000Z"
+     "published": "2026-12-17T13:57:26.000Z",
+     "titleFa": "سخنان سرشار از عشق بگوم اۆنر به همسرش! قربان پدر بودنت بروم"
     }
    ],
    "images": [
@@ -447,7 +554,15 @@
     "https://static.milliyet.com.tr/images/common/_youtube.svg",
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "پیام پرمهر بگوم اۆنر به همسرش جیحون فرسوی",
+   "summaryFa": "بگوم اۆنر که به تازگی تجربه مادر شدن را دارد، تصویری از خود و همسرش در شبکه اجتماعی منتشر کرد و جملات محبت‌آمیزی خطاب به او نوشت.",
+   "bodyFa": [
+    "بگوم اۆنر، بازیگر سرشناس که این روزها از تجربه اولین دوران مادری خود لذت می‌برد، اخیراً پستی در صفحه مجازی خود به اشتراک گذاشته است. او در این پست تصویری دونفره از خود و همسرش، جیحون فرسوی، منتشر کرد.",
+    "این بازیگر در کنار عکس خانوادگی خود، جملات پرمهر و عاشقانه‌ای خطاب به همسرش نوشته است که توجه مخاطبان را در فضای مجازی به خود جلب کرده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "c7c2f05c99a7",
@@ -523,7 +638,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/stil/engelli-bireyler-icin-gelistirilen-koleksiyona-avrupadan-odul-43417769",
      "title": "Engelli bireyler için geliştirilen koleksiyona Avrupa’dan ödül",
      "snippet": "European Excellence Awards 2026’da Güneydoğu Avrupa kategorisinde ödülü LCW Limitless projesinin aldığı açıklandı.",
-     "published": "2026-12-17T13:43:05.000Z"
+     "published": "2026-12-17T13:43:05.000Z",
+     "titleFa": "مجموعه‌ای که برای افراد دارای معلولیت توسعه یافته بود، جایزه‌ای از اروپا دریافت کرد"
     }
    ],
    "images": [
@@ -534,7 +650,15 @@
     "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
     "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "پروژه ال‌سی‌وی لیمیتلس برنده جایزه اروپایی شد",
+   "summaryFa": "پروژه LCW Limitless که برای افراد دارای معلولیت توسعه یافته است، در جوایز اکسلنس اروپا ۲۰۲۶ موفق به کسب جایزه شد. این جایزه در بخش اروپای جنوب شرقی به این پروژه تعلق گرفت.",
+   "bodyFa": [
+    "پروژه LCW Limitless که به منظور حمایت و توانمندسازی افراد دارای معلولیت طراحی و توسعه یافته است، توانست در رقابت‌های جوایز اکسلنس اروپا در سال ۲۰۲۶ خوش درخشد.",
+    "بر اساس اطلاعات منتشر شده، این پروژه موفق شده است جایزه معتبر این رویداد را در بخش اروپای جنوب شرقی از آن خود کند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "8e7663cd7c0d",
@@ -686,7 +810,7 @@
    "video": null,
    "published": "2026-12-17T12:51:15.000Z",
    "scope": "linked",
-   "kind": "media",
+   "kind": "official",
    "entities": {
     "series": [],
     "people": [
@@ -701,10 +825,20 @@
      "url": "https://www.haberturk.com/magazin/foto/nesrin-cavadzade-kocamin-instagram-hesabini-kapattirdim-3935714",
      "title": "\"Kocamın Instagram hesabını kapattırdım\"",
      "snippet": "Oyuncu Nesrin Cavadzade, eşi Kadir Taner Uçar'ın Instagram hesabını kapattırdığını belirterek erkeklerin sosyal medya kullanımına ilişkin dikkat çeken açıklamalarda bulundu",
-     "published": "2026-12-17T12:51:15.000Z"
+     "published": "2026-12-17T12:51:15.000Z",
+     "titleFa": "«کجامین اینستاگرام حسابینی کاپاتیردیم»"
     }
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "نسرین جوادزاده: حساب اینستاگرام همسرم را بستم",
+   "summaryFa": "نسرین جوادزاده اعلام کرد که صفحه اینستاگرام همسرش را بسته است. این بازیگر معتقد است که مردان نباید در شبکه‌های اجتماعی فعالیت داشته باشند.",
+   "bodyFa": [
+    "نسرین جوادزاده، بازیگر شناخته‌شده، در اظهاراتی جالب درباره استفاده مردان از شبکه‌های اجتماعی صحبت کرد. او که در ماه مه با کادیر تانر اوچار ازدواج کرده بود، گفت که حساب کاربری اینستاگرام همسرش را مسدود کرده است.",
+    "این بازیگر اعلام کرد که مردان نباید تصاویری از ظاهر یا حضور خود در باشگاه ورزشی در شبکه‌های اجتماعی منتشر کنند و به گفته او «شبکه‌های اجتماعی متعلق به دختران است و یک مرد چه دلیلی دارد حساب اینستاگرام داشته باشد؟»",
+    "این سخنان بازتاب زیادی داشت و نظرات کاربران را به دو دسته موافق و مخالف تقسیم کرد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "ef974e1df948",
@@ -778,7 +912,8 @@
      "url": "https://www.sozcu.com.tr/milyarlik-miras-aileyi-karistirdi-kadir-inanir-in-vasiyetini-duyan-abisinin-oglu-adeta-kuplere-bindi-p390455",
      "title": "Aileyi karıştıran 'milyarlık' miras: Kadir İnanır'ın vasiyetini duyan yeğeni küplere bindi",
      "snippet": "Usta oyuncu Kadir İnanır'ın tüm mal varlığını hayat arkadaşı Jülide Kural'a bıraktığı vasiyetnamesi aile içinde tartışma...",
-     "published": "2026-12-17T12:14:33.000Z"
+     "published": "2026-12-17T12:14:33.000Z",
+     "titleFa": "ارثیه «میلیاردی» که خانواده را به آشوب کشید: برادرزاده کادیر اینانیر با شنیدن وصیت‌نامه به شدت عصبانی شد"
     }
    ],
    "images": [
@@ -789,7 +924,15 @@
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yeni-proje48jpg-9_qLRIvmekK1LPwj31JhEw.jpg?w=288&h=162&mode=crop&scale=both",
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b23b096f4678357b8bf230apng-SJ2yQ-gg0UCsxjufgV0v_A.png?w=320&h=248&mode=crop&scale=both"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "وصیت‌نامه کادیر اینانیر و اختلاف ارث در خانواده",
+   "summaryFa": "وصیت‌نامه کادیر اینانیر که تمامی دارایی خود را به ژولیده کورال واگذار کرده، موجب بروز تنش در میان اعضای خانواده شده است. برادرزاده او، مفتون اینانیر، اعلام کرده که به این وصیت اعتراض خواهند کرد.",
+   "bodyFa": [
+    "بر اساس گزارش‌های منتشرشده، وصیت‌نامه بازیگر پیشکسوت سینمای ترکیه، کادیر اینانیر، مبنی بر واگذاری تمام دارایی‌اش به شریک زندگی‌اش ژولیده کورال، جنجال‌هایی را در خانواده او به همراه داشته است.",
+    "در همین راستا، مفتون اینانیر به‌عنوان برادرزاده این هنرمند ضمن ابراز خشم نسبت به این موضوع، اعلام کرد که خانواده قصد دارد به این وصیت‌نامه اعتراض کند و سخنان او توجه بسیاری را به خود جلب کرده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "149f9a95b453",
@@ -954,7 +1097,8 @@
      "url": "https://www.milliyet.com.tr/magazin/ferda-karakuyudan-bu-aksam-cikiyor-7723708",
      "title": "Ferda Karakuyu'dan bu akşam çıkıyor",
      "snippet": "HABER MERKEZİ - Karakuyu’nun Ferda’sı Özge Törer, izleyicileri yoğun duyguların ve güçlü bir adalet arayışının beklediğini söyledi. Törer, “Biraz yürek burkabiliriz. Biraz cesaret verebiliriz. Ama en önemlisi; adaleti, aile bağlarını, insanları ve insanlığı sorgulamaya geliyoruz” dedi. İlginizi Çeke",
-     "published": "2026-12-17T11:42:50.000Z"
+     "published": "2026-12-17T11:42:50.000Z",
+     "titleFa": "از فردای کاراکو یو امشب خارج می‌شود"
     },
     {
      "source": "hurriyet-kelebek",
@@ -962,7 +1106,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ferda-karakuyudan-bu-aksam-cikiyor-43417587",
      "title": "Ferda, Karakuyu'dan bu akşam çıkıyor",
      "snippet": "Kanal D'nin tanıtımlarıyla merak uyandıran yeni dizisi Karakuyu için beklenen gün geldi. İddialı oyuncu kadrosu, etkileyici atmosferi ve duygu yüklü hikâyesiyle Karakuyu, ekran yolculuğuna bu akşam başlıyor. Ferda (Özge Törer) karakteri üzerinden “Bir kadın kaç kez doğabilir?” sorusunu merkeze alan ",
-     "published": "2026-12-17T12:11:00.000Z"
+     "published": "2026-12-17T12:11:00.000Z",
+     "titleFa": "فردا، امشب از کاراکو یو خارج می‌شود"
     }
    ],
    "mergedIds": [
@@ -976,45 +1121,22 @@
     "https://static.milliyet.com.tr/images/common/_youtube.svg",
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
-   "mediaDone": true
-  },
-  {
-   "id": "8f6bda107bdd",
-   "url": "https://www.hurriyet.com.tr/kelebek/hayat/omur-gedik-babasini-gozyaslariyla-son-yolculuguna-ugurladi-43417496",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Ömür Gedik babasını gözyaşlarıyla son yolculuğuna uğurladı",
-   "snippet": "Şarkıcı Ömür Gedik, babası Abdullah Timur Ülküer’in vefatıyla büyük bir acı yaşadı. Ülküer, İstanbul’da düzenlenen cenaze töreninin ardından son yolculuğuna uğurlandı.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b23c5275b4c3821c6cea503.jpg",
-   "video": null,
-   "published": "2026-12-17T11:19:00.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
+   "mediaDone": true,
+   "titleFa": "فردا از کاراکو یو امشب بیرون می‌آید",
+   "summaryFa": "سریال جدید «کاراکو یو» از شبکه کانال دی امشب پخش خود را آغاز می‌کند. Özge Törer بازیگر نقش فردا، مخاطبان را به تماشای داستانی پر از احساس و جستجوی عدالت دعوت کرد.",
+   "bodyFa": [
+    "سریال جدید و مورد انتظار «کاراکو یو» محصول شبکه کانال دی با بازیگران مطرح، فضای جذاب و داستانی احساسی، امشب سفر خود روی آنتن تلویزیون را آغاز می‌کند. این مجموعه با محوریت شخصیت فردا با بازی Özge Törer به پرسش «یک زن چند بار می‌تواند متولد شود؟» می‌پردازد.",
+    "Özge Törer در خصوص این اثر بیان کرد که بینندگان با لحظاتی احساسی و الهام‌بخش مواجه خواهند شد. او همچنین تأکید کرد که هدف این سریال، به چالش کشیدن مفاهیمی چون عدالت، پیوندهای خانوادگی و بشریت است."
+   ],
+   "comparison": {
+    "agree": [
+     "هر دو منبع به پخش برنامه یا شروع سریال کاراکو یو و شخصیت فردا با بازی Özge Törer اشاره کرده‌اند."
+    ],
+    "differ": [],
+    "unconfirmed": []
    },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/hayat/omur-gedik-babasini-gozyaslariyla-son-yolculuguna-ugurladi-43417496",
-     "title": "Ömür Gedik babasını gözyaşlarıyla son yolculuğuna uğurladı",
-     "snippet": "Şarkıcı Ömür Gedik, babası Abdullah Timur Ülküer’in vefatıyla büyük bir acı yaşadı. Ülküer, İstanbul’da düzenlenen cenaze töreninin ardından son yolculuğuna uğurlandı.",
-     "published": "2026-12-17T11:19:00.000Z"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b23c5275b4c3821c6cea503.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b23c5275b4c3821c6cea503.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
-   ],
-   "mediaDone": true
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "63a3670b6462",
@@ -1041,7 +1163,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/magazin/unlu-ciftin-ilk-cocugu-dunyaya-karsi-ilk-cigligini-atti-sohret-arzum-yok-beni-rahat-birakin-43417433",
      "title": "Ünlü çiftin ilk çocuğu sonunda isyan etti: Şöhret arzum yok, beni rahat bırakın",
      "snippet": "Ünlü birilerinin çocuğu olmak hiç kolay değil. Belki bazıları bu \"yükü\" severek taşır ve bundan kendine de fayda sağlar. Ama spot ışıklarının altında dünyaya gözlerini açan herkes değil.",
-     "published": "2026-12-17T11:09:00.000Z"
+     "published": "2026-12-17T11:09:00.000Z",
+     "titleFa": "فرزند اول زوج مشهور بالاخره عصیان کرد: تمایلی به شهرت ندارم، مرا راحت بگذارید"
     }
    ],
    "images": [
@@ -1052,36 +1175,15 @@
     "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
     "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
    ],
-   "mediaDone": true
-  },
-  {
-   "id": "21e125cc7c9a",
-   "url": "https://www.sozcu.com.tr/babaya-en-aci-veda-ferhat-gocer-omur-gedik-in-gozyaslarina-ortak-oldu-p390445",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Babaya en acı veda: Ferhat Göçer, Ömür Gedik'in gözyaşlarına ortak oldu",
-   "snippet": "Şarkıcı Ömür Gedik, babası Abdullah Timur Ülküer'in vefatıyla büyük üzüntü yaşadı. Acılı günde Gedik'i yalnız bırakmayan...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/babaya-en-aci-veda-ferhat-gocer-omur-gedikin-gozyaslarina-ortak-oldupng-46pCQccb0EegHzdfzCitHQ.png",
-   "video": null,
-   "published": "2026-12-17T11:07:32.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/babaya-en-aci-veda-ferhat-gocer-omur-gedik-in-gozyaslarina-ortak-oldu-p390445",
-     "title": "Babaya en acı veda: Ferhat Göçer, Ömür Gedik'in gözyaşlarına ortak oldu",
-     "snippet": "Şarkıcı Ömür Gedik, babası Abdullah Timur Ülküer'in vefatıyla büyük üzüntü yaşadı. Acılı günde Gedik'i yalnız bırakmayan...",
-     "published": "2026-12-17T11:07:32.000Z"
-    }
-   ]
+   "mediaDone": true,
+   "titleFa": "اعتراض فرزند اول یک زوج مشهور: تمایلی به شهرت ندارم، مرا راحت بگذارید",
+   "summaryFa": "فرزند اول یک زوج مشهور از زندگی در زیر نور پروژکتورها ابراز نارضایتی کرد و خواستار آرامش شد. او اعلام کرد که هیچ تمایلی به شهرت ندارد.",
+   "bodyFa": [
+    "فرزند اول یک زوج مشهور در واکنش به شرایط زندگی خود و دشواری‌های فرزند افراد سرشناس بودن، اعتراض کرده و خواستار رها شدن از زیر ذره‌بین رسانه‌ها شده است.",
+    "این فرد تأکید کرده است که برخلاف برخی دیگر که ممکن است از این وضعیت و بار شهرت بهره ببرند، او هیچ تمایلی به شهرت و قرار گرفتن در مرکز توجه ندارد و خواهان زندگی آسوده‌ای است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "09b13eb5c702",
@@ -1108,9 +1210,19 @@
      "url": "https://www.haberturk.com/magazin/foto/jess-molho-bosandi-3935691",
      "title": "Boşandılar",
      "snippet": "'Sihirli Annem' dizisinde canlandırdığı 'Yavuz' karakteriyle tanınan oyuncu ve sunucu Jess Molho ve yönetmen eşi Zeynep Molho’nun iki yıldır süren çekişmeli boşanma davası sonuçlandı",
-     "published": "2026-12-17T11:07:09.000Z"
+     "published": "2026-12-17T11:07:09.000Z",
+     "titleFa": "آنها جدا شدند"
     }
-   ]
+   ],
+   "mediaDone": true,
+   "titleFa": "پایان زندگی مشترک جس مولهو و زینب مولهو",
+   "summaryFa": "جس مولهو، بازیگر و مجری، و همسرش زینب مولهو پس از دو سال دعوای حقوقی و طرح اتهامات متقابل، در دادگاه خانواده استانبول به طور توافقی از یکدیگر جدا شدند.",
+   "bodyFa": [
+    "پرونده طلاق جنجالی و دو ساله جس مولهو، بازیگر و مجری شناخته‌شده که با نقش «یاووز» در سریال «سیحری آنمم» شناخته می‌شود، به همراه همسرش زینب مولهو، کارگردان این زوج، سرانجام در دادگاه خانواده استانبول بسته شد. این زوج که در سال ۲۰۰۲ ازدواج کرده بودند و دو فرزند داشتند، پیش‌تر با طرح اتهامات مختلف و درخواست ۷۰ میلیون لیره غرامت و همچنین تقاضای حضانت فرزندان، پرونده‌ای پرحاشیه را به جریان انداخته بودند.",
+    "در جلسه دادگاه که پشت درهای بسته و حدود ده دقیقه به طول انجامید، وکلای طرفین حضور داشتند و در نهایت زوجین با ارائه پروتکل طلاق توافقی، به ازدواج خود پایان دادند. دادگاه برای فرزندان صغیر آنها رأی حضانت مشترک صادر کرد و مقرر شد که جس مولهو ماهیانه مبلغی به عنوان نفقه فرزند پرداخت کند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "c65dfc4d59d4",
@@ -1139,7 +1251,8 @@
      "snippet": "Şarkıcı Ömür Gedik'in vefat eden babası Abdullah Timur Ülküer, son yolculuğuna uğurlandı",
      "published": "2026-12-17T10:58:39.000Z"
     }
-   ]
+   ],
+   "mediaDone": true
   },
   {
    "id": "b2b962032b14",
@@ -1213,9 +1326,33 @@
      "url": "https://www.milliyet.com.tr/magazin/son-dakika-kadir-inanirin-mirasini-kime-biraktigi-belli-oldu-7723477",
      "title": "KADİR İNANIR VASİYETİ: Kadir İnanır'ın mirasını kime bıraktığı belli oldu",
      "snippet": "HABER MEKEZİ - Yeşilçam'ın unutulmaz isimlerinden Kadir İnanır'ın vasiyeti belli oldu. Usta oyuncunun mal varlığına ve haklarına ilişkin aldığı kararın ardından mirasçıları harekete geçti. İlginizi Çekebilir TÜM HAKLARINI JÜLİDE KURAL'A BIRAKTI Milliyet.com.tr'ye konuşan avukat Bişar Abdi Alınak, aç",
-     "published": "2026-12-17T10:08:54.000Z"
+     "published": "2026-12-17T10:08:54.000Z",
+     "titleFa": "وصیت‌نامه کادیر اینانیر: مشخص شد کادیر اینانیر میراث خود را به چه کسی واگذار کرده است"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b23893bb569aad4af8c299e.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b23893bb569aad4af8c299e.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "embeds": [
+    {
+     "provider": "x",
+     "url": "https://x.com/milliyet/status/2133477182408216635"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "تعیین تکلیف وصیت‌نامه و میراث Kadir İnanır",
+   "summaryFa": "جزئیات مربوط به وصیت‌نامه و تصمیم‌گیری درباره دارایی‌های Kadir İnanır، چهره سرشناس سینمای ترکیه مشخص شد. وکیل او اعلام کرد که تمامی حقوق به Jülide Kural واگذار شده است.",
+   "bodyFa": [
+    "بر اساس گزارش‌های منتشرشده، وصیت‌نامه Kadir İnanır، از چهره‌های ماندگار سینمای Yeşilçam، تعیین تکلیف شده و تصمیم او درباره اموال و حقوقش مشخص گردیده است.",
+    "به دنبال این تصمیم، وراث و افراد مرتبط وارد عمل شده‌اند و وکیل دادگستری، Bişar Abdi Alınak، در گفتگو با رسانه‌ها جزئیاتی را در این خصوص مطرح کرده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "aed970bdf4de",
@@ -1242,9 +1379,27 @@
      "url": "https://www.sozcu.com.tr/ferdi-tayfur-a-bobregini-veren-oglu-acikladi-emekli-maasimla-geciniyorum-p390414",
      "title": "Ferdi Tayfur'a böbreğini veren oğlu açıkladı: 'Emekli maaşımla geçiniyorum'",
      "snippet": "Merhum sanatçı Ferdi Tayfur'un büyük oğlu Timur Turanbayburt, babasına böbreğini 50 milyon TL ve bir daire karşılığında ...",
-     "published": "2026-12-17T09:28:56.000Z"
+     "published": "2026-12-17T09:28:56.000Z",
+     "titleFa": "پسر فردی تایفور که کلیه‌اش را به او اهدا کرده بود، توضیح داد: با حقوق بازنشستگی‌ام زندگی می‌کنم"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ferditayfurjpg-eVWPwOHquUKqkQg5ZhERXw.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ferditayfurjpg-eVWPwOHquUKqkQg5ZhERXw.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/101jpg-l_Izabj6gk2Bogc72gu2dA.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/imagesjpg-2m26qCGO1k6VDoJVmcsrbQ.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b241181f4678357b8bf2e65png-2nfHxWoBi0uoCv7NHMtqhg.png?w=320&h=248&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "پسر فردی تایفور که کلیه‌اش را به او اهدا کرده بود، توضیح داد: با حقوق بازنشستگی‌ام زندگی می‌کنم",
+   "summaryFa": "پسر بزرگ هنرمند فقید فردی تایفور به ادعاهای مطرح شده درباره دریافت پول و ملک در ازای اهدای کلیه واکنش نشان داد. او اعلام کرد که با حقوق بازنشستگی خود امرار معاش می‌کند.",
+   "bodyFa": [
+    "تیمور تورانبایبورت، پسر بزرگ هنرمند فقید فردی تایفور، سکوت خود را شکست و به ادعاهایی که درباره اهدای کلیه به پدرش در ازای ۵۰ میلیون لیر و یک آپارتمان مطرح شده بود، پاسخ داد.",
+    "او نسبت به شایعات منتشر شده واکنش نشان داد و در اظهارات خود به نکته‌ای اشاره کرد که توجه‌ها را به خود جلب نمود؛ وی بیان کرد که با حقوق بازنشستگی‌اش گذران زندگی می‌کند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "71d75d42c112",
@@ -1514,7 +1669,8 @@
      "snippet": "Prens Harry ve Meghan Markle, yıllar sonra İngiltere'ye dönseler de kraliyet ailesiyle bozulan ilişkilerini düzeltemiyor. Prenses Kate Middleton'ın ev sahibi olduğu Noel konserinin ardından, Kral Charles'ın Noel öncesi yemeğine de davet edilmediler. Noel tatilinde barışma olur mu? Gözler kraliyette.",
      "published": "2026-12-17T08:53:32.000Z"
     }
-   ]
+   ],
+   "mediaDone": true
   },
   {
    "id": "de7c9fa32536",
@@ -1590,7 +1746,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/hayat/kadir-inanirin-vasiyeti-aciklandi-43417074",
      "title": "Kadir İnanır'ın vasiyeti açıklandı!",
      "snippet": "Türk sinemasının önemli oyuncularından Kadir İnanır'ın vasiyeti, Beykoz Adliyesi'nde görülen duruşmada okundu. İnanır'ın tüm mal varlığını hayat arkadaşı Jülide Kural'a bıraktığı açıklanırken yakınları karara itiraz edeceklerini bildirdi. Duruşmanın ardından açıklama yapan yeğeni Meftun İnanır, “Bir",
-     "published": "2026-12-17T07:35:00.000Z"
+     "published": "2026-12-17T07:35:00.000Z",
+     "titleFa": "وصیت‌نامه قادر اینانیر اعلام شد!"
     },
     {
      "source": "haberturk-magazin",
@@ -1598,12 +1755,39 @@
      "url": "https://www.haberturk.com/magazin/kadir-inanir-in-vasiyetnamesi-aciklandi-3935617",
      "title": "Kadir İnanır'ın vasiyeti açıklandı",
      "snippet": "Kadir İnanır’ın vasiyetnamesi Beykoz Adliyesi’nde görülen duruşmada okundu. İnanır, tüm mirasını hayat arkadaşı Jülide Kural’a bırakırken, usta oyuncunun akrabaları vasiyete itiraz edeceğini belirtti",
-     "published": "2026-12-17T09:12:51.000Z"
+     "published": "2026-12-17T09:12:51.000Z",
+     "titleFa": "وصیت‌نامه قادر اینانیر خوانده شد"
     }
    ],
    "mergedIds": [
     "3b47672767e3"
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b238e879a7be0d9c9fac17f.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b238e879a7be0d9c9fac17f.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true,
+   "titleFa": "وصیت‌نامه kadیر اینانیر خوانده شد",
+   "summaryFa": "وصیت‌نامه قادر اینانیر، بازیگر نامدار سینما، در دادگاه بeykoz خوانده شد و تمام اموال او به شریک زندگی‌اش، ژولیده کورال، واگذار شد. نزدیکان او اعلام کردند که به این وصیت اعتراض خواهند کرد.",
+   "bodyFa": [
+    "وصیت‌نامه قادر اینانیر، از بازیگران برجسته سینمای ترکیه، در جریان دادرسی در دادگاه بeykoz خوانده شد. بر اساس اخبار منتشرشده، اینانیر تمام دارایی و میراث خود را به ژولیده کورال، شریک زندگی‌اش، واگذار کرده است.",
+    "پس از قرائت وصیت‌نامه، بستگان این هنرمند از تصمیم خود برای اعتراض به این حکم خبر دادند. مفتون اینانیر، برادرزاده قادر اینانیر، در اظهارات خود پس از دادگاه تاکید کرد که خانواده وصیت‌نامه‌ها را نمی‌پذیرند و از محتوای آن ابراز تعجب و شگفتی کردند."
+   ],
+   "comparison": {
+    "agree": [
+     "وصیت‌نامه قادر اینانیر در دادگاه بeykoz خوانده شد.",
+     "تمام دارایی و میراث به شریک زندگی‌اش، ژولیده کورال، واگذار شد.",
+     "نزدیکان و بستگان اعلام کردند که به وصیت‌نامه اعتراض خواهند کرد."
+    ],
+    "differ": [],
+    "unconfirmed": []
+   },
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "db3e5e58f9f5",
@@ -1764,9 +1948,27 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/hasan-can-kaya-37-yasinda-bebeklik-fotografini-paylasti-7723456",
      "title": "Hasan Can Kaya 37 yaşında! Bebeklik fotoğrafını paylaştı",
      "snippet": "'Konuşanlar' programıyla geniş bir hayran kitlesine ulaşan komedyen Hasan Can Kaya, 37'nci yaşını duygusal bir mesajla kutladı. Ünlü komedyenin doğum gününde paylaştığı bebeklik fotoğrafı büyük ilgi gördü.",
-     "published": "2026-12-17T06:39:23.000Z"
+     "published": "2026-12-17T06:39:23.000Z",
+     "titleFa": "حسن جان کایا ۳۷ ساله است! عکس دوران نوزادی‌اش را به اشتراک گذاشت"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b23835db569aad4af8c294c.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b23835db569aad4af8c294c.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "حسن جان کایا ۳۷ ساله شد؛ انتشار عکس دوران کودکی",
+   "summaryFa": "حسن جان کایا، کمدین شناخته‌شده، سی و هفتمین سالگرد تولد خود را با انتشار پیامی احساسی جشن گرفت. انتشار تصویر دوران نوزادی او در فضای مجازی با استقبال زیادی روبرو شد.",
+   "bodyFa": [
+    "حسن جان کایا، کمدی‌سازی که به واسطه اجرای برنامه «کونوشانلار» به محبوبیت و جایگاه ویژه‌ای در میان مخاطبان دست یافته است، وارد سی و هفتمین سال زندگی خود شد.",
+    "او به همین مناسبت پیامی احساسی را به همراه عکسی از دوران نوزادی و کودکی خود منتشر کرد که این تصویر با واکنش‌های گسترده و توجه زیادی از سوی کاربران و طرفدارانش در فضای مجازی همراه شد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "fe16f854ae3f",
@@ -1935,9 +2137,20 @@
      "url": "https://www.haberturk.com/magazin/sarkici-ege-yalnizliginin-nedenini-acikladi-3935586",
      "title": "Yalnızlığının nedenini açıkladı",
      "snippet": "Özel hayatına dair merak edilenleri anlatan şarkıcı Ege, birkaç kez evlilikten döndüğünü söyleyerek yalnızlığının nedenini açıkladı",
-     "published": "2026-12-17T05:38:31.000Z"
+     "published": "2026-12-17T05:38:31.000Z",
+     "titleFa": "دلیل تنهایی‌اش را توضیح داد"
     }
-   ]
+   ],
+   "mediaDone": true,
+   "titleFa": "خواننده ایگه دلیل تنهایی خود را توضیح داد",
+   "summaryFa": "خواننده معروف ایگه در اظهارات جدید خود به سوالاتی درباره زندگی شخصی‌اش پاسخ داد و از دلایل تنهایی‌اش سخن گفت. او همچنین به ابتلای خود به آنفلوانزا و لغو برخی از کنسرت‌هایش اشاره کرد.",
+   "bodyFa": [
+    "خواننده ۵۷ ساله، ایگه، اخیراً در نیاشانتاشی دیده شد و درباره زادروز خود و برنامه‌هایش صحبت کرد. او اعلام کرد که به آنفلوانزا مبتلا شده و برای اینکه بیماری را به مادرش منتقل نکند، از خانه خارج شده است. همین امر موجب شد تا مجبور شود برخی از کنسرت‌های خود را لغو کند.",
+    "این خواننده که به تازگی از بودروم بازگشته، توضیح داد که ترجیح می‌دهد برای تمرکز بر کار و مسائل شغلی در استانبول حضور داشته باشد تا بتواند مسئولیت‌های حرفه‌ای خود و افرادی را که با او کار می‌کنند، مدیریت کند.",
+    "ایگه در پاسخ به پرسش‌هایی درباره زندگی شخصی‌اش بیان کرد که در حال حاضر کسی در زندگی‌اش حضور ندارد، اما برای آن آماده است. او اعتراف کرد که چندین بار تا آستانه ازدواج پیش رفته اما از آن بازگشته است، و دلیل تنهایی خود را ترس از آزار دادن، ناراحت کردن و ناامید کردن دیگران دانست و خود را فرد مسئله‌داری معرفی کرد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "ae0dd6811144",
@@ -2015,9 +2228,27 @@
      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/yas-aldikca-oyunculuktan-keyif-aliyorum-43416906",
      "title": "Yaş aldıkça oyunculuktan keyif alıyorum",
      "snippet": "Pelin Karahan önceki gün Etiler’de katıldığı yeni yıl davetinde görüntülendi.",
-     "published": "2026-12-17T05:21:00.000Z"
+     "published": "2026-12-17T05:21:00.000Z",
+     "titleFa": "با افزایش سن بیشتر از بازیگری لذت می‌برم"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b237136640bbb504c80cfa0.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b237136640bbb504c80cfa0.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true,
+   "titleFa": "پelin کارahan در یک رویداد سال نو دیده شد",
+   "summaryFa": "پelin کارahan اخیراً در یک رویداد سال نو در اتیلر دیده شد و درباره حرفه خود صحبت کرد.",
+   "bodyFa": [
+    "پلین کارahan بازیگر سرشناس، روز گذشته در یک مهمانی و رویداد مربوط به سال نو در منطقه اتیلر توسط خبرنگاران دیده شد و مورد توجه قرار گرفت.",
+    "جزئیات بیشتری از این دیدار یا سخنان وی در این گزارش ذکر نشده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "533e62e2db5b",
@@ -2044,9 +2275,27 @@
      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/cekismeli-bosanma-davasi-anlasmali-sona-erdi-43416901",
      "title": "‘Çekişmeli’ boşanma davası ‘anlaşmalı’ sona erdi",
      "snippet": "“Sihirli Annem” dizisinde canlandırdığı Yavuz karakteriyle tanınan oyuncu ve sunucu Jess Molho ile yönetmen eşi Zeynep Molho’nun iki yıldır süren çekişmeli boşanma davası anlaşmayla sonuçlandı.",
-     "published": "2026-12-17T05:02:00.000Z"
+     "published": "2026-12-17T05:02:00.000Z",
+     "titleFa": "پرونده طلاق «اختلافی» با «توافق» به پایان رسید"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b236cc6640bbb504c80cf56.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b236cc6640bbb504c80cf56.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true,
+   "titleFa": "پایان دادگاه طلاق جِس مولهو و زینپ مولهو با توافق",
+   "summaryFa": "پرونده طلاق جِس مولهو، بازیگر و مجری، و همسرش زینپ مولهو که دو سال به درازا کشیده بود، سرانجام با توافق طرفین پایان یافت.",
+   "bodyFa": [
+    "دعوای حقوقی میان جِس مولهو، بازیگر و مجری شناخته‌شده که با نقش یاووز در سریال «سیحیرلی آنم» (مادر جادوگر) شناخته می‌شود، و همسر کارگردانش زینپ مولهو به نقطه پایان رسید.",
+    "این پرونده طلاق که به صورت جنجالی و دعواساخته به مدت دو سال جریان داشت، در نهایت با توافق دوجانبه میان این زوج حل و فصل شد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "2dd00bcbda86",
@@ -2060,7 +2309,7 @@
    "video": null,
    "published": "2026-12-17T04:51:00.000Z",
    "scope": "general",
-   "kind": "rumor",
+   "kind": "media",
    "entities": {
     "series": [],
     "people": [],
@@ -2073,7 +2322,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/hayat/bobregimi-babama-satmadim-emekli-maasimla-geciniyorum-43416889",
      "title": "Böbreğimi babama satmadım! Emekli maaşımla geçiniyorum",
      "snippet": "Merhum sanatçı Ferdi Tayfur’un büyük oğlu Timur Turanbayburt, babasına böbreğini 50 milyon TL ve bir daire karşılığında verdiği yönündeki iddialara açıklık getirdi. Hakkındaki söylentilerin asılsız olduğunu belirten Turanbayburt, yalnızca emekli maaşıyla geçindiğini söyledi.",
-     "published": "2026-12-17T04:51:00.000Z"
+     "published": "2026-12-17T04:51:00.000Z",
+     "titleFa": "کلیه‌ام را به پدرم نفروختم! با حقوق بازنشستگی‌ام زندگی می‌کنم"
     },
     {
      "source": "haberturk-magazin",
@@ -2081,12 +2331,41 @@
      "url": "https://www.haberturk.com/magazin/ferdi-tayfur-un-buyuk-oglu-timur-turanbayburt-emekli-maasimla-geciniyorum-3935591",
      "title": "\"Emekli maaşımla geçiniyorum\"",
      "snippet": "Merhum sanatçı Ferdi Tayfur’un büyük oğlu Timur Turanbayburt, babasına böbreğini 50 milyon TL ve bir daire karşılığında verdiği yönündeki iddialara açıklık getirdi. Hakkındaki söylentilerin gerçek dışı olduğunu ifade eden Turanbayburt, emekli maaşıyla geçindiğini belirtti",
-     "published": "2026-12-17T07:47:54.000Z"
+     "published": "2026-12-17T07:47:54.000Z",
+     "titleFa": "«با حقوق بازنشستگی‌ام زندگی می‌کنم»"
     }
    ],
    "mergedIds": [
     "735d671f442f"
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b236a52640bbb504c80cf39.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b236a52640bbb504c80cf39.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true,
+   "titleFa": "پاسخ تیمور توران‌بایبورت به شایعات درباره اهدای کلیه به پدرش",
+   "summaryFa": "تیمور توران‌بایبورت، پسر بزرگ مرحوم فردی تایفور، شایعات مربوط به دریافت پول و ملک در ازای اهدای کلیه به پدرش را رد کرد. او تأکید کرد که تنها با حقوق بازنشستگی زندگی می‌کند.",
+   "bodyFa": [
+    "پس از درگذشت فردی تایفور، هنرمند فقید، در تاریخ ۲ ژانویه ۲۰۲۵ و به دنبال آغاز اختلافاتی در خانواده، ادعاهایی مطرح شد مبنی بر اینکه پسر بزرگ او، تیمور توران‌بایبورت، کلیه خود را در ازای ۵۰ میلیون لیره و یک آپارتمان به پدرش اهدا کرده است. این ادعاها بازتاب زیادی در رسانه‌ها داشته است.",
+    "توران‌بایبورت با رد این شایعات اعلام کرد که این حرف‌ها حقیقت ندارد و او تنها با حقوق بازنشستگی دولتی خود امرار معاش می‌کند و درآمد دیگری ندارد. او از افراد خواست که پدرش را در آرامش بگذارند و از این موضوع برای منافع خود استفاده نکنند."
+   ],
+   "comparison": {
+    "agree": [
+     "تیمور توران‌بایبورت پسر بزرگ مرحوم فردی تایفور است.",
+     "ادعایی مطرح شده که او کلیه خود را در ازای ۵۰ میلیون لیره و یک آپارتمان به پدرش داده است.",
+     "او این شایعات را تکذیب کرده و گفته است که با حقوق بازنشستگی زندگی می‌کند."
+    ],
+    "differ": [],
+    "unconfirmed": [
+     "ادعای دریافت ۵۰ میلیون لیره و یک آپارتمان در ازای اهدای کلیه، توسط تیمور توران‌بایبورت به عنوان شایعه و ادعای بی‌اساس رد شده است."
+    ]
+   },
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "e8e10bee604d",
@@ -2197,9 +2476,28 @@
      "url": "https://www.milliyet.com.tr/magazin/2026da-en-cok-o-konusuldu-7723378",
      "title": "2026’da en çok o konuşuldu",
      "snippet": "MTM Medya Takip Merkezi’nin ocak-kasım dönemini kapsayan araştırmada, sosyal medyada yeni nesil oyuncular öne çıkarken, haber siteleri ve forumları kapsayan internet medyasında ise haziran ayında vefat eden Türk sinemasının usta ismi Kadir İnanır, yaklaşık 34 bin yansımayla ‘En Çok Konuşulan Oyuncul",
-     "published": "2026-12-17T04:01:22.000Z"
+     "published": "2026-12-17T04:01:22.000Z",
+     "titleFa": "در سال ۲۰۲۶ درباره چه کسی بیشتر از همه صحبت شد"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b2318a6593a0c3b3e4951f3.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b2318a6593a0c3b3e4951f3.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "پrجمداران صحبت در رسانه‌ها و شبکه‌های اجتماعی در سال ۲۰۲۶ معرفی شدند",
+   "summaryFa": "بر اساس پژوهش مرکز پایش رسانه MTM، بیران داملا ییلماز و مرحوم قادر اینانیر در صدر فهرست‌های بیشترین گفتگوها قرار گرفتند.",
+   "bodyFa": [
+    "بر اساس نتایج پژوهش مرکز پایش رسانه (MTM) که بازه زمانی ژانویه تا نوامبر را پوشش می‌دهد، چهره‌های دنیای هنر توجه زیادی را در فضای مجازی و رسانه‌های اینترنتی به خود جلب کرده‌اند.",
+    "در فهرست «بازیگرانی که در سال ۲۰۲۶ بیش از همه درباره آن‌ها صحبت شد»، بیران داملا ییلماز با کسب حدود ۳ میلیون بازتاب در صدر این رده‌بندی در شبکه‌های اجتماعی قرار گرفت و بازیگران نسل جدید توانستند در این بخش برجسته‌تر ظاهر شوند.",
+    "همچنین در رسانه‌های اینترنتی شامل سایت‌های خبری و فروم‌ها، قادر اینانیر، چهره برجسته و استاد سینمای ترکیه که در ماه ژوئن درگذشت، با حدود ۳۴ هزار بازتاب به عنوان یکی از پربحث‌ترین چهره‌ها ثبت شد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "f9a49a37c333",
@@ -2226,9 +2524,27 @@
      "url": "https://www.milliyet.com.tr/magazin/kadinligimi-kesfettim-7723377",
      "title": "‘Kadınlığımı keşfettim’",
      "snippet": "Kıyafetin içinde güzel görünmekten çok kendisi gibi hissetmeye önem verdiğini söyleyen oyuncu, “Kusursuz kombinler yerine zamanla karakter kazanan parçaları tercih ediyorum. Alışveriş yaparken kendime, ‘Hiç kimsenin beni görmeyeceği bir günde de bunu giymek ister miydim?’ sorusunu soruyorum” sözleri",
-     "published": "2026-12-17T04:01:21.000Z"
+     "published": "2026-12-17T04:01:21.000Z",
+     "titleFa": "«کدامم را کشف کردم»"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b231872593a0c3b3e4951ed.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b231872593a0c3b3e4951ed.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "کشف جنبه‌های جدید استایل و زنانگی توسط سمیه آیدوغان",
+   "summaryFa": "سمیه آیدوغان بازیگر ترک اعلام کرد که با امتحان کردن استایل‌های زنانه جدید، ابعاد تازه‌ای از سبک و زنانگی خود را کشف کرده است.",
+   "bodyFa": [
+    "سمیه آیدوغان، بازیگر، در مصاحبه جدید خود اعلام کرد که با قرار گرفتن در مقابل دوربین با استایل‌های زنانه جدیدی که پیش‌تر امتحان نکرده بود، توانسته است ابعاد متفاوتی از سبک شخصی و زنانگی خود را کشف کند.",
+    "او همچنین توضیح داد که در زمان خرید و انتخاب لباس، بیشتر از اینکه به ظاهر بی‌نقص ترکیب‌ها اهمیت بدهد، به دنبال احساس راحتی و تطابق آن با شخصیت خود است و لباس‌هایی را ترجیح می‌دهد که به مرور زمان اصالت و هویت پیدا کنند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "66bd5ed8fb49",
@@ -2304,9 +2620,27 @@
      "url": "https://www.milliyet.com.tr/magazin/5-martta-vizyonda-olacak-7723375",
      "title": "5 Mart’ta vizyonda olacak",
      "snippet": "Gerçek hayattaki dostluklarını beyazperdeye de taşıyan ikili, sevilen komedi serisinin üçüncü filminde Şeref ve Onur’un yeni maceralarıyla sinemaseverlerle buluşmaya hazırlanıyor. Serinin üçüncü filminde Şeref ve Onur’un yolculuğuna yeni karakterlerin yanı sıra yeni bir araba ve Cindy isimli bir at ",
-     "published": "2026-12-17T04:01:20.000Z"
+     "published": "2026-12-17T04:01:20.000Z",
+     "titleFa": "۵ مارس روی پرده سینما خواهد بود"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b23167e593a0c3b3e4951d5.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b23167e593a0c3b3e4951d5.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "تاریخ اکران فیلم «Yol Arkadaşım 3» مشخص شد",
+   "summaryFa": "فیلم «Yol Arkadaşım 3» با بازی ابراهیم بویوک‌آک و اوغوزهان کوچ در تاریخ ۵ مارس اکران خواهد شد. در این فیلم ماجراهای جدیدی از شرف و اونور به همراه شخصیت‌های جدید روایت می‌شود.",
+   "bodyFa": [
+    "فیلم محبوب «Yol Arkadaşım 3» که بار دیگر ابراهیم بویوک‌آک و اوغوزهان کوچ را در کنار یکدیگر روی پرده سینما می‌آورد، قرار است در تاریخ ۵ مارس با مخاطبان ملاقات کند. این دو هنرمند دوستی واقعی خود را به سینما آورده و این بار با ماجراهای تازه کاراکترهای شرف و اونور بازمی‌گردند.",
+    "در قسمت سوم این مجموعه کمدی، علاوه بر حضور شخصیت‌های تازه، عوامل جدیدی از جمله یک خودروی تازه و یک اسب به نام «سیندی» نیز به داستان اضافه شده‌اند تا سفرهای شرف و اونور را جذاب‌تر کنند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "fc3eb92939d1",
@@ -2335,7 +2669,16 @@
      "snippet": "İstanbul Nişantaşı City’s’de doğum günü için alışverişe çıkan şarkıcı, “Hayatınızda biri var mı?” sorusuna, “Yanımda kimi gördünüz şimdiye kadar? Şimdilik yok. Hazırım ama... Birkaç kere evlilikten döndüm. İnsanları incitmek, üzmekten ve hayal kırıklığına uğratmaktan korktuğum için galiba bu yalnızl",
      "published": "2026-12-17T04:01:19.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b231640593a0c3b3e4951cf.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b231640593a0c3b3e4951cf.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true
   },
   {
    "id": "720b100f8244",
@@ -2364,7 +2707,16 @@
      "snippet": "İngiltere’nin başkentinde, dünyanın önemli canlı müzik ve etkinlik mekânlarından Indigo at The O2’de gerçekleşen konser, müzikseverlerden yoğun ilgi gördü. Bayhan Müzik organizasyonuyla devam eden turnede şarkıcının Avrupa turnesi, Almanya’daki farklı şehirlerde gerçekleşecek konserleri yılbaşına ka",
      "published": "2026-12-17T04:01:18.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b231609593a0c3b3e4951c9.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b231609593a0c3b3e4951c9.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true
   },
   {
    "id": "5b9b5553df03",
@@ -2438,9 +2790,27 @@
      "url": "https://www.hurriyet.com.tr/kelebek/yenilmezler-kaldirimi-43416823",
      "title": "Yenilmezler kaldırımı",
      "snippet": "Oscar ödüllü oyuncu Robert Downey Jr., Hollywood Şöhretler Kaldırımı’nda yıldız sahibi oldu. Los Angeles’ta düzenlenen törende Downey’i eşi Susan Downey, oğlu Indio ve Avengers (Yenilmezler) serisindeki rol arkadaşları Pedro Pascal, Chris Hemsworth, Chris Evans, Anthony Mackie ve Vanessa Kirby yalnı",
-     "published": "2026-12-17T04:00:00.000Z"
+     "published": "2026-12-17T04:00:00.000Z",
+     "titleFa": "پیاده‌روی انتقام‌جویان"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b22f90d9a7be0d9c9fabf9d.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b22f90d9a7be0d9c9fabf9d.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true,
+   "titleFa": "اعطای ستاره پیاده‌روی مشاهیر هالیوود به رابرت داونی جونیور",
+   "summaryFa": "رابرت داونی جونیور، بازیگر برنده جایزه اسکار، صاحب ستاره‌ای در پیاده‌روی مشاهیر هالیوود شد. در مراسم رونمایی از این ستاره در لس‌آنجلس، خانواده و هم‌بازی‌های او در مجموعه «انتقام‌جویان» حضور داشتند.",
+   "bodyFa": [
+    "رابرت داونی جونیور، بازیگر برنده جایزه اسکار، در جریان مراسمی که در شهر لس‌آنجلس برگزار شد، صاحب ستاره‌ای در پیاده‌روی مشاهیر هالیوود گردید.",
+    "در این رویداد، سوزان داونی همسر و ایندیو فرزند وی همراه او بودند. همچنین هم‌بازی‌های او در سری فیلم‌های «انتقام‌جویان» شامل پدرو پاسکال، کریس همسورث، کریس ایوانز، آنتونی مکی و وانسا کربی نیز در این مراسم حضور یافتند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "6e7d3b80cc5f",
@@ -2467,7 +2837,8 @@
      "url": "https://www.milliyet.com.tr/magazin/50-milyon-tl-iddiasi-ferdi-tayfurun-oglu-timur-turanbayburt-isyan-etti-babami-topraginda-rahat-birakin-7723301",
      "title": "50 milyon TL iddiası! Ferdi Tayfur'un oğlu Timur Turanbayburt isyan etti! 'Babamı toprağında rahat bırakın'",
      "snippet": "HABER MERKEZİ - 2 Ocak 2025 günü Antalya'da hayatını kaybeden usta sanatçı Ferdi Tayfur'un ölümünün ardından vasiyeti sonrası aile arasında tartışmalar başlamıştı. Ferdi Tayfur'a böbreğini veren ve usta sanatçının oğlu olduğunu 13 yaşında öğrenen Timur Turanbayburt'un babasına para karşılığı böbreği",
-     "published": "2026-12-16T20:50:32.000Z"
+     "published": "2026-12-16T20:50:32.000Z",
+     "titleFa": "ادعای ۵۰ میلیون لیره‌ای! تیمور، پسر فردی تایفور، عصیان کرد! 'پدرم را در خاکش راحت بگذارید'"
     }
    ],
    "images": [
@@ -2478,7 +2849,16 @@
     "https://static.milliyet.com.tr/images/common/_youtube.svg",
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "واکنش تیمور توران‌بایبورت به ادعای دریافت ۵۰ میلیون لیره از سوی فردی تایفور",
+   "summaryFa": "پسر بزرگ فردی تایفور به ادعاهای مطرح شده درباره دریافت پول در ازای اهدای کلیه به پدرش واکنش نشان داد و خواستار آرامش برای او شد.",
+   "bodyFa": [
+    "پس از درگذشت فردی تایفور در تاریخ ۲ ژانویه ۲۰۲۵ در آنتالیا، بحث‌ها و تنش‌هایی در میان اعضای خانواده درباره وصیت او شکل گرفت.",
+    "تیمور توران‌بایبورت، پسر بزرگ این هنرمند که در ۱۳ سالگی فهم3یده بود پسر اوست و به پدرش کلیه اهدا کرده بود، به شدت به ادعای دریافت ۵۰ میلیون لیره واکنش نشان داد.",
+    "او با انتشار ویدیویی در شبکه‌های اجتماعی نسبت به این ادعاها اعتراض کرد و از عموم خواست تا پدرش را در آرامش رها کنند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "5ad07be92482",
@@ -2505,9 +2885,27 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/ikinci-kez-teyze-olmustu-hande-ercel-yegeni-marisi-anlatti-allahin-mucizesi-7723278",
      "title": "İkinci kez teyze olmuştu! Hande Erçel yeğeni Maris'i anlattı: Allah'ın mucizesi",
      "snippet": "Oyuncu Hande Erçel’in sosyal medya fenomeni ablası Gamze Erçel Yıldırım, ikinci kez anne olmanın sevincini yaşıyor. Ünlü isim, minik yeğeni Maris'e olan duygularını anlatırken 'Allah'ın mucizesi' diye konuştu.",
-     "published": "2026-12-16T18:28:15.000Z"
+     "published": "2026-12-16T18:28:15.000Z",
+     "titleFa": "برای دومین بار خاله شده بود! هانده ارچل از خواهرزاده اش ماریس گفت: معجزه خدا"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b22d79d593a0c3b3e495050.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b22d79d593a0c3b3e495050.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "هانده ارچل درباره خواهرزاده اش ماریس صحبت کرد",
+   "summaryFa": "گامزه ارچل ایلدیریم، خواهر هانده ارچل، برای دومین بار مادر شد. این بازیگر از حس خود نسبت به خواهرزاده اش ماریس گفت.",
+   "bodyFa": [
+    "گامزه ارچل ایلدیریم، خواهر بازیگر سرشناس هانده ارچل و از چهره های فعال در فضای مجازی، اخیرا برای دومین بار تجربه مادر شدن را به دست آورده است.",
+    "هانده ارچل در جریان صحبت های خود درباره عضو جدید خانواده، خواهرزاده کوچکش ماریس، احساساتش را ابراز کرد و از این نوزاد با تعبیر «معجزه خدا» یاد کرد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "bd34652de4de",
@@ -16928,6 +17326,35 @@
    ],
    "ai": true,
    "aiTries": 1
+  },
+  {
+   "id": "8c63df0e8b4c",
+   "url": "https://www.dailysabah.com/arts/reviews/steps-offers-new-animated-take-on-cinderella-story",
+   "source": "dailysabah-arts",
+   "sourceName": "Daily Sabah",
+   "lang": "en",
+   "title": "‘Steps’ offers new animated take on Cinderella story",
+   "snippet": "The animated film \"Steps,\" directed by John Ripa and Alyce Tzue, has just been released on Netflix. The film is set in a fictional, France-inspired kingdom called Alouette, meaning...",
+   "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/07/473690.png",
+   "video": null,
+   "published": "2026-12-07T10:52:41.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "dailysabah-arts",
+     "name": "Daily Sabah",
+     "url": "https://www.dailysabah.com/arts/reviews/steps-offers-new-animated-take-on-cinderella-story",
+     "title": "‘Steps’ offers new animated take on Cinderella story",
+     "snippet": "The animated film \"Steps,\" directed by John Ripa and Alyce Tzue, has just been released on Netflix. The film is set in a fictional, France-inspired kingdom called Alouette, meaning...",
+     "published": "2026-12-07T10:52:41.000Z"
+    }
+   ]
   },
   {
    "id": "dfdccede8e94",
