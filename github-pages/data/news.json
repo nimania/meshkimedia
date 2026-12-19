@@ -1,6 +1,618 @@
 {
- "updated": "2026-12-19T06:18:24.202Z",
+ "updated": "2026-12-19T12:58:45.344Z",
  "items": [
+  {
+   "id": "49cb0373e66a",
+   "url": "https://www.haberturk.com/magazin/ebru-yasar-in-aci-gunu-3936236",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "Ebru Yaşar'ın acı günü",
+   "snippet": "Ünlü şarkıcı Ebru Yaşar’ın annesi Nesrin Yaşar vefat etti",
+   "image": "https://im.haberturk.com/l/2026/12/19/ver1797676737/3936236/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-19T10:41:44.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/ebru-yasar-in-aci-gunu-3936236",
+     "title": "Ebru Yaşar'ın acı günü",
+     "snippet": "Ünlü şarkıcı Ebru Yaşar’ın annesi Nesrin Yaşar vefat etti",
+     "published": "2026-12-19T10:41:44.000Z"
+    },
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/ebru-yasar-in-aci-gunu-annesi-hayatini-kaybetti-p391982",
+     "title": "Ebru Yaşar'ın acı günü: Annesi hayatını kaybetti",
+     "snippet": "Ünlü şarkıcı Ebru Yaşar'ın annesi Nesrin Yaşar hayatını kaybetti. Acı haberin ardından Nesrin Yaşar'ın cenaze törenine i...",
+     "published": "2026-12-19T10:54:56.000Z"
+    }
+   ],
+   "mergedIds": [
+    "ba499a2b6eb5"
+   ]
+  },
+  {
+   "id": "a53ef8a9d7f6",
+   "url": "https://www.sozcu.com.tr/unlu-oyuncunun-sabah-rutini-gundem-oldu-50-kez-bunu-yapiyor-p391973",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Ünlü oyuncunun sabah rutini gündem oldu: 50 kez bunu yapıyor",
+   "snippet": "Daha 17 dizisinde Leyla karakterini canlandıran Ceren Ayruk, yaklaşık bir saat süren sabah rutinini anlattı. Oyuncunun g...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/daha17cerenjpg-pigsZIVEcUC-COMkj7THBw.jpg",
+   "video": null,
+   "published": "2026-12-19T09:56:15.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "daha-17"
+    ],
+    "people": [
+     "ceren-ayruk"
+    ],
+    "networks": [
+     "kanal-d"
+    ]
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/unlu-oyuncunun-sabah-rutini-gundem-oldu-50-kez-bunu-yapiyor-p391973",
+     "title": "Ünlü oyuncunun sabah rutini gündem oldu: 50 kez bunu yapıyor",
+     "snippet": "Daha 17 dizisinde Leyla karakterini canlandıran Ceren Ayruk, yaklaşık bir saat süren sabah rutinini anlattı. Oyuncunun g...",
+     "published": "2026-12-19T09:56:15.000Z",
+     "titleFa": "روتین صبحگاهی بازیگر مشهور خبرساز شد: ۵۰ بار این کار را انجام می‌دهد"
+    }
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/daha17cerenjpg-pigsZIVEcUC-COMkj7THBw.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/daha17cerenjpg-pigsZIVEcUC-COMkj7THBw.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-goruntusu-20261219-124628png-bAonqDrzXE2bdOGdgdlZvw.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/bati-karadeniz-hamsi-cinekop-palamutjpg-7XYNuiIp9kS1ImFWhWiJ1A.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/mhpaajpg-fb_gxcV5tk6H2FFhja285g.jpg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "روتین صبحگاهی جرن آیروک، بازیگر سریال «هنوز ۱۷ سالشه»، در شبکه‌های اجتماعی خبرساز شد",
+   "summaryFa": "جرن آیروک، بازیگر سریال «هنوز ۱۷ سالشه»، با صحبت درباره روتین صبحگاهی یک‌ساعته‌اش و ۵۰ بار پریدن در ابتدای روز، توجه کاربران را جلب کرد.",
+   "bodyFa": [
+    "جرن آیروک، بازیگری که در سریال تلویزیونی «هنوز ۱۷ سالشه» نقش شخصیتی به نام لیلا آک‌کایا را ایفا می‌کند، در یک برنامه یوتیوبی به تشریح برنامه و عادات صبحگاهی خود پرداخت. صحبت‌های او پیرامون فعالیت‌هایی که هر روز صبح انجام می‌دهد، به‌سرعت در شبکه‌های اجتماعی مورد بحث قرار گرفت.",
+    "طبق توضیحات این بازیگر، روتین صبحگاهی او تقریباً یک ساعت زمان می‌برد. در میان کارهایی که او برای آماده شدن در آغاز روز انجام می‌دهد، ۵۰ بار پریدن پیش از شروع روزمرگی‌ها و همچنین پرداختن به ورزش یوگا بیش از سایر بخش‌ها توجه کاربران را جلب کرد و در فضای مجازی بازتاب گسترده‌ای داشت."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "d0e1eb29a133",
+   "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nde-unallar-i-sarsan-gelisme-3936214",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "'Kızılcık Şerbeti'nde Ünallar'ı sarsan gelişme",
+   "snippet": "SHOW TV’nin fenomen dizisi 'Kızılcık Şerbeti'nin 151'inci bölümünde Abdullah'ın ani rahatsızlığı Ünal Ailesi'ni sarstı",
+   "image": "https://im.haberturk.com/l/2026/12/19/ver1797673531/3936214/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-19T09:55:32.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "kizilcik-serbeti"
+    ],
+    "people": [],
+    "networks": [
+     "show-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nde-unallar-i-sarsan-gelisme-3936214",
+     "title": "'Kızılcık Şerbeti'nde Ünallar'ı sarsan gelişme",
+     "snippet": "SHOW TV’nin fenomen dizisi 'Kızılcık Şerbeti'nin 151'inci bölümünde Abdullah'ın ani rahatsızlığı Ünal Ailesi'ni sarstı",
+     "published": "2026-12-19T09:55:32.000Z",
+     "titleFa": "تحولی که خانواده اونال را در «شربت زغال‌اخته» تکان داد"
+    }
+   ],
+   "videos": [
+    {
+     "provider": "youtube",
+     "id": "wyiw42DEt6Y"
+    },
+    {
+     "provider": "youtube",
+     "id": "0I3gn87hyI8"
+    },
+    {
+     "provider": "youtube",
+     "id": "zUUC_yEDffE"
+    },
+    {
+     "provider": "youtube",
+     "id": "bLalyw6SdwE"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "اتفاقات قسمت ۱۵۱ سریال «شربت زغال‌اخته» و بحران بیماری عبدالله در خانواده اونال",
+   "summaryFa": "در قسمت ۱۵۱ سریال «شربت زغال‌اخته»، ابتلای عبدالله به یک بیماری پرخطر خانواده اونال را تکان داد. هم‌زمان تنش‌های خانوادگی با سالکیم و فاتیح نیز به اوج رسید.",
+   "bodyFa": [
+    "قسمت ۱۵۱ سریال «شربت زغال‌اخته» به تهیه‌کنندگی فاروق تورگوت از شرکت گلد فیلم روی آنتن شبکه شو تی‌وی رفت و توانست آمار بینندگان مناسبی ثبت کند و برای ساعاتی به موضوع پربحث شبکه‌های اجتماعی تبدیل شود. از مهم‌ترین رویدادهای این قسمت، فرصت دوباره عمر و کیویلجیم به رابطه مشترکشان بود.",
+    "در جریان رویدادهای اصلی این قسمت، عبدالله به همراه دخترش نورسما به پزشک مراجعه کرد و دریافت که به یک بیماری با خطر جانی مبتلا است و نیاز به عمل جراحی دارد؛ با این حال او بیماری‌اش را از سایرین پنهان کرد و جراحی را به تعویق انداخت که سبب نگرانی نورسما شد. همچنین افشای ماجرای میان اصیل و نورسما توسط سالکیم بحران جدیدی در عمارت به وجود آورد و حمایت عبدالله از رد پیشنهاد ازدواج توسط دخترش، اختلاف میان او و سالکیم را تشدید کرد.",
+    "در سوی دیگر، فاتیح نیز به دلیل طلاق نگرفتن از باشاک در برابر پدرش ایستاد و با از دست دادن اتاق کاری خود در شرکت، وارد رویارویی تازه‌ای با عبدالله شد."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "d78a81ff21c8",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/minik-sora-tutu-etegiyle-kalpleri-eritti-irem-helvacioglu-paylasti-begeni-yagdi-7724970",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Minik Sora tütü eteğiyle kalpleri eritti! İrem Helvacıoğlu paylaştı, beğeni yağdı",
+   "snippet": "Ünlü oyuncu İrem Helvacıoğlu, kızı Sora ile geçirdiği neşeli anları takipçileriyle paylaştı. Minik Sora'nın pembe tütü eteğiyle verdiği sevimli poza beğeni yağdı.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b265249a268b6089390df9b.jpg",
+   "video": null,
+   "published": "2026-12-19T09:48:10.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/minik-sora-tutu-etegiyle-kalpleri-eritti-irem-helvacioglu-paylasti-begeni-yagdi-7724970",
+     "title": "Minik Sora tütü eteğiyle kalpleri eritti! İrem Helvacıoğlu paylaştı, beğeni yağdı",
+     "snippet": "Ünlü oyuncu İrem Helvacıoğlu, kızı Sora ile geçirdiği neşeli anları takipçileriyle paylaştı. Minik Sora'nın pembe tütü eteğiyle verdiği sevimli poza beğeni yağdı.",
+     "published": "2026-12-19T09:48:10.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ffdacce1eaa4",
+   "url": "https://www.milliyet.com.tr/magazin/kadir-inanirin-miras-tartismasi-levent-inanirdan-90-milyon-tl-cikisi-mantigim-almiyor-7724954",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Kadir İnanır'ın miras tartışması! Levent İnanır'dan '90 milyon TL' çıkışı: Mantığım almıyor",
+   "snippet": "HABER MERKEZİ - Türk sinemasının usta oyuncusu Kadir İnanır'ın 77 yaşında hayatını kaybetmesinin ardından açıklanan vasiyetnamesi, aile içinde anlaşmazlığa neden oldu. Tüm mal varlığını hayat arkadaşı Jülide Kural'a bırakan İnanır'ın yeğeni Levent İnanır, yaptığı açıklamada vasiyetnamenin baskı altında ve ilaçların etkisiyle hazırlandığını iddia etti. İlginizi Çekebilir MİRAS KRİZİNDE 'BASKI VE İLAÇ' İDDİASI Dayısının vasiyetnamesine tüm yeğenleriyle birlikte itiraz edeceklerini belirten Levent ",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b264c56a268b6089390df89.jpg",
+   "video": null,
+   "published": "2026-12-19T09:22:34.000Z",
+   "scope": "general",
+   "kind": "rumor",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/kadir-inanirin-miras-tartismasi-levent-inanirdan-90-milyon-tl-cikisi-mantigim-almiyor-7724954",
+     "title": "Kadir İnanır'ın miras tartışması! Levent İnanır'dan '90 milyon TL' çıkışı: Mantığım almıyor",
+     "snippet": "HABER MERKEZİ - Türk sinemasının usta oyuncusu Kadir İnanır'ın 77 yaşında hayatını kaybetmesinin ardından açıklanan vasiyetnamesi, aile içinde anlaşmazlığa neden oldu. Tüm mal varlığını hayat arkadaşı Jülide Kural'a bırakan İnanır'ın yeğeni Levent İnanır, yaptığı açıklamada vasiyetnamenin baskı altı",
+     "published": "2026-12-19T09:22:34.000Z"
+    }
+   ]
+  },
+  {
+   "id": "2b5598b27da3",
+   "url": "https://www.hurriyet.com.tr/kelebek/magazin/unlu-oldugumda-annem-benim-olmemi-diledi-hasta-kadinin-biriydi-43419671",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Ne şöhret dindirdi kalbindeki boşluğu ne de büyük serveti: 'Ben ünlü olunca annem ölmemi diledi... Hasta kadının biriydi'",
+   "snippet": "Sylvester Stallone bugün Hollywood'un en ünlü, en nüfuzlu ve en zengin yıldızlarından biri olarak biliniyor. Artık 80 yaşında; üçüncü denemesinde aradığı huzuru bulduğu evliliği, ilerleyen yaşına rağmen hala sürdürdüğü bir mesleği, eski ve yeni evliliklerinden dört çocuğu var.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b263fb15b4c3821c6ceac82.jpg",
+   "video": null,
+   "published": "2026-12-19T08:57:48.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/magazin/unlu-oldugumda-annem-benim-olmemi-diledi-hasta-kadinin-biriydi-43419671",
+     "title": "Ne şöhret dindirdi kalbindeki boşluğu ne de büyük serveti: 'Ben ünlü olunca annem ölmemi diledi... Hasta kadının biriydi'",
+     "snippet": "Sylvester Stallone bugün Hollywood'un en ünlü, en nüfuzlu ve en zengin yıldızlarından biri olarak biliniyor. Artık 80 yaşında; üçüncü denemesinde aradığı huzuru bulduğu evliliği, ilerleyen yaşına rağmen hala sürdürdüğü bir mesleği, eski ve yeni evliliklerinden dört çocuğu var.",
+     "published": "2026-12-19T08:57:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "4c70aa61089c",
+   "url": "https://www.hurriyet.com.tr/kelebek/stil/dunyaca-unlu-muzikal-wicked-istanbul-ve-ankarada-sahnelenecek-43419693",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Dünyaca ünlü müzikal WICKED, İstanbul ve Ankara’da sahnelenecek",
+   "snippet": "Broadway’in dünyaca tanınan müzikallerinden WICKED, sınırlı sayıdaki gösteriyle İstanbul ve Ankara’da tiyatroseverlerle buluşacak. Müzikal, Oz dünyasının iki cadısının hikâyesini sahneye taşıyacak.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2640639a08a601f67d3e70.jpg",
+   "video": null,
+   "published": "2026-12-19T08:31:00.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/stil/dunyaca-unlu-muzikal-wicked-istanbul-ve-ankarada-sahnelenecek-43419693",
+     "title": "Dünyaca ünlü müzikal WICKED, İstanbul ve Ankara’da sahnelenecek",
+     "snippet": "Broadway’in dünyaca tanınan müzikallerinden WICKED, sınırlı sayıdaki gösteriyle İstanbul ve Ankara’da tiyatroseverlerle buluşacak. Müzikal, Oz dünyasının iki cadısının hikâyesini sahneye taşıyacak.",
+     "published": "2026-12-19T08:31:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "0a1decd559e5",
+   "url": "https://www.sozcu.com.tr/hulya-avsar-in-karari-sonrasi-murat-dalkilic-konustu-yapimci-rest-cekti-p391941",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Hülya Avşar'ın kararı sonrası Murat Dalkılıç konuştu, yapımcı rest çekti",
+   "snippet": "Hülya Avşar'ın başrolünü üstlendiği 'Kanlı Nigar' müzikali, sahnelenmesine kısa süre kala yaşanan anlaşmazlık nedeniyle ...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kanli-nigarpng-JClPYEEtaEGZxFf7Uqj98Q.png",
+   "video": null,
+   "published": "2026-12-19T08:07:11.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/hulya-avsar-in-karari-sonrasi-murat-dalkilic-konustu-yapimci-rest-cekti-p391941",
+     "title": "Hülya Avşar'ın kararı sonrası Murat Dalkılıç konuştu, yapımcı rest çekti",
+     "snippet": "Hülya Avşar'ın başrolünü üstlendiği 'Kanlı Nigar' müzikali, sahnelenmesine kısa süre kala yaşanan anlaşmazlık nedeniyle ...",
+     "published": "2026-12-19T08:07:11.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ea88f78d71e2",
+   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/guller-ve-gunahlarda-romantik-surpriz-43419588",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "'Güller ve Günahlar'da romantik sürpriz",
+   "snippet": "Kanal D’nin sevilen dizisi Güller ve Günahlar, bu akşam Serhat ve Zeynep’in aşk dolu anlarına sahne olacak. Murat Yıldırım ve Cemre Baysel’in hayat verdiği ikili, romantik sahneleriyle izleyicilere duygusal anlar yaşatacak.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2635049a08a601f67d3e26.jpg",
+   "video": null,
+   "published": "2026-12-19T07:40:00.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "guller-ve-gunahlar"
+    ],
+    "people": [
+     "murat-yildirim",
+     "cemre-baysel"
+    ],
+    "networks": [
+     "kanal-d"
+    ]
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/guller-ve-gunahlarda-romantik-surpriz-43419588",
+     "title": "'Güller ve Günahlar'da romantik sürpriz",
+     "snippet": "Kanal D’nin sevilen dizisi Güller ve Günahlar, bu akşam Serhat ve Zeynep’in aşk dolu anlarına sahne olacak. Murat Yıldırım ve Cemre Baysel’in hayat verdiği ikili, romantik sahneleriyle izleyicilere duygusal anlar yaşatacak.",
+     "published": "2026-12-19T07:40:00.000Z",
+     "titleFa": "سورپرایز رمانتیک در «گل‌ها و گناهان»"
+    },
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/guller-ve-gunahlarda-romantik-surpriz-7724934",
+     "title": "Güller ve Günahlar'da romantik sürpriz",
+     "snippet": "HABER MERKEZİ - Cumartesi akşamlarının vazgeçilmezi Güller ve Günahlar’da, başlangıçta beklenmedik koşullar altında evlenen Serhat ve Zeynep’in ilişkisi zamanla güçlü bir aşka dönüştü. Birbirlerine karşı hisleri giderek derinleşen ikilinin aşk dolu sahneleri, yeni bölümde de devam edecek. İlginizi Ç",
+     "published": "2026-12-19T08:22:44.000Z",
+     "titleFa": "سورپرایز رمانتیک در «گل‌ها و گناهان»"
+    }
+   ],
+   "mergedIds": [
+    "8de79f51d973"
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b2635049a08a601f67d3e26.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b2635049a08a601f67d3e26.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true,
+   "titleFa": "سورپرایز رمانتیک در سریال «گل‌ها و گناهان»",
+   "summaryFa": "قسمت جدید سریال «گل‌ها و گناهان» صحنه‌هایی عاشقانه میان سرهات و زینب را به نمایش می‌گذارد. نقش‌های این دو شخصیت را مورات ییلدیریم و جمره بایسل ایفا می‌کنند.",
+   "bodyFa": [
+    "سریال محبوب «گل‌ها و گناهان» از شبکه Kanal D در قسمت جدید خود صحنه‌های پر از احساس و عاشقانه‌ای را میان شخصیت‌های سرهات و زینب به تصویر می‌کشد. نقش‌آفرینی این دو شخصیت بر عهده مورات ییلدیریم و جمره بایسل است و لحظات رمانتیک آن‌ها بخش احساسی قسمت امشب را رقم خواهد زد.",
+    "رابطه این دو شخصیت که در ابتدا تحت شرایطی غیرمنتظره به ازدواج انجامیده بود، با گذشت زمان به عشقی عمیق تبدیل شده است. احساسات میان آن‌ها رفته‌رفته افزایش یافته و در این قسمت جدید نیز مخاطبان شاهد تداوم این لحظات عاشقانه خواهند بود."
+   ],
+   "comparison": {
+    "agree": [
+     "سریال «گل‌ها و گناهان» از شبکه Kanal D پخش می‌شود.",
+     "مورات ییلدیریم و جمره بایسل نقش‌های سرهات و زینب را ایفا می‌کنند.",
+     "قسمت امشب شامل صحنه‌های رمانتیک و عاشقانه میان شخصیت‌های سرهات و زینب خواهد بود."
+    ],
+    "differ": [],
+    "unconfirmed": [
+     "ازدواج سرهات و زینب در ابتدا تحت شرایطی غیرمنتظره رخ داده و بعداً به عشقی عمیق تبدیل شده است (فقط در منبع دوم ذکر شده است)."
+    ]
+   },
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "c47ac94fa989",
+   "url": "https://www.hurriyet.com.tr/kelebek/hayat/ask-sorusu-yanitsiz-kaldi-43419534",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Aşk sorusu yanıtsız kaldı",
+   "snippet": "Pelin Akil, adının aşk dedikodularına karıştığı Baran Bölükbaşı’nın şarkı lansmanına katıldı.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b262cd89a7be0d9c9facb66.jpg",
+   "video": null,
+   "published": "2026-12-19T07:06:04.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/hayat/ask-sorusu-yanitsiz-kaldi-43419534",
+     "title": "Aşk sorusu yanıtsız kaldı",
+     "snippet": "Pelin Akil, adının aşk dedikodularına karıştığı Baran Bölükbaşı’nın şarkı lansmanına katıldı.",
+     "published": "2026-12-19T07:06:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "c22165084b80",
+   "url": "https://www.sozcu.com.tr/kizilcik-serbeti-ne-3-isim-birden-veda-etti-p391930",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Kızılcık Şerbeti'ne 3 isim birden veda etti",
+   "snippet": "Kızılcık Şerbeti'nde Ahu Sungur, Laçin Ceylan ve senarist Meryem Gür projeye veda etti. Dizide yaşanan üç ayrılığın nede...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kizilcikserbetijpg-DtEQI0tvo0aYc1dYLWgT3Q.jpg",
+   "video": null,
+   "published": "2026-12-19T07:01:52.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "kizilcik-serbeti"
+    ],
+    "people": [],
+    "networks": [
+     "show-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/kizilcik-serbeti-ne-3-isim-birden-veda-etti-p391930",
+     "title": "Kızılcık Şerbeti'ne 3 isim birden veda etti",
+     "snippet": "Kızılcık Şerbeti'nde Ahu Sungur, Laçin Ceylan ve senarist Meryem Gür projeye veda etti. Dizide yaşanan üç ayrılığın nede...",
+     "published": "2026-12-19T07:01:52.000Z"
+    },
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nde-zorunlu-ayrilik-3936194",
+     "title": "'Kızılcık Şerbeti'nde zorunlu ayrılık",
+     "snippet": "SHOW TV'nin fenomen dizisi 'Kızılcık Şerbeti'nde 'Belgin' karakterini hayat veren Laçin Ceylan'ın, ailesinde yaşanan sağlık sorunları nedeniyle diziden ayrılmak zorunda kaldığı öğrenildi",
+     "published": "2026-12-19T07:41:10.000Z"
+    }
+   ],
+   "mergedIds": [
+    "ce2dad519608"
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kizilcikserbetijpg-DtEQI0tvo0aYc1dYLWgT3Q.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kizilcikserbetijpg-DtEQI0tvo0aYc1dYLWgT3Q.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-goruntusu-20261219-100037png-FVPsJYZnw0eM7q_4L8Ubag.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/thumbsbc1a0eaeca1eaf07c32fae0bc6b85e6c8cjpg-MMotdRn430iMbOe7HcZsMA.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yeni-proje3jpg-gHP2HWVGTEKUDm8EkkM88Q.jpg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true
+  },
+  {
+   "id": "9b89a2d1a79b",
+   "url": "https://www.haberturk.com/magazin/foto/pelin-akil-in-ask-sessizligi-3936188",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "'Aşk' sessizliği",
+   "snippet": "Kendisi gibi oyuncu olan Anıl Altan ile 8 yıllık evliliğinin sona ermesinin ardından adı Baran Bölükbaşı ile anılan Pelin Akil, hakkında çıkan aşk iddialarıyla ilgili sessiz kaldı",
+   "image": "https://im.haberturk.com/l/2026/12/19/ver1797663380/3936188/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-19T06:58:01.000Z",
+   "scope": "general",
+   "kind": "rumor",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/foto/pelin-akil-in-ask-sessizligi-3936188",
+     "title": "'Aşk' sessizliği",
+     "snippet": "Kendisi gibi oyuncu olan Anıl Altan ile 8 yıllık evliliğinin sona ermesinin ardından adı Baran Bölükbaşı ile anılan Pelin Akil, hakkında çıkan aşk iddialarıyla ilgili sessiz kaldı",
+     "published": "2026-12-19T06:58:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "e0bda1ceb629",
+   "url": "https://www.sozcu.com.tr/kadir-inanir-in-mirasiyla-ilgili-olay-iddia-hesabinda-90-milyon-varken-neden-satti-p391929",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Kadir İnanır'ın mirasıyla ilgili olay iddia... \"Hesabında 90 milyon varken neden sattı?\"",
+   "snippet": "Usta oyuncu Kadir İnanır’ın mirasıyla ilgili tartışmalar sürerken yeğeni Levent İnanır’dan dikkat çeken iddialar geldi. ...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kadir-julidejpg-WuLM5MCoZEeLmuhmXfs_Og.jpg",
+   "video": null,
+   "published": "2026-12-19T06:55:49.000Z",
+   "scope": "general",
+   "kind": "rumor",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/kadir-inanir-in-mirasiyla-ilgili-olay-iddia-hesabinda-90-milyon-varken-neden-satti-p391929",
+     "title": "Kadir İnanır'ın mirasıyla ilgili olay iddia... \"Hesabında 90 milyon varken neden sattı?\"",
+     "snippet": "Usta oyuncu Kadir İnanır’ın mirasıyla ilgili tartışmalar sürerken yeğeni Levent İnanır’dan dikkat çeken iddialar geldi. ...",
+     "published": "2026-12-19T06:55:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "dda6e194a1d8",
+   "url": "https://www.hurriyet.com.tr/kelebek/stil/dilan-cicek-deniz-guclu-olmak-zorunda-degiliz-43419512",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Dilan Çiçek Deniz: Güçlü olmak zorunda değiliz",
+   "snippet": "Dilan Çiçek Deniz, “Güçlü kadın karakter” tanımlamasına karşı çıktı. Ünlü oyuncu, T Magazine MENA’nın aralık sayısına verdiği röportajda “‘Güçlü kadın karakter’ terimini sevmiyorum. ‘Güçlü erkek karakter’den de aynı şekilde bahsedildiğini hiç duymadım. Hem neden hep güçlü olmak zorundayız ki? Biz kadınız. Güçlüyüz, kırılganız, duygusalız, karmaşıkız. Her şeyiz” ifadelerini kullandı.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b26277e9a7be0d9c9facb56.jpg",
+   "video": null,
+   "published": "2026-12-19T06:43:27.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/stil/dilan-cicek-deniz-guclu-olmak-zorunda-degiliz-43419512",
+     "title": "Dilan Çiçek Deniz: Güçlü olmak zorunda değiliz",
+     "snippet": "Dilan Çiçek Deniz, “Güçlü kadın karakter” tanımlamasına karşı çıktı. Ünlü oyuncu, T Magazine MENA’nın aralık sayısına verdiği röportajda “‘Güçlü kadın karakter’ terimini sevmiyorum. ‘Güçlü erkek karakter’den de aynı şekilde bahsedildiğini hiç duymadım. Hem neden hep güçlü olmak zorundayız ki? Biz ka",
+     "published": "2026-12-19T06:43:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "80650f03b94a",
+   "url": "https://www.sozcu.com.tr/feyza-civelek-in-yeni-rolu-olay-oldu-annem-ayri-ben-ayri-p391920",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Feyza Civelek yine annesinin dizisinde rol alacak: 'Annem ayrı ben ayrı...'",
+   "snippet": "Kızılcık Şerbeti ile tanınan Feyza Civelek, yeni projesinde farklı bir karakterle izleyici karşısına çıkacağını açıkladı...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2025/12/feyza2jpeg-cPxwvm-6y0_mjwzoZIyXog.jpeg",
+   "video": null,
+   "published": "2026-12-19T06:42:30.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "kizilcik-serbeti"
+    ],
+    "people": [],
+    "networks": [
+     "show-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/feyza-civelek-in-yeni-rolu-olay-oldu-annem-ayri-ben-ayri-p391920",
+     "title": "Feyza Civelek yine annesinin dizisinde rol alacak: 'Annem ayrı ben ayrı...'",
+     "snippet": "Kızılcık Şerbeti ile tanınan Feyza Civelek, yeni projesinde farklı bir karakterle izleyici karşısına çıkacağını açıkladı...",
+     "published": "2026-12-19T06:42:30.000Z"
+    }
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2025/12/feyza2jpeg-cPxwvm-6y0_mjwzoZIyXog.jpeg"
+   ],
+   "mediaDone": true
+  },
+  {
+   "id": "5303438fefe1",
+   "url": "https://www.milliyet.com.tr/magazin/hulya-avsarin-kanli-nigar-karari-ortaligi-karistirdi-murat-dalkilic-ve-yapimcidan-pes-pese-aciklamalar-7724849",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Hülya Avşar'ın 'Kanlı Nigar' kararı ortalığı karıştırdı! Murat Dalkılıç ve yapımcıdan peş peşe açıklamalar",
+   "snippet": "HABER MERKEZİ - Ünlü şarkıcı ve oyuncu Hülya Avşar'ın başrolünde seyirci karşısına çıkmaya hazırlandığı 'Kanlı Nigar' müzikalinde kriz yaşandı. Avşar, 20 Aralık 2026'da sahnelenmesi planlanan oyunun, yapımcının yükümlülüklerini zamanında yerine getirmediği gerekçesiyle durdurulduğunu açıkladı. Ünlü oyuncunun açıklamasının ardından Murat Dalkılıç'tan dikkat çeken bir paylaşım gelirken, yapım şirketi de avukatı aracılığıyla yasal haklarının saklı olduğunu duyurdu. PERDE AÇILMADAN KRİZ ÇIKTI Sosyal",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b262714a268b6089390decf.jpg",
+   "video": null,
+   "published": "2026-12-19T06:41:24.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/hulya-avsarin-kanli-nigar-karari-ortaligi-karistirdi-murat-dalkilic-ve-yapimcidan-pes-pese-aciklamalar-7724849",
+     "title": "Hülya Avşar'ın 'Kanlı Nigar' kararı ortalığı karıştırdı! Murat Dalkılıç ve yapımcıdan peş peşe açıklamalar",
+     "snippet": "HABER MERKEZİ - Ünlü şarkıcı ve oyuncu Hülya Avşar'ın başrolünde seyirci karşısına çıkmaya hazırlandığı 'Kanlı Nigar' müzikalinde kriz yaşandı. Avşar, 20 Aralık 2026'da sahnelenmesi planlanan oyunun, yapımcının yükümlülüklerini zamanında yerine getirmediği gerekçesiyle durdurulduğunu açıkladı. Ünlü ",
+     "published": "2026-12-19T06:41:24.000Z"
+    }
+   ]
+  },
   {
    "id": "454b48270b01",
    "url": "https://www.sozcu.com.tr/o-ses-turkiye-yilbasi-ozel-in-konuklari-belli-oldu-bazi-unlulere-izin-cikmadi-p391905",
@@ -2454,6 +3066,37 @@
    },
    "ai": true,
    "aiTries": 1
+  },
+  {
+   "id": "0350baadd219",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/ilker-aksum-ve-kizi-liladan-eglenceli-paylasim-dans-ettigi-anlar-kalpleri-isitti-7723934",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "İlker Aksum ve kızı Lila'dan eğlenceli paylaşım! Dans ettiği anlar kalpleri ısıttı",
+   "snippet": "Son dönemde minik kızı Lila ile çektiği videolarla sosyal medyada beğeni toplayan İlker Aksum, sevimli kızıyla birlikte dans ettiği eğlenceli anları Instagram hesabından paylaştı.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b240ad9593a0c3b3e4953da.jpg",
+   "video": null,
+   "published": "2026-12-17T16:26:12.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [
+     "ilker-aksum"
+    ],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/ilker-aksum-ve-kizi-liladan-eglenceli-paylasim-dans-ettigi-anlar-kalpleri-isitti-7723934",
+     "title": "İlker Aksum ve kızı Lila'dan eğlenceli paylaşım! Dans ettiği anlar kalpleri ısıttı",
+     "snippet": "Son dönemde minik kızı Lila ile çektiği videolarla sosyal medyada beğeni toplayan İlker Aksum, sevimli kızıyla birlikte dans ettiği eğlenceli anları Instagram hesabından paylaştı.",
+     "published": "2026-12-17T16:26:12.000Z"
+    }
+   ]
   },
   {
    "id": "47f6f1e6573c",
@@ -5440,10 +6083,19 @@
      "title": "Ömür Gedik'in acı günü! Babasına gözyaşlarıyla veda etti",
      "snippet": "Şarkıcı Ömür Gedik, hayatını kaybeden babası Abdullah Timur Ülküer'i bugün son yolculuğuna uğurladı. Cenazede Ömür Gedik ve hayat arkadaşı Ferhat Göçer'in gözyaşları birbirine karıştı.",
      "published": "2026-12-17T14:21:53.000Z"
+    },
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/hayat/omur-gedikin-baba-acisi-43419490",
+     "title": "Ömür Gedik’in baba acısı",
+     "snippet": "HÜRRİYET Kelebek yazarı ve şarkıcı Ömür Gedik, baba acısıyla sarsıldı.",
+     "published": "2026-12-19T06:20:26.000Z"
     }
    ],
    "mergedIds": [
-    "3901777ad09b"
+    "3901777ad09b",
+    "a38385bae1bd"
    ]
   },
   {
@@ -12117,100 +12769,6 @@
    "aiTries": 1
   },
   {
-   "id": "e98b77118755",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/ido-tatlisesten-ibrahim-tatlisese-jest-icime-babam-kacmis-gibi-oldu-7720912",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "İdo Tatlıses'ten İbrahim Tatlıses'e jest! ‘İçime babam kaçmış gibi oldu’",
-   "snippet": "İdo Tatlıses, Kıbrıs konserinde babası İbrahim Tatlıses'in yıllar önce giydiği yelekle sahneye çıktı. Nostaljik tercihiyle dikkat çeken ünlü şarkıcının, \"İçime babam kaçmış gibi oldu\" sözleri ise gülümsetti.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1e8f9fb569aad4af8c1331.jpg",
-   "video": null,
-   "published": "2026-12-13T12:31:28.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/ido-tatlisesten-ibrahim-tatlisese-jest-icime-babam-kacmis-gibi-oldu-7720912",
-     "title": "İdo Tatlıses'ten İbrahim Tatlıses'e jest! ‘İçime babam kaçmış gibi oldu’",
-     "snippet": "İdo Tatlıses, Kıbrıs konserinde babası İbrahim Tatlıses'in yıllar önce giydiği yelekle sahneye çıktı. Nostaljik tercihiyle dikkat çeken ünlü şarkıcının, \"İçime babam kaçmış gibi oldu\" sözleri ise gülümsetti.",
-     "published": "2026-12-13T12:31:28.000Z",
-     "titleFa": "اقدام جالب ایدو تاتلیسس برای ابراهیم تاتلیسس! «انگار پدرم به درون من رفته است»"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1e8f9fb569aad4af8c1331.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1e8f9fb569aad4af8c1331.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "اقدام جالب ایدو تاتلیسس در کنسرت قبرس با لباس پدرش",
-   "summaryFa": "ایدو تاتلیسس در کنسرت خود در قبرس با جلیقه‌ای که سال‌ها پیش متعلق به پدرش ابراهیم تاتلیسس بود، روی صحنه رفت. او با این انتخاب نوستالژیک توجه مخاطبان را جلب کرد.",
-   "bodyFa": [
-    "ایدو تاتلیسس، خواننده سرشناس، در جریان اجرای کنسرت خود در قبرس دست به اقدام جالبی زد و با پوشیدن جلیقه‌ای که متعلق به سال‌ها پیشِ پدرش ابراهیم تاتلیسس بود، روی صحنه ظاهر شد.",
-    "این انتخاب نوستالژیک مورد توجه حاضران قرار گرفت و ایدو تاتلیسس درباره آن جمله‌ای به زبان آورد که موجب لبخند حاضران شد؛ او گفت که «انگار پدرم به درون من رفته است»."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "9125d6e0c173",
-   "url": "https://www.milliyet.com.tr/magazin/mustafa-topaloglundan-terorsuz-turkiye-icin-ozel-sarki-bahceliye-hediye-etti-7720876",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Mustafa Topaloğlu'ndan 'Terörsüz Türkiye' için özel şarkı! Bahçeli'ye hediye etti",
-   "snippet": "Topaloğlu, çeşitli ziyaretler için geldiği İzmir'de sözü ve müziği kendisine ait yeni şarkısı \"Gerçek\" hakkında açıklamalarda bulundu. Asırlardır bir arada yaşayan, kardeş toplumun bölünmek istendiğini belirten Topaloğlu, \"Bu belirsiz, büyük kavganın nedenini aradığımda bir şey buldum, bizi bölmek, ayırmak istediler. Amaç buydu.\" ifadelerini kullandı. İlginizi Çekebilir Topaloğlu, bu topraklarda bütün kültürlerin bir arada yaşadığına değinerek kardeş, akraba, arkadaş olunduğunu anlattı. Kültürle",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1e8737b569aad4af8c12f4.jpg",
-   "video": null,
-   "published": "2026-12-13T12:16:49.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/mustafa-topaloglundan-terorsuz-turkiye-icin-ozel-sarki-bahceliye-hediye-etti-7720876",
-     "title": "Mustafa Topaloğlu'ndan 'Terörsüz Türkiye' için özel şarkı! Bahçeli'ye hediye etti",
-     "snippet": "Topaloğlu, çeşitli ziyaretler için geldiği İzmir'de sözü ve müziği kendisine ait yeni şarkısı \"Gerçek\" hakkında açıklamalarda bulundu. Asırlardır bir arada yaşayan, kardeş toplumun bölünmek istendiğini belirten Topaloğlu, \"Bu belirsiz, büyük kavganın nedenini aradığımda bir şey buldum, bizi bölmek, ",
-     "published": "2026-12-13T12:16:49.000Z",
-     "titleFa": "ترانه ویژه مصطفی توپال‌اوغلو برای «ترکیه بدون ترور»! آن را به باغچلی تقدیم کرد"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1e8737b569aad4af8c12f4.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1e8737b569aad4af8c12f4.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "ترانه ویژه مصطفی توپال‌اوغلو برای «ترکیه بدون ترور» و تقدیم آن به دولت باغچلی",
-   "summaryFa": "مصطفی توپال‌اوغلو ترانه جدیدی با شعر و موسیقی خودش در حمایت از هدف «ترکیه بدون ترور» آماده کرد و آن را به دولت باغچلی تقدیم نمود.",
-   "bodyFa": [
-    "بر اساس گزارش منتشرشده، مصطفی توپال‌اوغلو، خواننده، قطعه جدیدی به نام «گرچک» (حقیقت) ساخته است که ترانه‌سرایی و آهنگسازی آن بر عهده خودش بوده و آن را با هدف اعلام پشتیبانی از مسیر «ترکیه بدون ترور» آماده کرده و به دولت باغچلی، رهبر حزب حرکت ملی (MHP)، هدیه داده است.",
-    "توپال‌اوغلو که برای انجام چند دیدار به ازمیر رفته بود، در توضیح انگیزه ساخت این قطعه به همزیستی قرن‌ها در کنار یکدیگر اشاره کرد و گفت تلاشی برای تفرقه‌افکنی در این جامعه برادرانه وجود دارد و هدف اصلی این نزاع‌ها ایجاد شکاف میان مردم است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
    "id": "3077c14ee2fb",
    "url": "https://www.hurriyet.com.tr/kelebek/televizyon/karakuyudan-renkli-kareler-43412773",
    "source": "hurriyet-kelebek",
@@ -12373,53 +12931,6 @@
    }
   },
   {
-   "id": "5fe6f4b8b49e",
-   "url": "https://www.hurriyet.com.tr/kelebek/magazin/rolune-hazirlanmak-icin-kendini-ac-birakti-haftalarca-konusmak-icin-agzini-bile-acmadi-cehennemi-yasadim-43412742",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Rolüne hazırlanmak için kendini aç bıraktı, haftalarca konuşmak için ağzını bile açmadı: Cehennemi yaşadım",
-   "snippet": "Adı uzunca bir süre yeni James Bond filmi için anılan ancak bu rolü Robert Pattinson’a kaptıran ünlü oyuncu önümüzdeki hafta gösterime girecek bir başka filmle gündemden düşmüyor.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1e7a055b4c3821c6ce9749.jpg",
-   "video": null,
-   "published": "2026-12-13T10:57:12.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/magazin/rolune-hazirlanmak-icin-kendini-ac-birakti-haftalarca-konusmak-icin-agzini-bile-acmadi-cehennemi-yasadim-43412742",
-     "title": "Rolüne hazırlanmak için kendini aç bıraktı, haftalarca konuşmak için ağzını bile açmadı: Cehennemi yaşadım",
-     "snippet": "Adı uzunca bir süre yeni James Bond filmi için anılan ancak bu rolü Robert Pattinson’a kaptıran ünlü oyuncu önümüzdeki hafta gösterime girecek bir başka filmle gündemden düşmüyor.",
-     "published": "2026-12-13T10:57:12.000Z",
-     "titleFa": "برای آماده شدن در نقش خود خود را گرسنه نگه داشت، هفته ها برای صحبت کردن حتی دهانش را باز نکرد: جهنم را زندگی کردم"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1e7a055b4c3821c6ce9749.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1e7a055b4c3821c6ce9749.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
-   ],
-   "mediaDone": true,
-   "titleFa": "آماده‌سازی دشوار یک بازیگر برای فیلم جدیدش",
-   "summaryFa": "یک بازیگر مشهور که پیش‌تر نامش برای فیلم جیمز باند مطرح شده بود، برای نقش‌آفرینی در فیلم جدیدش سختی‌های زیادی را تحمل کرده است. او برای آماده شدن جهت این نقش، خود را گرسنه نگه داشته و هفته‌ها صحبت نکرده است.",
-   "bodyFa": [
-    "بازیگر مشهوری که مدت‌ها نامش برای بازی در فیلم جدید جیمز باند مطرح بود و در نهایت این نقش را به رابرت پتینسون واگذار کرد، اکنون با فیلم دیگری که هفته آینده اکران می‌شود در مرکز توجه قرار دارد.",
-    "این بازیگر برای آماده‌سازی جهت ایفای نقش خود، شرایط سختی را تجربه کرده و به گفته خودش، خود را گرسنه نگه داشته و حتی برای هفته‌ها از صحبت کردن خودداری کرده است تا جایی که این روند را به «جهنم» تشبیه کرده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
    "id": "34fd8183371f",
    "url": "https://www.hurriyet.com.tr/kelebek/televizyon/cocugum-yok-yalniz-kalmaktan-korkuyorum-43412722",
    "source": "hurriyet-kelebek",
@@ -12466,46 +12977,6 @@
    "bodyFa": [
     "جرن مورای، بازیگر نقش آیبوکه در مجموعه تلویزیونی «قهوهٔ شور»، در سخنانی صمیمانه به بیان دیدگاه‌های خود درباره موضوع فرزندآوری پرداخته است.",
     "او با اشاره به اینکه فرزندی ندارد، از دغدغه‌ها و ترس‌های خود در خصوص بالا رفتن سن و تنها ماندن سخن گفت."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "1eeb79374a14",
-   "url": "https://www.haberturk.com/magazin/enis-arikan-sessizligini-bozdu-3934611",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "Sessizliğini bozdu",
-   "snippet": "Geçtiğimiz günlerde düzenlenen GQ Türkiye ödül töreninde yaşanan mikrofon krizi sonrası Enis Arıkan ile İrem Derici, Hazal Kaya ve Şükran Ovalı birbirlerini sosyal medyada takipten çıkmıştı. Günler sonra sessizliğini bozan Arıkan, tartışmalara yol açan olaya dair açıklamada bulundu",
-   "image": "https://im.haberturk.com/l/2026/12/13/ver1797156326/3934611/jpg/1920x1080",
-   "video": null,
-   "published": "2026-12-13T10:32:51.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/enis-arikan-sessizligini-bozdu-3934611",
-     "title": "Sessizliğini bozdu",
-     "snippet": "Geçtiğimiz günlerde düzenlenen GQ Türkiye ödül töreninde yaşanan mikrofon krizi sonrası Enis Arıkan ile İrem Derici, Hazal Kaya ve Şükran Ovalı birbirlerini sosyal medyada takipten çıkmıştı. Günler sonra sessizliğini bozan Arıkan, tartışmalara yol açan olaya dair açıklamada bulundu",
-     "published": "2026-12-13T10:32:51.000Z",
-     "titleFa": "سکوتشراشکست"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "سکوت انیس اریکات درباره بحران میکروفون در مراسم جی‌کیو ترکیه شکسته شد",
-   "summaryFa": "انیس اریکان پس از قطع شدن صدای مراسم و حواشی ایجاد شده در فضای مجازی، درباره دلایل این اتفاق توضیح داد. او تاکید کرد که قصدش تنها اجرای وظایف محوله و حل مشکل فنی بوده است.",
-   "bodyFa": [
-    "بهبالایمراسمجایزهمجلهجی‌کیوترکیه،پسازآنکهصدایسلناکیوزدرهنگامتشکرازمابلماگیزقطعشد،حواشیزیادیایجادگردید.اینرخدادباعثشدتاانیساریکان،مجریبرنامه،بههمراهایرمدریجی،هازلکایاوشکرانovalıیکدیگررا در شبکه‌های اجتماعی آنفالو کنند.",
-    "انیس اریکان پس از روزها سکوت، درباره این جنجال‌ها صحبت کرد و توضیح داد که مشکل پیش‌آمده ناشی از نقص فنی بوده است. او اشاره کرد که ضربه خوردن به میکروفون و به دنبال آن مشکلات فنی در صدا، باعث ایجاد پدیده قطع صدا روی صحنه شده است.",
-    "اریکان افزود که برای حل این مشکل تلاش کرده است میکروفون را تنظیم کند، اما با ورود موسیقی و بر اساس دستورالعمل‌هایی که به او داده بودند، مجبور شده است هنرمندان را به جلوی صحنه هدایت کند و از آن‌ها عکس بگیرد."
    ],
    "ai": true,
    "aiTries": 1
@@ -12558,129 +13029,6 @@
     "سریال پرطرفدار «هنوز ۱۷ سالشه» که از شبکه کانال دی پخش می‌شود، پس از عرضه کارت‌های بازی با تصویر شخصیت‌های داستان، اکنون با یک پروژه بازی موبایلی وارد دنیای بازی‌های ویدئویی شده است.",
     "در روند ساخت این بازی موبایلی، شخصیت‌های سریال به صورت دوبعدی و فضای مکان‌ها به صورت سه‌بعدی طراحی شده‌اند. همچنین مکان‌های آشنایی از دنیای این سریال، از جمله بودروم، در بازی گنجانده شده است.",
     "بازیگران این سریال شامل چاغان افه آک، آتا یاشات، سرن آیروک و هلین الورن نیز در این پروژه بازی موبایلی حضور دارند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "fcaaf67cebba",
-   "url": "https://www.sozcu.com.tr/selami-sahin-in-uc-konseri-birden-iptal-edildi-p389202",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Selami Şahin'in üç konseri birden iptal edildi: Sağlık durumuyla ilgili açıklama yapıldı",
-   "snippet": "Usta sanatçı Selami Şahin'in aralık ayında gerçekleştirmesi planlanan üç konseri iptal edildi. Bülent Ersoy'la aynı sahn...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/selami-sahinjpg-ImErbx4mSk6G4xMi1uz8hA.jpg",
-   "video": null,
-   "published": "2026-12-13T09:56:02.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/selami-sahin-in-uc-konseri-birden-iptal-edildi-p389202",
-     "title": "Selami Şahin'in üç konseri birden iptal edildi: Sağlık durumuyla ilgili açıklama yapıldı",
-     "snippet": "Usta sanatçı Selami Şahin'in aralık ayında gerçekleştirmesi planlanan üç konseri iptal edildi. Bülent Ersoy'la aynı sahn...",
-     "published": "2026-12-13T09:56:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "4a49e003e9cd",
-   "url": "https://www.sozcu.com.tr/unlu-isimler-tek-tek-takipten-cikti-enis-arikan-sessizligini-bozdu-p389210",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Ünlü isimler tek tek takipten çıktı: Enis Arıkan sessizliğini bozdu",
-   "snippet": "GQ Türkiye ödül töreninde yaşanan mikrofon krizi, Enis Arıkan için de beklenmedik bir tartışmaya dönüştü. Mabel Matiz'in...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/enisarikanjpg-rcwEGIbq8U2OLKvk5COr7w.jpg",
-   "video": null,
-   "published": "2026-12-13T08:51:31.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/unlu-isimler-tek-tek-takipten-cikti-enis-arikan-sessizligini-bozdu-p389210",
-     "title": "Ünlü isimler tek tek takipten çıktı: Enis Arıkan sessizliğini bozdu",
-     "snippet": "GQ Türkiye ödül töreninde yaşanan mikrofon krizi, Enis Arıkan için de beklenmedik bir tartışmaya dönüştü. Mabel Matiz'in...",
-     "published": "2026-12-13T08:51:31.000Z",
-     "titleFa": "چهره‌های سرشناس یک به یک آنفالو کردند: انیس ارکان سکوت خود را شکست"
-    }
-   ],
-   "images": [
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/enisarikanjpg-rcwEGIbq8U2OLKvk5COr7w.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/enisarikanjpg-rcwEGIbq8U2OLKvk5COr7w.jpg?w=1270&h=675&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/miamiheatevindeseriyi10galibiyetecikardikapak72e84dc2faabe18bjpg-PyZS26OPEk2ucn514uwoOQ.jpg?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ehliyetler44jpg-9eUs2FXmkkKUflMMdr8kwA.jpg?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b1eea00f4678357b8be791fpng-sJJQIo1A1kqPB0S_ukGq8g.png?w=320&h=248&mode=crop&scale=both"
-   ],
-   "mediaDone": true,
-   "titleFa": "سکوت انیس ارکان درباره حواشی مراسم جایزه GQ ترکیه شکسته شد",
-   "summaryFa": "بحران میکروفون در مراسم اهدای جوایز GQ ترکیه منجر به انتقاد از انیس ارکان در فضای مجازی شد. همچنین ادعاهایی درباره آنفالو شدن او توسط دوستان نزدیکش مطرح شده است.",
-   "bodyFa": [
-    "بحران میکروفون که در مراسم اهدای جوایز GQ ترکیه رخ داد، به یک جنجال غیرمنتظره برای انیس ارکان تبدیل شد. به دنبال واکنش مابل ماتیز، این مجری و چهره سرشناس در شبکه های اجتماعی هدف انتقادات کاربران قرار گرفت.",
-    "علاوه بر این انتقادات، ادعاهایی در فضای مجازی منتشر شد مبنی بر اینکه برخی از دوستان نزدیک ارکان او را در شبکه‌های اجتماعی آنفالو کرده‌اند. این موضوعات باعث شد تا او سرانجام سکوت خود را بشکند و درباره اتفاقات اخیر اظهاراتی داشته باشد که مورد توجه قرار گرفته است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "f5356e71ea35",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/yillardir-merak-ediliyordu-ferdi-tayfurun-oglu-tahanin-annesi-ortaya-cikti-7720717",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Yıllardır merak ediliyordu! Ferdi Tayfur'un oğlu Taha'nın annesi ortaya çıktı",
-   "snippet": "2 Ocak 2025'te hayatını kaybeden Ferdi Tayfur'un ikinci ölüm yıl dönümü yaklaşırken ailesinden dikkat çeken bir paylaşım geldi. Sanatçının yeğeni Şirin Gözalıcı, Tayfur'un oğlu Taha ile annesi Habibe Ümyani Demir'in birlikte yer aldığı ilk kareyi sosyal medya hesabından paylaştı. Taha'nın fotoğrafa yaptığı \"Canım ailem\" yorumu dikkat çekti.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1e5448b569aad4af8c115d.jpg",
-   "video": null,
-   "published": "2026-12-13T08:18:24.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/yillardir-merak-ediliyordu-ferdi-tayfurun-oglu-tahanin-annesi-ortaya-cikti-7720717",
-     "title": "Yıllardır merak ediliyordu! Ferdi Tayfur'un oğlu Taha'nın annesi ortaya çıktı",
-     "snippet": "2 Ocak 2025'te hayatını kaybeden Ferdi Tayfur'un ikinci ölüm yıl dönümü yaklaşırken ailesinden dikkat çeken bir paylaşım geldi. Sanatçının yeğeni Şirin Gözalıcı, Tayfur'un oğlu Taha ile annesi Habibe Ümyani Demir'in birlikte yer aldığı ilk kareyi sosyal medya hesabından paylaştı. Taha'nın fotoğrafa ",
-     "published": "2026-12-13T08:18:24.000Z",
-     "titleFa": "سال‌ها مورد کنجکاوی بود! مادر طاها، پسر فردی تایفور مشخص شد"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1e5448b569aad4af8c115d.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1e5448b569aad4af8c115d.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "انتشار نخستین تصویر از مادر طاها، پسر فردی تایفور",
-   "summaryFa": "شیرین گوزالیجی، خواهرزاده فردی تایفور، برای نخستین بار تصویری مشترک از طاها و مادرش حبیبه اومیانی دمیر را در شبکه‌های اجتماعی به اشتراک گذاشت.",
-   "bodyFa": [
-    "در آستانه دومین سالگرد درگذشت فردی تایفور که در ۲ ژانویه ۲۰۲۵ از دنیا رفت، پستی قابل توجه از سوی خانواده این هنرمند در رسانه‌های اجتماعی به اشتراک گذاشته شد.",
-    "شیرین گوزالیجی، خواهرزاده این خواننده، برای نخستین بار عکسی دونفره از طاها، پسر فردی تایفور، در کنار مادرش حبیبه اومیانی دمیر را در حساب کاربری خود منتشر کرد؛ هویتی که سال‌ها برای مخاطبان و علاقه‌مندان به عنوان یک موضوع کنجکاوی‌برانگیز مطرح بود."
    ],
    "ai": true,
    "aiTries": 1
@@ -12774,53 +13122,6 @@
    "aiTries": 1
   },
   {
-   "id": "14437666d4ca",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/ceyrek-asir-sonra-gelen-bulusma-petek-dincoz-duygularini-gizleyemedi-7720711",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Çeyrek asır sonra gelen buluşma! Petek Dinçöz duygularını gizleyemedi",
-   "snippet": "Ünlü şarkıcı Petek Dinçöz, tam 25 yıl aradan sonra kariyerinde iz bırakan özel bir heyecana yeniden ortak oldu. Yaşadığı mutluluğu samimi sözlerle dile getiren ünlü şarkıcı, hayranlarıyla duygularını paylaştı.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1e5070b569aad4af8c113f.jpg",
-   "video": null,
-   "published": "2026-12-13T08:01:43.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/ceyrek-asir-sonra-gelen-bulusma-petek-dincoz-duygularini-gizleyemedi-7720711",
-     "title": "Çeyrek asır sonra gelen buluşma! Petek Dinçöz duygularını gizleyemedi",
-     "snippet": "Ünlü şarkıcı Petek Dinçöz, tam 25 yıl aradan sonra kariyerinde iz bırakan özel bir heyecana yeniden ortak oldu. Yaşadığı mutluluğu samimi sözlerle dile getiren ünlü şarkıcı, hayranlarıyla duygularını paylaştı.",
-     "published": "2026-12-13T08:01:43.000Z",
-     "titleFa": "دیدار پس از ربع قرن! پتک دینچوز نتوانست احساساتش را پنهان کند"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1e5070b569aad4af8c113f.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1e5070b569aad4af8c113f.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "دیدار پس از ربع قرن؛ ابراز احساسات پتک دینچوز در پی تجربه‌ای دوباره",
-   "summaryFa": "پتک دینچوز، خواننده سرشناس، پس از گذشت ۲۵ سال دوباره با هیجانی ویژه در دوران حرفه‌ای خود همراه شد. او شادی و احساسات صمیمانه خود را با طرفدارانش در میان گذاشت.",
-   "bodyFa": [
-    "بر اساس گزارش منتشرشده، پتک دینچوز، خواننده معروف، پس از یک وقفه ۲۵ ساله دوباره هیجان خاصی را که در کارنامه هنری‌اش ماندگار شده بود، تجربه کرده است.",
-    "این خواننده با بیان جملاتی صمیمانه از خوشحالی خود سخن گفت و احساساتش را در رابطه با این رویداد با هوادارانش به اشتراک گذاشت."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
    "id": "698b26937cdd",
    "url": "https://www.hurriyet.com.tr/kelebek/hayat/ailecek-yeni-yil-alisverisi-43412473",
    "source": "hurriyet-kelebek",
@@ -12865,53 +13166,6 @@
    "bodyFa": [
     "مورات ییلدیریم، بازیگر ترکیه، روزهای گذشته به همراه همسرش ایمان البانی و دختر چهار ساله‌شان میرای در منطقه نشان‌تاشی مشاهده شدند.",
     "این خانواده که برای خریدهای سال نو به این منطقه رفته بودند، مورد توجه عکاسان و رسانه‌ها قرار گرفتند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "6d6f335eebba",
-   "url": "https://www.hurriyet.com.tr/kelebek/magazin/iki-evlilik-eskitti-en-sonunda-aska-kustu-hayatimda-biri-olsun-ama-ciddi-iliskim-olmasin-43412417",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "İki evlilik eskitti, en sonunda aşka küstü… ‘Hayatımda biri olsun ama ciddi ilişkim olmasın’",
-   "snippet": "Gençlik yıllarından beri güzelliğiyle nam salan, sinema ve ekran dünyasında geçirdiği uzun yıllarla kendine bir kariyer inşa eden yıldız isim konu özel hayatı olunca pek de bu kadar şanslı olmadı. İki evliliği de hayal kırıklığıyla sonlanan ünlü oyuncu belli ki artık aşka küsmüş…",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1e3ebc2e3f29d06ac17db3.jpg",
-   "video": null,
-   "published": "2026-12-13T06:56:34.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/magazin/iki-evlilik-eskitti-en-sonunda-aska-kustu-hayatimda-biri-olsun-ama-ciddi-iliskim-olmasin-43412417",
-     "title": "İki evlilik eskitti, en sonunda aşka küstü… ‘Hayatımda biri olsun ama ciddi ilişkim olmasın’",
-     "snippet": "Gençlik yıllarından beri güzelliğiyle nam salan, sinema ve ekran dünyasında geçirdiği uzun yıllarla kendine bir kariyer inşa eden yıldız isim konu özel hayatı olunca pek de bu kadar şanslı olmadı. İki evliliği de hayal kırıklığıyla sonlanan ünlü oyuncu belli ki artık aşka küsmüş…",
-     "published": "2026-12-13T06:56:34.000Z",
-     "titleFa": "دو ازدواج را پشت سر گذاشت و در نهایت از عشق دلسرد شد... «کسی در زندگی‌ام باشد اما رابطه جدی نداشته باشم»"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1e3ebc2e3f29d06ac17db3.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1e3ebc2e3f29d06ac17db3.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
-   ],
-   "mediaDone": true,
-   "titleFa": "دلسردی بازیگر سرشناس از عشق پس از دو ازدواج ناموفق",
-   "summaryFa": "یک بازیگر مشهور سینما و تلویزیون پس از تجربه دو ازدواج ناموفق، از روابط عاشقانه جدی دلسرد شده است. او ترجیح می‌دهد بدون داشتن یک رابطه جدی، فردی در زندگی‌اش حضور داشته باشد.",
-   "bodyFa": [
-    "یک چهره مطرح سینما و تلویزیون که از دوران جوانی به زیبایی شهرت داشته و سال‌ها در عرصه بازیگری فعالیت کرده است، در زندگی شخصی خود موفقیت مشابهی را تجربه نکرده است.",
-    "این بازیگر سرشناس پس از شکست در دو ازدواج که هر دو به ناامیدی ختم شدند، ظاهراً از عشق دلسرد شده است. او عنوان کرده که مایل است فردی در زندگی‌اش حضور داشته باشد، اما دیگر تمایلی به ورود به یک رابطه جدی ندارد."
    ],
    "ai": true,
    "aiTries": 1
@@ -13098,92 +13352,6 @@
    "bodyFa": [
     "دوغوکان گونگور بیان کرده است که هم‌زمان با ورود به سن ۳۰ سالگی، نگرش او نسبت به عشق دگرگون شده است.",
     "او اعلام کرد که دیگر اهل رفتارهای گذشته و روابط نامتعهد نیست و آن پرونده‌ها را بسته است. این بازیگر همچنین تاکید کرد که تک‌همسری زیباست و در حال حاضر بودن با یک نفر برای او جذابیت بسیار بیشتری دارد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "827d858c5846",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/mabel-matiz-krizinde-enis-arikan-sessizligini-bozdu-sesci-miyim-ben-7720657",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Mabel Matiz krizinde Enis Arıkan sessizliğini bozdu: Sesçi miyim ben?",
-   "snippet": "Ödül töreninde Selen Akyüz'ün Mabel Matiz'e teşekkür ettiği sırada mikrofonun kesilmesi sansür tartışmasını alevlendirdi. Eleştirilerin hedefindeki Enis Arıkan, sessizliğini bozarak, \"Sesçi miyim ben?\" sözleriyle kendisini savundu.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1e3b17b569aad4af8c1075.jpg",
-   "video": null,
-   "published": "2026-12-13T06:32:11.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/mabel-matiz-krizinde-enis-arikan-sessizligini-bozdu-sesci-miyim-ben-7720657",
-     "title": "Mabel Matiz krizinde Enis Arıkan sessizliğini bozdu: Sesçi miyim ben?",
-     "snippet": "Ödül töreninde Selen Akyüz'ün Mabel Matiz'e teşekkür ettiği sırada mikrofonun kesilmesi sansür tartışmasını alevlendirdi. Eleştirilerin hedefindeki Enis Arıkan, sessizliğini bozarak, \"Sesçi miyim ben?\" sözleriyle kendisini savundu.",
-     "published": "2026-12-13T06:32:11.000Z",
-     "titleFa": "انیس آریکان در بحران مابل ماتیز سکوتش را شکست: مگر من صدابردارم؟"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1e3b17b569aad4af8c1075.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1e3b17b569aad4af8c1075.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "واکنش انیس آریکان به حواشی قطع میکروفون در مراسم جوایز",
-   "summaryFa": "قطع شدن صدای میکروفون هنگام تشکر از مابل ماتیز در یک مراسم اهدای جوایز باعث جنجال سانسور شد. انیس آریکان در واکنش به انتقادها از خود دفاع کرد.",
-   "bodyFa": [
-    "در جریان یک مراسم اهدای جوایز، هنگامی که سلن آکیوز در حال تشکر از مابل ماتیز بود، میکروفون او قطع شد. این اتفاق به سرعت بحث‌ها و حاشیه‌هایی را درباره احتمال اعمال سانسور به راه انداخت.",
-    "در پی این ماجرا، انیس آریکان که هدف انتقادها قرار گرفته بود، سکوت خود را شکست. او با بیان جمله «مگر من صدابردارم؟» به انتقادات پاسخ داد و از خود در برابر اتهامات مطرح‌شده دفاع کرد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "709ff2a1af28",
-   "url": "https://www.haberturk.com/magazin/foto/gamze-ercel-ve-caner-yildirim-in-kizi-dunyaya-geldi-3934447",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "Hande Erçel ikinci kez teyze oldu",
-   "snippet": "Gamze Erçel ile Caner Yıldırım, ikinci kez anne-baba oldu. Ünlü oyuncu Hande Erçel, yeğeniyle çekilen fotoğrafını sosyal medyada paylaştı",
-   "image": "https://im.haberturk.com/l/2026/12/12/ver1797074353/3934447/jpg/1920x1080",
-   "video": null,
-   "published": "2026-12-13T06:24:59.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/foto/gamze-ercel-ve-caner-yildirim-in-kizi-dunyaya-geldi-3934447",
-     "title": "Hande Erçel ikinci kez teyze oldu",
-     "snippet": "Gamze Erçel ile Caner Yıldırım, ikinci kez anne-baba oldu. Ünlü oyuncu Hande Erçel, yeğeniyle çekilen fotoğrafını sosyal medyada paylaştı",
-     "published": "2026-12-13T06:24:59.000Z",
-     "titleFa": "هانده ارچل برای دومین بار خاله شد"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "هانده ارچل برای دومین بار خاله شد",
-   "summaryFa": "گامزه ارچل و جانر ایلدیریم دومین فرزند خود را به دنیا آوردند. بازیگر معروف هانده ارچل با انتشار تصویری در فضای مجازی این خبر را اعلام کرد.",
-   "bodyFa": [
-    "گامزه ارچل، خواهر بازیگر مشهور هانده ارچل، و همسرش جانر ایلدیریم که در سال ۲۰۱۹ با یکدیگر ازدواج کرده بودند و پس از آن صاحب فرزندی به نام ماوی شده بودند، اکنون دومین دختر خود را در آغوش گرفتند. این زوج که پیش‌تر در تابستان خبر انتظار فرزند دوم و دختر خود را اعلام کرده بودند، نام «ماریس» را برای نوزاد تازه متولد شده خود انتخاب کردند.",
-    "گامزه ارچل درباره معنای این نام توضیح داد که «ماریس» به معنای متعلق به دریا، برخاسته از دریا، اصالت، آزادی، آرامش و ظرافت است. به دنبال این رویداد، هانده ارچل برای دومین بار خاله شد و با انتشار عکسی از خود و نوزاد در حساب کاربری‌اش در شبکه‌های اجتماعی، خوشحالی خود را ابراز کرد و به او خوش‌آمد گفت."
    ],
    "ai": true,
    "aiTries": 1
@@ -38578,313 +38746,6 @@
    "summaryFa": "هانده سورال با انتشار پیامی عاشقانه در شبکه‌های اجتماعی، تولد ۴۲ سالگی همسرش اسماعیل دمیرجی را تبریک گفت.",
    "bodyFa": [
     "هانده سورال و همسر بازیگرش، اسماعیل دمیرجی، زندگی مشترک خود را سپری می‌کنند. سورال به مناسبت تولد ۴۲ سالگی شریک زندگی‌اش، پیامی عاشقانه را در شبکه‌های اجتماعی منتشر و زادروز او را تبریک گفت."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "1ea56188fa49",
-   "url": "https://www.haberturk.com/magazin/murat-yildirim-olasi-bir-kazayi-onledi-3927200",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "Olası bir kazayı önledi",
-   "snippet": "Murat Yıldırım, hızla yaklaşan otobüsün önünde tehlikede kalan bir kadını son anda kurtararak olası bir kazayı önledi",
-   "image": "https://im.haberturk.com/l/2026/11/13/ver1794581486/3927200/jpg/1920x1080",
-   "video": null,
-   "published": "2026-11-13T14:51:56.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [
-     "murat-yildirim"
-    ],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/murat-yildirim-olasi-bir-kazayi-onledi-3927200",
-     "title": "Olası bir kazayı önledi",
-     "snippet": "Murat Yıldırım, hızla yaklaşan otobüsün önünde tehlikede kalan bir kadını son anda kurtararak olası bir kazayı önledi",
-     "published": "2026-11-13T14:51:56.000Z",
-     "titleFa": "جلوگیری از یک تصادف احتمالی"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "نجات یک عابر پیاده از تصادف احتمالی توسط مورات ییلدیریم",
-   "summaryFa": "مورات ییلدیریم زنی را که در مسیر حرکت یک اتوبوس قرار داشت نجات داد و از وقوع تصادف جلوگیری کرد.",
-   "bodyFa": [
-    "مورات ییلدیریم، بازیگر شناخته‌شده، با اقدام سریع خود در خیابان مانع از وقوع یک تصادف خطرناک شد. طبق اخبار منتشرشده، او زنی ناشناس را که در برابر یک اتوبوسِ در حال حرکت با سرعت بالا در خطر بود، نجات داده است.",
-    "در ویدیوهای ضبط‌شده توسط اطرافیان مشخص است که این بازیگر در حال قدم زدن با لیوان قهوه بوده که متوجه این خطر می‌شود. او بلافاصله بازوی زن را گرفته و وی را از مسیر حرکت اتوبوس به مکانی امن هدایت کرده است. این تصاویر در شبکه‌های اجتماعی توجه زیادی را به خود جلب کرده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "067122d22be5",
-   "url": "https://www.milliyet.com.tr/magazin/murat-yildirimdan-hayat-kurtaran-refleks-kadini-son-anda-cekti-7700265",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Murat Yıldırım'dan hayat kurtaran refleks! Kadını son anda kenara çekti",
-   "snippet": "HABER MERKEZİ - Kanal D'nin sevilen dizisi 'Güller ve Günahlar'da Serhat karakterine hayat veren Murat Yıldırım, bu kez gerçek hayattaki hareketiyle gündeme geldi. Ünlü oyuncunun, hızla gelen otobüs nedeniyle tehlikede olduğu görülen bir kadını son anda kenara çektiği görüntüler sosyal medyada yayıldı. Müge Anlı'da Şahmeran olayı! 39 gündür kayıp Şifanur Yılmaz bulundu ELİNDE KAHVESİYLE HAREKETE GEÇTİ “Güller ve Günahlar” dizisindeki performansıyla adından söz ettiren Murat Yıldırım, sosyal medy",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6af717a1b61a898b6e31024d.jpg",
-   "video": null,
-   "published": "2026-11-13T14:29:45.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "guller-ve-gunahlar"
-    ],
-    "people": [
-     "murat-yildirim"
-    ],
-    "networks": [
-     "kanal-d"
-    ]
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/murat-yildirimdan-hayat-kurtaran-refleks-kadini-son-anda-cekti-7700265",
-     "title": "Murat Yıldırım'dan hayat kurtaran refleks! Kadını son anda kenara çekti",
-     "snippet": "HABER MERKEZİ - Kanal D'nin sevilen dizisi 'Güller ve Günahlar'da Serhat karakterine hayat veren Murat Yıldırım, bu kez gerçek hayattaki hareketiyle gündeme geldi. Ünlü oyuncunun, hızla gelen otobüs nedeniyle tehlikede olduğu görülen bir kadını son anda kenara çektiği görüntüler sosyal medyada yayıl",
-     "published": "2026-11-13T14:29:45.000Z",
-     "titleFa": "واکنش نجات‌بخش مورات ییلدیریم! زنی را در آخرین لحظه به کنار کشید"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6af717a1b61a898b6e31024d.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6af717a1b61a898b6e31024d.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "واکنش سریع مورات ییلدیریم برای نجات یک زن از خطر تصادف با اتوبوس",
-   "summaryFa": "مورات ییلدیریم با کشیدن زنی که در مسیر یک اتوبوس پرسرعت قرار داشت، مانع از وقوع حادثه شد. ویدئوی این اقدام در شبکه‌های اجتماعی منتشر شده است.",
-   "bodyFa": [
-    "مورات ییلدیریم، بازیگر نقش سرهات در سریال «گل‌ها و گناهان» محصول کانال دی، با اقدامی در دنیای واقعی مورد توجه قرار گرفته است.",
-    "بر اساس ویدیوهایی که در شبکه‌های اجتماعی دست‌به‌دست می‌شود، این بازیگر مشهور زنی را که به دلیل نزدیک شدن یک اتوبوس پرسرعت در معرض خطر جدی قرار داشت، در آخرین لحظه به کنار کشیده و مانع از برخورد اتوبوس با او شده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "e281b8de9a29",
-   "url": "https://www.sozcu.com.tr/ilk-sezonundan-beri-fenomen-dizinin-kadrosundaydi-145-bolum-sonra-vedasi-duygulandirdi-p381090",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "İlk sezonundan beri fenomen dizinin kadrosundaydı: 145 bölüm sonra vedası duygulandırdı",
-   "snippet": "Kızılcık Şerbeti'nde ilk sezondan bu yana Yusuf karakterini canlandıran Vurgun Adayalı, beşinci sezonda diziye veda etti...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/775jpg-rOlt7ttQp0G6mXSM3P3xwQ.jpg",
-   "video": null,
-   "published": "2026-11-13T13:26:59.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "kizilcik-serbeti"
-    ],
-    "people": [],
-    "networks": [
-     "show-tv"
-    ]
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/ilk-sezonundan-beri-fenomen-dizinin-kadrosundaydi-145-bolum-sonra-vedasi-duygulandirdi-p381090",
-     "title": "İlk sezonundan beri fenomen dizinin kadrosundaydı: 145 bölüm sonra vedası duygulandırdı",
-     "snippet": "Kızılcık Şerbeti'nde ilk sezondan bu yana Yusuf karakterini canlandıran Vurgun Adayalı, beşinci sezonda diziye veda etti...",
-     "published": "2026-11-13T13:26:59.000Z",
-     "titleFa": "از فصل اول در جمع بازیگران این سریال پرطرفدار بود: خداحافظی احساسی او پس از ۱۴۵ قسمت"
-    }
-   ],
-   "images": [
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/775jpg-rOlt7ttQp0G6mXSM3P3xwQ.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/775jpg-rOlt7ttQp0G6mXSM3P3xwQ.jpg?w=1270&h=675&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/ilk-sezonundan-beri-fenomen-dizinin-kadrosundaydi-145-bolum-sonra-vedasi-duygulandirdi-2jpg-wM1z1rizEkq71-Urt59pHA.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/ilk-sezonundan-beri-fenomen-dizinin-kadrosundaydi-145-bolum-sonra-vedasi-duygulandirdi-3jpg-msvClxV3_U_9p5Fs2UPkxg.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/ilk-sezonundan-beri-fenomen-dizinin-kadrosundaydi-145-bolum-sonra-vedasi-duygulandirdi-4jpg-Dgh-rJTmCUWYEvINkgVqTw.jpg"
-   ],
-   "mediaDone": true,
-   "titleFa": "جدایی وورگون آدایالی از سریال «شربت زغال‌اخته» پس از ۱۴۵ قسمت",
-   "summaryFa": "وورگون آدایالی، ایفاگر نقش یوسف در سریال «شربت زغال‌اخته»، در فصل پنجم و پس از نزدیک به ۱۴۵ قسمت از این مجموعه جدا شد.",
-   "bodyFa": [
-    "در ادامه تغییرات بازیگران سریال «شربت زغال‌اخته» از شبکه شو تی‌وی، جدایی دیگری در این مجموعه به وقوع پیوست. وورگون آدایالی که از نخستین فصل سریال در قالب شخصیت یوسف حضور داشت، با این پروژه تلویزیونی وداع کرد.",
-    "این بازیگر پس از حدود ۱۴۵ قسمت و بازی در طول پنج فصل، با انتشار یک پیام خداحافظی تأثیرگذار به حضور خود در سریال پایان داد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "6051c1b7755a",
-   "url": "https://www.sozcu.com.tr/kizilcik-serbeti-nden-ayrilan-murat-aygen-nedenini-acikladi-p381085",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Kızılcık Şerbeti'nden ayrılan Murat Aygen nedenini açıkladı",
-   "snippet": "Kızılcık Şerbeti'nde Lider karakterine hayat veren Murat Aygen, diziden ayrılık kararının perde arkasını anlattı. Oyuncu...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/kizilcikserbetiliderjpg-6ZyMCzbYRkG9_ZhrJGwTEg.jpg",
-   "video": null,
-   "published": "2026-11-13T13:13:29.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "kizilcik-serbeti"
-    ],
-    "people": [
-     "murat-aygen"
-    ],
-    "networks": [
-     "show-tv"
-    ]
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/kizilcik-serbeti-nden-ayrilan-murat-aygen-nedenini-acikladi-p381085",
-     "title": "Kızılcık Şerbeti'nden ayrılan Murat Aygen nedenini açıkladı",
-     "snippet": "Kızılcık Şerbeti'nde Lider karakterine hayat veren Murat Aygen, diziden ayrılık kararının perde arkasını anlattı. Oyuncu...",
-     "published": "2026-11-13T13:13:29.000Z",
-     "titleFa": "مورات آیگن که از «شربت زغال‌اخته» جدا شد، دلیل آن را توضیح داد"
-    }
-   ],
-   "images": [
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/kizilcikserbetiliderjpg-6ZyMCzbYRkG9_ZhrJGwTEg.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/kizilcikserbetiliderjpg-6ZyMCzbYRkG9_ZhrJGwTEg.jpg?w=1270&h=675&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/j453hjreghepng-ljO2VL5kaku23Dyt31kNLg.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2024/4/kaja-kallasreutersjpg-PdjPTYVy_EG8a75Ik4BrBQ.jpg?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/fenomenizejpg-cJ8FQkN81k2-y_uQ_sBLpQ.jpg?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/dsfgbdfgdhdjpg-1vlpRITRp0uvqPAg2mXFow.jpg?w=320&h=248&mode=crop&scale=both"
-   ],
-   "mediaDone": true,
-   "titleFa": "توضیح مورات آیگن درباره دلایل جدایی‌اش از سریال «شربت زغال‌اخته»",
-   "summaryFa": "مورات آیگن، بازیگر نقش «لیدر» در سریال «شربت زغال‌اخته»، از پشت‌پرده تصمیم خود برای جدایی از این مجموعه سخن گفت. اظهارات صریح او درباره نقش خود و گروه تولید توجه‌ها را جلب کرده است.",
-   "bodyFa": [
-    "مورات آیگن که در سریال «شربت زغال‌اخته» از شبکه Show TV ایفاگر نقش کاراکتر «لیدر» بود، دلایل کناره‌گیری و خداحافظی خود از این پروژه را توضیح داده است.",
-    "بر اساس این گزارش، این بازیگر در برنامه‌ای در کانال یوتیوب عزت چاپا درباره ابعاد این تصمیم صحبت کرده است. عبارات تند او در توصیف شخصیت خود در سریال و همچنین سخنانش درباره تیم سازنده، کنجکاوی زیادی را در میان مخاطبان به وجود آورده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "586322499c95",
-   "url": "https://www.milliyet.com.tr/magazin/beyazla-jokerde-duygu-heyecan-ve-surpriz-bir-arada-7700184",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Beyaz'la Joker'de duygu, heyecan ve sürpriz bir arada",
-   "snippet": "HABER MERKEZİ -Programda ilk olarak görme engelli İdris Ekinci yarışmacı koltuğuna oturacak. İdris Bey, samimiyeti ve anlattığı hikâyelerle izleyicilerin gönlünü kazanacak. Yarışmaya katılarak görme engelli bireylere cesaret vermek istediğini belirten Ekinci, paylaşacağı anılarla duygu fırtınası estirecek. YILLAR SONRA GELEN EVLİLİK TEKLİFİ Gecenin ikinci yarışmacısı avukat Murat Uğur, özgüvenli duruşuyla dikkat çekecek. Murat Bey, yıllar sonra eşine yapacağı evlilik teklifiyle bölüme damga vura",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6af702d0b61a898b6e3101e5.jpg",
-   "video": null,
-   "published": "2026-11-13T12:45:10.000Z",
-   "scope": "dizi",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/beyazla-jokerde-duygu-heyecan-ve-surpriz-bir-arada-7700184",
-     "title": "Beyaz'la Joker'de duygu, heyecan ve sürpriz bir arada",
-     "snippet": "HABER MERKEZİ -Programda ilk olarak görme engelli İdris Ekinci yarışmacı koltuğuna oturacak. İdris Bey, samimiyeti ve anlattığı hikâyelerle izleyicilerin gönlünü kazanacak. Yarışmaya katılarak görme engelli bireylere cesaret vermek istediğini belirten Ekinci, paylaşacağı anılarla duygu fırtınası est",
-     "published": "2026-11-13T12:45:10.000Z",
-     "titleFa": "احساس، هیجان و سورپرایز در «جوکر با بیاض» در کنار هم"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6af702d0b61a898b6e3101e5.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6af702d0b61a898b6e3101e5.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "احساس، هیجان و غافلگیری در برنامه «بیاض با جوکر»",
-   "summaryFa": "برنامه «بیاض با جوکر» از شبکه کانال دی امشب با اجرای بیاض اوکتورک روی آنتن می‌رود. در این قسمت، یک شرکت‌کننده نابینا به نام ادریس ایکینجی حضور دارد.",
-   "bodyFa": [
-    "برنامه محبوب «بیاض با جوکر» از شبکه کانال دی امشب نیز با اجرای صمیمانه و شوخی‌های بیاض اوکتورک مخاطبان را پای تلویزیون میخکوب خواهد کرد. این برنامه با داستان‌ها و عملکردهای رنگارنگ شرکت‌کنندگان مختلف رنگ‌ولعاب می‌گیرد و بینندگان لحظات فراموش‌نشدنی را تجربه خواهند کرد.",
-    "در بخش اول این برنامه، ادریس ایکینجی که یک فرد نابینا است، روی صندلی مسابقه می‌نشیند. او با صمیمیت و روایت داستان‌های خود قلب بینندگان را به دست خواهد آورد. ایکینجی اعلام کرده است که با حضور در این مسابقه می‌خواهد به افراد نابینا شجاعت ببخشد و با خاطراتی که به اشتراک می‌گذارد، طوفانی از احساسات به پا خواهد کرد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "1de92720c526",
-   "url": "https://www.haberturk.com/magazin/muhtemel-ask-21-inci-bolumuyle-seyirciyle-bulustu-3927113",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "21'nci bölümüyle seyirciyle buluştu",
-   "snippet": "SHOW TV'nin sevilen dizisi 'Muhtemel Aşk', 21'inci bölümüyle izleyici karşısına çıktı. Bölümün ardından dizinin merakla beklenen 22'nci bölüm tanıtımı da yayınlandı",
-   "image": "https://im.haberturk.com/l/2026/11/13/ver1794570339/3927113/jpg/1920x1080",
-   "video": null,
-   "published": "2026-11-13T11:46:01.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "muhtemel-ask"
-    ],
-    "people": [],
-    "networks": [
-     "show-tv"
-    ]
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/muhtemel-ask-21-inci-bolumuyle-seyirciyle-bulustu-3927113",
-     "title": "21'nci bölümüyle seyirciyle buluştu",
-     "snippet": "SHOW TV'nin sevilen dizisi 'Muhtemel Aşk', 21'inci bölümüyle izleyici karşısına çıktı. Bölümün ardından dizinin merakla beklenen 22'nci bölüm tanıtımı da yayınlandı",
-     "published": "2026-11-13T11:46:01.000Z",
-     "titleFa": "دیدار قسمت بیست و یکم با بینندگان"
-    }
-   ],
-   "videos": [
-    {
-     "provider": "youtube",
-     "id": "cZWlycdWIPw"
-    },
-    {
-     "provider": "youtube",
-     "id": "nFqY0aom3IQ"
-    },
-    {
-     "provider": "youtube",
-     "id": "JqMBStA1OBo"
-    },
-    {
-     "provider": "youtube",
-     "id": "d702H7dl8s0"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "پخش قسمت بیست و یکم سریال «احتمالاً عشقه» و انتشار پیش‌نمایش قسمت بعدی",
-   "summaryFa": "قسمت بیست و یکم سریال «احتمالاً عشقه» روی آنتن رفت و هشتگ‌های آن در شبکه‌های اجتماعی ترند شد. در این قسمت رویدادهای مهمی همچون عروسی دفنه و قدیر و افشای بیماری مرگبار کادر رخ داد.",
-   "bodyFa": [
-    "قسمت ۲۱ سریال «احتمالاً عشقه» محصول ام‌اف یپیم با بازی آیچا آی‌شین توران، اکین کوچ و فیاض شریف‌اوغلو از شبکه شو تی‌وی پخش شد. این قسمت در شبکه‌های اجتماعی نیز با استقبال روبه‌رو شد و هشتگ‌های مربوط به شخصیت‌های دفنه، قدیر و تولگا برای چند ساعت در فهرست ترندها قرار گرفتند. پس از پایان این قسمت، پیش‌نمایش قسمت ۲۲ سریال نیز منتشر شد.",
-    "در جریان رویدادهای این قسمت، افتادن کادر به دریا و بد شدن حالش باعث نگرانی شدید در عمارت شد، اما تنفس و ماسژ قلبی تولگا او را از مرگ نجات داد. کادر پس از به هوش آمدن اعتراف کرد که به یک بیماری کشنده مبتلا است و تنها برای خداحافظی با بقیه به استانبول آمده است. تولگا تلاش کرد تا برای پیوند پرریسک اهداکننده پیدا کند، اما کادر این پیشنهاد را قاطعانه رد کرد.",
-    "از سوی دیگر، قدیر و دفنه طی مراسمی رویاگونه ازدواج کردند. اما دفنه با دریافت پیامک غیرمنتظره‌ای متوجه شد که قدیر حضور پدرش در استانبول را از او پنهان کرده و از وی پذیرایی کرده است؛ موضوعی که باعث ناراحتی دفنه و ترک خانه شد. قدیر هنگام ورود به خانه به طور اتفاقی صحبت‌های کادر و تولگا را شنید و متوجه شد بیماری خواهرش درمان‌ناپذیر است و او به زودی خواهد مرد."
    ],
    "ai": true,
    "aiTries": 1
