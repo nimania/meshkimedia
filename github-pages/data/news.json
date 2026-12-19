@@ -1,6 +1,406 @@
 {
- "updated": "2026-12-19T00:33:46.682Z",
+ "updated": "2026-12-19T06:18:24.202Z",
  "items": [
+  {
+   "id": "454b48270b01",
+   "url": "https://www.sozcu.com.tr/o-ses-turkiye-yilbasi-ozel-in-konuklari-belli-oldu-bazi-unlulere-izin-cikmadi-p391905",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "O Ses Türkiye Yılbaşı Özel'in konukları belli oldu: Bazı ünlülere izin çıkmadı",
+   "snippet": "TV8 ekranlarında yılbaşı gecesi yayınlanacak O Ses Türkiye Yılbaşı Özel programı için hazırlıklar başladı. Her yıl ünlü ...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/acunpng-BaZrwy_9AEuKw5Qf2PLyFA.png",
+   "video": null,
+   "published": "2026-12-19T05:45:33.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/o-ses-turkiye-yilbasi-ozel-in-konuklari-belli-oldu-bazi-unlulere-izin-cikmadi-p391905",
+     "title": "O Ses Türkiye Yılbaşı Özel'in konukları belli oldu: Bazı ünlülere izin çıkmadı",
+     "snippet": "TV8 ekranlarında yılbaşı gecesi yayınlanacak O Ses Türkiye Yılbaşı Özel programı için hazırlıklar başladı. Her yıl ünlü ...",
+     "published": "2026-12-19T05:45:33.000Z"
+    }
+   ]
+  },
+  {
+   "id": "99cc9ce4a305",
+   "url": "https://www.sozcu.com.tr/sevilen-bir-dizi-icin-daha-final-karari-verildi-p391899",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Sevilen bir dizi için daha final kararı verildi",
+   "snippet": "Star TV’nin başrollerinde Helin Kandemir ve Aytaç Şaşmaz’ın yer aldığı dizisi Sevdiğim Sensin için final kararı alındı. ...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdigimsensinjpg-k6ndDA__ok24FIM-bBO_Sg.jpg",
+   "video": null,
+   "published": "2026-12-19T05:06:58.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "sevdigim-sensin"
+    ],
+    "people": [
+     "aytac-sasmaz",
+     "helin-kandemir"
+    ],
+    "networks": [
+     "star-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/sevilen-bir-dizi-icin-daha-final-karari-verildi-p391899",
+     "title": "Sevilen bir dizi için daha final kararı verildi",
+     "snippet": "Star TV’nin başrollerinde Helin Kandemir ve Aytaç Şaşmaz’ın yer aldığı dizisi Sevdiğim Sensin için final kararı alındı. ...",
+     "published": "2026-12-19T05:06:58.000Z"
+    }
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdigimsensinjpg-k6ndDA__ok24FIM-bBO_Sg.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdigimsensinjpg-k6ndDA__ok24FIM-bBO_Sg.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/4/sevdigimsensinjpg-g_WyQCGH50GGxfjnV-v-Cw.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/j453hjreghepng-ljO2VL5kaku23Dyt31kNLg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/saganakpng-m08rXnf600iE6RinKoES8A.png?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ilkertugaltaykonustuwebp-T84QXdqk0U_vxDcht7BfIA.webp?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true
+  },
+  {
+   "id": "a7ce687823c0",
+   "url": "https://www.milliyet.com.tr/magazin/alemde-teksin-dedirtti-7724811",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "‘Alemde Teksin’ dedirtti",
+   "snippet": "12’nci albümünün çıkış şarkısını müzikseverlerle buluşturan sanatçı, klibiyle de dikkat çekti. Beyazlar içinde kamera karşısına geçen Akalın, söz ve müziği Ersay Üner’e ait şarkısı ve tarzıyla ilk günden beğeni yağmuruna tutuldu.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b25be56593a0c3b3e4956ac.jpg",
+   "video": null,
+   "published": "2026-12-19T04:01:25.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/alemde-teksin-dedirtti-7724811",
+     "title": "‘Alemde Teksin’ dedirtti",
+     "snippet": "12’nci albümünün çıkış şarkısını müzikseverlerle buluşturan sanatçı, klibiyle de dikkat çekti. Beyazlar içinde kamera karşısına geçen Akalın, söz ve müziği Ersay Üner’e ait şarkısı ve tarzıyla ilk günden beğeni yağmuruna tutuldu.",
+     "published": "2026-12-19T04:01:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "20677d44ce20",
+   "url": "https://www.milliyet.com.tr/magazin/uzak-sehir-zirvede-yer-aldi-7724808",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "‘Uzak Şehir’ zirvede yer aldı",
+   "snippet": "Yazılı basında yaklaşık 2 bin 250 yansımayla ‘Uzak Şehir’, ‘Yılın En Çok Konuşulan’ dizisi oldu. Sinem Ünsal ve Ozan Akbaba’nın başrolünü paylaştığı proje, pazartesi akşamları Kanal D’de ekrana geliyor.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b25bd7b593a0c3b3e4956a0.jpg",
+   "video": null,
+   "published": "2026-12-19T04:01:24.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "uzak-sehir"
+    ],
+    "people": [
+     "ozan-akbaba",
+     "sinem-unsal"
+    ],
+    "networks": [
+     "kanal-d"
+    ]
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/uzak-sehir-zirvede-yer-aldi-7724808",
+     "title": "‘Uzak Şehir’ zirvede yer aldı",
+     "snippet": "Yazılı basında yaklaşık 2 bin 250 yansımayla ‘Uzak Şehir’, ‘Yılın En Çok Konuşulan’ dizisi oldu. Sinem Ünsal ve Ozan Akbaba’nın başrolünü paylaştığı proje, pazartesi akşamları Kanal D’de ekrana geliyor.",
+     "published": "2026-12-19T04:01:24.000Z",
+     "titleFa": "«شهر دور» در صدر قرار گرفت"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b25bd7b593a0c3b3e4956a0.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b25bd7b593a0c3b3e4956a0.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "سریال «شهر دور» در صدر اخبار مطبوعات قرار گرفت",
+   "summaryFa": "بر اساس پژوهش مرکز رصد رسانه‌ای، سریال «شهر دور» با ثبت حدود ۲۲۵۰ بازتاب در مطبوعات مکتوب، پربحث‌ترین سریال سال شد. این مجموعه با بازی اوزان آکبابا و سینم اونسال دوشنبه‌شب‌ها از شبکه کانال د پخش می‌شود.",
+   "bodyFa": [
+    "طبق تحقیقات انجام‌شده توسط مرکز رصد رسانه‌ای (MTM) در بازه زمانی ژانویه تا نوامبر، سریال تلویزیونی «شهر دور» موفق شد در صدر اخبار مطبوعات مکتوب قرار گیرد. این مجموعه با کسب حدود ۲ هزار و ۲۵۰ انعکاس خبری، عنوان «پربحث‌ترین سریال سال» را به خود اختصاص داده است.",
+    "این پروژه پرطرفدار که اوزان آکبابا و سینم اونسال نقش‌های اصلی آن را ایفا می‌کنند، دوشنبه‌شب‌ها از شبکه کانال د (Kanal D) به روی آنتن می‌رود."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "49d53c4b37fb",
+   "url": "https://www.milliyet.com.tr/magazin/ucretleri-takip-etmiyorum-7724807",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "‘Ücretleri takip etmiyorum’",
+   "snippet": "Sanatçı, yılbaşı sahne ücretleriyle ilgili gündeme gelen yüksek rakamlar hakkındaki soruları da yanıtladı. Rahşan Düren x Nali Barzani etkinliğine katılan Sıla, “Hiç zannetmiyorum o rakamları ama hiçbir bilgim de yok” yanıtını verdi.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b25bd0a593a0c3b3e49569a.jpg",
+   "video": null,
+   "published": "2026-12-19T04:01:23.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/ucretleri-takip-etmiyorum-7724807",
+     "title": "‘Ücretleri takip etmiyorum’",
+     "snippet": "Sanatçı, yılbaşı sahne ücretleriyle ilgili gündeme gelen yüksek rakamlar hakkındaki soruları da yanıtladı. Rahşan Düren x Nali Barzani etkinliğine katılan Sıla, “Hiç zannetmiyorum o rakamları ama hiçbir bilgim de yok” yanıtını verdi.",
+     "published": "2026-12-19T04:01:23.000Z"
+    }
+   ]
+  },
+  {
+   "id": "a546ec0e4b84",
+   "url": "https://www.milliyet.com.tr/magazin/ask-sorularina-sessiz-kaldi-7724806",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Aşk sorularına sessiz kaldı",
+   "snippet": "Klipte oyuncunun adının aşk dedikodularına karıştığı Pelin Akil de dans performansıyla yer aldı. Akil, çekim sürecinin kendisi için unutulmaz bir deneyim olduğunu söyledi. Bölükbaşı’nın müzikal yeteneğini çok beğendiğini söyleyen oyuncu, “Şarkılarına elimden geldiğince eşlik etmeye çalışıyorum. Bu şarkıda da vokal yapıyorum. Ben de sonucu çok merak ediyorum” dedi. Akil, Bölükbaşı ile aralarında aşk yaşandığı iddialarına ise sessiz kalmayı tercih etti.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b25bcb3593a0c3b3e495694.jpg",
+   "video": null,
+   "published": "2026-12-19T04:01:23.000Z",
+   "scope": "general",
+   "kind": "rumor",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/ask-sorularina-sessiz-kaldi-7724806",
+     "title": "Aşk sorularına sessiz kaldı",
+     "snippet": "Klipte oyuncunun adının aşk dedikodularına karıştığı Pelin Akil de dans performansıyla yer aldı. Akil, çekim sürecinin kendisi için unutulmaz bir deneyim olduğunu söyledi. Bölükbaşı’nın müzikal yeteneğini çok beğendiğini söyleyen oyuncu, “Şarkılarına elimden geldiğince eşlik etmeye çalışıyorum. Bu ş",
+     "published": "2026-12-19T04:01:23.000Z"
+    }
+   ]
+  },
+  {
+   "id": "b61544d212bc",
+   "url": "https://www.milliyet.com.tr/magazin/yeni-yili-sarkiyla-kapatiyor-7724805",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Yeni yılı şarkıyla kapatıyor",
+   "snippet": "‘En Çok Dinlenen Albümler’ listesinde de üç albümüyle birden yer alan rapstar, yıl boyunca yaşadığı başarıların ardından dinleyicilerine son bir sürpriz hazırladı. Motive, ‘Kimin Umrunda?’ ile değişen ilişkiler, güven ve geçmişle hesaplaşma ekseninde şekillenen bir anlatı sunuyor.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b25bc5d593a0c3b3e49568d.jpg",
+   "video": null,
+   "published": "2026-12-19T04:01:22.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/yeni-yili-sarkiyla-kapatiyor-7724805",
+     "title": "Yeni yılı şarkıyla kapatıyor",
+     "snippet": "‘En Çok Dinlenen Albümler’ listesinde de üç albümüyle birden yer alan rapstar, yıl boyunca yaşadığı başarıların ardından dinleyicilerine son bir sürpriz hazırladı. Motive, ‘Kimin Umrunda?’ ile değişen ilişkiler, güven ve geçmişle hesaplaşma ekseninde şekillenen bir anlatı sunuyor.",
+     "published": "2026-12-19T04:01:22.000Z"
+    }
+   ]
+  },
+  {
+   "id": "89a510eecd08",
+   "url": "https://www.hurriyet.com.tr/kelebek/cocukla-hayat/yeni-yila-geri-sayim-43419272",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Yeni yıla geri sayım",
+   "snippet": "Işıl ışıl yılbaşı pazarları oyun alanlarıyla, rengârenk hediye seçenekleriyle tam bir festival yaşatıyor. Nerelerde, hangi yılbaşı pazarlarına gidip çocuklar için neler alınabilir, baktık...",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b25821a5b4c3821c6cea9eb.jpg",
+   "video": null,
+   "published": "2026-12-19T04:00:00.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/cocukla-hayat/yeni-yila-geri-sayim-43419272",
+     "title": "Yeni yıla geri sayım",
+     "snippet": "Işıl ışıl yılbaşı pazarları oyun alanlarıyla, rengârenk hediye seçenekleriyle tam bir festival yaşatıyor. Nerelerde, hangi yılbaşı pazarlarına gidip çocuklar için neler alınabilir, baktık...",
+     "published": "2026-12-19T04:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f3a71f8f8587",
+   "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/odullendirilenler-coksatanlar-43419296",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Ödüllendirilenler, çoksatanlar...",
+   "snippet": "Haftanın seçkisinde M. John Harrison’ın bu yılın Booker Ödülü’nü kazanan, distopik hiciv türündeki romanı ‘Her Şeyin Sonu’ ve ‘Hizmetçi’ serisiyle çoksatan listelerinin yıldızı olan Freida McFadden’ın yine bir gerilimi konu alan yeni kitabı ‘Kiracı’ da var.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2589f95b4c3821c6ceaa8c.jpg",
+   "video": null,
+   "published": "2026-12-19T04:00:00.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/odullendirilenler-coksatanlar-43419296",
+     "title": "Ödüllendirilenler, çoksatanlar...",
+     "snippet": "Haftanın seçkisinde M. John Harrison’ın bu yılın Booker Ödülü’nü kazanan, distopik hiciv türündeki romanı ‘Her Şeyin Sonu’ ve ‘Hizmetçi’ serisiyle çoksatan listelerinin yıldızı olan Freida McFadden’ın yine bir gerilimi konu alan yeni kitabı ‘Kiracı’ da var.",
+     "published": "2026-12-19T04:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "a4f2630db3d2",
+   "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/istanbul-gecelerinin-yeni-sifresi-43419301",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "İstanbul gecelerinin yeni şifresi",
+   "snippet": "Artık Acolar Ocakbaşı’nda kebap yiyip geceye 11/11 By Acolar’da canlı müzikle devam ediyorsunuz. Aztek’in kardeşi Root 11’se eğlence öncesi sohbet edip bir şeyler atıştırmak için güzel bir adres olmuş.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b258b0e5b4c3821c6ceaa9d.jpg",
+   "video": null,
+   "published": "2026-12-19T04:00:00.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/istanbul-gecelerinin-yeni-sifresi-43419301",
+     "title": "İstanbul gecelerinin yeni şifresi",
+     "snippet": "Artık Acolar Ocakbaşı’nda kebap yiyip geceye 11/11 By Acolar’da canlı müzikle devam ediyorsunuz. Aztek’in kardeşi Root 11’se eğlence öncesi sohbet edip bir şeyler atıştırmak için güzel bir adres olmuş.",
+     "published": "2026-12-19T04:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "6f6b893d668d",
+   "url": "https://www.hurriyet.com.tr/kelebek/lezzetli-hayat/dumani-tuten-bir-fincan-mutluluk-43419354",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Dumanı tüten bir fincan mutluluk",
+   "snippet": "Soğuk günlerde üzerimize battaniyeyi çekip sıcacık içeceğimizle koltuğa kurulup kitap okumak, film ya da dizi izlemek gibisi yok. Kimi zaman tarçın kokulu bir salep, kimi zaman da bir sıcak çikolata bütün akşamın havasını değiştirebilir. Şef Müge Ergül kış akşamlarına eşlik edecek dört farklı sıcak içecek tarifi hazırladı. Hepsi de evde kolayca yapabileceğimiz cinsten.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b259e435b4c3821c6ceab15.jpg",
+   "video": null,
+   "published": "2026-12-19T04:00:00.000Z",
+   "scope": "dizi",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/lezzetli-hayat/dumani-tuten-bir-fincan-mutluluk-43419354",
+     "title": "Dumanı tüten bir fincan mutluluk",
+     "snippet": "Soğuk günlerde üzerimize battaniyeyi çekip sıcacık içeceğimizle koltuğa kurulup kitap okumak, film ya da dizi izlemek gibisi yok. Kimi zaman tarçın kokulu bir salep, kimi zaman da bir sıcak çikolata bütün akşamın havasını değiştirebilir. Şef Müge Ergül kış akşamlarına eşlik edecek dört farklı sıcak ",
+     "published": "2026-12-19T04:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "7a824893f6d1",
+   "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/ilk-zamanlarda-ismimi-degistirmem-teklif-edildi-43419360",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "‘İlk zamanlarda ismimi değiştirmem teklif edildi’",
+   "snippet": "2026’da yıldızı iyice parlayan oyunculardan biri oldu. Geçen günlerde de Yılın Yükselen Yıldızı ödülünü kucakladı. Kendini “Tamamen teslim noktasındayım” diye anlatıyor. Şimdi sırada vizyon gününü bekleyen bağımsız bir filmi var. Rahimcan Kapkap’la buluşuyor, 11 yaşında pazarda arabacılık yaptığı günlerden bugünlerine, hayatını konuşuyoruz.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b259f5c5b4c3821c6ceab26.jpg",
+   "video": null,
+   "published": "2026-12-19T04:00:00.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [
+     "rahimcan-kapkap"
+    ],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/ilk-zamanlarda-ismimi-degistirmem-teklif-edildi-43419360",
+     "title": "‘İlk zamanlarda ismimi değiştirmem teklif edildi’",
+     "snippet": "2026’da yıldızı iyice parlayan oyunculardan biri oldu. Geçen günlerde de Yılın Yükselen Yıldızı ödülünü kucakladı. Kendini “Tamamen teslim noktasındayım” diye anlatıyor. Şimdi sırada vizyon gününü bekleyen bağımsız bir filmi var. Rahimcan Kapkap’la buluşuyor, 11 yaşında pazarda arabacılık yaptığı gü",
+     "published": "2026-12-19T04:00:00.000Z"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b259f5c5b4c3821c6ceab26.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b259f5c5b4c3821c6ceab26.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true
+  },
   {
    "id": "77236d5493a7",
    "url": "https://www.haberturk.com/magazin/foto/gamze-ozcelik-cocukluk-fotografini-paylasti-3936158",
@@ -142,6 +542,35 @@
    ]
   },
   {
+   "id": "005ea379b239",
+   "url": "https://www.sabah.com.tr/magazin/ozcan-denizin-ailesiyle-ilgili-itiraflari-biz-bizede-7724833",
+   "source": "sabah-magazin",
+   "sourceName": "Sabah",
+   "lang": "tr",
+   "title": "Özcan Deniz'in ailesiyle ilgili itirafları Biz Bize'de",
+   "snippet": "Ünlü sanatçı Özcan Deniz, a Para'da yayınlanan 'Biz Bize'ye konuk oluyor. Sinan Özedincik ve Merve Yurtyapan'ın sorularını yanıtlayan Deniz, uzun yıllar sonra bir TV programına katılıp özel açıklamalarda... Devamı için tıklayınız",
+   "image": "https://iasbh.tmgrup.com.tr/f85640/1200/675/0/0/1320/741?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/ozcan-denizin-ailesiyle-ilgili-itiraflari-biz-bizede-1797613469001.jpeg",
+   "video": null,
+   "published": "2026-12-18T17:04:49.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sabah-magazin",
+     "name": "Sabah",
+     "url": "https://www.sabah.com.tr/magazin/ozcan-denizin-ailesiyle-ilgili-itiraflari-biz-bizede-7724833",
+     "title": "Özcan Deniz'in ailesiyle ilgili itirafları Biz Bize'de",
+     "snippet": "Ünlü sanatçı Özcan Deniz, a Para'da yayınlanan 'Biz Bize'ye konuk oluyor. Sinan Özedincik ve Merve Yurtyapan'ın sorularını yanıtlayan Deniz, uzun yıllar sonra bir TV programına katılıp özel açıklamalarda... Devamı için tıklayınız",
+     "published": "2026-12-18T17:04:49.000Z"
+    }
+   ]
+  },
+  {
    "id": "cee69eca2228",
    "url": "https://www.haberturk.com/magazin/menekse-den-yeni-tanitim-3936110",
    "source": "haberturk-magazin",
@@ -173,6 +602,108 @@
    ]
   },
   {
+   "id": "cb3455aa5e7f",
+   "url": "https://www.sabah.com.tr/magazin/burak-ozcivit-kamerayi-devraldi-7724822",
+   "source": "sabah-magazin",
+   "sourceName": "Sabah",
+   "lang": "tr",
+   "title": "Burak Özçivit kamerayı devraldı!",
+   "snippet": "atv'nin, yapımını TİMSBİ Productions'ın üstlendiği, yönetmen koltuğunda 'Ketche' Hakan Kırvavaç'ın oturduğu dizisi 'Güneşin Doğduğu Yer', 24 Aralık Perşembe akşamı 14. bölümüyle ekrana gelecek. Dizide... Devamı için tıklayınız",
+   "image": "https://iasbh.tmgrup.com.tr/295b59/1200/675/0/0/1032/581?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/burak-ozcivit-kamerayi-devraldi-1797610736876.jpeg",
+   "video": null,
+   "published": "2026-12-18T16:19:15.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "gunesin-dogdugu-yer"
+    ],
+    "people": [
+     "burak-ozcivit"
+    ],
+    "networks": [
+     "atv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "sabah-magazin",
+     "name": "Sabah",
+     "url": "https://www.sabah.com.tr/magazin/burak-ozcivit-kamerayi-devraldi-7724822",
+     "title": "Burak Özçivit kamerayı devraldı!",
+     "snippet": "atv'nin, yapımını TİMSBİ Productions'ın üstlendiği, yönetmen koltuğunda 'Ketche' Hakan Kırvavaç'ın oturduğu dizisi 'Güneşin Doğduğu Yer', 24 Aralık Perşembe akşamı 14. bölümüyle ekrana gelecek. Dizide... Devamı için tıklayınız",
+     "published": "2026-12-18T16:19:15.000Z"
+    }
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/295b59/1200/675/0/0/1032/581?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/burak-ozcivit-kamerayi-devraldi-1797610736876.jpeg",
+    "https://iasbh.tmgrup.com.tr/aa4694/752/395/0/37/1032/578?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/burak-ozcivit-kamerayi-devraldi-1797610736876.jpeg",
+    "https://iasbh.tmgrup.com.tr/91271b/0/0/20/0/835/487?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/adana-ayazindan-ilk-kareler-yayinlandi-1797609374847.jpeg",
+    "https://iasbh.tmgrup.com.tr/513544/0/0/0/0/582/348?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/babamdan-siddet-gordum-1797610626226.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png"
+   ],
+   "mediaDone": true
+  },
+  {
+   "id": "f29c2d67247d",
+   "url": "https://www.sabah.com.tr/magazin/yilin-son-dueti-7724820",
+   "source": "sabah-magazin",
+   "sourceName": "Sabah",
+   "lang": "tr",
+   "title": "Yılın son düeti",
+   "snippet": "FANTEZİ müziğinin başarılı ismi Hatice ile şarkıcı Okan Sayar, 'Doyamıyorum' isimli şarkıyı birlikte okudu. Şarkının kapak çekiminde romantik pozlar veren ikili, samimi kareleriyle dikkat çekti. Hatice,... Devamı için tıklayınız",
+   "image": "https://iasbh.tmgrup.com.tr/c2dfc3/1200/675/0/55/924/573?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/yilin-son-dueti-1797610591633.jpeg",
+   "video": null,
+   "published": "2026-12-18T16:16:39.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sabah-magazin",
+     "name": "Sabah",
+     "url": "https://www.sabah.com.tr/magazin/yilin-son-dueti-7724820",
+     "title": "Yılın son düeti",
+     "snippet": "FANTEZİ müziğinin başarılı ismi Hatice ile şarkıcı Okan Sayar, 'Doyamıyorum' isimli şarkıyı birlikte okudu. Şarkının kapak çekiminde romantik pozlar veren ikili, samimi kareleriyle dikkat çekti. Hatice,... Devamı için tıklayınız",
+     "published": "2026-12-18T16:16:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "de5495822605",
+   "url": "https://www.sabah.com.tr/yazarlar/gunaydin/omer-karahan/2026/12/19/nezaket-sohretten-daha-kiymetli",
+   "source": "sabah-magazin",
+   "sourceName": "Sabah",
+   "lang": "tr",
+   "title": "Nezaket şöhretten daha kıymetli",
+   "snippet": "Magazin dünyasında nezaketsizliğin adı dobra olmak, patavatsızlığın adı samimiyet olmuş! Hande Ünsal'ın, geçtiğimiz günlerde Fahriye Evcen hakkında yaptığı açıklamalar da bunun son örneği. Kendisine yöneltilen... Devamı için tıklayınız",
+   "image": "https://iasbh.tmgrup.com.tr/f7ec4d/0/0/0/0/656/963?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/nezaket-sohretten-daha-kiymetli-1797610427598.jpeg",
+   "video": null,
+   "published": "2026-12-18T16:15:46.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sabah-magazin",
+     "name": "Sabah",
+     "url": "https://www.sabah.com.tr/yazarlar/gunaydin/omer-karahan/2026/12/19/nezaket-sohretten-daha-kiymetli",
+     "title": "Nezaket şöhretten daha kıymetli",
+     "snippet": "Magazin dünyasında nezaketsizliğin adı dobra olmak, patavatsızlığın adı samimiyet olmuş! Hande Ünsal'ın, geçtiğimiz günlerde Fahriye Evcen hakkında yaptığı açıklamalar da bunun son örneği. Kendisine yöneltilen... Devamı için tıklayınız",
+     "published": "2026-12-18T16:15:46.000Z"
+    }
+   ]
+  },
+  {
    "id": "a913ef04fabf",
    "url": "https://www.milliyet.com.tr/magazin/survivor-2027-icin-geri-sayim-basladi-olayli-yarismaci-almeda-baylandan-merak-uyandiran-paylasim-7724575",
    "source": "milliyet-magazin",
@@ -184,7 +715,7 @@
    "video": null,
    "published": "2026-12-18T16:14:51.000Z",
    "scope": "linked",
-   "kind": "rumor",
+   "kind": "official",
    "entities": {
     "series": [
      "masterchef-turkiye"
@@ -201,7 +732,8 @@
      "url": "https://www.milliyet.com.tr/magazin/survivor-2027-icin-geri-sayim-basladi-olayli-yarismaci-almeda-baylandan-merak-uyandiran-paylasim-7724575",
      "title": "Survivor 2027 için geri sayım başladı! Olaylı yarışmacı Almeda Baylan'dan merak uyandıran paylaşım",
      "snippet": "HABER MERKEZİ - Ekranların sevilen programlarından Survivor 2027'nin MasterChef Türkiye biter bitmez 1 Ocak 2027 Cuma günü başlayacağı kesinleşti. Sunucu ve yapımcı Acun Ilıcalı, izleyenlerin merakla beklediği Survivor 2027'de büyük ödülünün 10 Milyon TL olduğunu açıklamıştı. Pelin Akil ve Baran Böl",
-     "published": "2026-12-18T16:14:51.000Z"
+     "published": "2026-12-18T16:14:51.000Z",
+     "titleFa": "شمارش معکوس برای سوروایور ۲۰۲۷ آغاز شد! اشتراک‌گذاری کنجکاوی‌برانگیز آلمدا بایلان، شرکت‌کننده جنجالی"
     }
    ],
    "images": [
@@ -212,7 +744,45 @@
     "https://static.milliyet.com.tr/images/common/_youtube.svg",
     "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "اعلام تاریخ پخش و جایزه ۱۰ میلیون لیری فصل جدید مسابقه سوروایور ۲۰۲۷",
+   "summaryFa": "فصل جدید مسابقه سوروایور ۲۰۲۷ بلافاصله پس از پایان مسترشف ترکیه از ۱ ژانویه ۲۰۲۷ آغاز می‌شود. آجون ایلیجالی جایزه بزرگ این فصل را ۱۰ میلیون لیر اعلام کرده است.",
+   "bodyFa": [
+    "بر اساس گزارش‌های منتشرشده، زمان پخش فصل جدید مسابقه تلویزیونی سوروایور ۲۰۲۷ قطعی شده است. این برنامه قرار است بلافاصله پس از به پایان رسیدن مسابقه مسترشف ترکیه، در روز جمعه ۱ ژانویه ۲۰۲۷ کار خود را آغاز کند.",
+    "آجون ایلیجالی، مجری و تهیه‌کننده این برنامه، پیش‌تر اعلام کرده بود که جایزه بزرگ تعیین‌شده برای برنده سوروایور ۲۰۲۷ مبلغ ۱۰ میلیون لیر خواهد بود.",
+    "در کنار این جزئیات، انتشار پستی کنجکاوی‌برانگیز از سوی آلمدا بایلان، شرکت‌کننده جنجالی این مسابقه، توجه مخاطبان را جلب کرده است. همچنین نام افرادی نظیر پلین آکیل و باران بول نیز در ارتباط با این فصل از برنامه مطرح شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "f6cde7c6833b",
+   "url": "https://www.sabah.com.tr/magazin/adana-ayazindan-ilk-kareler-yayinlandi-7724810",
+   "source": "sabah-magazin",
+   "sourceName": "Sabah",
+   "lang": "tr",
+   "title": "'Adana Ayazı'ndan ilk kareler yayınlandı",
+   "snippet": "ATV'nin NTC Medya imzalı yeni dizisi 'Adana Ayazı'nın setinden ilk kareler paylaşıldı. Başrollerinde Uğur Güneş ve Ebru Şahin'i buluşturan dizi, Fırat ve Elif'in İstanbul'da başlayan ve Adana'ya uzanan... Devamı için tıklayınız",
+   "image": "https://iasbh.tmgrup.com.tr/e7725c/1200/675/0/0/865/487?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/adana-ayazindan-ilk-kareler-yayinlandi-1797609374847.jpeg",
+   "video": null,
+   "published": "2026-12-18T15:58:03.000Z",
+   "scope": "dizi",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sabah-magazin",
+     "name": "Sabah",
+     "url": "https://www.sabah.com.tr/magazin/adana-ayazindan-ilk-kareler-yayinlandi-7724810",
+     "title": "'Adana Ayazı'ndan ilk kareler yayınlandı",
+     "snippet": "ATV'nin NTC Medya imzalı yeni dizisi 'Adana Ayazı'nın setinden ilk kareler paylaşıldı. Başrollerinde Uğur Güneş ve Ebru Şahin'i buluşturan dizi, Fırat ve Elif'in İstanbul'da başlayan ve Adana'ya uzanan... Devamı için tıklayınız",
+     "published": "2026-12-18T15:58:03.000Z"
+    }
+   ]
   },
   {
    "id": "ce2001a2bace",
@@ -522,7 +1092,7 @@
    "video": null,
    "published": "2026-12-18T12:41:23.000Z",
    "scope": "linked",
-   "kind": "rumor",
+   "kind": "media",
    "entities": {
     "series": [],
     "people": [
@@ -537,7 +1107,8 @@
      "url": "https://www.sozcu.com.tr/cemre-baysel-soruyu-duyunca-otomobiline-binip-uzaklasti-p390783",
      "title": "Cemre Baysel soruyu duyunca otomobiline binip uzaklaştı",
      "snippet": "Emirhan Topçu ile yollarını ayıran Cemre Baysel, ayrılığın ardından ortaya atılan aldatılma iddiaları hakkında sessizliğ...",
-     "published": "2026-12-18T12:41:23.000Z"
+     "published": "2026-12-18T12:41:23.000Z",
+     "titleFa": "جمره بایسل پس از شنیدن سوال سوار خودرویش شد و محل را ترک کرد"
     }
    ],
    "images": [
@@ -548,7 +1119,15 @@
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/zuhal-topal-bugun-neden-yok-yemekteyizin-yeni-sunucusu-tugba-ulker-kimdir-kac-yasindapng-YVk7SmkWlUKbT6vyxWWNYQ.png?w=288&h=162&mode=crop&scale=both",
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/volvo-fabrikajpeg-krjp8L0760igEBK9AH3TbA.jpeg?w=288&h=162&mode=crop&scale=both"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "جمره بایسل پس از شنیدن سوال خبرنگاران سوار خودرویش شد و محل را ترک کرد",
+   "summaryFa": "جمره بایسل پس از پایان رابطه خود با امیرخان توپچو، به ادعاهای مطرح‌شده درباره خیانت پاسخ داد. این بازیگر در منطقه اتیلر با خبرنگاران روبه‌رو شد.",
+   "bodyFa": [
+    "بازیگر ترکیه‌ای، جمره بایسل، به رابطه کوتاه‌مدت خود با امیرخان توپچو، بازیکن ملی‌پوش تیم فوتبال بشیکتاش پایان داده است. این دو اخیراً با آنفالو کردن یکدیگر در شبکه‌های اجتماعی، جدایی خود را علنی کردند.",
+    "پس از انتشار خبر جدایی، ادعاهایی مبنی بر خیانت مطرح شد. جمره بایسل در منطقه اتیلر استانبول در مواجهه با سوالات خبرنگاران درباره این ادعاها به سکوت خود پایان داد و به شایعات پاسخ داد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "2528d46d6689",
@@ -1110,7 +1689,8 @@
      "url": "https://www.sozcu.com.tr/ekran-macerasi-yalnizca-6-ay-surebildi-final-yapan-dizi-2-reytingi-bile-goremedi-p390696",
      "title": "Ekran macerası yalnızca 6 ay sürebildi: Final yapan dizi 2 reytingi bile göremedi",
      "snippet": "Show TV ekranlarında final bölümüyle izleyiciye veda eden Muhtemel Aşk, reytinglerde beklenen ilgiyi göremedi. Altı ay s...",
-     "published": "2026-12-18T07:59:21.000Z"
+     "published": "2026-12-18T07:59:21.000Z",
+     "titleFa": "ماجرای تلویزیونی تنها ۶ ماه طول کشید: سریالی که پایان یافت حتی ریتینگ ۲ را هم ندید"
     }
    ],
    "images": [
@@ -1121,7 +1701,15 @@
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sdopng-iy2FQB90eky2hUafoie5Zg.png?w=288&h=162&mode=crop&scale=both",
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b24f27cf4678357b8bf4bc1-1png-ZH8TyoIFGkyV2POEO2ySIg.png?w=320&h=248&mode=crop&scale=both"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "پایان پخش سریال «احتمالاً عشقه» پس از شش ماه با افت آمار بینندگان",
+   "summaryFa": "سریال «احتمالاً عشقه» پس از شش ماه پخش از شبکه Show TV به کار خود پایان داد. قسمت پایانی این سریال نتوانست به ریتینگ ۲ دست یابد و از جدول ۲۰ برنامه برتر باز ماند.",
+   "bodyFa": [
+    "مجموعه تلویزیونی «احتمالاً عشقه» (Muhtemel Aşk) که از شبکه Show TV به روی آنتن می‌رفت، با پخش قسمت پایانی خود به حضور شش‌ماهه در عرصه پخش تلویزیونی پایان داد. این سریال در طول مدت نمایش خود نتوانست توجه و میزان بیننده مورد انتظار را به دست آورد.",
+    "قسمت نهایی این سریال که در عصر پنجشنبه ۱۷ دسامبر ۲۰۲۶ پخش شد، در رده‌بندی کل (Total) پایین‌تر از حد نصاب ۲ ریتینگ قرار گرفت. همین امر باعث شد تا این قسمت حتی موفق به ورود به فهرست ۲۰ برنامه پربیننده روز نشود."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "46465120d287",
@@ -1297,7 +1885,7 @@
    "video": null,
    "published": "2026-12-18T06:12:31.000Z",
    "scope": "linked",
-   "kind": "rumor",
+   "kind": "media",
    "entities": {
     "series": [],
     "people": [
@@ -1312,10 +1900,19 @@
      "url": "https://www.haberturk.com/magazin/cemre-baysel-den-aldatilma-iddialarina-yanit-3935903",
      "title": "Aldatılma iddialarına yanıt",
      "snippet": "Kısa bir süre önce aşk yaşamaya başladığı Beşiktaş'ın milli futbolcusu Emirhan Topçu'dan ayrılan oyuncu Cemre Baysel, aldatılma iddialarına yanıt verdi",
-     "published": "2026-12-18T06:12:31.000Z"
+     "published": "2026-12-18T06:12:31.000Z",
+     "titleFa": "پاسخ به ادعاهای خیانت"
     }
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "پاسخ جمره بایسل به ادعاهای مطرح‌شده درباره خیانت",
+   "summaryFa": "جمره بایسل ادعای خیانت در رابطه خود با امیرخان توپچو را تکذیب کرد. او بدون توضیح درباره علت اصلی جدایی، محل را ترک کرد.",
+   "bodyFa": [
+    "جمره بایسل، بازیگر ترکیه‌ای، به شایعات منتشرشده پیرامون علت پایان رابطه احساسی‌اش با امیرخان توپچو، بازیکن ملی‌پوش تیم بشیکتاش پاسخ داد. این دو که چندی پیش رابطه خود را آغاز کرده بودند، اخیراً یکدیگر را در شبکه‌های اجتماعی آنفالو کردند و همین موضوع باعث شکل‌گیری گمانه‌زنی‌هایی درباره پایان رابطه آن‌ها شد.",
+    "پس از قطع ارتباط آن‌ها در فضای مجازی، ادعاهایی مبنی بر وقوع خیانت مطرح گردید. جمره بایسل هنگام خروج از مکانی در منطقه اتیلر، در پاسخ به پرسش خبرنگاران درباره ادعای خیانت گفت که چنین چیزی صحت ندارد. او بدون ارائه توضیحات بیشتر درباره علت اصلی این جدایی، سوار خودروی خود شد و آنجا را ترک کرد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "bb2ecfbb6ab1",
@@ -1359,7 +1956,16 @@
    ],
    "mergedIds": [
     "fe9ef9f5e2e6"
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b24ccda5b4c3821c6cea734.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b24ccda5b4c3821c6cea734.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true
   },
   {
    "id": "1a7ea2afc91a",
@@ -1390,9 +1996,27 @@
      "url": "https://www.sozcu.com.tr/masterchef-te-3-eleme-adayi-belli-oldu-17-aralik-dokunulmazligi-hangi-takim-kazandi-p390609",
      "title": "MasterChef'te 3. eleme adayı belli oldu: 17 Aralık dokunulmazlığı hangi takım kazandı?",
      "snippet": "MasterChef Türkiye'de haftanın üçüncü dokunulmazlık mücadelesinde takımlar bir kez daha karşı karşıya geldi. Kırmızı tak...",
-     "published": "2026-12-18T05:25:48.000Z"
+     "published": "2026-12-18T05:25:48.000Z",
+     "titleFa": "سومین نامزد حذف در مسترشف مشخص شد: کدام تیم برنده مصونیت ۱۷ دسامبر شد؟"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/masterchefte-3-eleme-adayi-belli-oldu-17-aralik-dokunulmazligi-hangi-takim-kazandipng-gmmWuGgL_EGqSSVZGZzeNg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/masterchefte-3-eleme-adayi-belli-oldu-17-aralik-dokunulmazligi-hangi-takim-kazandipng-gmmWuGgL_EGqSSVZGZzeNg.png?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/trafikpng--MgQpAmlHUK2ycIcL9OAiw.png?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/geminigeneratedimagefd895b5122f76a52jpeg-XZ9spre-LEGGKwBDHwgX2Q.jpeg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sarpjpg-1j-BvUDoiUmBWj6an_MY_g.jpg?w=320&h=248&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "مشخص شدن سومین نامزد حذف هفته در مسابقه مسترشف ترکیه",
+   "summaryFa": "تیم قرمز برنده سومین رقابت مصونیت هفته در مسترشف ترکیه شد. تولگا نیز موفق به کسب مصونیت فردی گردید و سومین نامزد حذف بدون برگزاری رای‌گیری تعیین شد.",
+   "bodyFa": [
+    "در جدیدترین قسمت مسابقه مسترشف ترکیه، تیم‌های قرمز و آبی در سومین رقابت مصونیت هفته در برابر یکدیگر قرار گرفتند. در پایان این چالش، تیم قرمز با پیروزی در مسابقه، مصونیت این قسمت را از آن خود کرد.",
+    "پس از شکست تیم آبی، اعضای این تیم در رقابت مصونیت فردی شرکت کردند که در نهایت تولگا برنده این عنوان شد. همچنین در پایان شب، سومین نامزد حذف این هفته بدون انجام رای‌گیری میان اعضا مشخص گردید."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "8a1a15886cd6",
@@ -1832,46 +2456,6 @@
    "aiTries": 1
   },
   {
-   "id": "0350baadd219",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/ilker-aksum-ve-kizi-liladan-eglenceli-paylasim-dans-ettigi-anlar-kalpleri-isitti-7723934",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "İlker Aksum ve kızı Lila'dan eğlenceli paylaşım! Dans ettiği anlar kalpleri ısıttı",
-   "snippet": "Son dönemde minik kızı Lila ile çektiği videolarla sosyal medyada beğeni toplayan İlker Aksum, sevimli kızıyla birlikte dans ettiği eğlenceli anları Instagram hesabından paylaştı.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b240ad9593a0c3b3e4953da.jpg",
-   "video": null,
-   "published": "2026-12-17T16:26:12.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [
-     "ilker-aksum"
-    ],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/ilker-aksum-ve-kizi-liladan-eglenceli-paylasim-dans-ettigi-anlar-kalpleri-isitti-7723934",
-     "title": "İlker Aksum ve kızı Lila'dan eğlenceli paylaşım! Dans ettiği anlar kalpleri ısıttı",
-     "snippet": "Son dönemde minik kızı Lila ile çektiği videolarla sosyal medyada beğeni toplayan İlker Aksum, sevimli kızıyla birlikte dans ettiği eğlenceli anları Instagram hesabından paylaştı.",
-     "published": "2026-12-17T16:26:12.000Z"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b240ad9593a0c3b3e4953da.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b240ad9593a0c3b3e4953da.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true
-  },
-  {
    "id": "47f6f1e6573c",
    "url": "https://www.sabah.com.tr/magazin/iste-yeni-ajda-7724151",
    "source": "sabah-magazin",
@@ -1968,7 +2552,16 @@
      "snippet": "Oyuncu Gonca Cilasun'un annelik üzerine sözleri büyük tartışma yarattı. \"Annelik duygusu diye bir şeyin olduğuna inanmıyorum\" sözleri sosyal medyada gündem olurken, Cilasun eleştirilerin de hedefi oldu.... Devamı için tıklayınız",
      "published": "2026-12-17T15:57:00.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/9725dd/0/0/0/0/339/451?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/aileye-deger-vermek-annelige-saygiyla-baslar-1797522957320.jpeg",
+    "https://iasbh.tmgrup.com.tr/e66bdd/1200/675/0/0/339/451?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/aileye-deger-vermek-annelige-saygiyla-baslar-1797522957320.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/2026/04/04/1775286965973.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v3/i/halkbank-ureten-turkiye.png?v=26960",
+    "https://isbh.tmgrup.com.tr/sbh/site/v3/i/ztk-1-v2.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v3/i/ztk-2-v2.png"
+   ],
+   "mediaDone": true
   },
   {
    "id": "c4fb38ff9490",
@@ -2635,7 +3228,15 @@
    "mergedIds": [
     "ddfa7f742960"
    ],
-   "regen": true
+   "regen": true,
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b24c8635b4c3821c6cea70f.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-google-play.png?v=azure-3878"
+   ]
   },
   {
    "id": "ef974e1df948",
@@ -12673,383 +13274,6 @@
    }
   },
   {
-   "id": "e7ac64cba041",
-   "url": "https://www.sozcu.com.tr/kim-milyoner-olmak-ister-de-2-milyon-tl-lik-garez-sorusunu-bilemedi-p389122",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Kim Milyoner Olmak İster'de 2 milyon TL'lik 'Garez' sorusunu bilemedi",
-   "snippet": "Kim Milyoner Olmak İster’de 1 milyon TL’lik ödülü garantileyen 22 yaşındaki Sena Ökcem, 2 milyon TL değerindeki soruda r...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kimmilyonerolmakister2milyonjpg-aqwBgow6sUe7NTDrTyHddg.jpg",
-   "video": null,
-   "published": "2026-12-13T05:15:09.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/kim-milyoner-olmak-ister-de-2-milyon-tl-lik-garez-sorusunu-bilemedi-p389122",
-     "title": "Kim Milyoner Olmak İster'de 2 milyon TL'lik 'Garez' sorusunu bilemedi",
-     "snippet": "Kim Milyoner Olmak İster’de 1 milyon TL’lik ödülü garantileyen 22 yaşındaki Sena Ökcem, 2 milyon TL değerindeki soruda r...",
-     "published": "2026-12-13T05:15:09.000Z",
-     "titleFa": "در «چه کسی می‌خواهد میلیونر شود؟» نتوانست به سوال ۲ میلیون لیری پاسخ دهد"
-    }
-   ],
-   "images": [
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kimmilyonerolmakister2milyonjpg-aqwBgow6sUe7NTDrTyHddg.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kimmilyonerolmakister2milyonjpg-aqwBgow6sUe7NTDrTyHddg.jpg?w=1270&h=675&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/thumbsbce46d5246c4a692da7777cjpg-BxSjVlcovk69kBrD_5rWvA.jpg?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yeni-proje-20261213t080553755png-lUCCHPeqAEquLfLklkPpsg.png?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b1e3f88f4678357b8be671dpng-ADoDaSshFkWzmFGzYImrkQ.png?w=320&h=248&mode=crop&scale=both"
-   ],
-   "mediaDone": true,
-   "titleFa": "انصراف شرکت‌کننده مسابقه «چه کسی می‌خواهد میلیونر شود؟» از سوال ۲ میلیون لیری",
-   "summaryFa": "سنا اوکچم پس از تضمین جایزه ۱ میلیون لیری در مسابقه «چه کسی می‌خواهد میلیونر شود؟»، از پاسخ به سوال ۲ میلیون لیری انصراف داد. پاسخی که او در نظر داشت نیز پس از خروج از رقابت اشتباه از آب درآمد.",
-   "bodyFa": [
-    "در جریان مسابقه تلویزیونی «چه کسی می‌خواهد میلیونر شود؟» (Kim Milyoner Olmak İster) که از شبکه ATV و با اجرای جم اوعرتیر پخش می‌شود، سنا اوکچم، شرکت‌کننده ۲۲ ساله، پس از تضمین جایزه ۱ میلیون لیر ترکیه به مرحله سوال ۲ میلیون لیری رسید.",
-    "این سوال به املای صحیح یک واژه طبق فرهنگستان زبان ترکی مربوط می‌شد. اوکچم ترجیح داد ریسک نکند و با انصراف، جایزه تضمین‌شده خود را حفظ کند؛ هرچند پاسخی که در ذهن داشت در نهایت اشتباه بود."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "0bafbfbc0dfb",
-   "url": "https://www.hurriyet.com.tr/kelebek/stil/10-yila-ozel-koleksiyon-43412360",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "10. yıla özel koleksiyon",
-   "snippet": "Sudi Etuz’un Cosmos adlı yeni koleksiyonu, Beyoğlu’ndaki tarihi Ses 1885-Ortaoyuncular Tiyatrosu’nda tanıtıldı.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1e28b22e3f29d06ac17d68.jpg",
-   "video": null,
-   "published": "2026-12-13T05:10:30.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/stil/10-yila-ozel-koleksiyon-43412360",
-     "title": "10. yıla özel koleksiyon",
-     "snippet": "Sudi Etuz’un Cosmos adlı yeni koleksiyonu, Beyoğlu’ndaki tarihi Ses 1885-Ortaoyuncular Tiyatrosu’nda tanıtıldı.",
-     "published": "2026-12-13T05:10:30.000Z",
-     "titleFa": "کلکسیون ویژه دهمین سالگرد"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1e28b22e3f29d06ac17d68.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1e28b22e3f29d06ac17d68.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
-   ],
-   "mediaDone": true,
-   "titleFa": "رونمایی از کلکسیون جدید سودی اتوز به مناسبت دهمین سالگرد",
-   "summaryFa": "کلکسیون جدید سودی اتوز با نام کاسموس در منطقه بی‌اوغلو رونمایی شد.",
-   "bodyFa": [
-    "کلکسیون جدید سودی اتوز با عنوان «کاسموس» (Cosmos) به مناسبت دهمین سالگرد فعالیت معرفی شده است.",
-    "مراسم رونمایی و معرفی این مجموعه در تئاتر تاریخی «سس ۱۸۸۵-اورتااویونجولار» واقع در منطقه بی‌اوغلو برگزار شد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "d55c20db7ed1",
-   "url": "https://www.hurriyet.com.tr/kelebek/hayat/agir-bedeller-odedim-prensiplerimden-vazgecmedim-43412353",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Ağır bedeller ödedim, prensiplerimden vazgeçmedim",
-   "snippet": "Türk halk müziğinin usta ismi Selahattin Alpay, evinin kapılarını Kelebek’e açtı. Geçmişten günümüze uzanan sohbetimizde ünlü sanatçı kariyerinin başında yaşadığı zorluklardan günümüz müzik sektörüne, aile hayatından yeni çalışmalarına kadar pek çok konuda samimi açıklamalar yaptı.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1e26b52e3f29d06ac17d57.jpg",
-   "video": null,
-   "published": "2026-12-13T05:01:00.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/hayat/agir-bedeller-odedim-prensiplerimden-vazgecmedim-43412353",
-     "title": "Ağır bedeller ödedim, prensiplerimden vazgeçmedim",
-     "snippet": "Türk halk müziğinin usta ismi Selahattin Alpay, evinin kapılarını Kelebek’e açtı. Geçmişten günümüze uzanan sohbetimizde ünlü sanatçı kariyerinin başında yaşadığı zorluklardan günümüz müzik sektörüne, aile hayatından yeni çalışmalarına kadar pek çok konuda samimi açıklamalar yaptı.",
-     "published": "2026-12-13T05:01:00.000Z",
-     "titleFa": "تاوان‌های سنگینی پرداخت کردم، از اصولم دست برنداشتم"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1e26b52e3f29d06ac17d57.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1e26b52e3f29d06ac17d57.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
-   ],
-   "mediaDone": true,
-   "titleFa": "مصاحبه صلاح‌الدین آلپای درباره مسیر حرفه‌ای و اصول زندگی‌اش",
-   "summaryFa": "صلاح‌الدین آلپای، استاد موسیقی مردمی ترکیه، در گفتگویی با نشریه کلک به بررسی چالش‌های کاری و پایبندی به اصول خود پرداخت. او در این مصاحبه درباره وضعیت صنعت موسیقی و کارهای جدیدش نیز سخن گفته است.",
-   "bodyFa": [
-    "صلاح‌الدین آلپای، از چهره‌های برجسته موسیقی فولکلور ترکیه، در مصاحبه‌ای درهای خانه خود را به روی بخش کلک گشود. او در این گفتگوی صمیمانه به مرور دوران فعالیت هنری خود از گذشته تا به امروز پرداخت و درباره مسیر حرفه‌ای‌اش صحبت کرد.",
-    "این هنرمند تاکید کرد که در طول زندگی هنری خود تاوان‌های سنگینی پرداخت کرده، اما هرگز از اصولش دست نکشیده است. او همچنین به سختی‌های آغاز فعالیت خود، وضعیت کنونی صنعت موسیقی، زندگی خانوادگی و برنامه‌ها و کارهای جدیدش اشاره نمود."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "c4c34f18ab11",
-   "url": "https://www.hurriyet.com.tr/kelebek/stil/fenerbahceden-moda-filmi-43412343",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Fenerbahçe’den moda filmi",
-   "snippet": "Fenerium, Fenerbahçe’nin 120 yıllık mazisini geçmişten günümüze uzanan bir moda filmiyle selamlıyor.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1e21c92e3f29d06ac17d43.jpg",
-   "video": null,
-   "published": "2026-12-13T04:40:45.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/stil/fenerbahceden-moda-filmi-43412343",
-     "title": "Fenerbahçe’den moda filmi",
-     "snippet": "Fenerium, Fenerbahçe’nin 120 yıllık mazisini geçmişten günümüze uzanan bir moda filmiyle selamlıyor.",
-     "published": "2026-12-13T04:40:45.000Z",
-     "titleFa": "فیلم مد از فنرباغچه"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1e21c92e3f29d06ac17d43.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1e21c92e3f29d06ac17d43.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
-   ],
-   "mediaDone": true,
-   "titleFa": "فیلم مد از فنرباغچه",
-   "summaryFa": "فروشگاه فنریوم گذشته ۱۲۰ ساله باشگاه فنرباغچه را با یک فیلم مد گرامی می‌دارد.",
-   "bodyFa": [
-    "بر اساس این گزارش، فنریوم تاریخ و گذشته ۱۲۰ ساله باشگاه فنرباغچه را از طریق یک فیلم مد که از گذشته تا امروز امتداد دارد، به تصویر کشیده و گرامی داشته است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "6400f5b8ea79",
-   "url": "https://www.hurriyet.com.tr/kelebek/stil/tiyatroda-dayanisma-gecesi-43412339",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Tiyatroda dayanışma gecesi",
-   "snippet": "Tiyatro Kooperatifi’nin düzenlediği “Aşk Olsun Shakespeare” adlı dayanışma gecesi, 8 Aralık’ta Muammer Karaca Tiyatrosu’nda gerçekleşti.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1e20872e3f29d06ac17d33.jpg",
-   "video": null,
-   "published": "2026-12-13T04:35:21.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/stil/tiyatroda-dayanisma-gecesi-43412339",
-     "title": "Tiyatroda dayanışma gecesi",
-     "snippet": "Tiyatro Kooperatifi’nin düzenlediği “Aşk Olsun Shakespeare” adlı dayanışma gecesi, 8 Aralık’ta Muammer Karaca Tiyatrosu’nda gerçekleşti.",
-     "published": "2026-12-13T04:35:21.000Z",
-     "titleFa": "شب همبستگی در تئاتر"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1e20872e3f29d06ac17d33.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1e20872e3f29d06ac17d33.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
-   ],
-   "mediaDone": true,
-   "titleFa": "شب همبستگی در تئاتر",
-   "summaryFa": "شب همبستگی با عنوان «Aşk Olsun Shakespeare» به همت تعاونی تئاتر در تئاتر معمر کاراجا برگزار شد.",
-   "bodyFa": [
-    "رویداد و شب همبستگی تحت عنوان «Aşk Olsun Shakespeare» که توسط تعاونی تئاتر (Tiyatro Kooperatifi) تدارک دیده شده بود، در تاریخ ۸ دسامبر در تئاتر معمر کاراجا (Muammer Karaca Tiyatrosu) برگزار شد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "9512a284a5ea",
-   "url": "https://www.milliyet.com.tr/magazin/setteki-ego-bana-islemiyor-7720583",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "‘Setteki ego bana işlemiyor’",
-   "snippet": "MESUT YILMAZ - İstanbul Akmerkez’de görüntülenen oyuncu, setlerde yaşanan ego savaşlarıyla ilgili ise, “Ben böyle bir hâl gördüğümde kendimi hemen geri çekiyorum. Umursamayınca o kişinin motivasyonu kayboluyor. Bana çok işlemiyor ego yani” ifadelerini kullandı.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1dc499a268b6089390c5eb.jpg",
-   "video": null,
-   "published": "2026-12-13T04:01:49.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/setteki-ego-bana-islemiyor-7720583",
-     "title": "‘Setteki ego bana işlemiyor’",
-     "snippet": "MESUT YILMAZ - İstanbul Akmerkez’de görüntülenen oyuncu, setlerde yaşanan ego savaşlarıyla ilgili ise, “Ben böyle bir hâl gördüğümde kendimi hemen geri çekiyorum. Umursamayınca o kişinin motivasyonu kayboluyor. Bana çok işlemiyor ego yani” ifadelerini kullandı.",
-     "published": "2026-12-13T04:01:49.000Z",
-     "titleFa": "«خودخواهی در صحنه فیلمبرداری روی من تاثیری ندارد»"
-    },
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/basak-parlak-setteki-ego-bana-islemiyor-3934570",
-     "title": "\"Setteki ego bana işlemiyor\"",
-     "snippet": "Oyuncu Başak Parlak, zaman zaman setlerde yaşanabilen ego savaşlarıyla ilgili sorulara \"Ben böyle bir hal gördüğümde kendimi hemen geri çeken bir insanım. Bana çok işlemiyor\" yanıtını verdi",
-     "published": "2026-12-13T06:55:58.000Z",
-     "titleFa": "«خودخواهی در صحنه روی من تاثیری ندارد»"
-    }
-   ],
-   "mergedIds": [
-    "0ae7e3a0d38a"
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1dc499a268b6089390c5eb.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1dc499a268b6089390c5eb.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "اظهارات باشاک پارلاک درباره رفتارهای مغرورانه در صحنه فیلمبرداری",
-   "summaryFa": "باشاک پارلاک، بازیگر ترکیه‌ای، تاکید کرد که رفتارهای مغرورانه در صحنه فیلمبرداری تاثیری بر او ندارد. او همچنین از برنامه‌اش برای بازگشت به صحنه تئاتر سخن گفت.",
-   "bodyFa": [
-    "باشاک پارلاک، بازیگر شناخته‌شده ترکیه‌ای، در جریان رویت شدنش توسط خبرنگاران در یک مرکز خرید، به پرسش‌هایی درباره چالش‌ها و رفتارهای مغرورانه برخی افراد در صحنه‌های فیلمبرداری پاسخ داد. این بازیگر دیدگاه شخص خود را درباره نحوه برخورد با رفتارها و رقابت‌های خودخواهانه در محیط کار مطرح کرد.",
-    "او با بیان اینکه چنین مسائلی تاثیری بر روحیه و عملکرد او ندارد، توضیح داد که هنگام مواجهه با رفتارهای مغرورانه در صحنه، ترجیح می‌دهد بلافاصله خود را از شرایط موجود کنار بکشد. به گفته او، بی‌توجهی به این‌گونه رفتارها باعث می‌شود انگیزه فرد مقابل برای ادامه دادن آن از بین برود.",
-    "همچنین بر اساس گزارش یکی از رسانه‌ها، پارلاک در حال آماده‌سازی برای بازگشت به صحنه تئاتر با حضور در موزیکال «کانلی نیگار» است. او با قدردانی از نظم و انضباط بالای گروه، از راهنمایی‌ها و تلاش‌های همکاران خود از جمله التان ارککلی و هولیا افشار در این پروژه تمجید کرد."
-   ],
-   "comparison": {
-    "agree": [
-     "باشاک پارلاک در یک مرکز خرید رویت شده و به سوالات خبرنگاران درباره رفتارهای مغرورانه در صحنه فیلمبرداری پاسخ داده است.",
-     "او تاکید کرد هنگام مشاهده رفتار مغرورانه بلافاصله عقب‌نشینی می‌کند و بی‌توجهی او باعث از بین رفتن انگیزه طرف مقابل می‌شود."
-    ],
-    "differ": [
-     {
-      "topic": "مکان دقیق مشاهده بازیگر",
-      "views": [
-       {
-        "source": "milliyet-magazin",
-        "text": "بازیگر در مرکز خرید آک‌مرکز در استانبول دیده شده است."
-       },
-       {
-        "source": "haberturk-magazin",
-        "text": "بازیگر در یک مرکز خرید در منطقه اتیلر دیده شده است."
-       }
-      ]
-     },
-     {
-      "topic": "خبرنگار تهیهکننده گزارش",
-      "views": [
-       {
-        "source": "milliyet-magazin",
-        "text": "گزارش توسط مسعود ایلماز تهیه شده است."
-       },
-       {
-        "source": "haberturk-magazin",
-        "text": "گزارش توسط ارن گورل تهیه شده است."
-       }
-      ]
-     }
-    ],
-    "unconfirmed": [
-     "بازگشت باشاک پارلاک به تئاتر با موزیکال «کانلی نیگار» و تمجید او از انضباط کاری التان ارککلی و هولیا افشار تنها در گزارش s1 آمده است."
-    ]
-   },
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "5a9e2d18ca32",
-   "url": "https://www.milliyet.com.tr/magazin/hayatimin-kaynakcasini-yazdim-7720581",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "‘Hayatımın kaynakçasını yazdım’",
-   "snippet": "‘Hayat Bi’ Karış - Günler Geçer Dünler Geçmez’ adlı kitabında müzik yolculuğunu, çıkmaz sokaklardan ana caddeye nasıl çıktığını ve merak edilen her konunun üzerindeki perdeleri kaldırdığını söyleyen sanatçı, “Bir gün birileri beni anlatmak isterse, birinci ağızdan kaynakça olsun diye yazılmış bir kitap” dedi.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1dc44aa268b6089390c5e2.jpg",
-   "video": null,
-   "published": "2026-12-13T04:01:48.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/hayatimin-kaynakcasini-yazdim-7720581",
-     "title": "‘Hayatımın kaynakçasını yazdım’",
-     "snippet": "‘Hayat Bi’ Karış - Günler Geçer Dünler Geçmez’ adlı kitabında müzik yolculuğunu, çıkmaz sokaklardan ana caddeye nasıl çıktığını ve merak edilen her konunun üzerindeki perdeleri kaldırdığını söyleyen sanatçı, “Bir gün birileri beni anlatmak isterse, birinci ağızdan kaynakça olsun diye yazılmış bir ki",
-     "published": "2026-12-13T04:01:48.000Z",
-     "titleFa": "«کتاب‌شناسی زندگی‌ام را نوشتم»"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1dc44aa268b6089390c5e2.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1dc44aa268b6089390c5e2.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "نازان اونجل: کتاب‌شناسی زندگی‌ام را نوشتم",
-   "summaryFa": "نازان اونجل با انتشار کتاب زندگی‌نامه خود، مسیر فعالیت هنری و فراز و نشیب‌های زندگی‌اش را به تصویر کشیده است. او هدف از نگارش این اثر را ارائه منبعی دست‌اول برای روایت زندگی خود عنوان کرد.",
-   "bodyFa": [
-    "نازان اونجل، هنرمند سرشناس، این بار به جای انتشار ترانه‌ای تازه با نگارش کتابی درباره زندگی‌اش در برابر مخاطبان و هواداران خود قرار گرفته است. او در کتابی تحت عنوان «Hayat Bi’ Karış - Günler Geçer Dünler Geçmez»، به مرور مسیر موسیقایی خود پرداخته و چگونگی عبور از چالش‌ها و رسیدن به موفقیت را روایت کرده است.",
-    "به گفته این هنرمند، او در کتاب خود پرده از زوایای گوناگون و موضوعات مورد توجه زندگی‌اش برداشته است. اونجل اعلام کرده که هدف اصلی‌اش از به قلم آوردن این اثر، برجا گذاشتن مرجعی مستقیم و بی‌واسطه از زبان خودش بوده تا اگر روزی دیگران بخواهند سرگذشت او را روایت کنند، منبعی دست‌اول در اختیار داشته باشند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
    "id": "cbaade12b1fa",
    "url": "https://www.milliyet.com.tr/magazin/ilk-kareler-heyecani-artirdi-7720576",
    "source": "milliyet-magazin",
@@ -13094,100 +13318,6 @@
    "bodyFa": [
     "تصاویری از پشت صحنه سریال جدید شبکه کانال دی (Kanal D) با عنوان «کاراکویو» (Karakuyu) منتشر شده است که بازتاب گسترده‌ای در میان مخاطبان داشته است.",
     "در این مجموعه تلویزیونی، اوزگه تورر در نقش «فردا» و اونور تونا در نقش «قهرمان» به عنوان بازیگران نقش اصلی به ایفای نقش می‌پردازند. انتشار این نماهای جدید، کنجکاوی بینندگان را پیش از آغاز پخش در شامگاه پنجشنبه ۱۷ دسامبر دوچندان کرده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "57bd1a4a2f68",
-   "url": "https://www.milliyet.com.tr/magazin/kral-sakir-15-ocakta-donuyor-7720573",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "‘Kral Şakir’ 15 Ocak’ta dönüyor",
-   "snippet": "Karikatürist ve yapımcı Varol Yaşaroğlu imzalı film, Şakir ve arkadaşlarının gözünden anlattığı Binbir Gece Masalları’yla 15 Ocak’ta miniklerle buluşacak. Seriye ilk kez dahil olan Pamir’in okulda yaşadığı akran zorbalığıyla başlayan hikâye, dayanışmanın gücünü çocuklara yansıtacak.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1dc362a268b6089390c5c3.jpg",
-   "video": null,
-   "published": "2026-12-13T04:01:46.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/kral-sakir-15-ocakta-donuyor-7720573",
-     "title": "‘Kral Şakir’ 15 Ocak’ta dönüyor",
-     "snippet": "Karikatürist ve yapımcı Varol Yaşaroğlu imzalı film, Şakir ve arkadaşlarının gözünden anlattığı Binbir Gece Masalları’yla 15 Ocak’ta miniklerle buluşacak. Seriye ilk kez dahil olan Pamir’in okulda yaşadığı akran zorbalığıyla başlayan hikâye, dayanışmanın gücünü çocuklara yansıtacak.",
-     "published": "2026-12-13T04:01:46.000Z",
-     "titleFa": "«پادشاه شاکر» ۱۵ ژانویه بازمی‌گردد"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1dc362a268b6089390c5c3.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1dc362a268b6089390c5c3.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "بازگشت انیمیشن «پادشاه شاکر» به سینما در ۱۵ ژانویه",
-   "summaryFa": "فیلم انیمیشنی جدید «پادشاه شاکر ۱۰۰۱ شب» در تاریخ ۱۵ ژانویه روی پرده سینماها می‌رود. این فیلم با محوریت داستان‌های هزار و یک شب، مفهوم همبستگی را به تصویر می‌کشد.",
-   "bodyFa": [
-    "مجموعه «پادشاه شاکر» با اثر جدیدی تحت عنوان «پادشاه شاکر ۱۰۰۱ شب» بار دیگر راهی پرده سینما خواهد شد. این اثر ساخته وارول یاشاراوغلو، کاریکاتوریست و تهیه‌کننده، قرار است در تاریخ ۱۵ ژانویه برای مخاطبان کودک اکران شود.",
-    "ماجرای این فیلم، حکایت‌های هزار و یک شب را از زاویه دید شخصیت شاکر و دوستانش به تصویر می‌کشد. شروع داستان با موضوع قلدری و زورگویی هم‌کلاسی‌ها در مدرسه علیه شخصیتی جدید به نام پامیر رقم می‌خورد که برای نخستین بار به این مجموعه ملحق شده است و پیام اهمیت و قدرت همبستگی را به کودکان انتقال می‌دهد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "43339b801bc4",
-   "url": "https://www.milliyet.com.tr/magazin/muzikseverler-kusura-bakma-dedi-7720572",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Müzikseverler ‘Kusura Bakma’ dedi",
-   "snippet": "Rapçi, dijital müzik platformu Muud’un ‘2026 Yılının En Çok Dinlenen Şarkıları’ listesinde birinci sıraya yerleşirken; Çağla&Doğu Swag&Büken ‘Seni Düşündüm’, Semicenk ‘Çıkmaz Bir Sokakta’ ve Norm Ender&Ebru Gündeş ‘Bir Çift Göz’ düetleriyle ilk üçe girdi.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1dc323a268b6089390c5bc.jpg",
-   "video": null,
-   "published": "2026-12-13T04:01:44.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/muzikseverler-kusura-bakma-dedi-7720572",
-     "title": "Müzikseverler ‘Kusura Bakma’ dedi",
-     "snippet": "Rapçi, dijital müzik platformu Muud’un ‘2026 Yılının En Çok Dinlenen Şarkıları’ listesinde birinci sıraya yerleşirken; Çağla&Doğu Swag&Büken ‘Seni Düşündüm’, Semicenk ‘Çıkmaz Bir Sokakta’ ve Norm Ender&Ebru Gündeş ‘Bir Çift Göz’ düetleriyle ilk üçe girdi.",
-     "published": "2026-12-13T04:01:44.000Z",
-     "titleFa": "علاقه‌مندان به موسیقی ترانه «Kusura Bakma» را انتخاب کردند"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1dc323a268b6089390c5bc.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1dc323a268b6089390c5bc.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "صدرنشینی ترانه «Kusura Bakma» در فهرست پرشنونده‌ترین‌های پلتفرم مود",
-   "summaryFa": "خواننده رپ Blok3 با ترانه «Kusura Bakma» در صدر جدول پرشنونده‌ترین آهنگ‌های سال ۲۰۲۶ پلتفرم «مود» قرار گرفت. آثار دیگری از خوانندگانی مانند سمیجنک، نورم اندر و ابرو گوندش نیز در رتبه‌های برتر جای گرفتند.",
-   "bodyFa": [
-    "بر اساس آمارهای منتشرشده از پلتفرم دیجیتال موسیقی «مود» (Muud)، ترانه «Kusura Bakma» اثر خواننده رپ Blok3 رتبه نخست جدول پرشنونده‌ترین ترانه‌های سال ۲۰۲۶ این پلتفرم را به دست آورده است.",
-    "در رتبه‌های برتر این جدول، آثار پرطرفدار دیگری نیز به چشم می‌خورند. قطعه «Seni Düşündüm» با همکاری چاعلا، دوغو سواگ و بوکن، ترانه «Çıkmaz Bir Sokakta» از سمیجنک و هم‌خوانی نورم اندر و ابرو گوندش در قطعه «Bir Çift Göz» از جمله آثاری هستند که در میان رتبه‌های نخست جای گرفته‌اند."
    ],
    "ai": true,
    "aiTries": 1
@@ -13244,104 +13374,6 @@
    "bodyFa": [
     "سریال پرطرفدار «هنوز ۱۷ سالشه» محصول شبکه کانال دی که پیش‌تر کارت‌های بازی حاوی شخصیت‌های خود را در اختیار هواداران قرار داده بود، این بار وارد دنیای بازی‌های موبایلی شده است. این بازی امکان تعامل با فضاها و شخصیت‌های مورد علاقه داستان را برای علاقه‌مندان فراهم می‌کند.",
     "در این نسخه موبایلی، ستاره‌های اصلی این سریال از جمله چاغان افه آک، آتا یاشات، هلین الورن و جرن آیروک حضور دارند تا طرفداران بتوانند جهان «هنوز ۱۷ سالشه» را در بستری متفاوت تجربه کنند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "f1ae2b190e5b",
-   "url": "https://www.milliyet.com.tr/magazin/kandemirle-omuz-omuza-rekabet-7720565",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Kandemir’le omuz omuza rekabet",
-   "snippet": "Arda Türkmen’in yalnızca sesini duyarak pancarlı humus yatağında balık köftesi yapmaya çalışan oyuncunun, tarifle imtihanı ekran karşısındakileri güldürecek. Kandemir’in, mutfaktaki hünerlerini sergileyeceği program bugün saat 13.45’te Kanal D’de.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1dc01fa268b6089390c58f.jpg",
-   "video": null,
-   "published": "2026-12-13T04:01:40.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": [
-     "kanal-d"
-    ]
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/kandemirle-omuz-omuza-rekabet-7720565",
-     "title": "Kandemir’le omuz omuza rekabet",
-     "snippet": "Arda Türkmen’in yalnızca sesini duyarak pancarlı humus yatağında balık köftesi yapmaya çalışan oyuncunun, tarifle imtihanı ekran karşısındakileri güldürecek. Kandemir’in, mutfaktaki hünerlerini sergileyeceği program bugün saat 13.45’te Kanal D’de.",
-     "published": "2026-12-13T04:01:40.000Z",
-     "titleFa": "رقابت شانه به شانه با کاندمیر"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1dc01fa268b6089390c58f.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1dc01fa268b6089390c58f.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "حضور هلین کاندمیر در برنامه «شانه به شانه با آردا»",
-   "summaryFa": "هلین کاندمیر این هفته مهمان برنامه «شانه به شانه با آردا» در کانال دی است. او در این قسمت مهارت‌های آشپزی خود را با چالش دنبال کردن دستور صوتی به نمایش می‌گذارد.",
-   "bodyFa": [
-    "برنامه تلویزیونی «شانه به شانه با آردا» در شبکه کانال دی، در این قسمت میزبان هلین کاندمیر، بازیگر ترک، است. در این چالش، او باید تنها با شنیدن صدای آردا ترکمن دستور پخت غذا را اجرا کند.",
-    "کاندمیر در این برنامه تلاش می‌کند غذای کوفته ماهی روی بستری از حمص چغندر را آماده کند که رویارویی او با این دستورالعمل، لحظات سرگرم‌کننده‌ای را برای بینندگان رقم خواهد زد. این قسمت امروز ساعت ۱۳:۴۵ از کانال دی پخش می‌شود."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "e265589d8892",
-   "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/iyi-bir-is-cikarmaya-calisirken-artistlik-yapmaya-zaman-kalmiyor-43412116",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "‘İyi bir iş çıkarmaya çalışırken artistlik yapmaya zaman kalmıyor’",
-   "snippet": "İşinin şaşaasına değil, oyunculuğun kendisine büyük bir aşk duyuyor; “Farklı karakterler okumayı, hikâye anlatmayı çok seviyorum” diyor. Belki yıllardır canlandırdığı karakterlere bizi inandırmasının sırrı da burada yatıyor. Onur Tuna şimdi Kanal D’de başlayacak ‘Karakuyu’nun başrolünde. Buluşup hayattan oyunculuğa, aşktan bilinmeyenlerine uzanıyoruz: “Bazı şeylerin içimde sessizleştiğini, sakinleştiğini görmeye başladım. O dinginlik ve kendi hayatıma dönmek hoşuma gidiyor.”",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1db6ef9a7be0d9c9fa96cd.jpg",
-   "video": null,
-   "published": "2026-12-13T04:00:00.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": [
-     "kanal-d"
-    ]
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/iyi-bir-is-cikarmaya-calisirken-artistlik-yapmaya-zaman-kalmiyor-43412116",
-     "title": "‘İyi bir iş çıkarmaya çalışırken artistlik yapmaya zaman kalmıyor’",
-     "snippet": "İşinin şaşaasına değil, oyunculuğun kendisine büyük bir aşk duyuyor; “Farklı karakterler okumayı, hikâye anlatmayı çok seviyorum” diyor. Belki yıllardır canlandırdığı karakterlere bizi inandırmasının sırrı da burada yatıyor. Onur Tuna şimdi Kanal D’de başlayacak ‘Karakuyu’nun başrolünde. Buluşup hay",
-     "published": "2026-12-13T04:00:00.000Z",
-     "titleFa": "«وقتی تلاش می‌کنی کار خوبی ارائه دهی، دیگر وقتی برای خودنمایی نمی‌ماند»"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6b1db6ef9a7be0d9c9fa96cd.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6b1db6ef9a7be0d9c9fa96cd.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3860",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3860"
-   ],
-   "mediaDone": true,
-   "titleFa": "گfگو با اونور تونا درباره بازیگری و سریال کاراکویو",
-   "summaryFa": "اونور تونا می‌گوید به جای توجه به زرق و برق شغلش، عاشق خود بازیگری است. او به زودی در نقش اصلی سریال «کاراکویو» در شبکه کانال دی ظاهر خواهد شد.",
-   "bodyFa": [
-    "اونور تونا در گفتگویی تازه از علاقه عمیق خود به هنر بازیگری و داستان‌گویی سخن گفت. او اشاره کرد که به جای تمرکز بر زرق و برق‌های حرفه خود، اشتیاق فراوانی به خواندن و تجربه شخصیت‌های گوناگون دارد و شاید راز موفقیت و باورپذیری نقش‌هایش در طول سال‌ها نیز همین موضوع باشد.",
-    "این بازیگر شناخته‌شده قرار است به زودی در سریال جدیدی به نام «کاراکویو» که از شبکه کانال دی پخش خواهد شد، به عنوان نقش اصلی حضور پیدا کند."
    ],
    "ai": true,
    "aiTries": 1
@@ -38853,239 +38885,6 @@
     "قسمت ۲۱ سریال «احتمالاً عشقه» محصول ام‌اف یپیم با بازی آیچا آی‌شین توران، اکین کوچ و فیاض شریف‌اوغلو از شبکه شو تی‌وی پخش شد. این قسمت در شبکه‌های اجتماعی نیز با استقبال روبه‌رو شد و هشتگ‌های مربوط به شخصیت‌های دفنه، قدیر و تولگا برای چند ساعت در فهرست ترندها قرار گرفتند. پس از پایان این قسمت، پیش‌نمایش قسمت ۲۲ سریال نیز منتشر شد.",
     "در جریان رویدادهای این قسمت، افتادن کادر به دریا و بد شدن حالش باعث نگرانی شدید در عمارت شد، اما تنفس و ماسژ قلبی تولگا او را از مرگ نجات داد. کادر پس از به هوش آمدن اعتراف کرد که به یک بیماری کشنده مبتلا است و تنها برای خداحافظی با بقیه به استانبول آمده است. تولگا تلاش کرد تا برای پیوند پرریسک اهداکننده پیدا کند، اما کادر این پیشنهاد را قاطعانه رد کرد.",
     "از سوی دیگر، قدیر و دفنه طی مراسمی رویاگونه ازدواج کردند. اما دفنه با دریافت پیامک غیرمنتظره‌ای متوجه شد که قدیر حضور پدرش در استانبول را از او پنهان کرده و از وی پذیرایی کرده است؛ موضوعی که باعث ناراحتی دفنه و ترک خانه شد. قدیر هنگام ورود به خانه به طور اتفاقی صحبت‌های کادر و تولگا را شنید و متوجه شد بیماری خواهرش درمان‌ناپذیر است و او به زودی خواهد مرد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "4165167bf173",
-   "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nde-sevtap-geri-donuyor-3927088",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "'Sevtap' geri dönüyor",
-   "snippet": "SHOW TV'nin sevilen dizisi 'Kızılcık Şerbeti'nde Sevtap karakterine hayat veren Neslihan Yeldan, diziye tekrar dahil oluyor. Oyuncu, bu akşam yayınlanacak yeni bölü izleyiciyle buluşacak",
-   "image": "https://im.haberturk.com/l/2026/11/13/ver1794564373/3927088/jpg/1920x1080",
-   "video": null,
-   "published": "2026-11-13T11:26:41.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "kizilcik-serbeti"
-    ],
-    "people": [],
-    "networks": [
-     "show-tv"
-    ]
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nde-sevtap-geri-donuyor-3927088",
-     "title": "'Sevtap' geri dönüyor",
-     "snippet": "SHOW TV'nin sevilen dizisi 'Kızılcık Şerbeti'nde Sevtap karakterine hayat veren Neslihan Yeldan, diziye tekrar dahil oluyor. Oyuncu, bu akşam yayınlanacak yeni bölü izleyiciyle buluşacak",
-     "published": "2026-11-13T11:26:41.000Z",
-     "titleFa": "«سوتپ» بازمی‌گردد"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "بازگشت نسلیهان یلدان در نقش سوتپ به سریال «شربت زغال‌اخته»",
-   "summaryFa": "نسلیهان یلدان با نقش سوتپ در قسمت جدید سریال «شربت زغال‌اخته» دوباره روی آنتن می‌رود. این شخصیت به دلیل دلتنگی برای نوه‌اش عبدالله وارد داستان می‌شود.",
-   "bodyFa": [
-    "نسلیهان یلدان، بازیگر نقش «سوتپ»، بار دیگر به جمع بازیگران سریال پربیننده «شربت زغال‌اخته» می‌پیوندد. بر اساس گزارش‌ها، این شخصیت در قسمتی که امشب از شبکه شو تی‌وی پخش می‌شود، مجدداً در برابر بینندگان حضور خواهد یافت. این مجموعه تلویزیونی توسط شرکت گلد فیلم و به تهیه‌کنندگی فاروق تورگوت ساخته شده است.",
-    "در روند داستان، سوتپ به دلیل ناامیدی و عدم تحمل دوری از نوه‌اش عبدالله تصمیم به بازگشت می‌گیرد و به دیدار او می‌رود. بازگشت مجدد او و ورود دوباره‌اش به زندگی خانواده اونال، با تحولات و غافلگیری‌های جدیدی در داستان همراه خواهد بود."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "25853260a8f1",
-   "url": "https://www.sozcu.com.tr/halef-final-karari-aldi-biran-damla-yilmaz-veda-mesajinda-adeta-sitem-etti-p381014",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Halef final kararı aldı: Biran Damla Yılmaz veda mesajında adeta sitem etti",
-   "snippet": "NOW TV'nin sevilen dizisi Halef: Köklerin Çağrısı'nın final yapacağı açıklanırken başrol oyuncusu Biran Damla Yılmaz'ın ...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/909jpg-n6i0GvcmO0u0K15oOTkueg.jpg",
-   "video": null,
-   "published": "2026-11-13T09:56:50.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "halef-koklerin-cagrisi"
-    ],
-    "people": [
-     "biran-damla-yilmaz"
-    ],
-    "networks": [
-     "now"
-    ]
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/halef-final-karari-aldi-biran-damla-yilmaz-veda-mesajinda-adeta-sitem-etti-p381014",
-     "title": "Halef final kararı aldı: Biran Damla Yılmaz veda mesajında adeta sitem etti",
-     "snippet": "NOW TV'nin sevilen dizisi Halef: Köklerin Çağrısı'nın final yapacağı açıklanırken başrol oyuncusu Biran Damla Yılmaz'ın ...",
-     "published": "2026-11-13T09:56:50.000Z",
-     "titleFa": "سریال جانشین تصمیم به پایان گرفت: پیام خداحافظی بیران داملا ییلماز همراه با گلایه"
-    }
-   ],
-   "images": [
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/909jpg-n6i0GvcmO0u0K15oOTkueg.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/909jpg-n6i0GvcmO0u0K15oOTkueg.jpg?w=1270&h=675&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/halef-final-yapiyor-biran-damla-yilmaz-veda-sozleriyle-adeta-sitem-ettijpg-qGbG1rMEtUORCYLaaanFFg.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/j453hjreghepng-ljO2VL5kaku23Dyt31kNLg.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/ahbmdhbsvfjpg-DpRaXU_hoE_CO_wieYv6oQ.jpg?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/turkiyede-maasina-hic-dokunmadan-para-biriktiren-meslekler-belli-oldujpg-nkuOTfXE3EaUIfh8Kn1bvQ.jpg?w=288&h=162&mode=crop&scale=both"
-   ],
-   "mediaDone": true,
-   "titleFa": "تصمیم به ساخت قسمت پایانی سریال «جانشین: ندای ریشه‌ها» و پیام خداحافظی گلایه‌آمیز بیران داملا ییلماز",
-   "summaryFa": "سریال «جانشین: ندای ریشه‌ها» به کار خود پایان می‌دهد. بیران داملا ییلماز، بازیگر نقش اصلی این مجموعه، پیام خداحافظی پر از گلایه‌ای را به اشتراک گذاشته است.",
-   "bodyFa": [
-    "با اعلام تصمیم مربوط به پایان سریال «جانشین: ندای ریشه‌ها» که از شبکه NOW TV پخش می‌شد، خبر خداحافظی این مجموعه رسانه‌ای شد. بر اساس اطلاعات موجود، کاهش درآمدهای تبلیغاتی در پروژه‌های تلویزیونی بر روند تصمیم‌گیری‌ها تأثیرگذار بوده است.",
-    "در همین راستا، انتشار پیام خداحافظی بیران داملا ییلماز، بازیگر نقش اصلی سریال «جانشین: ندای ریشه‌ها»، توجه رسانه‌ها را به خود جلب کرد. این پست احساسی حاوی جزئیات و لحنی همراه با گله‌مندی بود که بازتاب گسترده‌ای در فضای خبری داشته است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "f2aac6d78504",
-   "url": "https://www.haberturk.com/magazin/foto/cemre-baysel-ask-iddialarini-dogruladi-3927064",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "Aşk iddialarını doğruladı",
-   "snippet": "Oyuncu Cemre Baysel, Beşiktaş'ın milli futbolcusu Emirhan Topçu ile aşk yaşadığı yönündeki iddialara açıklık getirdi. İlişkilerini doğrulayan Baysel, \"Ne güzel duymuşsunuz işte\" dedi",
-   "image": "https://im.haberturk.com/l/2026/11/13/ver1794563152/3927064/jpg/1920x1080",
-   "video": null,
-   "published": "2026-11-13T09:46:44.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [
-     "cemre-baysel"
-    ],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/foto/cemre-baysel-ask-iddialarini-dogruladi-3927064",
-     "title": "Aşk iddialarını doğruladı",
-     "snippet": "Oyuncu Cemre Baysel, Beşiktaş'ın milli futbolcusu Emirhan Topçu ile aşk yaşadığı yönündeki iddialara açıklık getirdi. İlişkilerini doğrulayan Baysel, \"Ne güzel duymuşsunuz işte\" dedi",
-     "published": "2026-11-13T09:46:44.000Z",
-     "titleFa": "تایید ادعاهای رابطه عاشقانه"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "جمره بایسل ادعاهای مربوط به رابطه عاشقانه با امیرخان توپچو را تایید کرد",
-   "summaryFa": "جمره بایسل، بازیگر ۲۷ ساله، شایعات منتشرشده درباره رابطه عاشقانه خود با امیرخان توپچو، بازیکن تیم بشیکتاش را تایید کرد.",
-   "bodyFa": [
-    "جمره بایسل، بازیگر ۲۷ ساله، در گفتگو با خبرنگاران شایعات مطرح‌شده درباره رابطه عاشقانه خود با امیرخان توپچو، فوتبالیست ملی‌پوش تیم بشیکتاش را تایید کرد. او هنگام خروج از یک رستوران در روز استراحت کاری خود، به سوالات خبرنگاران در این باره پاسخ داد.",
-    "بایسل با اشاره به سخنان قبلی خود به رسانه‌ها گفت که پیش‌تر گفته بود در صورت بروز هر اتفاقی از آن مطلع خواهند شد. او همچنین در پاسخ به تبریک و آرزوهای خوب خبرنگاران تشکر کرد و افزود به دلیل حضور امیرخان توپچو در اردوی تیم ملی، او در این هنگام همراهش نبوده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "b70f756e2243",
-   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/27-yildir-ayni-dizide-basrol-oynuyor-bolum-basi-aldigi-ucret-dudak-ucuklatti-43376835",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "27 yıldır aynı dizide başrol oynuyor… Bölüm başı aldığı ücret dudak uçuklattı!",
-   "snippet": "Televizyon ekranlarının en sevilen polisiye dizilerinden birinin hem başrol oyuncusu hem de yapımcısı olan ünlü oyuncu bu büyük başarısı bir yana üstlendiği bu rol ile büyük bir servet de kazandı.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6af6d5ed8c01a1364d06881c.jpg",
-   "video": null,
-   "published": "2026-11-13T09:18:40.000Z",
-   "scope": "dizi",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/27-yildir-ayni-dizide-basrol-oynuyor-bolum-basi-aldigi-ucret-dudak-ucuklatti-43376835",
-     "title": "27 yıldır aynı dizide başrol oynuyor… Bölüm başı aldığı ücret dudak uçuklattı!",
-     "snippet": "Televizyon ekranlarının en sevilen polisiye dizilerinden birinin hem başrol oyuncusu hem de yapımcısı olan ünlü oyuncu bu büyük başarısı bir yana üstlendiği bu rol ile büyük bir servet de kazandı.",
-     "published": "2026-11-13T09:18:40.000Z",
-     "titleFa": "۲۷ سال است در همان سریال بازی می‌کند… دستمزد هر قسمت او هوش از سر می‌پراند!"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6af6d5ed8c01a1364d06881c.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6af6d5ed8c01a1364d06881c.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3742",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3742",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3742",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3742"
-   ],
-   "mediaDone": true,
-   "titleFa": "درآمد نجومی بازیگر اصلی و تهیه‌کننده یک سریال پلیسی محبوب پس از ۲۷ سال حضور در آن",
-   "summaryFa": "یک بازیگر و تهیه‌کننده مشهور تلویزیون توانسته است به لطف ۲۷ سال بازی در نقش اصلی یکی از محبوب‌ترین سریال‌های پلیسی، ثروت قابل توجهی به دست آورد.",
-   "bodyFa": [
-    "بر اساس گزارش‌های رسانه‌ای، یکی از محبوب‌ترین سریال‌های پلیسی تلویزیون شاهد رکوردشکنی عجیبی بوده است. بازیگر مشهور این مجموعه که هم‌زمان وظیفه تهیه‌کنندگی آن را نیز بر عهده دارد، توانسته است مدت ۲۷ سال متوالی در نقش اصلی این اثر به ایفای نقش بپردازد.",
-    "این موفقیت بزرگ در تلویزیون نه تنها محبوبیت زیادی برای این چهره به همراه داشته، بلکه دستمزد و درآمد او برای هر قسمت نیز توجه بسیاری را به خود جلب کرده و ثروت چشمگیری را برایش رقم زده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "03c0bf0181a0",
-   "url": "https://www.milliyet.com.tr/magazin/cok-guzel-bir-ekiple-calisiyoruz-7699806",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "‘Çok güzel bir ekiple çalışıyoruz'",
-   "snippet": "Mert Ramazan Demir, Kanal D’nin, Necati Cumalı’nın aynı adlı eserinden uyarlanan yeni dizisi ‘Susuz Yaz’ hakkında konuştu. Projenin kendisi için özel bir anlam taşıdığını belirten oyuncu, “Metin Erksan imzalı ‘Susuz Yaz’, Türk sinema tarihinde çok güzel yer etmiş bir film. Necati Cumalı’nın ‘Susuz Yaz’ kitabındaki bir öyküsünden, 70 sayfalık bir alıntı. Çok güzel bir ekiple çalışıyoruz. Bu ekibin bir parçası olmaktan çok mutluyum” dedi. 1970’lerin Adana’sındaki Çarlak Köyü’nde geçen ‘Susuz Yaz’,",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6af644c9540fd9a7c6cbcd60.jpg",
-   "video": null,
-   "published": "2026-11-13T07:56:46.000Z",
-   "scope": "dizi",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": [
-     "kanal-d"
-    ]
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/cok-guzel-bir-ekiple-calisiyoruz-7699806",
-     "title": "‘Çok güzel bir ekiple çalışıyoruz'",
-     "snippet": "Mert Ramazan Demir, Kanal D’nin, Necati Cumalı’nın aynı adlı eserinden uyarlanan yeni dizisi ‘Susuz Yaz’ hakkında konuştu. Projenin kendisi için özel bir anlam taşıdığını belirten oyuncu, “Metin Erksan imzalı ‘Susuz Yaz’, Türk sinema tarihinde çok güzel yer etmiş bir film. Necati Cumalı’nın ‘Susuz Y",
-     "published": "2026-11-13T07:56:46.000Z",
-     "titleFa": "«با یک تیم بسیار خوب کار می‌کنیم»"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6af644c9540fd9a7c6cbcd60.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6af644c9540fd9a7c6cbcd60.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "اظهارات مِرت رمضان دمیر درباره سریال جدید «کوه خشک»",
-   "summaryFa": "مِرت رمضان دمیر درباره سریال جدید «کوه خشک» محصول کانال دی صحبت کرد و حضور در این پروژه را برای خود دارای معنای ویژه‌ای دانست.",
-   "bodyFa": [
-    "مِرت رمضان دمیر بازیگر سریال جدید «کوه خشک» که اقتباسی از اثر همنام نجاتی جومالی است و از کانال دی پخش خواهد شد، پیرامون این پروژه به گفتگو پرداخت.",
-    "او با اشاره به اینکه با تیم بسیار خوبی همکاری می‌کنند، تأکید کرد که این پروژه برای شخص او معنا و اهمیت خاصی دارد."
    ],
    "ai": true,
    "aiTries": 1
