@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-19T21:24:18.825Z",
+ "updated": "2026-12-20T01:01:39.979Z",
  "items": [
+  {
+   "id": "1c963f665fd8",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/bulent-ersoy-diyarbakirda-halay-basi-oldu-7725259",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Bülent Ersoy, Diyarbakır’da halay başı oldu",
+   "snippet": "Ünlü sanatçı Bülent Ersoy, Diyarbakır'da bir mekanda sahne alarak halay başı oldu. Sahne programı sırasında Diyarbakır hakkındaki düşüncelerini dile getiren Ersoy, kentin modern yapısı, yolları, şık evleri ve güzelliği karşısında şaşkınlığını gizleyemedi.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b2713e51f0ca03add04afc4.jpg",
+   "video": null,
+   "published": "2026-12-19T23:40:08.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/bulent-ersoy-diyarbakirda-halay-basi-oldu-7725259",
+     "title": "Bülent Ersoy, Diyarbakır’da halay başı oldu",
+     "snippet": "Ünlü sanatçı Bülent Ersoy, Diyarbakır'da bir mekanda sahne alarak halay başı oldu. Sahne programı sırasında Diyarbakır hakkındaki düşüncelerini dile getiren Ersoy, kentin modern yapısı, yolları, şık evleri ve güzelliği karşısında şaşkınlığını gizleyemedi.",
+     "published": "2026-12-19T23:40:08.000Z"
+    }
+   ]
+  },
+  {
+   "id": "e5f3203ae730",
+   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/guller-ve-gunahlarin-46-bolumunde-neler-oldu-43420349",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Güller ve Günahlar'ın 46. bölümünde neler oldu? Kızları ile vedalaştı: Çok hastayım",
+   "snippet": "Başrollerini Cemre Baysel ile Murat Yıldırım’ın paylaştığı Kanal D’nin sevilen dizisi “Güller ve Günahlar” 46. bölümü ile ekranlardaydı...",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b26ffae9a08a601f67d41cf.jpg",
+   "video": null,
+   "published": "2026-12-19T22:05:54.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "guller-ve-gunahlar"
+    ],
+    "people": [
+     "murat-yildirim",
+     "cemre-baysel"
+    ],
+    "networks": [
+     "kanal-d"
+    ]
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/guller-ve-gunahlarin-46-bolumunde-neler-oldu-43420349",
+     "title": "Güller ve Günahlar'ın 46. bölümünde neler oldu? Kızları ile vedalaştı: Çok hastayım",
+     "snippet": "Başrollerini Cemre Baysel ile Murat Yıldırım’ın paylaştığı Kanal D’nin sevilen dizisi “Güller ve Günahlar” 46. bölümü ile ekranlardaydı...",
+     "published": "2026-12-19T22:05:54.000Z"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b26ffae9a08a601f67d41cf.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b26ffae9a08a601f67d41cf.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true
+  },
   {
    "id": "fc524bf01dca",
    "url": "https://www.milliyet.com.tr/magazin/galeri/o-ses-turkiye-yilbasi-ozelin-juri-uyeleri-belli-oldu-unlu-isimler-akin-edecek-7725132",
@@ -874,6 +948,59 @@
      "published": "2026-12-19T07:06:04.000Z"
     }
    ]
+  },
+  {
+   "id": "c22165084b80",
+   "url": "https://www.sozcu.com.tr/kizilcik-serbeti-ne-3-isim-birden-veda-etti-p391930",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Kızılcık Şerbeti'ne 3 isim birden veda etti",
+   "snippet": "Kızılcık Şerbeti'nde Ahu Sungur, Laçin Ceylan ve senarist Meryem Gür projeye veda etti. Dizide yaşanan üç ayrılığın nede...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kizilcikserbetijpg-DtEQI0tvo0aYc1dYLWgT3Q.jpg",
+   "video": null,
+   "published": "2026-12-19T07:01:52.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "kizilcik-serbeti"
+    ],
+    "people": [],
+    "networks": [
+     "show-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/kizilcik-serbeti-ne-3-isim-birden-veda-etti-p391930",
+     "title": "Kızılcık Şerbeti'ne 3 isim birden veda etti",
+     "snippet": "Kızılcık Şerbeti'nde Ahu Sungur, Laçin Ceylan ve senarist Meryem Gür projeye veda etti. Dizide yaşanan üç ayrılığın nede...",
+     "published": "2026-12-19T07:01:52.000Z"
+    },
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nde-zorunlu-ayrilik-3936194",
+     "title": "'Kızılcık Şerbeti'nde zorunlu ayrılık",
+     "snippet": "SHOW TV'nin fenomen dizisi 'Kızılcık Şerbeti'nde 'Belgin' karakterini hayat veren Laçin Ceylan'ın, ailesinde yaşanan sağlık sorunları nedeniyle diziden ayrılmak zorunda kaldığı öğrenildi",
+     "published": "2026-12-19T07:41:10.000Z"
+    }
+   ],
+   "mergedIds": [
+    "ce2dad519608"
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kizilcikserbetijpg-DtEQI0tvo0aYc1dYLWgT3Q.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kizilcikserbetijpg-DtEQI0tvo0aYc1dYLWgT3Q.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-goruntusu-20261219-100037png-FVPsJYZnw0eM7q_4L8Ubag.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/thumbsbc1a0eaeca1eaf07c32fae0bc6b85e6c8cjpg-MMotdRn430iMbOe7HcZsMA.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yeni-proje3jpg-gHP2HWVGTEKUDm8EkkM88Q.jpg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true
   },
   {
    "id": "9b89a2d1a79b",
@@ -12555,53 +12682,6 @@
    "summaryFa": "باشاک پارلاک از حضور خود در کادر بازیگران موزیکال «کانلی نیگار» و هیجانی که تجربه می‌کند سخن گفت.",
    "bodyFa": [
     "باشاک پارلاک که در کادر بازیگران نمایش موزیکال «کانلی نیگار» (Kanlı Nigar) قرار گرفته است، درباره هیجان و احساسات خود برای حضور در این پروژه صحبت کرد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "01af839d0412",
-   "url": "https://www.milliyet.com.tr/magazin/farkli-donemlere-yolculuk-7721137",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Farklı dönemlere yolculuk",
-   "snippet": "Sanatçı, swarovski taşlarla süslü siyah kadife elbisesiyle dikkat çekti. Cahide’de sahne alan Can, repertuvarıyla farklı dönemlere uzanan özel bir müzik yolculuğuna imza attı. Sanatçı, dinleyicilerine müzik dolu bir gece sundu.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b1f2239f90bdab6f5c462eb.jpg",
-   "video": null,
-   "published": "2026-12-14T04:01:47.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/farkli-donemlere-yolculuk-7721137",
-     "title": "Farklı dönemlere yolculuk",
-     "snippet": "Sanatçı, swarovski taşlarla süslü siyah kadife elbisesiyle dikkat çekti. Cahide’de sahne alan Can, repertuvarıyla farklı dönemlere uzanan özel bir müzik yolculuğuna imza attı. Sanatçı, dinleyicilerine müzik dolu bir gece sundu.",
-     "published": "2026-12-14T04:01:47.000Z",
-     "titleFa": "سفر به دوره‌های مختلف"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b1f2239f90bdab6f5c462eb.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b1f2239f90bdab6f5c462eb.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "اجرای سیبل جان در استانبول و سفری به دوره‌های مختلف موسیقی",
-   "summaryFa": "سیبل جان با حضور روی صحنه در استانبول، شبی پر از موسیقی را با اجرائی از قطعات دوره‌های مختلف برای مخاطبانش رقم زد.",
-   "bodyFa": [
-    "سیبل جان، هنرمند سرشناس، در سالن «جاهده» در شهر استانبول به اجرای برنامه پرداخت و روی صحنه رفت. او در این برنامه با ارائه فهرستی از ترانه‌های متعلق به دوره‌های مختلف زمانی، اجرائی ویژه و سفری موزیکال را به مخاطبان خود ارائه کرد.",
-    "این خواننده در طول اجرا با پیراهن مخمل مشکی‌رنگی که با سنگ‌های سواروسکی تزیین شده بود، توجه حاضران را به خود جلب کرد و شبی سرشار از موسیقی را برای علاقه‌مندان به رقم زد."
    ],
    "ai": true,
    "aiTries": 1
@@ -38590,54 +38670,6 @@
    "bodyFa": [
     "گؤک‌برک ییلدیریم پس از بازی در حدود هزار قسمت از سریال‌های روزانه و سپس حضور در پروژه‌های پرمخاطب، موفق به کسب محبوبیت و جذب طرفداران زیادی شده است. او در حال حاضر در سریال «حیثیت» (Haysiyet) که از شبکه کانال دی پخش می‌شود به ایفای نقش می‌پردازد.",
     "این بازیگر در مصاحبه تازه خود به صحبت درباره مسیر شغلی، زندگی، رویاها و دیدگاهش نسبت به عشق پرداخته و بیان کرده که به معنای واقعی فردی اهل عشق است و وجودش به عشق نیاز دارد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "c4999bdcd001",
-   "url": "https://www.hurriyet.com.tr/kelebek/hayat/yasam-icin-oneriler-kitabini-okuyor-43377453",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Yaşam İçin Öneriler kitabını okuyor",
-   "snippet": "Oyuncu Sümeyye Aydoğan’ın Doğan Cüceloğlu’nun “Var mısın?-Güçlü Bir Yaşam İçin Öneriler” kitabını okuması dikkat çekti.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6af74f0aff497cc803f6a523.jpg",
-   "video": null,
-   "published": "2026-11-14T03:57:41.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [
-     "sumeyye-aydogan"
-    ],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/hayat/yasam-icin-oneriler-kitabini-okuyor-43377453",
-     "title": "Yaşam İçin Öneriler kitabını okuyor",
-     "snippet": "Oyuncu Sümeyye Aydoğan’ın Doğan Cüceloğlu’nun “Var mısın?-Güçlü Bir Yaşam İçin Öneriler” kitabını okuması dikkat çekti.",
-     "published": "2026-11-14T03:57:41.000Z",
-     "titleFa": "در حال خواندن کتاب «پیشنهادهایی برای زندگی»"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6af74f0aff497cc803f6a523.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6af74f0aff497cc803f6a523.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3742",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3742",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3742",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3742"
-   ],
-   "mediaDone": true,
-   "titleFa": "توجه رسانه‌ها به کتاب‌خوانی سمیه آیدوغان",
-   "summaryFa": "مطالعه کتاب «آیا هستی؟ - پیشنهادهایی برای یک زندگی قوی» نوشته دوغان جوجلوغلو توسط سمیه آیدوغان توجه‌ها را به خود جلب کرده است.",
-   "bodyFa": [
-    "سمیه آیدوغان، بازیگر ترکیه‌ای، در حال مطالعه کتاب «آیا هستی؟ - پیشنهادهایی برای یک زندگی قوی» اثر دوغان جوجلوغلو دیده شده و این موضوع توجه مخاطبان و رسانه‌ها را جلب کرده است."
    ],
    "ai": true,
    "aiTries": 1
