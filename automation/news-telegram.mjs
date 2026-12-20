@@ -1,5 +1,5 @@
 // Posts each NEW Meshki Media news story (that has a Persian page) to the Telegram channel:
-// hero photo + bold Persian title + short summary + related hashtags + a link back to the site.
+// hero photo + independent Persian headline + self-contained summary + source and channel link.
 // State lives in github-pages/data/telegram-posted.json so nothing is posted twice; the GitHub
 // Action commits that file back to main like it does news.json.
 //
@@ -65,21 +65,41 @@ const hashtag = (name) => {
   return t && /[\p{L}\p{N}]/u.test(t) ? `#${t}` : "";
 };
 function caption(item) {
-  const url = `${BASE}/haber/${item.id}/`;
+  const page = `${BASE}/haber/${encodeURIComponent(item.id)}/`;
   const kind = KIND[item.kind] || KIND.media;
-  const title = esc(item.titleFa.trim());
-  let summary = esc((item.summaryFa || item.bodyFa[0] || "").trim());
+  const line = (v) => typeof v === "string" ? v.replace(/\s+/gu, " ").trim() : "";
+  const newTitle = line(item.telegramTitleFa), newSummary = line(item.telegramSummaryFa);
+  const canUseEditorial = newTitle && newSummary && newTitle !== newSummary;
+  const plainTitle = canUseEditorial ? newTitle : line(item.titleFa);
+  const title = esc(plainTitle);
+  const plainSummary = [canUseEditorial && newSummary, item.summaryFa, item.bodyFa?.[0]]
+    .map(line).find((s) => s && s !== plainTitle) || "";
   const tags = [
     ...(item.entities?.series || []).map((s) => hashtag(series[s]?.titleFa)),
     ...(item.entities?.people || []).map((p) => hashtag(people[p]?.nameFa)),
   ].filter(Boolean).slice(0, 4);
   const tagLine = [...new Set(tags)].join(" ");
-  // Keep the whole caption under Telegram's 1024-char limit; trim the summary if needed.
-  const fixed = `${kind}\n\n<b>${title}</b>\n\n\n${tagLine ? tagLine + "\n\n" : ""}🔗 <a href="${url}">ادامه در مشکی مدیا</a>`;
-  const room = 1000 - fixed.length;
-  if (summary.length > room && room > 40) summary = summary.slice(0, room - 1).trim() + "…";
-  else if (room <= 40) summary = "";
-  return `${kind}\n\n<b>${title}</b>\n\n${summary}\n\n${tagLine ? tagLine + "\n\n" : ""}🔗 <a href="${url}">ادامه در مشکی مدیا</a>`;
+  let source = item.sources?.find((x) => x.url === item.url) || item.sources?.[0];
+  let sourceUrl = null;
+  try {
+    const u = new URL(source?.url || item.url);
+    if (u.protocol === "https:" && !u.username && !u.password) sourceUrl = esc(u.href);
+  } catch { /* archive fallback below */ }
+  const name = esc(line(source?.name || item.sourceName).slice(0, 75) || "گزارش اصلی");
+  const sourceLine = sourceUrl ? `منبع: <a href="${sourceUrl}">${name}</a>`
+    : `منابع: <a href="${page}">صفحهٔ خبر</a>`;
+  const cta = 'برای خبرهای سریال‌های ترکی، <a href="https://t.me/themeshkimedia">مشکی‌مدیا رو دنبال کن.</a>';
+  const before = `${kind}\n\n<b>${title}</b>\n\n`;
+  const after = `\n\n${tagLine ? tagLine + "\n\n" : ""}${sourceLine}\n${cta}`;
+  // Leave headroom for the caption limit; do not cut inside an HTML entity.
+  const room = 1000 - before.length - after.length;
+  let summary = esc(plainSummary);
+  if (summary.length > room && room > 35) {
+    const words = plainSummary.split(" ");
+    while (words.length && esc(words.join(" ")).length + 1 > room) words.pop();
+    summary = words.length ? esc(words.join(" ")) + "…" : "";
+  } else if (room <= 35) summary = "";
+  return before + summary + after;
 }
 
 // ---- Telegram API --------------------------------------------------------
