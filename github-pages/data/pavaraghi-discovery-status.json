@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T17:17:19.172413+00:00",
+  "generatedAt": "2026-12-20T21:32:00.023525+00:00",
   "mode": "discovery-only-no-auto-publication",
   "firstPriority": "tuzlu-kahve",
   "totalExistingOriginalEpisodes": 81,
   "processedThisRun": [
-    "sevdigim-sensin:1",
-    "abi:1",
-    "abi:19",
-    "abi:20"
+    "teskilat:1",
+    "abi:21",
+    "abi:22",
+    "abi:23"
   ],
   "episodes": [
     {
@@ -304,7 +304,7 @@
       "seriesSlug": "abi",
       "seriesTitle": "خانواده یک آزمون است",
       "originalEpisode": 21,
-      "checkedAt": "2026-12-12T22:03:30.343388+00:00",
+      "checkedAt": "2026-12-20T21:32:00.023525+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -336,7 +336,7 @@
       "seriesSlug": "abi",
       "seriesTitle": "خانواده یک آزمون است",
       "originalEpisode": 22,
-      "checkedAt": "2026-12-12T22:03:30.343388+00:00",
+      "checkedAt": "2026-12-20T21:32:00.023525+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -368,7 +368,7 @@
       "seriesSlug": "abi",
       "seriesTitle": "خانواده یک آزمون است",
       "originalEpisode": 23,
-      "checkedAt": "2026-12-12T22:03:30.343388+00:00",
+      "checkedAt": "2026-12-20T21:32:00.023525+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -2416,7 +2416,7 @@
       "seriesSlug": "teskilat",
       "seriesTitle": "تشکیلات",
       "originalEpisode": 1,
-      "checkedAt": "2026-12-12T05:50:18.340669+00:00",
+      "checkedAt": "2026-12-20T21:32:00.023525+00:00",
       "languagesToTry": [
         "tr",
         "fa",
