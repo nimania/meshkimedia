@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-20T13:05:04.353Z",
+ "updated": "2026-12-20T13:25:59.142Z",
  "items": [
+  {
+   "id": "1f69aa31e2c8",
+   "url": "https://www.haberturk.com/magazin/foto/asli-inandik-ile-cem-aridag-nisanlandi-3936439",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "Nişanlandılar",
+   "snippet": "Oyuncu Aslı İnandık, uzun süredir aşk yaşadığı reklamcı Cem Arıdağ ile nişanlandığını duyurdu",
+   "image": "https://im.haberturk.com/l/2026/12/20/ver1797771156/3936439/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-20T12:59:51.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/foto/asli-inandik-ile-cem-aridag-nisanlandi-3936439",
+     "title": "Nişanlandılar",
+     "snippet": "Oyuncu Aslı İnandık, uzun süredir aşk yaşadığı reklamcı Cem Arıdağ ile nişanlandığını duyurdu",
+     "published": "2026-12-20T12:59:51.000Z"
+    }
+   ]
+  },
   {
    "id": "4b23a2ff64ee",
    "url": "https://www.sozcu.com.tr/tuzlu-kahve-ye-yeni-oyuncu-sir-gibi-saklanan-karakterin-ilk-kareleri-ortaya-cikti-p392226",
@@ -361,10 +390,21 @@
      "url": "https://www.haberturk.com/magazin/ilayda-alisan-her-sey-cok-guzel-ilerliyor-3936406",
      "title": "\"Her şey çok güzel ilerliyor\"",
      "snippet": "Sevgilisi Oğulcan Engin ile Ebru Gündeş konserine giden İlayda Alişan, ilişkileriyle ilgili sorulara \"Bildiğiniz gibi, her şey çok güzel ilerliyor çok yolunda\" yanıtını verdi",
-     "published": "2026-12-20T09:19:26.000Z"
+     "published": "2026-12-20T09:19:26.000Z",
+     "titleFa": "همه چیز بسیار خوب پیش می‌رود"
     }
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "اظهار نظر کوتاه ایلایدا آلیشان درباره رابطه‌اش با اوغولجان انگین",
+   "summaryFa": "ایلایدا آلیشان همراه با اوغولجان انگین در کنسرت ابرو گوندش شرکت کرد و به خبرنگاران گفت که رابطه‌شان به خوبی پیش می‌رود.",
+   "telegramTitleFa": "ایلایدا آلیشان در خروج از کنسرت: رابطه‌مان با اوغولجان انگین بسیار خوب پیش می‌رود",
+   "telegramSummaryFa": "ایلایدا آلیشان هنگام خروج از کنسرت ابرو گوندش به همراه اوغولجان انگین، در پاسخ به پرسش خبرنگاران اعلام کرد که همه‌چیز در رابطه آن‌ها بسیار خوب در جریان است.",
+   "bodyFa": [
+    "ایلایدا آلیشان، بازیگر ترکیه‌ای، به همراه پارتنرش اوغولجان انگین در کنسرت ابرو گوندش حضور یافت. این زوج هنگام خروج از سالن کنسرت مورد توجه اهالی رسانه و خبرنگاران قرار گرفتند.",
+    "آن‌ها با اشاره به شلوغی سالن اعلام کردند که می‌خواهند سریع‌تر محل را ترک کنند تا در ازدحام جمعیت نمانند. آلیشان در پاسخ کوتاه به پرسش خبرنگاران درباره وضعیت رابطه‌شان تاکید کرد که همه‌چیز بسیار خوب و طبق روال پیش می‌رود."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "587bbb2884e4",
@@ -449,9 +489,30 @@
      "url": "https://www.milliyet.com.tr/magazin/gullerle-baslayan-gece-gunahla-bitti-7725482",
      "title": "Güllerle başlayan gece, günahla bitti",
      "snippet": "İzleyicilerin hafızasından uzun süre silinmeyecek bölümde, sayılı günleri kaldığını öğrenen Berrak, kızlarını Zeynep’e emanet etti. Can ve Ebru evlenirken Azra, Mustafa ile vedalaşıp oğlunu da yanına alarak yeni bir hayata adım attı. “ANNEM ÖLECEK Mİ?” Annelerinin hastalığını öğrenen Kader, İlkim ve",
-     "published": "2026-12-20T08:28:01.000Z"
+     "published": "2026-12-20T08:28:01.000Z",
+     "titleFa": "شبی که با گل آغاز شد و با گناه به پایان رسید"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b278f88a268b6089390e397.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b278f88a268b6089390e397.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "اتفاقات مهم در قسمت جدید سریال «گل‌ها و گناه‌ها»",
+   "summaryFa": "در قسمت جدید سریال «گل‌ها و گناه‌ها»، براک پس از آگاهی از بیماری‌اش دخترانش را به زینپ سپرد. هم‌زمان جان و ابرو ازدواج کردند و آزرا زندگی جدیدی را آغاز کرد.",
+   "telegramTitleFa": "تحولات داستانی در قسمت جدید «گل‌ها و گناه‌ها»؛ تصمیم براک و ازدواج جان و ابرو",
+   "telegramSummaryFa": "در قسمت اخیر سریال «گل‌ها و گناه‌ها»، براک پس از اطلاع از بیماری‌اش دخترانش را به زینپ سپرد. همچنین جان و ابرو ازدواج کردند و آزرا همراه فرزندش مسیر جدیدی را در پیش گرفت.",
+   "bodyFa": [
+    "در قسمت جدید سریال «گل‌ها و گناه‌ها» (Güller ve Günahlar) که از شبکه Kanal D پخش می‌شود، ماجراهای تازه‌ای برای شخصیت‌های داستان رقم خورد. نقشه خطرساز جهان برای بیرون راندن سرحات از زندگی‌اش، شب داستان را دچار افت‌وخیز کرد و اتفاقات غیرمنتظره‌ای برای سرحات و زینپ پیش آورد.",
+    "از سوی دیگر، براک پس از آنکه دریافت تنها چند روز از عمرش باقی مانده است، مسئولیت دخترانش را به زینپ واگذار کرد. آگاهی فرزندان او از بیماری مادرشان نیز واکنش و نگران بالایی را در پی داشت.",
+    "در همین حال، جان و ابرو ازدواج کردند و آزرا نیز پس از خداحافظی با مصطفی، پسرش را همراه خود برد تا زندگی تازه‌ای را آغاز کند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "0fbcfde12748",
@@ -593,9 +654,28 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/berguzar-korelin-konserinde-surpriz-anlar-minik-hayranlari-sahneyi-ele-gecirdi-7725426",
      "title": "Bergüzar Korel'in konserinde sürpriz anlar! Minik hayranları sahneyi ele geçirdi",
      "snippet": "Spot 1: Ünlü oyuncu Bergüzar Korel, önceki akşam verdiği konserde çocuklarla buluştu. Soğuk havaya rağmen yoğun katılımın yaşandığı gecede minik hayranlarını sahneye davet eden Korel, onlarla birlikte şarkı söyleyerek izleyenlere keyifli anlar yaşattı.",
-     "published": "2026-12-20T07:26:23.000Z"
+     "published": "2026-12-20T07:26:23.000Z",
+     "titleFa": "لحظات غافلگیرکننده در کنسرت برگوزار کورل! طرفداران خردسال صحنه را تصاحب کردند"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b27829fa268b6089390e332.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b27829fa268b6089390e332.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "حضور کودکان روی صحنه در کنسرت برگوزار کورل",
+   "summaryFa": "برگوزار کورل در جریان کنسرت اخیر خود هواداران خردسالش را به روی صحنه دعوت کرد و با آن‌ها به هم‌خوانی پرداخت.",
+   "telegramTitleFa": "هم‌خوانی برگوزار کورل با طرفداران خردسالش روی صحنه کنسرت",
+   "telegramSummaryFa": "برگوزار کورل در کنسرتی که با وجود هوای سرد با استقبال پرشور تماشاگران همراه شد، کودکان حاضر در سالن را به روی صحنه دعوت کرد و همراه آن‌ها به اجرای ترانه پرداخت.",
+   "bodyFa": [
+    "برگوزار کورل، بازیگر نام‌آشنای ترکیه، در اجرای اخیر خود میزبان جمعی از هواداران خردسالش شد. این کنسرت با وجود سرمای هوا با حضور پرشمار تماشاگران برگزار شد و این هنرمند با دعوت از کودکان به روی صحنه و هم‌خوانی با آن‌ها، لحظات شادی را برای مخاطبان رقم زد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "750e3de7fca0",
@@ -1020,52 +1100,6 @@
    ]
   },
   {
-   "id": "3090f413f510",
-   "url": "https://www.milliyet.com.tr/magazin/kanal-dnin-yildizlari-otizmin-farkinda-7725223",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Kanal D’nin yıldızları ‘Otizm’in farkında!",
-   "snippet": "Kanal D’nin fenomen dizisi ‘Daha 17’nin Ezgi’si Berra Ahsen Uslu ile ekranlarda iz bırakan ‘Haysiyet’in Yıldız’ı Aybüke Yılmaz ve Tufan’ı Gökberk Yıldırım, otizm farkındalığı için bir araya geldi. Kültür ve Turizm Bakanlığı’nın desteği ve Otizm Destek Eğitim ve Dayanışma Derneği (ODEDDER) iş birliğiyle Dünya Engelliler Günü kapsamında hayata geçirilen projede fotoğraf eğitimi alan otizmli çocukların objektifinin karşısına geçen oyuncular, verdikleri pozlarla etkinliğe renk kattı. Uslu, Yılmaz ve",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b26fefa1f0ca03add04af28.jpg",
-   "video": null,
-   "published": "2026-12-20T04:01:34.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "daha-17"
-    ],
-    "people": [
-     "berra-ahsen-uslu",
-     "gokberk-yildirim",
-     "aybuke-yilmaz"
-    ],
-    "networks": [
-     "kanal-d"
-    ]
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/kanal-dnin-yildizlari-otizmin-farkinda-7725223",
-     "title": "Kanal D’nin yıldızları ‘Otizm’in farkında!",
-     "snippet": "Kanal D’nin fenomen dizisi ‘Daha 17’nin Ezgi’si Berra Ahsen Uslu ile ekranlarda iz bırakan ‘Haysiyet’in Yıldız’ı Aybüke Yılmaz ve Tufan’ı Gökberk Yıldırım, otizm farkındalığı için bir araya geldi. Kültür ve Turizm Bakanlığı’nın desteği ve Otizm Destek Eğitim ve Dayanışma Derneği (ODEDDER) iş birliği",
-     "published": "2026-12-20T04:01:34.000Z"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b26fefa1f0ca03add04af28.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b26fefa1f0ca03add04af28.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true
-  },
-  {
    "id": "1c337825b695",
    "url": "https://www.milliyet.com.tr/magazin/cumhuriyetime-saldiranlar-cezasini-cekecek-7725222",
    "source": "milliyet-magazin",
@@ -1444,7 +1478,16 @@
      "snippet": "Bir köşede Arrakis’in hayatta kalma ustası kum halkı, diğer köşede Marvel’in süper kahramanları... Geniş hayran kitlesine sahip iki seri; ‘Dune: Çöl Gezegeni Bölüm Üç’ ve ‘Avengers: Doomsday’ cuma günü vizyona girdi. Önce solucanların peşine mi düşeceğiz, yoksa Doctor Doom’la mı randevulaşacağız? Bi",
      "published": "2026-12-20T04:00:00.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b266c935b4c3821c6cead18.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b266c935b4c3821c6cead18.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true
   },
   {
    "id": "9a10b3a7e753",
@@ -1618,7 +1661,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/televizyon/guller-ve-gunahlarin-46-bolumunde-neler-oldu-43420349",
      "title": "Güller ve Günahlar'ın 46. bölümünde neler oldu? Kızları ile vedalaştı: Çok hastayım",
      "snippet": "Başrollerini Cemre Baysel ile Murat Yıldırım’ın paylaştığı Kanal D’nin sevilen dizisi “Güller ve Günahlar” 46. bölümü ile ekranlardaydı...",
-     "published": "2026-12-19T22:05:54.000Z"
+     "published": "2026-12-19T22:05:54.000Z",
+     "titleFa": "در قسمت ۴۶ سریال «گل‌ها و گناهان» چه گذشت؟ خداحافظی با دخترانش: من بسیار بیمار هستم"
     }
    ],
    "images": [
@@ -1629,7 +1673,17 @@
     "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
     "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "خلاصه قسمت ۴۶ سریال «گل‌ها و گناهان» با بازی مورات ییلدیریم و جمره بایسل",
+   "summaryFa": "قسمت چهل و ششم سریال «گل‌ها و گناهان» از شبکه Kanal D روی آنتن رفت. در این قسمت یکی از شخصیت‌ها با اشاره به بیماری‌اش با دختران خود خداحافظی کرد.",
+   "telegramTitleFa": "جزئیات قسمت ۴۶ سریال «گل‌ها و گناهان»؛ خداحافظی تلخ به دلیل بیماری",
+   "telegramSummaryFa": "قسمت چهل و ششم سریال «گل‌ها و گناهان» با نقش‌آفرینی مورات ییلدیریم و جمره بایسل از شبکه Kanal D پخش شد. در صحنه‌ای از این قسمت، یکی از شخصیت‌های داستان با اعلام بیماری سخت خود، با دخترانش خداحافظی کرد.",
+   "bodyFa": [
+    "قسمت ۴۶ سریال تلویزیونی «گل‌ها و گناهان» با نقش‌آفرینی مورات ییلدیریم و جمره بایسل در نقش‌های اصلی، از شبکه Kanal D پخش شد و اتفاقات جدید داستان این مجموعه را پیش برد.",
+    "در جریان رویدادهای این قسمت، یکی از شخصیت‌های سریال با بیان اینکه سخت بیمار است، با دختران خود خداحافظی کرد که این موضوع به یکی از صحنه‌های کلیدی قسمت چهل و ششم تبدیل شد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "fc524bf01dca",
@@ -3331,7 +3385,16 @@
      "snippet": "Soğuk günlerde üzerimize battaniyeyi çekip sıcacık içeceğimizle koltuğa kurulup kitap okumak, film ya da dizi izlemek gibisi yok. Kimi zaman tarçın kokulu bir salep, kimi zaman da bir sıcak çikolata bütün akşamın havasını değiştirebilir. Şef Müge Ergül kış akşamlarına eşlik edecek dört farklı sıcak ",
      "published": "2026-12-19T04:00:00.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b259e435b4c3821c6ceab15.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b259e435b4c3821c6ceab15.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true
   },
   {
    "id": "7a824893f6d1",
@@ -3360,7 +3423,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/hurriyet-cumartesi/ilk-zamanlarda-ismimi-degistirmem-teklif-edildi-43419360",
      "title": "‘İlk zamanlarda ismimi değiştirmem teklif edildi’",
      "snippet": "2026’da yıldızı iyice parlayan oyunculardan biri oldu. Geçen günlerde de Yılın Yükselen Yıldızı ödülünü kucakladı. Kendini “Tamamen teslim noktasındayım” diye anlatıyor. Şimdi sırada vizyon gününü bekleyen bağımsız bir filmi var. Rahimcan Kapkap’la buluşuyor, 11 yaşında pazarda arabacılık yaptığı gü",
-     "published": "2026-12-19T04:00:00.000Z"
+     "published": "2026-12-19T04:00:00.000Z",
+     "titleFa": "«در روزهای اول به من پیشنهاد شد نامم را تغییر دهم»"
     }
    ],
    "images": [
@@ -3371,7 +3435,17 @@
     "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
     "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "گفت‌وگوی رحیم‌جان کاپ‌کاپ درباره روزهای آغازین فعالیت و پیشنهاد تغییر نامش",
+   "summaryFa": "رحیم‌جان کاپ‌کاپ اعلام کرد در اوایل مسیر بازیگری به او پیشنهاد شده بود نامش را تغییر دهد. این بازیگر اخیراً جایزه ستاره رو به رشد سال را دریافت کرده و در انتظار اکران فیلم مستقل خود است.",
+   "telegramTitleFa": "ماجرای پیشنهاد تغییر نام رحیم‌جان کاپ‌کاپ در اوایل فعالیت حرفه‌ای",
+   "telegramSummaryFa": "رحیم‌جان کاپ‌کاپ بیان کرد در ابتدای مسیر بازیگری به او پیشنهاد تغییر نام داده شده بود. این بازیگر که اخیراً جایزه ستاره رو به رشد سال را کسب کرده، فیلمی مستقل نیز در نوبت اکران دارد.",
+   "bodyFa": [
+    "رحیم‌جان کاپ‌کاپ، بازیگری که اخیراً جایزه «ستاره رو به رشد سال» را از آن خود کرده است، در گفت‌وگویی به گذشته و روند حرفه‌ای خود پرداخت. او فاش کرد که در ابتدای ورودش به این عرصه، به او پیشنهاد شده بود نامش را تغییر دهد.",
+    "او در توصیف شرایط کنونی خود از قرار داشتن در نقطه «تسلیم کامل» سخن گفت. در این گزارش همچنین به گذشته او و کار کردن در بازار و باربری با چرخ‌دستی در سن ۱۱ سالگی اشاره شده و آمده است که وی در حال حاضر یک فیلم مستقل در انتظار اکران دارد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "77236d5493a7",
@@ -3571,7 +3645,14 @@
      "snippet": "SHOW TV'nin günlük dizisi 'Menekşe'nin 11'inci bölüm tanıtımı yayınlandı",
      "published": "2026-12-18T16:21:05.000Z"
     }
-   ]
+   ],
+   "videos": [
+    {
+     "provider": "youtube",
+     "id": "93geELcjBvE"
+    }
+   ],
+   "mediaDone": true
   },
   {
    "id": "cb3455aa5e7f",
@@ -4943,7 +5024,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/hayat/evde-talihsiz-kaza-43418205",
      "title": "Evde talihsiz kaza",
      "snippet": "Son olarak Kanal D’nin “Haysiyet” dizisiyle izleyici karşısına çıkan Doğukan Güngör önceki gün Kuruçeşme’de görüntülendi.",
-     "published": "2026-12-18T06:04:00.000Z"
+     "published": "2026-12-18T06:04:00.000Z",
+     "titleFa": "حادثه ناخوشایند در خانه"
     },
     {
      "source": "sozcu-magazin",
@@ -4951,7 +5033,8 @@
      "url": "https://www.sozcu.com.tr/dogukan-gungor-evde-kaza-gecirdi-degeneklerle-yuruyebiliyor-p390736",
      "title": "Doğukan Güngör evde kaza geçirdi: Değeneklerle yürüyebiliyor",
      "snippet": "Son olarak Haysiyet dizisiyle izleyici karşısına çıkan oyuncu Doğukan Güngör, evinde yaşadığı talihsiz kazayla gündeme g...",
-     "published": "2026-12-18T09:59:32.000Z"
+     "published": "2026-12-18T09:59:32.000Z",
+     "titleFa": "دوغوکان گونگور در خانه دچار حادثه شد: او با عصا راه می‌رود"
     }
    ],
    "mergedIds": [
@@ -4965,7 +5048,42 @@
     "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
     "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "مصدومیت دوغوکان گونگور در حادثه خانگی",
+   "summaryFa": "دوغوکان گونگور، بازیگر سریال «حیثیت»، در پی حادثه‌ای در منزلش دچار آسیب‌دیدگی شد. او اخیراً با عصای زیر بغل در منطقه کوروچشمه دیده شده است.",
+   "telegramTitleFa": "آسیب‌دیدگی دوغوکان گونگور در خانه؛ بازیگر سریال حیثیت با عصا دیده شد",
+   "telegramSummaryFa": "دوغوکان گونگور به دلیل پیچ‌خوردگی پا در یک حادثه خانگی مصدوم شده و اخیراً با عصای زیر بغل در کوروچشمه مشاهده شده است.",
+   "bodyFa": [
+    "دوغوکان گونگور، بازیگر ترکیه‌ای که آخرین بار با نقش‌آفرینی در سریال «حیثیت» (Haysiyet) از شبکه کانال دی در برابر مخاطبان ظاهر شده بود، دچار حادثه‌ای در منزل خود شد.",
+    "بر اساس گزارش‌های خبری، این بازیگر در جریان حادثه خانگی از ناحیه پا دچار پیچ‌خوردگی و مصدومیت شده است. وی روز گذشته در منطقه کوروچشمه در حالی که با کمک عصای زیر بغل راه می‌رفت، مشاهده شد."
+   ],
+   "comparison": {
+    "agree": [
+     "دوغوکان گونگور در خانه دچار حادثه شده است.",
+     "آخرین پروژه این بازیگر، سریال «حیثیت» از شبکه کانال دی بوده است.",
+     "او روز گذشته در منطقه کوروچشمه دیده شده است."
+    ],
+    "differ": [
+     {
+      "topic": "جزئیات آسیب‌دیدگی و وضعیت جسمانی",
+      "views": [
+       {
+        "source": "hurriyet-kelebek",
+        "text": "تنها به وقوع حادثه در خانه و دیده شدن او در کوروچشمه اشاره کرده و جزئیات مصدومیت را ذکر نکرده است."
+       },
+       {
+        "source": "sozcu-magazin",
+        "text": "جزئیات را شامل پیچ‌خوردگی پا و راه رفتن او با عصای زیر بغل اعلام کرده است."
+       }
+      ]
+     }
+    ],
+    "unconfirmed": [
+     "پیچ‌خوردگی پا و استفاده از عصای زیر بغل (تنها در منبع دوم مطرح شده است)."
+    ]
+   },
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "1a7ea2afc91a",
@@ -5550,7 +5668,8 @@
      "url": "https://www.sabah.com.tr/yazarlar/gunaydin/tuba-kalcik/2026/12/18/aileye-deger-vermek-annelige-saygiyla-baslar",
      "title": "Aileye değer vermek anneliğe saygıyla başlar",
      "snippet": "Oyuncu Gonca Cilasun'un annelik üzerine sözleri büyük tartışma yarattı. \"Annelik duygusu diye bir şeyin olduğuna inanmıyorum\" sözleri sosyal medyada gündem olurken, Cilasun eleştirilerin de hedefi oldu.... Devamı için tıklayınız",
-     "published": "2026-12-17T15:57:00.000Z"
+     "published": "2026-12-17T15:57:00.000Z",
+     "titleFa": "ارزش دادن به خانواده با احترام به مادری آغاز می‌شود"
     }
    ],
    "images": [
@@ -5561,7 +5680,17 @@
     "https://isbh.tmgrup.com.tr/sbh/site/v3/i/ztk-1-v2.png",
     "https://isbh.tmgrup.com.tr/sbh/site/v3/i/ztk-2-v2.png"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "جنجال سخنان گونجا جیلاسون درباره عدم باور به احساس مادری",
+   "summaryFa": "اظهارات گونجا جیلاسون درباره بی‌باوری به احساس مادری، واکنش‌ها و انتقادات گسترده‌ای را در شبکه‌های اجتماعی به همراه داشته است.",
+   "telegramTitleFa": "واکنش‌ها به اظهارات جنجالی گونجا جیلاسون درباره احساس مادری",
+   "telegramSummaryFa": "گونجا جیلاسون با بیان اینکه به وجود «احساس مادری» اعتقادی ندارد، در شبکه‌های اجتماعی هدف موجی از انتقادها قرار گرفت.",
+   "bodyFa": [
+    "اظهارات گونجا جیلاسون، بازیگر ترکیه‌ای، درباره موضوع مادری جنجال فراوانی در رسانه‌ها و فضاهای آنلاین ایجاد کرده است. صحبت‌های این بازیگر واکنش‌های زیادی را از سوی کاربران برانگیخته است.",
+    "جیلاسون در اظهارنظر خود اعلام کرده که به وجود مفهومی به نام «احساس مادری» باور ندارد. بازنشر این سخنان در شبکه‌های اجتماعی باعث شد او به موضوع بحث کاربران تبدیل شده و هدف انتقادات قرار گیرد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "c4fb38ff9490",
@@ -7503,7 +7632,7 @@
      "title": "\"Kenara çekilmeyi hiç düşünmedim\"",
      "snippet": "82 yaşındaki Nebahat Çehre, zamana meydan okuyan görüntüsünün arkasında \"kenara çekilmemek\" ve sosyalleşmeye devam etmek olduğunu söyledi",
      "published": "2026-12-17T06:14:16.000Z",
-     "titleFa": "«هرگز به کنار کشیدن فکر نکردم»"
+     "titleFa": "هرگز به کنار کشیدن فکر نکرده‌ام"
     },
     {
      "source": "hurriyet-kelebek",
@@ -7511,23 +7640,57 @@
      "url": "https://www.hurriyet.com.tr/kelebek/hayat/nebahat-cehre-kenara-cekilmeyi-hic-dusunmedim-43418201",
      "title": "Nebahat Çehre: Kenara çekilmeyi hiç düşünmedim",
      "snippet": "Nebahat Çehre önceki akşam The Grand Tarabya’da düzenlenen yılbaşı alışveriş etkinliğine katıldı.",
-     "published": "2026-12-18T05:56:00.000Z"
+     "published": "2026-12-18T05:56:00.000Z",
+     "titleFa": "نباهت چهره: هرگز به کنار کشیدن فکر نکرده‌ام"
     }
    ],
    "mediaDone": true,
-   "titleFa": "نباهت چهره: هرگز به کنار کشیدن فکر نکرده‌ام",
-   "summaryFa": "نباهت چهره، بازیگر ۸۲ ساله، در یک برنامه خیریه اعلام کرد که راز حفظ سرزندگی او دوری نکردن از زندگی اجتماعی است. او همچنین از وقفه در بازیگری و تداوم فعالیت‌هایش سخن گفت.",
+   "titleFa": "نباهت چهره: هرگز به کنار کشیدن و خانه‌نشینی فکر نکرده‌ام",
+   "summaryFa": "نباهت چهره، بازیگر ۸۲ ساله، در یک رویداد خیریه اعلام کرد که اگرچه به بازیگری وقفه داده، اما قصد کناره‌گیری از زندگی اجتماعی را ندارد.",
    "bodyFa": [
-    "نباهت چهره در جریان یک گردهمایی خیریه که به نفع بنیاد اوتیسم توهوم در منطقه طرابیا برگزار شده بود، حضور یافت و به پرسش‌های اهالی رسانه پاسخ داد. این هنرمند ۸۲ ساله اعلام کرد که در حال حاضر به بازیگری خود وقفه داده است، اما همچنان به آفرینش و تولید ادامه خواهد داد.",
-    "او در پاسخ به سؤالی درباره ظاهر جوان و متوقف کردن گذر زمان توضیح داد که هرچند بخشی از این موضوع به عوامل ژنتیکی مربوط می‌شود، اما اصل ماجرا به حفظ ارتباط با اجتماع بازمی‌گردد. او تأکید کرد انسان‌ها نباید تصمیم بگیرند که دیگر وقت کنار کشیدن رسیده است، بلکه باید به روابط اجتماعی و زندگی فردی خود ادامه دهند.",
-    "این بازیگر پیشکسوت با اشاره به اینکه چنین رویدادهایی برای کمک به دیگران و معاشرت بسیار ارزشمند است، برای سال نو نیز آرزوی سلامتی، آرامش، رفاه و برآورده شدن خواسته‌های مردم در کشور کرد."
+    "نباهت چهره، بازیگر مطرح سینما و تلویزیون ترکیه، در حاشیه یک رویداد خیریه و بازارچه سال نو در منطقه تارابیای استانبول، پاسخگوی پرسش‌های خبرنگاران شد. این هنرمند ۸۲ ساله درباره ظاهر شاداب خود گفت بخشی از این مسئله ژنتیکی است، اما دلیل اصلی آن دوری نکردن از زندگی اجتماعی و کناره‌گیری نکردن است.",
+    "وی با اشاره به اینکه در حال حاضر به فعالیت‌های بازیگری خود وقفه داده است، تاکید کرد که این به معنای خانه‌نشینی نیست و او همچنان به تولید و حضور در اجتماع ادامه خواهد داد. نباهت چهره همچنین شرکت در رویدادهای خیریه را ارزشمند دانست و برای همگان در سال جدید آرزوی سلامتی، آرامش و رفاه کرد."
    ],
    "ai": true,
-   "aiTries": 1,
+   "aiTries": 2,
    "mergedIds": [
     "85d9313006db"
    ],
-   "regen": true
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b24caee5b4c3821c6cea720.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-google-play.png?v=azure-3878"
+   ],
+   "telegramTitleFa": "وقفه نباهت چهره در بازیگری؛ حضور بازیگر ۸۲ ساله در یک رویداد خیریه",
+   "telegramSummaryFa": "نباهت چهره در حاشیه یک رویداد سال نو اعلام کرد که به بازیگری فاصله داده است اما قصد خانه‌نشینی ندارد. او حفظ ارتباطات اجتماعی و عوامل ژنتیکی را راز شادابی خود دانست.",
+   "comparison": {
+    "agree": [
+     "حضور نباهت چهره در رویدادی در منطقه تارابیا",
+     "اظهار نظر نباهت چهره مبنی بر اینکه هرگز به کناره‌گیری و کنار کشیدن فکر نکرده است"
+    ],
+    "differ": [
+     {
+      "topic": "جزئیات محل و موضوع رویداد",
+      "views": [
+       {
+        "source": "haberturk-magazin",
+        "text": "این برنامه را رویدادی خیریه به نفع بنیاد اوتیسم در تارابیا ذکر کرده است."
+       },
+       {
+        "source": "hurriyet-kelebek",
+        "text": "محل برگزاری را هتل «د گرند تارابیا» و رویداد را بازارچه خرید سال نو عنوان کرده است."
+       }
+      ]
+     }
+    ],
+    "unconfirmed": [
+     "سن ۸۲ سالگی نباهت چهره (تنها در منبع اول ذکر شده است).",
+     "وقفه در فعالیت‌های بازیگری و راز شادابی چهره (تنها در منبع اول گزارش شده است)."
+    ]
+   }
   },
   {
    "id": "1763f60f08c9",
@@ -8402,9 +8565,29 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/anne-ozlemi-dinmiyor-esra-dermancioglundan-duygusal-paylasim-seni-ozluyorum-7723271",
      "title": "Anne özlemi dinmiyor! Esra Dermancıoğlu'ndan duygusal paylaşım: Seni özlüyorum",
      "snippet": "Dizilerin aranılan yüzlerinden oyuncu Esra Dermancıoğlu, sosyal medyadan yaptığı paylaşımla yıllar önce vefat eden annesi Nurhal Cümbüş Altınay'ı andı.",
-     "published": "2026-12-16T18:10:57.000Z"
+     "published": "2026-12-16T18:10:57.000Z",
+     "titleFa": "دلتنگی برای مادر تمام نمی‌شود! پست احساسی اسرا درمانجی‌اوغلو: دلم برایت تنگ شده"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b22d411593a0c3b3e495045.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b22d411593a0c3b3e495045.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "یادآوری احساسی اسرا درمانجی‌اوغلو از مادر درگذشته‌اش در شبکه‌های اجتماعی",
+   "summaryFa": "اسرا درمانجی‌اوغلو با انتشار پستی در شبکه‌های اجتماعی، یاد مادرش نورحال جومبوش آلتینای را گرامی داشت. او در این پیام از دلتنگی مداوم خود برای مادرش نوشت.",
+   "telegramTitleFa": "ادای احترام اسرا درمانجی‌اوغلو به مادر درگذشته‌اش",
+   "telegramSummaryFa": "اسرا درمانجی‌اوغلو با انتشار پستی در شبکه‌های اجتماعی، یاد مادرش نورحال جومبوش آلتینای را که سال‌ها پیش فوت کرده است، گرامی داشت و از دلتنگی خود برای او گفت.",
+   "bodyFa": [
+    "اسرا درمانجی‌اوغلو، از بازیگران شناخته‌شده سریال‌های ترکیه‌ای، با انتشار پستی در حساب کاربری خود در شبکه‌های اجتماعی، یاد مادر درگذشته‌اش را گرامی داشت.",
+    "مادر او، نورحال جومبوش آلتینای، سال‌ها پیش درگذشته است. این بازیگر در این پیام احساسی با ابراز دلتنگی برای مادرش، توجه دنبال‌کنندگان خود را جلب کرد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "bd34652de4de",
@@ -12173,35 +12356,6 @@
    ],
    "ai": true,
    "aiTries": 1
-  },
-  {
-   "id": "7965a81e4902",
-   "url": "https://www.sabah.com.tr/magazin/ali-toy-x-imannoor-limited-edition-kapsul-koleksiyonunu-unlu-model-rawdah-muhammed-istanbulda-tanitti-7722437",
-   "source": "sabah-magazin",
-   "sourceName": "Sabah",
-   "lang": "tr",
-   "title": "Ali Toy X İMANNOOR limited edition kapsül koleksiyonunu, ünlü model Rawdah Muhammed İstanbul’da tanıttı",
-   "snippet": "İMANNOOR, Türk sanatının önemli ismi mimar ve hattat Ali Toy ile hazırladığı \"Köklerin İzinde\" kapsül koleksiyonunun lansmanını 9 Aralık’ta yaptı. Özel tasarımların sergilendiği davet gününde ünlü model... Devamı için tıklayınız",
-   "image": "https://iasbh.tmgrup.com.tr/64699e/1200/675/47/0/770/406?u=https://isbh.tmgrup.com.tr/sbh/2026/12/15/ali-toy-x-imannoor-limited-edition-kapsul-koleksiyonunu-unlu-model-rawdah-muhammed-istanbulda-tanitti-1797324808331.jpeg",
-   "video": null,
-   "published": "2026-12-15T07:24:45.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sabah-magazin",
-     "name": "Sabah",
-     "url": "https://www.sabah.com.tr/magazin/ali-toy-x-imannoor-limited-edition-kapsul-koleksiyonunu-unlu-model-rawdah-muhammed-istanbulda-tanitti-7722437",
-     "title": "Ali Toy X İMANNOOR limited edition kapsül koleksiyonunu, ünlü model Rawdah Muhammed İstanbul’da tanıttı",
-     "snippet": "İMANNOOR, Türk sanatının önemli ismi mimar ve hattat Ali Toy ile hazırladığı \"Köklerin İzinde\" kapsül koleksiyonunun lansmanını 9 Aralık’ta yaptı. Özel tasarımların sergilendiği davet gününde ünlü model... Devamı için tıklayınız",
-     "published": "2026-12-15T07:24:45.000Z"
-    }
-   ]
   },
   {
    "id": "e5dda0589fa6",
