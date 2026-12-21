@@ -1,6 +1,180 @@
 {
- "updated": "2026-12-21T16:41:31.942Z",
+ "updated": "2026-12-21T19:03:15.692Z",
  "items": [
+  {
+   "id": "7dab954edea4",
+   "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nden-yeni-tanitim-3936761",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "\"Bizim daha başımıza gelecek var\"",
+   "snippet": "SHOW TV'nin fenomen dizisi 'Kızılcık Şerbeti'nin yeni bölümünden 2'nci tanıtım izleyiciyle buluştu",
+   "image": "https://im.haberturk.com/l/2026/12/21/ver1797877513/3936761/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-21T18:25:18.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "kizilcik-serbeti"
+    ],
+    "people": [],
+    "networks": [
+     "show-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nden-yeni-tanitim-3936761",
+     "title": "\"Bizim daha başımıza gelecek var\"",
+     "snippet": "SHOW TV'nin fenomen dizisi 'Kızılcık Şerbeti'nin yeni bölümünden 2'nci tanıtım izleyiciyle buluştu",
+     "published": "2026-12-21T18:25:18.000Z"
+    }
+   ],
+   "videos": [
+    {
+     "provider": "youtube",
+     "id": "O1HS4-QA8xc"
+    }
+   ],
+   "mediaDone": true
+  },
+  {
+   "id": "fbb78cf0bb8e",
+   "url": "https://www.haberturk.com/magazin/muhammed-munir-yasamini-yitirdi-3936763",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "Muhammed Münir yaşamını yitirdi",
+   "snippet": "Mısırlı şarkıcı Muhammed Münir, 72 yaşında vefat etti. 'El-King' lakabıyla tanınan sanatçı, Arap müziğine kattığı eserlerin yanı sıra oyunculuk kariyeriyle de tanınıyordu",
+   "image": "https://im.haberturk.com/l/2026/12/21/ver1797876757/3936763/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-21T18:22:35.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/muhammed-munir-yasamini-yitirdi-3936763",
+     "title": "Muhammed Münir yaşamını yitirdi",
+     "snippet": "Mısırlı şarkıcı Muhammed Münir, 72 yaşında vefat etti. 'El-King' lakabıyla tanınan sanatçı, Arap müziğine kattığı eserlerin yanı sıra oyunculuk kariyeriyle de tanınıyordu",
+     "published": "2026-12-21T18:22:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "04c29d2c9753",
+   "url": "https://www.haberturk.com/magazin/foto/fadik-sevin-atasoy-dan-yapay-zeka-tepkisi-3936749",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "Yapay zekâ tepkisi",
+   "snippet": "Oyuncu Fadik Sevin Atasoy, sanatçıların görüntü ve seslerinin yapay zekâ ile izinsiz kullanılmasına tepki gösterdi. Atasoy, \"Yapay zekâ, başkalarının haklarını ihlal etme özgürlüğü değildir\" dedi",
+   "image": "https://im.haberturk.com/l/2026/12/21/ver1797874055/3936749/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-21T17:30:58.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/foto/fadik-sevin-atasoy-dan-yapay-zeka-tepkisi-3936749",
+     "title": "Yapay zekâ tepkisi",
+     "snippet": "Oyuncu Fadik Sevin Atasoy, sanatçıların görüntü ve seslerinin yapay zekâ ile izinsiz kullanılmasına tepki gösterdi. Atasoy, \"Yapay zekâ, başkalarının haklarını ihlal etme özgürlüğü değildir\" dedi",
+     "published": "2026-12-21T17:30:58.000Z"
+    }
+   ]
+  },
+  {
+   "id": "9dce5e8375f9",
+   "url": "https://www.aa.com.tr/tr/kultur/dunyada-bu-hafta-bir-dizi-etkinlik-sanatseverlerle-bulusacak/4166399",
+   "source": "aa-kultur",
+   "sourceName": "Anadolu Ajansı",
+   "lang": "tr",
+   "title": "Dünyada bu hafta bir dizi etkinlik sanatseverlerle buluşacak",
+   "snippet": "Dünyanın farklı şehirlerinde bu hafta festivallerden konserlere, sahne performanslarından sergilere birçok etkinlik sanatseverlerle buluşacak.",
+   "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_84240c842f43757eeca5b04d8cc164bb.jpg",
+   "video": null,
+   "published": "2026-12-21T17:09:34.000Z",
+   "scope": "dizi",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "aa-kultur",
+     "name": "Anadolu Ajansı",
+     "url": "https://www.aa.com.tr/tr/kultur/dunyada-bu-hafta-bir-dizi-etkinlik-sanatseverlerle-bulusacak/4166399",
+     "title": "Dünyada bu hafta bir dizi etkinlik sanatseverlerle buluşacak",
+     "snippet": "Dünyanın farklı şehirlerinde bu hafta festivallerden konserlere, sahne performanslarından sergilere birçok etkinlik sanatseverlerle buluşacak.",
+     "published": "2026-12-21T17:09:34.000Z"
+    }
+   ],
+   "images": [
+    "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_b_c_84240c842f43757eeca5b04d8cc164bb.jpg",
+    "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_m_c_c12611546a39369252a6250aa9a94274.jpg",
+    "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/21/thumbs_m_c_e0426a4cd7d8220c0fd7d49b8fbf77ea.jpg",
+    "https://web-cdnprod.aa.com.tr/uploads/PodCast/2026/12/21/3ba975e6-e9bf-4872-baf9-67cf7cd66887.jpg",
+    "https://web-cdnprod.aa.com.tr/uploads/PodCastChannel/2026/01/20/e3fd4cf4b4acbb555b6a1f260831c0e0.jpg",
+    "https://web-cdnprod.aa.com.tr/uploads/PodCastChannel/2026/12/04/3a9a1cd2102f115bf07a5d3bc155468b.jpg"
+   ],
+   "mediaDone": true
+  },
+  {
+   "id": "28b936ee20f1",
+   "url": "https://www.haberturk.com/magazin/menekse-den-12-nci-bolum-tanitimi-3936745",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "\"Yaptıklarının bedelini ödeyeceksin\"",
+   "snippet": "SHOW TV'nin sevilen günlük dizisi 'Menekşe'nin 12'nci bölüm tanıtımı izleyiciyle buluştu",
+   "image": "https://im.haberturk.com/l/2026/12/21/ver1797871999/3936745/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-21T16:53:24.000Z",
+   "scope": "dizi",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": [
+     "show-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/menekse-den-12-nci-bolum-tanitimi-3936745",
+     "title": "\"Yaptıklarının bedelini ödeyeceksin\"",
+     "snippet": "SHOW TV'nin sevilen günlük dizisi 'Menekşe'nin 12'nci bölüm tanıtımı izleyiciyle buluştu",
+     "published": "2026-12-21T16:53:24.000Z"
+    }
+   ],
+   "videos": [
+    {
+     "provider": "youtube",
+     "id": "uF9r_r0xjSk"
+    }
+   ],
+   "mediaDone": true
+  },
   {
    "id": "bcd65f2c9f4c",
    "url": "https://www.haberturk.com/magazin/foto/dua-lipa-hayatimin-simdiye-kadarki-en-iyi-yili-3936738",
@@ -507,7 +681,8 @@
      "url": "https://www.sozcu.com.tr/masterchef-jurisi-somer-sivrioglu-nu-kizdiran-yorum-halt-etmis-kim-dediyse-p392425",
      "title": "MasterChef jürisi Somer Sivrioğlu'nu kızdıran yorum: \"Halt etmiş kim dediyse\"",
      "snippet": "MasterChef Türkiye'nin ünlü şefi Somer Sivrioğlu, Türk mutfağına yönelik eleştirilere sert tepki gösterdi. İtalyan mutfa...",
-     "published": "2026-12-21T09:16:43.000Z"
+     "published": "2026-12-21T09:16:43.000Z",
+     "titleFa": "واکنشی که سومر سیوری‌اوغلو، داور مسترشف، را عصبانی کرد: «هر کس گفته غلط کرده است»"
     }
    ],
    "images": [
@@ -518,7 +693,17 @@
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/erzurumdayabanhayatiicinyembirakti1669804496566jpg-Xs-4E8BQxUqurKdlF6sb4A.jpg?w=288&h=162&mode=crop&scale=both",
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b290828f4678357b8bfb962png-_7yF1ae0_0mkKIqOo8TB3w.png?w=320&h=248&mode=crop&scale=both"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "واکنش تند سومر سیوری‌اوغلو به انتقادات از آشپزی ترکیه‌ای در مسترشف ترکیه",
+   "summaryFa": "سومر سیوری‌اوغلو، داور مسترشف ترکیه، به انتقادات مطرح‌شده علیه غذاهای ترکیه‌ای واکنش نشان داد. او با ذکر مثال‌هایی از آشپزی ایتالیایی، این انتقادات را رد کرد.",
+   "telegramTitleFa": "واکنش تند سومر سیوری‌اوغلو به انتقاد از غذاهای ترکیه‌ای در مسترشف ترکیه",
+   "telegramSummaryFa": "سومر سیوری‌اوغلو، داور مسابقه مسترشف ترکیه، به انتقاداتی که درباره اغراق‌آمیز بودن غذاهای ترکیه‌ای مطرح شده بود، پاسخ داد و مخالفت خود را با این دیدگاه اعلام کرد.",
+   "bodyFa": [
+    "سومر سیوری‌اوغلو، یکی از داوران شناخته‌شده برنامه مسترشف ترکیه، موضع‌گیری قاطعی در برابر انتقادهای اخیر نسبت به غذاهای سنتی ترکیه اتخاذ کرد. این سرآشپز برجسته با بیان نظرات خود، به اظهارنظرهایی که درباره برخی از محبوب‌ترین لذیذهای ترکی مطرح شده بود، واکنش نشان داد.",
+    "او در جریان صحبت‌های خود با مقایسه آشپزی ترکی با نمونه‌هایی از آشپزی ایتالیایی، به دفاع از ارزش غذایی و جایگاه غذاهای ترکیه پرداخت و دیدگاه‌های منتقدانه را رد کرد که این سخنان بازتاب‌هایی را به همراه داشت."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "af52d01a1715",
@@ -14277,35 +14462,6 @@
    ]
   },
   {
-   "id": "556a4da6fb5d",
-   "url": "https://www.sozcu.com.tr/bir-yildir-acisini-cekiyor-tuba-unsal-hastaligini-acikladi-p390082",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Bir yıldır acısını çekiyor:Tuba Ünsal hastalığını açıkladı",
-   "snippet": "18 yıldır Ailevi Akdeniz Ateşi (FMF) ile mücadele eden oyuncu Tuba Ünsal, yaşadığı sağlık sorunlarıyla ilgili konuştu. G...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/tubaunsalljpg-hG_d9mLTjEWm4MQpMQLCGA.jpg",
-   "video": null,
-   "published": "2026-12-16T08:06:58.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/bir-yildir-acisini-cekiyor-tuba-unsal-hastaligini-acikladi-p390082",
-     "title": "Bir yıldır acısını çekiyor:Tuba Ünsal hastalığını açıkladı",
-     "snippet": "18 yıldır Ailevi Akdeniz Ateşi (FMF) ile mücadele eden oyuncu Tuba Ünsal, yaşadığı sağlık sorunlarıyla ilgili konuştu. G...",
-     "published": "2026-12-16T08:06:58.000Z"
-    }
-   ]
-  },
-  {
    "id": "9447e7ecab3c",
    "url": "https://www.milliyet.com.tr/magazin/bakan-ersoy-ilk-kez-duyurdu-istanbulda-uluslararasi-dizi-ve-film-fuari-basliyor-7722755",
    "source": "milliyet-magazin",
@@ -14435,35 +14591,6 @@
    ],
    "ai": true,
    "aiTries": 1
-  },
-  {
-   "id": "d584946a98b0",
-   "url": "https://www.sozcu.com.tr/ebru-gundes-in-ev-sikligi-goz-kamastirdi-sahneleri-aratmadi-p390047",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Ebru Gündeş'in ev şıklığı göz kamaştırdı: Sahneleri aratmadı",
-   "snippet": "Sahne kostümleri ve iddialı kombinleriyle sık sık konuşulan Ebru Gündeş, bu kez evinden yaptığı paylaşımla dikkat çekti....",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ebrugundesevhalijpg-L23XG8TsAUGMKScTAdvBUg.jpg",
-   "video": null,
-   "published": "2026-12-16T06:51:03.000Z",
-   "scope": "general",
-   "kind": "rumor",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/ebru-gundes-in-ev-sikligi-goz-kamastirdi-sahneleri-aratmadi-p390047",
-     "title": "Ebru Gündeş'in ev şıklığı göz kamaştırdı: Sahneleri aratmadı",
-     "snippet": "Sahne kostümleri ve iddialı kombinleriyle sık sık konuşulan Ebru Gündeş, bu kez evinden yaptığı paylaşımla dikkat çekti....",
-     "published": "2026-12-16T06:51:03.000Z"
-    }
-   ]
   },
   {
    "id": "144efc0abc45",
@@ -40622,156 +40749,6 @@
    "bodyFa": [
     "نتایج رتبه‌بندی‌های تلویزیونی مربوط به یکشنبه ۱۵ نوامبر منتشر شد که بر اساس آن، مسابقه فوتبال میان تیم‌های ملی ترکیه و فرانسه موفق شد در تمامی سه رده‌بندی مختلف جایگاه نخست را به خود اختصاص دهد و در صدر جدول قرار گیرد.",
     "در جریان این رقابت‌ها و انتشار آمار بینندگان، سریال‌های اومور اوستا و هنوز ۱۷ سالشه توانستند جایگاه‌های بالایی را در جدول رتبه‌بندی کسب کنند. همچنین وضعیت و جایگاه سریال تشکیلات نیز از سوی مخاطبان مورد توجه و کنجکاوی قرار گرفت."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "6f1f8a000bba",
-   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/leyla-da-gercegi-ogrendi-43379943",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Leyla da gerçeği öğrendi",
-   "snippet": "Kanal D'nin fenomen dizisi Daha 17'nin hikâyesinde büyük bir kırılma daha yaşandı. Aras, Deniz ve Metin'in ardından Leyla da Teoman'ın aslında Demir olduğunu öğrendi.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6afac4263516f14679cc87fe.jpg",
-   "video": null,
-   "published": "2026-11-16T08:52:00.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "daha-17"
-    ],
-    "people": [],
-    "networks": [
-     "kanal-d"
-    ]
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/leyla-da-gercegi-ogrendi-43379943",
-     "title": "Leyla da gerçeği öğrendi",
-     "snippet": "Kanal D'nin fenomen dizisi Daha 17'nin hikâyesinde büyük bir kırılma daha yaşandı. Aras, Deniz ve Metin'in ardından Leyla da Teoman'ın aslında Demir olduğunu öğrendi.",
-     "published": "2026-11-16T08:52:00.000Z",
-     "titleFa": "لیلا هم حقیقت را فهمید"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6afac4263516f14679cc87fe.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6afac4263516f14679cc87fe.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3742",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3742",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3742",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3742"
-   ],
-   "mediaDone": true,
-   "titleFa": "لیلا هم حقیقت را فهمید",
-   "summaryFa": "در تحولی جدید در سریال «هنوز ۱۷ سالشه»، شخصیت لیلا پی برد که تومان در واقع همان دمیر است. پیش از او آراس، دنیز و متین نیز از این راز مطلع شده بودند.",
-   "bodyFa": [
-    "در روند داستان سریال «هنوز ۱۷ سالشه» که از شبکه Kanal D پخش می‌شود، یک نقطه عطف بزرگ به وجود آمده است. پس از شخصیت‌های آراس، دنیز و متین، اکنون لیلا نیز به حقیقت پی برده است.",
-    "بر اساس ماجراهای جدید این سریال، لیلا متوجه شد که شخصیتی که به عنوان تومان شناخته می‌شد، در واقع همان دمیر است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "7aae0ef74277",
-   "url": "https://www.sozcu.com.tr/unlu-oyuncu-cansel-elcin-in-kiracisi-30-bin-liraya-oturuyordu-yeni-kirasi-belli-oldu-p381808",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Ünlü oyuncu Cansel Elçin'in kiracısı 30 bin liraya oturuyordu: Dava açtı, yeni kirası belli oldu",
-   "snippet": "Oyuncu Cansel Elçin, Şişli Teşvikiye'deki dairesinde kiracı olarak oturan Ahmet Akçay'a 125 bin lira kira talebiyle dava...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/755jpg-R9m7ZbIH9kmQy7XEPqDdTA.jpg",
-   "video": null,
-   "published": "2026-11-16T08:20:36.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [
-     "cansel-elcin"
-    ],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/unlu-oyuncu-cansel-elcin-in-kiracisi-30-bin-liraya-oturuyordu-yeni-kirasi-belli-oldu-p381808",
-     "title": "Ünlü oyuncu Cansel Elçin'in kiracısı 30 bin liraya oturuyordu: Dava açtı, yeni kirası belli oldu",
-     "snippet": "Oyuncu Cansel Elçin, Şişli Teşvikiye'deki dairesinde kiracı olarak oturan Ahmet Akçay'a 125 bin lira kira talebiyle dava...",
-     "published": "2026-11-16T08:20:36.000Z",
-     "titleFa": "مستأجر جانسل الچین بازیگر مشهور ۳۰ هزار لیر می‌پرداخت: شکایت کرد، اجاره جدید مشخص شد"
-    }
-   ],
-   "images": [
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/755jpg-R9m7ZbIH9kmQy7XEPqDdTA.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/755jpg-R9m7ZbIH9kmQy7XEPqDdTA.jpg?w=1270&h=675&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/komsupng-Cr91z1sQ9UazdWV35X-vjw.png?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/taksinindortlastiginibicaklayansupheliadlikontrolleserbestkapaka1bc8edb056dc416jpg-GUsB3kka6E2e5emqTAjF1g.jpg?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/habergorseli6afaaf59f4678357b8b9dbe6png-fCGhAaC3iU6EqgN0Ckxxbg.png?w=320&h=248&mode=crop&scale=both"
-   ],
-   "mediaDone": true,
-   "titleFa": "شکایت جانسل الچین از مستأجرش؛ دادگاه اجاره‌بهای جدید را ۹۰ هزار لیر تعیین کرد",
-   "summaryFa": "جانسل الچین برای افزایش اجاره‌بهای ملک خود در منطقه شیشلی به دادگاه شکایت کرد. دادگاه اجاره‌بهای ماهانه این آپارتمان را از ۳۰ هزار لیر به ۹۰ هزار لیر افزایش داد.",
-   "bodyFa": [
-    "جانسل الچین، بازیگر سرشناس، به دلیل اختلاف در میزان اجاره‌بهای آپارتمان خود واقع در منطقه تشویکیه در شیشلی، علیه مستأجرش احمد آکچای دادخواست داد. این ملک که در سال ۲۰۲۰ اجاره داده شده بود، پس از سپری شدن دوره پنج‌ساله با درخواست تعدیل اجاره‌بها از سوی مالک مواجه شد.",
-    "مستأجر این آپارتمان ماهانه ۳۰ هزار لیر اجاره می‌پرداخت، اما جانسل الچین با تنظیم دادخواستی خواهان افزایش این مبلغ به ۱۲۵ هزار لیر شد. در نهایت دادگاه پرونده را بررسی کرد و اجاره‌بهای ماهانه جدید را ۹۰ هزار لیر تعیین نمود."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "b8738af1530c",
-   "url": "https://www.haberturk.com/magazin/sevdan-bir-ates-ten-bir-tanitim-daha-3927571",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "\"Sabah gözünü açtığında annen yanında olacak!\"",
-   "snippet": "SHOW TV'nin sevilen dizisi 'Sevdan Bir Ateş'in 11'inci bölümünün 2'nci fragmanı izleyiciyle buluştu",
-   "image": "https://im.haberturk.com/l/2026/11/16/ver1794815161/3927571/jpg/1920x1080",
-   "video": null,
-   "published": "2026-11-16T07:46:25.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "sevdan-bir-ates"
-    ],
-    "people": [],
-    "networks": [
-     "show-tv"
-    ]
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/sevdan-bir-ates-ten-bir-tanitim-daha-3927571",
-     "title": "\"Sabah gözünü açtığında annen yanında olacak!\"",
-     "snippet": "SHOW TV'nin sevilen dizisi 'Sevdan Bir Ateş'in 11'inci bölümünün 2'nci fragmanı izleyiciyle buluştu",
-     "published": "2026-11-16T07:46:25.000Z",
-     "titleFa": "«صبحی که چشمانت را باز کنی، مادرت کنارت خواهد بود!»"
-    }
-   ],
-   "videos": [
-    {
-     "provider": "youtube",
-     "id": "8x1q1t_c1EM"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "انتشار دومین تیزر قسمت ۱۱ سریال «عشقت یک آتش است»",
-   "summaryFa": "دومین تیزر قسمت یازدهم سریال «عشقت یک آتش است» منتشر شد. این پیش‌نمایش ماجرای دزدیده شدن لیلا و تهدیدهای فیصل را به تصویر می‌کشد.",
-   "bodyFa": [
-    "دومین تیزر از قسمت یازدهم سریال «عشقت یک آتش است» محصول شرکت سی‌ان‌پی فیلم از شبکه شو تی‌وی منتشر شد. در این پیش‌نمایش، پخش خبر ربوده شدن لیلا توسط نسیم باعث آشفتگی در عمارت می‌شود. میرزا نیز با دیدن همای کوچک که خبر ربوده شدن مادرش را شنیده، او را در آغوش می‌گیرد و قول می‌دهد که صبح هنگام باز کردن چشمانش، مادرش در کنار او باشد.",
-    "در بخش دیگری از تیزر، نسیم، لیلا را که دست و پایش بسته است تهدید می‌کند که دیگر هرگز دخترش را نخواهد دید. از سوی دیگر، فیصل برای باز کردن مسیر حلب اقدام به باج‌گیری از وصلت می‌کند. او با نشان دادن ویدئویی در تلفن همراه خود، وصلت را شوکه کرده و تهدید می‌کند که اگر راه حلب را باز نکند، فیلم نحوه کشته شدن همسرش را به تمام کاپادوکیه نشان خواهد داد.",
-    "در پایان این تیزر، میرزا و نیروهایش در تاریکی شب در حال حرکت هستند و لیلا نیز به نسیم می‌گوید که گیر افتاده و کارش تمام شده است. قسمت جدید این سریال چهارشنبه‌شب ساعت ۲۰:۰۰ از شبکه شو تی‌وی پخش خواهد شد."
    ],
    "ai": true,
    "aiTries": 1
