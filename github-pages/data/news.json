@@ -1,17 +1,212 @@
 {
- "updated": "2026-12-23T10:12:39.835Z",
+ "updated": "2026-12-23T14:41:18.745Z",
  "items": [
   {
-   "id": "c27f400a9fec",
-   "url": "https://www.sozcu.com.tr/ozgur-cevik-in-en-aci-gunu-yabanci-damat-dizisindeki-rol-arkadaslari-yalniz-birakmadi-p393010",
+   "id": "26cc1aff6a46",
+   "url": "https://www.hurriyet.com.tr/kelebek/magazin/ekranda-haber-sunarken-kendileri-haber-oldular-10-yillik-evliligi-bir-turlu-bitiremiyorlar-sadece-mucevherler-degil-uzum-43424362",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Ekranda haber sunarken kendileri magazin haberi oldular... 10 yıllık evliliği bir türlü bitiremiyorlar... Sadece mücevherler değil üzüm bile kavga konusu",
+   "snippet": "Bir zamanlar ekranda haber sunarken kendileri magazin basınına haber olan çiftin boşanma savaşı bir türlü bitmiyor...",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2bbc399a08a601f67d5820.jpg",
+   "video": null,
+   "published": "2026-12-23T14:23:57.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/magazin/ekranda-haber-sunarken-kendileri-haber-oldular-10-yillik-evliligi-bir-turlu-bitiremiyorlar-sadece-mucevherler-degil-uzum-43424362",
+     "title": "Ekranda haber sunarken kendileri magazin haberi oldular... 10 yıllık evliliği bir türlü bitiremiyorlar... Sadece mücevherler değil üzüm bile kavga konusu",
+     "snippet": "Bir zamanlar ekranda haber sunarken kendileri magazin basınına haber olan çiftin boşanma savaşı bir türlü bitmiyor...",
+     "published": "2026-12-23T14:23:57.000Z",
+     "titleFa": "وقتی مجریان خبر خود سوژه اخبار حواشی شدند... ازدواج ۱۰ ساله آن‌ها به سرانجام نمی‌رسد... نه تنها جواهرات بلکه حتی انگور هم موضوع دعواست"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b2bbc399a08a601f67d5820.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b2bbc399a08a601f67d5820.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true,
+   "titleFa": "ادامه اختلافات و روند طلاق دو مجری سابق تلویزیون پس از ۱۰ سال زندگی مشترک",
+   "summaryFa": "یک زوج که پیش‌تر مجری خبر در تلویزیون بودند، پس از ۱۰ سال زندگی مشترک درگیر روند طولانی طلاق و اختلافات شدید بر سر دارایی‌های خود شده‌اند.",
+   "telegramTitleFa": "تداوم اختلافات در پرونده طلاق ۱۰ ساله دو مجری خبر",
+   "telegramSummaryFa": "پرونده طلاق و اختلافات حقوقی زوجی که زمانی مجری خبر تلویزیون بودند، پس از ۱۰ سال زندگی مشترک همچنان ادامه دارد و موضوع نزاع‌های متعددی شده است.",
+   "bodyFa": [
+    "بر اساس گزارش رسانه‌ها، روند طلاق و کشمکش‌های حقوقی یک زوج که پیش‌تر به عنوان مجری خبر در تلویزیون فعالیت می‌کردند، پس از ۱۰ سال زندگی مشترک همچنان ادامه دارد.",
+    "این زوج که خود سوژه اخبار حواشی رسانه‌ها شده‌اند، بر سر تقسیم دارایی‌ها و جزییات مختلف با یکدیگر دچار اختلافات شدید هستند."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "d733f5a69834",
+   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/susuz-yazda-baharin-isyani-43424534",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Susuz Yaz'da Bahar'ın isyanı",
+   "snippet": "Kanal D’nin Ay Yapım imzalı dizisi Susuz Yaz, izleyiciyi yine ekrana kilitledi. Osman’ın dönüşüyle Kocabaşlar Çiftliği’nde dengeler değişirken Bahar, hem Hasan’la hem de annesiyle büyük bir hesaplaşma yaşadı.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2bd8c29a7be0d9c9fadffb.jpg",
+   "video": null,
+   "published": "2026-12-23T14:22:00.000Z",
+   "scope": "dizi",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": [
+     "kanal-d"
+    ]
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/susuz-yazda-baharin-isyani-43424534",
+     "title": "Susuz Yaz'da Bahar'ın isyanı",
+     "snippet": "Kanal D’nin Ay Yapım imzalı dizisi Susuz Yaz, izleyiciyi yine ekrana kilitledi. Osman’ın dönüşüyle Kocabaşlar Çiftliği’nde dengeler değişirken Bahar, hem Hasan’la hem de annesiyle büyük bir hesaplaşma yaşadı.",
+     "published": "2026-12-23T14:22:00.000Z",
+     "titleFa": "اعتراض بهار در «تابستان بی‌آب»"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b2bd8c29a7be0d9c9fadffb.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b2bd8c29a7be0d9c9fadffb.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true,
+   "titleFa": "اعتراض بهar در سریال Susuz Yaz",
+   "summaryFa": "با بازگشت عثمان به مزرعه کوجاباشلار و تغییر تعادل، بهار با حسن و مادرش حساب‌کتاب بزرگی کرد.",
+   "telegramTitleFa": "واکنش تند بهار در سریال Susuz Yaz",
+   "telegramSummaryFa": "با بازگشت عثمان به مزرعه کوجاباشلار و به هم خوردن تعادل آنجا، بهار با حسن و مادرش حساب‌کتاب بزرگی انجام داد.",
+   "bodyFa": [
+    "در سریال «Susuz Yaz» ساخته شرکت آی یاپیم از شبکه کانال دی، با بازگشت عثمان به مزرعه کوجاباشلار، تعادل حاکم بر مزرعه تغییر کرد.",
+    "در این بخش از ماجرا، بهار رویدادهای مهمی را پشت سر گذاشت و حساب‌کتاب بزرگی هم با حسن و هم با مادرش انجام داد تا این مجموعه داستانی بار دیگر توجه بینندگان را به خود جلب کند."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "db985498b821",
+   "url": "https://www.haberturk.com/magazin/gokce-eyuboglu-ve-taner-rumeli-mihre-ile-yaman-in-iliskisini-anlatti-3937272",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "'Sevdan Bir Ateş'te iki yarım kalmış aşk",
+   "snippet": "SHOW TV ekranlarının ilgiyle izlenen yapımı 'Sevdan Bir Ateş', geçmişte yolları ayrılan Mirza-Leyla'nın yanı sıra Mihre-Yaman çiftlerinin yıllar sonraki yüzleşmesini izleyiciyle buluşturuyor. Farklı nedenlerle kopan bu iki hikâye, tek bir can alıcı soruda kesişiyor: Bitmemiş aşklara ikinci bir şans verilir mi?",
+   "image": "https://im.haberturk.com/l/2026/12/23/ver1798029726/3937272/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-23T12:46:57.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "sevdan-bir-ates"
+    ],
+    "people": [],
+    "networks": [
+     "show-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/gokce-eyuboglu-ve-taner-rumeli-mihre-ile-yaman-in-iliskisini-anlatti-3937272",
+     "title": "'Sevdan Bir Ateş'te iki yarım kalmış aşk",
+     "snippet": "SHOW TV ekranlarının ilgiyle izlenen yapımı 'Sevdan Bir Ateş', geçmişte yolları ayrılan Mirza-Leyla'nın yanı sıra Mihre-Yaman çiftlerinin yıllar sonraki yüzleşmesini izleyiciyle buluşturuyor. Farklı nedenlerle kopan bu iki hikâye, tek bir can alıcı soruda kesişiyor: Bitmemiş aşklara ikinci bir şans ",
+     "published": "2026-12-23T12:46:57.000Z",
+     "titleFa": "دو عشق ناتمام در «عشقت یک آتش است»"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "روایت دو عشق ناتمام در سریال «عشقت یک آتش است»",
+   "summaryFa": "سریال «عشقت یک آتش است» داستان تقاطع و رویارویی مجدد دو زوج میرزا و لیلا، و مهره و یامان را پس از سال‌ها جدایی به تصویر می‌کشد.",
+   "telegramTitleFa": "مواجهه دوباره دو زوج در سریال «عشقت یک آتش است» پس از سال‌ها جدایی",
+   "telegramSummaryFa": "سریال «عشقت یک آتش است» تقابل دوباره میرزا و لیلا با بازی مراد اونالمیش و اوزگه اوزآجار، و مهره و یامان با بازی گوکچه ایوب‌اوغلو و تانر روملی را به نمایش می‌گذارد. گوکچه ایوب‌اوغلو اعلام کرده که داستان مهره و یامان درباره بازسازی اعتماد پس از تصمیمات گذشته است.",
+   "bodyFa": [
+    "سریال «عشقت یک آتش است» محصول شبکه شو تی‌وی و ساخت شرکت CNP Film، داستان رویارویی مجدد دو زوج را پس از سال‌ها جدایی روایت می‌کند. میرزا و لیلا با بازی مراد اونالمیش و اوزگه اوزآجار پس از آنکه زندگی گذشته‌شان ناخواسته از دست رفت، اکنون تلاش می‌کنند دوباره به یکدیگر نزدیک شوند.",
+    "در خط داستانی دیگر، مهره و یامان با نقش‌آفرینی گوکچه ایوب‌اوغلو و تانر روملی در سایه تصمیمات گذشته خود با این پرسش مواجه‌اند که آیا امکان ساخت آینده‌ای مشترک وجود دارد یا خیر. گوکچه ایوب‌اوغلو درباره نقش مهره توضیح داده که مسئله او تنها عشق نیست، بلکه مسئولیت فرزندان و امکان اعتماد دوباره نیز مطرح است.",
+    "به گفته ایوب‌اوغلو، تفاوت اصلی این دو رابطه در علت جدایی آن‌هاست؛ زندگی میرزا و لیلا خارج از اراده خودشان از هم پاشیده، در حالی که مهره و یامان به دلیل انتخاب‌های خود یکدیگر را از دست داده‌اند و پیوند دوباره آن‌ها نیازمند رویارویی با رفتارهای گذشته است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "beb9ef9c8527",
+   "url": "https://www.milliyet.com.tr/magazin/eurovisionda-boykot-dalgasi-buyuyor-ispanya-da-kararini-acikladi-7727891",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Eurovision'da boykot dalgası büyüyor! İspanya da kararını açıkladı",
+   "snippet": "Gazze Şeridi'ne saldırılarını sürdüren İsrail nedeniyle Eurovision Şarkı Yarışması'na yönelik boykot kampanyası devam ediyor. İlginizi Çekebilir İSPANYA YARIŞMAYA KATILMAYACAK İspanya, İsrail'in yarışmaya katılmasını protesto etmek amacıyla 2026 yılının ardından önümüzdeki yıl da Eurovision Şarkı Yarışması'na katılmayacak. İspanyol kamu radyo ve televizyon yayıncısı RTVE, yönetim kurulunun Bulgaristan'ın Burgas kentinde düzenlenecek 2027 Eurovision Şarkı Yarışması'na katılmama kararı aldığını be",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b2bc12da623da3b37ff99dd.jpg",
+   "video": null,
+   "published": "2026-12-23T12:40:15.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/eurovisionda-boykot-dalgasi-buyuyor-ispanya-da-kararini-acikladi-7727891",
+     "title": "Eurovision'da boykot dalgası büyüyor! İspanya da kararını açıkladı",
+     "snippet": "Gazze Şeridi'ne saldırılarını sürdüren İsrail nedeniyle Eurovision Şarkı Yarışması'na yönelik boykot kampanyası devam ediyor. İlginizi Çekebilir İSPANYA YARIŞMAYA KATILMAYACAK İspanya, İsrail'in yarışmaya katılmasını protesto etmek amacıyla 2026 yılının ardından önümüzdeki yıl da Eurovision Şarkı Ya",
+     "published": "2026-12-23T12:40:15.000Z",
+     "titleFa": "موج تحریم یوروویژن گسترش می‌یابد؛ اسپانیا نیز تصمیم خود را اعلام کرد"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b2bc12da623da3b37ff99dd.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b2bc12da623da3b37ff99dd.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "گسترش موج تحریم یوروویژن؛ اعلام تصمیم اسپانیا برای عدم شرکت در مسابقات",
+   "summaryFa": "در پی ادامه حملات اسرائیل به نوار غزه، کمپین تحریم مسابقه آواز یوروویژن رو به گسترش است. اسپانیا نیز در اعتراض به حضور اسرائیل، تصمیم به عدم شرکت در این رقابت‌ها گرفته است.",
+   "telegramTitleFa": "اعتراض به حضور اسرائیل؛ اسپانیا مسابقه یوروویژن را تحریم کرد",
+   "telegramSummaryFa": "کشور اسپانیا در اعتراض به ادامه حملات اسرائیل به نوار غزه و حضور آن در مسابقه آواز یوروویژن، تصمیم گرفته است این رقابت‌ها را تحریم کند.",
+   "bodyFa": [
+    "به گزارش رسانه‌ها، کمپین تحریم مسابقه آواز یوروویژن به دلیل تداوم حملات اسرائیل به نوار غزه در حال گسترش است. در ادامه این واکنش‌ها، اسپانیا نیز تصمیم خود را برای پیوستن به این تحریم اعلام کرده است.",
+    "بر اساس اطلاعات منتشرشده، عدم شرکت اسپانیا در این مسابقات در اعتراض مستقیم به حضور اسرائیل در رقابت‌های یوروویژن صورت می‌گیرد."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "028c64279113",
+   "url": "https://www.sozcu.com.tr/hande-ercel-103-milyon-liraya-villa-aldi-komsusu-da-unlu-oyuncu-cikti-p393054",
    "source": "sozcu-magazin",
    "sourceName": "Sözcü",
    "lang": "tr",
-   "title": "Özgür Çevik'in en acı günü: Yabancı Damat dizisindeki rol arkadaşları yalnız bırakmadı",
-   "snippet": "Oyuncu Özgür Çevik, annesi Nihal Çevik'i kaybetmenin üzüntüsünü yaşıyor. Ünlü oyuncuyu bu zor gününde yıllar önce aynı d...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ozgur-cevikin-en-aci-gunu-yabanci-damat-dizisindeki-rol-arkadaslari-yalniz-birakmadipng-UzmiYhAR50_dGcWFzs3rRQ.png",
+   "title": "Hande Erçel 103 milyon liraya villa aldı: Komşusu da ünlü oyuncu çıktı",
+   "snippet": "Oyunculuğunun yanı sıra uluslararası markalarla yaptığı reklam iş birlikleriyle de dikkat çeken Hande Erçel, kazancını g...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/hande-ercel-1png-tDmDulcD3EeUzL-JfiZhUA.png",
    "video": null,
-   "published": "2026-12-23T10:08:40.000Z",
+   "published": "2026-12-23T12:39:37.000Z",
    "scope": "general",
    "kind": "media",
    "entities": {
@@ -23,12 +218,168 @@
     {
      "source": "sozcu-magazin",
      "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/ozgur-cevik-in-en-aci-gunu-yabanci-damat-dizisindeki-rol-arkadaslari-yalniz-birakmadi-p393010",
-     "title": "Özgür Çevik'in en acı günü: Yabancı Damat dizisindeki rol arkadaşları yalnız bırakmadı",
-     "snippet": "Oyuncu Özgür Çevik, annesi Nihal Çevik'i kaybetmenin üzüntüsünü yaşıyor. Ünlü oyuncuyu bu zor gününde yıllar önce aynı d...",
-     "published": "2026-12-23T10:08:40.000Z"
+     "url": "https://www.sozcu.com.tr/hande-ercel-103-milyon-liraya-villa-aldi-komsusu-da-unlu-oyuncu-cikti-p393054",
+     "title": "Hande Erçel 103 milyon liraya villa aldı: Komşusu da ünlü oyuncu çıktı",
+     "snippet": "Oyunculuğunun yanı sıra uluslararası markalarla yaptığı reklam iş birlikleriyle de dikkat çeken Hande Erçel, kazancını g...",
+     "published": "2026-12-23T12:39:37.000Z",
+     "titleFa": "هانده ارچل ویلای ۱۰۳ میلیون لیره‌ای خرید: همسایه‌اش هم بازیگر مشهوری از آب درآمد"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/hande-ercel-1png-tDmDulcD3EeUzL-JfiZhUA.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/hande-ercel-1png-tDmDulcD3EeUzL-JfiZhUA.png?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/hande-ercelpng-GqSnRlqYI0_B6poWeW5riQ.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/j453hjreghepng-ljO2VL5kaku23Dyt31kNLg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kumarpng-gcDgIgkEb0SHXRyPZFDcqw.png?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kapakfenerbahcedebarisgokturkunistifakararininperdearkasiortayacikti166045jpeg-t8VtSO1HIkiVgOTYUV-aWQ.jpeg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "خرید ویلای ۱۰۳ میلیون لیره‌ای توسط هانده ارچل در استانبول",
+   "summaryFa": "هانده ارچل درآمدهای حاصل از بازیگری و همکاری‌های تبلیغاتی خود را صرف خرید ویلایی مجلل در منطقه ریوای استانبول کرده است.",
+   "telegramTitleFa": "هانده ارچل ویلایی ۱۰۳ میلیون لیره‌ای در ریوا استانبول خرید",
+   "telegramSummaryFa": "طبق گزارش‌های رسانه‌ای، هانده ارچل درآمدهای خود از بازیگری و تبلیغات بین‌المللی را در بخش املاک سرمایه‌گذاری کرده و ویلایی لوکس در منطقه ریوای استانبول خریده است.",
+   "bodyFa": [
+    "هانده ارچل، بازیگر ترکیه‌ای که علاوه بر فعالیت‌های هنری به خاطر همکاری با برندهای بین‌المللی شناخته می‌شود، درآمد خود را وارد بازار سرمایه‌گذاری املاک کرده است.",
+    "بر اساس اخبار منتشرشده، این بازیگر سرشناس ویلایی مجلل به ارزش ۱۰۳ میلیون لیر (چند میلیون دلار) در منطقه ریوای استانبول خریداری کرده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "2a001db875b3",
+   "url": "https://www.sozcu.com.tr/survivor-sampiyonu-turabi-yarismadan-cekildi-milyonluk-odulu-elinin-tersiyle-itti-p393037",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Survivor şampiyonu Turabi yarışmadan çekildi: Milyonluk ödülü elinin tersiyle itti",
+   "snippet": "Bu yıl Survivor'da yeniden yarışması beklenen Turabi Çamkıran, bu kez bambaşka bir organizasyonla gündeme geldi. Dünya ç...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/survivor-sampiyonu-turabi-yarismadan-cekildi-milyonluk-odulu-elinin-tersiyle-ittipng-mwOwxZCZqkquiyDlwooXpA.png",
+   "video": null,
+   "published": "2026-12-23T11:59:05.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/survivor-sampiyonu-turabi-yarismadan-cekildi-milyonluk-odulu-elinin-tersiyle-itti-p393037",
+     "title": "Survivor şampiyonu Turabi yarışmadan çekildi: Milyonluk ödülü elinin tersiyle itti",
+     "snippet": "Bu yıl Survivor'da yeniden yarışması beklenen Turabi Çamkıran, bu kez bambaşka bir organizasyonla gündeme geldi. Dünya ç...",
+     "published": "2026-12-23T11:59:05.000Z",
+     "titleFa": "کناره‌گیری تورابی قهرمان سوروایور از مسابقه: پشت پا زدن به جایزه میلیونی"
+    }
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/survivor-sampiyonu-turabi-yarismadan-cekildi-milyonluk-odulu-elinin-tersiyle-ittipng-mwOwxZCZqkquiyDlwooXpA.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/survivor-sampiyonu-turabi-yarismadan-cekildi-milyonluk-odulu-elinin-tersiyle-ittipng-mwOwxZCZqkquiyDlwooXpA.png?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/j453hjreghepng-ljO2VL5kaku23Dyt31kNLg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-resmi-20261223-143726png-29jEk4HAuE2K7IySpVcZxw.png?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yjpg-tgUuNRLsaEm9O-s-RPZmpw.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b2bc1aaf4678357b8c012efpng-e6HIGoXFxU_iomZ1IwCtqg.png?w=320&h=248&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "تصمیم غیرمنتظره تورابی چامکیران برای انصراف از رقابت ۵ میلیون دلاری",
+   "summaryFa": "تورابی چامکیران، قهرمان سابق سوروایور، از مسابقه‌ای بین‌المللی با جایزه ۵ میلیون دلاری انصراف داد. او در این رقابت به عنوان نماینده ترکیه حضور داشت.",
+   "telegramTitleFa": "انصراف تورابی چامکیران از رقابت بین‌المللی با جایزه ۵ میلیون دلاری",
+   "telegramSummaryFa": "تورابی چامکیران، قهرمان پیشین سوروایور، از رقابتی جهانی که جایزه بزرگ ۵ میلیون دلاری داشت و او نماینده ترکیه در آن بود، انصراف داد.",
+   "bodyFa": [
+    "تورابی چامکیران، چهره شناخته‌شده و قهرمان پیشین مسابقه سوروایور، با اتخاذ تصمیمی تازه در صدر اخبار رسانه‌ها قرار گرفته است. در حالی که انتظار می‌رفت او امسال بار دیگر در مسابقه سوروایور شرکت کند، حضور او در یک سازمان‌دهی و رویداد کاملاً متفاوت خبرساز شد.",
+    "بر اساس اخبار منتشرشده، تورابی به عنوان نماینده کشور ترکیه در یک رقابت بین‌المللی با میلیون‌ها بیننده در سراسر جهان که جایزه اصلی آن ۵ میلیون دلار بود شرکت کرده بود. با این حال، کناره‌گیری و انصراف او از ادامه این رقابت بزرگ، باعث شگفتی مخاطبان و علاقه‌مندانش شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "63b4ef7cff93",
+   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/5-milyon-dolarlik-odulu-elinin-tersiyle-itti-turabi-beast-gamese-veda-etti-43424178",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "5 milyon dolarlık ödülü elinin tersiyle itti... Turabi, Beast Games yarışmasını neden bıraktığını açıkladı",
+   "snippet": "Survivor'da iki kez şampiyonluk kazanan Turabi Çamkıran, dünyaca ünlü YouTuber MrBeast'in hazırlayıp sunduğu Beast Games: World Champions yarışmasının üçüncü sezonunda Türkiye'yi temsil etti. 196 ülkeden yarışmacının 5 milyon dolarlık büyük ödül için mücadele ettiği yarışmada dikkatleri üzerine çeken Turabi, aldığı sürpriz kararla yarışmaya veda etti. Turabi sosyal medya hesabından yarışmaya neden veda ettiğini açıkladı.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2ba54f9a7be0d9c9fadeb0.jpg",
+   "video": null,
+   "published": "2026-12-23T10:41:00.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/5-milyon-dolarlik-odulu-elinin-tersiyle-itti-turabi-beast-gamese-veda-etti-43424178",
+     "title": "5 milyon dolarlık ödülü elinin tersiyle itti... Turabi, Beast Games yarışmasını neden bıraktığını açıkladı",
+     "snippet": "Survivor'da iki kez şampiyonluk kazanan Turabi Çamkıran, dünyaca ünlü YouTuber MrBeast'in hazırlayıp sunduğu Beast Games: World Champions yarışmasının üçüncü sezonunda Türkiye'yi temsil etti. 196 ülkeden yarışmacının 5 milyon dolarlık büyük ödül için mücadele ettiği yarışmada dikkatleri üzerine çeke",
+     "published": "2026-12-23T10:41:00.000Z"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b2ba54f9a7be0d9c9fadeb0.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b2ba54f9a7be0d9c9fadeb0.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true
+  },
+  {
+   "id": "e999753f8709",
+   "url": "https://www.hurriyet.com.tr/kelebek/magazin/geride-sekiz-cocugu-ve-dokuz-torunu-kaldi-33-yas-genc-sevgilisinin-olumunden-sonra-hayata-iki-yil-daha-tutunabildi-43423969",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Geride sekiz çocuğu ve dokuz torunu kaldı... 33 yaş genç sevgilisinin ölümünden sonra hayata iki yıl daha tutunabildi",
+   "snippet": "Sinema dünyasının yaşayan efsanelerinden biri olarak bilinen Clint Eastwood, uzun ömrünü en sevdiği yerde bitirdi. Yıllar önce satın aldığı ve son iki yılını da bir tür inzivada geçirdiği California, Carmel'deki çiftliğinde hayata veda etti.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2b8a0b9a08a601f67d5705.jpg",
+   "video": null,
+   "published": "2026-12-23T10:40:15.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/magazin/geride-sekiz-cocugu-ve-dokuz-torunu-kaldi-33-yas-genc-sevgilisinin-olumunden-sonra-hayata-iki-yil-daha-tutunabildi-43423969",
+     "title": "Geride sekiz çocuğu ve dokuz torunu kaldı... 33 yaş genç sevgilisinin ölümünden sonra hayata iki yıl daha tutunabildi",
+     "snippet": "Sinema dünyasının yaşayan efsanelerinden biri olarak bilinen Clint Eastwood, uzun ömrünü en sevdiği yerde bitirdi. Yıllar önce satın aldığı ve son iki yılını da bir tür inzivada geçirdiği California, Carmel'deki çiftliğinde hayata veda etti.",
+     "published": "2026-12-23T10:40:15.000Z",
+     "titleFa": "پشت سرش هشت فرزند و نه نوه به جا ماند... دو سال پس از مرگ معشوقه ۳۳ سال جوان‌ترش به زندگی ادامه داد"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b2b8a0b9a08a601f67d5705.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b2b8a0b9a08a601f67d5705.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true,
+   "titleFa": "گزارش روزنامه حریت درباره درگذشت کلینت ایستوود در مزرعه‌اش در کالیفرنیا",
+   "summaryFa": "روزنامه حریت از درگذشت کلینت ایستوود در مزرعه شخصی‌اش در کارمل کالیفرنیا خبر داد. او دو سال پایانی زندگی خود را پس از درگذشت معشوقه‌اش در گوشه‌نشینی گذرانده بود.",
+   "telegramTitleFa": "درگذشت کلینت ایستوود در مزرعه شخصی‌اش در کالیفرنیا",
+   "telegramSummaryFa": "روزنامه حریت گزارش داد کلینت ایستوود پس از دو سال گوشه‌نشینی در مزرعه‌اش در کارمل کالیفرنیا درگذشت. او پس از مرگ معشوقه‌اش که ۳۳ سال از او جوان‌تر بود دو سال دیگر زندگی کرد و هشت فرزند و نه نوه دارد.",
+   "bodyFa": [
+    "روزنامه حریت در گزارشی اعلام کرد کلینت ایستوود، از اسطوره‌های دنیای سینما، در مزرعه شخصی خود در منطقه کارمل ایالت کالیفرنیا درگذشته است. بر اساس این گزارش، او این ملک را سال‌ها پیش خریداری کرده بود و زمان‌های پایانی عمرش را در آنجا سپری کرد.",
+    "بر طبق اطلاعات منتشرشده، ایستوود دو سال آخر زندگی‌اش را پس از درگذشت معشوقه‌اش که ۳۳ سال از او جوان‌تر بود، در نوعی گوشه‌نشینی در این مزرعه گذراند. از این هنرمند هشت فرزند و نه نوه به جا مانده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "cf4bc040fefa",
@@ -55,9 +406,29 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/ceyda-atesten-duygulandiran-paylasim-zaman-sen-ne-cabuk-geciyorsun-7727653",
      "title": "Ceyda Ateş'ten duygulandıran paylaşım! 'Zaman sen ne çabuk geçiyorsun'",
      "snippet": "Oyuncu Ceyda Ateş, kızı Talia'nın ilk düşen süt dişini sosyal medya hesabından paylaştı. Kızının büyüme heyecanını takipçileriyle paylaşan ünlü oyuncu, \"Zaman sen ne çabuk geçiyorsun!\" sözleriyle duygulandırdı.",
-     "published": "2026-12-23T09:01:57.000Z"
+     "published": "2026-12-23T09:01:57.000Z",
+     "titleFa": "پست احساسی از جیدا آتش! «زمان تو چقدر زود می‌گذری»"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b2b8dc9a623da3b37ff9860.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b2b8dc9a623da3b37ff9860.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "اشتراک‌گذاری احساسی جیدا آتش از بزرگ شدن دخترش",
+   "summaryFa": "جیدا آتش تصویر اولین دندان شیری افتاده دخترش تالیا را در صفحه اجتماعی خود منتشر کرد. این بازیگر معروف با ابراز احساسات نوشت: «زمان تو چقدر زود می‌گذری!»",
+   "telegramTitleFa": "واکنش احساسی جیدا آتش به افتادن اولین دندان شیری دخترش",
+   "telegramSummaryFa": "جیدا آتش، بازیگر، با انتشار تصویری از افتادن اولین دندان شیری دخترش تالیا در حساب کاربری خود، از سرعت گذشت زمان ابراز احساسات کرد.",
+   "bodyFa": [
+    "جیدا آتش، بازیگر شناخته‌شده، با انتشار پستی در صفحه اجتماعی خود توجه طرفدارانش را جلب کرد. او در این پست، افتادن اولین دندان شیری دخترش تالیا را با دنبال‌کنندگان خود به اشتراک گذاشت.",
+    "این بازیگر معروف با ابراز هیجان و احساسات نسبت به روند بزرگ شدن فرزندش، جمله‌ای تأثیرگذار با مضمون «زمان تو چقدر زود می‌گذری!» را خطاب به کاربران نوشت که بازتاب‌دهنده احساسات مادرانه او بود."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "288669a6ffb3",
@@ -86,7 +457,8 @@
      "snippet": "'Beni Affet' ve 'Deniz Yıldızı' dizileriyle tanınan oyuncu Tolga Yüce, Yeniköy'de baygın halde bulundu. Çevredekilerin müdahalesiyle kendine gelen Yüce, yardım etmek isteyenlere ve basın mensuplarına tepki gösterdi",
      "published": "2026-12-23T08:51:37.000Z"
     }
-   ]
+   ],
+   "mediaDone": true
   },
   {
    "id": "31774d63dd55",
@@ -115,7 +487,16 @@
      "snippet": "Tiyatrocu Süheyl Uygur ile eşi Burçin Orhon, 23 Aralık 1995'te başlayan evliliklerinde 31 yılı geride bıraktı.",
      "published": "2026-12-23T08:46:53.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b2b8a6a9a7be0d9c9fadd9c.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b2b8a6a9a7be0d9c9fadd9c.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true
   },
   {
    "id": "7549fcb428d1",
@@ -142,9 +523,35 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/gulsenden-hulya-avsara-unluler-kapiyi-calan-cocuklar-akimina-kapildi-7727619",
      "title": "Gülşen'den Hülya Avşar'a! Ünlüler 'kapıyı çalan çocuklar' akımına kapıldı",
      "snippet": "Yıllar önce viral olan kapı çalıp kaçan çocuklar videosu, yapay zekayla yeniden hayat buldu. Pınar Altuğ'dan Hülya Avşar'a, Gülşen'den Edis'e kadar birçok ünlü isim çocukluk halleriyle akıma katıldı.",
-     "published": "2026-12-23T08:40:11.000Z"
+     "published": "2026-12-23T08:40:11.000Z",
+     "titleFa": "از گلشن تا هولیا آوشار! افراد مشهور اسیر ترند «کودکانی که در می‌زنند» شدند"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b2b81f3a623da3b37ff97ec.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b2b81f3a623da3b37ff97ec.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "embeds": [
+    {
+     "provider": "x",
+     "url": "https://x.com/caddemilliyet/status/2135650796968747347"
+    }
+   ],
+   "mediaDone": true,
+   "titleFa": "پیوستن چهره‌های مشهور به ترند «کودکان در حال زنگ زدن به در» با هوش مصنوعی",
+   "summaryFa": "ویدیوهای قدیمی کودکان که در زنگ‌زن و فراری بودند، با کمک هوش مصنوعی بازسازی شدند و چهره‌های سرشناسی مانند پینار آلتوغ، هولیا آوشار، گلشن و ادیس با نسخه کودکی خود به این ترند پیوستند.",
+   "telegramTitleFa": "بازسازی ویدیوی وایرال قدیمی با هوش مصنوعی؛ پیوستن چهره‌های مشهور به ترند «کودکان در حال زنگ زدن به در»",
+   "telegramSummaryFa": "یک ویدیوی قدیمی که سال‌ها پیش وایرال شده بود، با استفاده از هوش مصنوعی بازسازی شد. چهره‌های سرشناسی مانند پینار آلتوغ، هولیا آوشار، گلشن و ادیس در قالب تصاویر کودکی خود به این جریان پیوستند.",
+   "bodyFa": [
+    "ویدیوهای وایرال‌شده مربوط به کودکانی که زنگ در خانه‌ها را به صدا درآورده و فرار می‌کردند، اخیراً با فناوری هوش مصنوعی جانی دوباره گرفته است.",
+    "در جریان این ترند جدید، تعدادی از چهره‌های شناخته‌شده ترکیه از جمله پینار آلتوغ، هولیا آوشار، گلشن و ادیس با تصاویر دوران کودکی خود به این موج پیوسته‌اند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "78c53261c04e",
@@ -173,7 +580,16 @@
      "snippet": "Bir süredir müzik çalışmalarına ara veren Gülben Ergen, 2027 yılı için kolları sıvadı. Uzun zamandır üzerinde çalıştığı ...",
      "published": "2026-12-23T08:39:29.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/604jpg-ap0bc7nW1EqiNACG4B9SXA.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/604jpg-ap0bc7nW1EqiNACG4B9SXA.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/gulben-ergen-hem-guzelligin-kitabini-yazacak-hem-de-bol-bol-uretecek-1png-gub9eOB5s0eyLcRGeBtAyw.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/gulben-ergen-hem-guzelligin-kitabini-yazacak-hem-de-bol-bol-uretecek-1jpg-x4i6_lOpq0_70LRZILjYRQ.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/j453hjreghepng-ljO2VL5kaku23Dyt31kNLg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/hzwbh4rwaaahtmijpg-VcBNHnV-EUu9XQFhsNgvHQ.jpg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true
   },
   {
    "id": "7d3d3c874fa6",
@@ -200,38 +616,29 @@
      "url": "https://www.sozcu.com.tr/tolga-yuce-kimdir-nereli-kac-yasinda-hangi-dizilerde-rol-aldi-p392931",
      "title": "Yeniköy'de baygın bulunan oyuncu Tolga Yüce kimdir, kaç yaşında, nereli, hangi dizilerde oynadı?",
      "snippet": "İstanbul Yeniköy’de güpegündüz kaldırımda yüzüstü yatarken görüntülenmesi ve kendisine yardım etmek isteyen vatandaşlara...",
-     "published": "2026-12-23T08:36:50.000Z"
+     "published": "2026-12-23T08:36:50.000Z",
+     "titleFa": "Yeniköy'de baygın bulunan oyuncu Tolga Yüce kimdir, kaç yaşında, nereli, hangi dizilerde oynadı?"
     }
-   ]
-  },
-  {
-   "id": "94d2428a6c2f",
-   "url": "https://www.sozcu.com.tr/2-yillik-evlilik-sona-erdi-unlu-sarkici-yurt-disina-cikti-bir-daha-donmedi-p392937",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "2 yıllık evlilik sona erdi: Ünlü şarkıcı yurt dışına çıktı, bir daha dönmedi",
-   "snippet": "Rap dünyasında Tepki adıyla tanınan Kerem Gülsoy ile moda tasarımcısı Asya Gülsoy’un iki yıllık evliliği sona erdi. Asya...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/564jpg-7aFdTYLd-U_3UfJO7I1Unw.jpg",
-   "video": null,
-   "published": "2026-12-23T07:40:54.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/2-yillik-evlilik-sona-erdi-unlu-sarkici-yurt-disina-cikti-bir-daha-donmedi-p392937",
-     "title": "2 yıllık evlilik sona erdi: Ünlü şarkıcı yurt dışına çıktı, bir daha dönmedi",
-     "snippet": "Rap dünyasında Tepki adıyla tanınan Kerem Gülsoy ile moda tasarımcısı Asya Gülsoy’un iki yıllık evliliği sona erdi. Asya...",
-     "published": "2026-12-23T07:40:54.000Z"
-    }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/tolgajpg-L_On4mtS5062dFy9PSAUZg.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/tolgajpg-L_On4mtS5062dFy9PSAUZg.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/hindijpeg-wJ-07TSst06oVAYoe0gqvQ.jpeg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/basvuran-gencler-1-yil-boyunca-tek-kurus-odemeyecekjpg-H0FINTGShEOVZAb7SjihQg.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b2bc1aaf4678357b8c012efpng-e6HIGoXFxU_iomZ1IwCtqg.png?w=320&h=248&mode=crop&scale=both"
+   ],
+   "mediaDone": true,
+   "titleFa": "بازیگر تولگا یوجه در ینی‌کوی روی زمین پیدا شد و از سریال «زرحون» جدا شد",
+   "summaryFa": "تولگا یوجه در استانبول روی پیاده‌رو در حالت بیهوش دیده شد و به شهروندانی که قصد کمک داشتند واکنش نشان داد. او همچنین اخیراً به طور جنجالی از کادر سریال «زرحون» کنار گذاشته شده است.",
+   "telegramTitleFa": "واکنش‌ها به وضعیت تولگا یوجه در ینی‌کوی و جدایی‌اش از «زرحون»",
+   "telegramSummaryFa": "تولگا یوجه در استانبول روی زمین پیدا شد و به شهروندانی که می‌خواستند به او کمک کنند، واکنش نشان داد. او همچنین اخیراً از نقش‌آفرینی در سریال «زرحون» کنار گذاشته شده است.",
+   "bodyFa": [
+    "تولگا یوجه، بازیگر ترک، پس از اینکه در روز روشن در منطقه ینی‌کوی استانبول روی پیاده‌رو به صورت دمر افتاده و دیده شد، توجه رسانه‌ها را به خود جلب کرد. او همچنین به شهروندانی که قصد داشتند به او کمک کنند، واکنش نشان داد.",
+    "در کنار این رویداد، گزارش شده است که این بازیگر اخیراً به شکلی جنجالی از گروه بازیگران سریال «زرحون» که در آن نقش اصلی را بر عهده داشت، خارج شده است. به دنبال این حوادث، زندگی، سن، اصالت و کارنامه هنری او مورد توجه مخاطبان و رسانه‌ها قرار گرفته است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "a4a3f443cb25",
@@ -266,7 +673,8 @@
      "url": "https://www.sozcu.com.tr/4-dizi-yaristi-bir-dizi-reytinglerde-rakiplerine-fark-atti-tuzlu-kahve-3-reytingi-zor-gordu-p392932",
      "title": "4 dizi yarıştı, bir dizi reytinglerde rakiplerine fark attı: Tuzlu Kahve 3 reytingi zor gördü",
      "snippet": "22 Aralık 2026 Salı reyting sonuçları belli oldu. Susuz Yaz, Anne Yarısı, Tuzlu Kahve ve Mehmed: Fetihler Sultanı yeni b...",
-     "published": "2026-12-23T07:33:17.000Z"
+     "published": "2026-12-23T07:33:17.000Z",
+     "titleFa": "رقابت ۴ سریال و پیشتازی یکی از آن‌ها؛ «قهوهٔ شور» به سختی به ریتینگ ۳ رسید"
     }
    ],
    "images": [
@@ -277,7 +685,17 @@
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/basvuran-gencler-1-yil-boyunca-tek-kurus-odemeyecekjpg-H0FINTGShEOVZAb7SjihQg.jpg?w=288&h=162&mode=crop&scale=both",
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/geminigeneratedimage0547359e7115d8f9jpeg-PQFz0h1Vb0KMcfwycsylrg.jpeg?w=320&h=248&mode=crop&scale=both"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "اعلام نتایج ریتینگ سه‌شنبه ۲۲ دسامبر ۲۰۲۶ و عملکرد ضعیف سریال «قهوهٔ شور»",
+   "summaryFa": "نتایج ریتینگ سه‌شنبه ۲۲ دسامبر ۲۰۲۶ مشخص شد و سریال «قهوهٔ شور» در رقابت با رقبای خود به سختی به ریتینگ ۳ رسید. در این شب سریال‌هایی مانند «نیمهٔ مادر» و «محمد: سلطان فتوحات» نیز به روی آنتن رفتند.",
+   "telegramTitleFa": "افت ریتینگ سریال «قهوهٔ شور» در رقابت شب سه‌شنبه ۲۲ دسامبر",
+   "telegramSummaryFa": "بر اساس نتایج اعلام‌شده برای سه‌شنبه ۲۲ دسامبر ۲۰۲۶، سریال «قهوهٔ شور» در رقابت با اثراتی چون «نیمهٔ مادر» و «محمد: سلطان فتوحات» نتوانست نتایج قوی ثبت کند و به سختی ریتینگ ۳ را کسب کرد.",
+   "bodyFa": [
+    "نتایج ریتینگ برنامه‌ها و سریال‌های تلویزیونی ترکیه برای روز سه‌شنبه ۲۲ دسامبر ۲۰۲۶ منتشر شد. در رقابت تلویزیونی این شب، قسمت‌های جدید سریال‌های «قهوهٔ شور»، «نیمهٔ مادر»، «محمد: سلطان فتوحات» و «Susuz Yaz» روی آنتن رفتند و هم‌زمان با مسابقه آشپزی مسترشف ترکیه و پخش مسابقه فوتبال به رقابت پرداختند.",
+    "طبق گزارش‌های رسانه‌ای، در میان آثار پخش‌شده یکی از سریال‌ها موفق شد فاصله قابل‌توجهی با سایر رقبا ایجاد کند، در حالی که سریال «قهوهٔ شور» عملکرد ضعیف‌تری داشت و به سختی توانست ریتینگ ۳ را به دست آورد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "e89694e16b5e",
@@ -306,7 +724,16 @@
      "snippet": "Beni Affet ve Deniz Yıldızı dizileriyle tanınan oyuncu Tolga Yüce, İstanbul Yeniköy'de trafik ışıklarının yakınında yüzü...",
      "published": "2026-12-23T07:20:51.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/unlu-oyuncu-sokakta-baygin-bulundu-ayilinca-etrafina-ofke-sacti-kufurler-ettipng-RzYE1TwK2EC60w_kH1E1Gg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/unlu-oyuncu-sokakta-baygin-bulundu-ayilinca-etrafina-ofke-sacti-kufurler-ettipng-RzYE1TwK2EC60w_kH1E1Gg.png?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/guller-ve-gunahlarrjpg-Lr9tvswnNkaH58Jo3aCdVg.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/borclanmajpg-CVil8iKSMkmMKlIWIra6rg.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b2bc1aaf4678357b8c012efpng-e6HIGoXFxU_iomZ1IwCtqg.png?w=320&h=248&mode=crop&scale=both"
+   ],
+   "mediaDone": true
   },
   {
    "id": "841c9e8fcd4d",
@@ -337,7 +764,8 @@
      "url": "https://www.sozcu.com.tr/guller-ve-gunahlar-dizisine-veda-eden-ikinci-oyuncu-belli-oldu-ayrilik-sahnesi-duygulandirdi-p392891",
      "title": "Güller ve Günahlar dizisine veda eden ikinci oyuncu belli oldu: Ayrılık sahnesi duygulandırdı",
      "snippet": "Kanal D'nin ilgiyle takip edilen dizisi Güller ve Günahlar'da izleyicileri şaşırtacak bir ayrılık yaşanacak. Dizide Berr...",
-     "published": "2026-12-23T07:18:50.000Z"
+     "published": "2026-12-23T07:18:50.000Z",
+     "titleFa": "دومین بازیگری که از سریال گل‌ها و گناهان جدا می‌شود مشخص شد: صحنه جدایی احساسات را برانگیخت"
     }
    ],
    "images": [
@@ -348,7 +776,17 @@
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/elektrikli-aracjpg-I6L07VNvakC6pX5Ic2Rntw.jpg?w=288&h=162&mode=crop&scale=both"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "جدایی اویا اونستاسی از سریال گل‌ها و گناهان",
+   "summaryFa": "اویا اونستاسی، بازیگر نقش براک، از سریال «گل‌ها و گناهان» جدا می‌شود. او دومین بازیگری است که به حضور خود در این پروژه پایان می‌دهد.",
+   "telegramTitleFa": "اویا اونستاسی از سریال «گل‌ها و گناهان» جدا می‌شود",
+   "telegramSummaryFa": "طبق گزارش‌های رسانه‌ای، اویا اونستاسی بازیگر نقش براک دومین چهره‌ای است که از سریال «گل‌ها و گناهان» خداحافظی می‌کند و قسمت پایانی حضور او نیز مشخص شده است.",
+   "bodyFa": [
+    "بر اساس گزارش‌های رسانه‌ای، تغییر جدیدی در کادر بازیگران سریال «گل‌ها و گناهان» (Güller ve Günahlar) محصول شبکه Kanal D در حال وقوع است. اویا اونستاسی، بازیگر نقش «براک»، تصمیم به جدایی از این پروژه گرفته است.",
+    "اویا اونستاسی دومین بازیگری است که از این مجموعه خداحافظی می‌کند. گزارش‌ها حاکی از آن است که قسمت پایانی حضور این بازیگر در سریال مشخص شده و صحنه جدایی او لحظاتی احساسی را برای بینندگان رقم خواهد زد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "627ae9c99755",
@@ -423,7 +861,16 @@
      "snippet": "MasterChef Türkiye 2026'da ikinci beyaz ceketin sahibi 22 Aralık Salı akşamı yayınlanan bölümle belli oldu. Peki, Master...",
      "published": "2026-12-23T07:12:37.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/masterchefte-ikinci-beyaz-ceketi-kim-kazandi-505-puanla-ceketi-giyen-isim-belli-oldupng-aRwMRqlup0Kd79Mpw-y-hg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/masterchefte-ikinci-beyaz-ceketi-kim-kazandi-505-puanla-ceketi-giyen-isim-belli-oldupng-aRwMRqlup0Kd79Mpw-y-hg.png?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-goruntusu-20261223-082013png-z5vq814J7UCPQqmWz38scg.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-goruntusu-20261223-082042png-QGYg_tLqgUSnWA7EqNFvPQ.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ekran-goruntusu-20261223-082119png-o9FyjsI7UEeVrNiGiq8SVw.png"
+   ],
+   "mediaDone": true
   },
   {
    "id": "5dd16d9be366",
@@ -452,7 +899,16 @@
      "snippet": "HABER MERKEZİ - Türk sinemasının usta oyuncusu Kadir İnanır'ın vasiyetnamesinin ardından başlayan miras tartışmasında yeni bir gelişme yaşandı. İnanır'ın hayat arkadaşı Jülide Kural, oyuncunun yeğeni Levent İnanır'ın kamuoyuna yaptığı açıklamalar nedeniyle mahkemeye başvurdu. İlginizi Çekebilir MİRA",
      "published": "2026-12-23T07:06:04.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b2b6eafa623da3b37ff970e.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b2b6eafa623da3b37ff970e.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true
   },
   {
    "id": "0cab0522c38a",
@@ -479,38 +935,29 @@
      "url": "https://www.milliyet.com.tr/magazin/kaldirimda-uyuyup-muhabirlere-saldirdi-7727471",
      "title": "Kaldırımda uyuyup, muhabirlere saldırdı",
      "snippet": "MESUT YILMAZ - İstanbul Yeniköy’de güpegündüz kaldırımda yatarken çevredeki vatandaşlar tarafından fark edilen oyuncu, kendisine yardım etmek isteyenlere saldırdı. Alkolün etkisinde olduğu tahmin edilen ve ayılması için yüzüne su tutulan Yüce, görüntü almaya çalışan gazetecilere de tepki gösterdi. E",
-     "published": "2026-12-23T06:53:49.000Z"
+     "published": "2026-12-23T06:53:49.000Z",
+     "titleFa": "خوابیدن روی پیاده‌رو و حمله به خبرنگاران"
     }
-   ]
-  },
-  {
-   "id": "5eb56d91e560",
-   "url": "https://www.sozcu.com.tr/yabanci-damat-ile-sohreti-yakalamisti-ozgur-cevik-in-anne-acisi-p392905",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Yabancı Damat ile şöhreti yakalamıştı: Özgür Çevik'in anne acısı",
-   "snippet": "Yabancı Damat dizisiyle geniş kitleler tarafından tanınan oyuncu Özgür Çevik, annesi Nihal Çevik'in vefatıyla sarsıldı. ...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yabanci-damat-ile-sohreti-yakalamisti-ozgur-cevikin-anne-acisipng-ZdhFb_x_n0yMXmgJ8jFOAQ.png",
-   "video": null,
-   "published": "2026-12-23T06:32:49.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/yabanci-damat-ile-sohreti-yakalamisti-ozgur-cevik-in-anne-acisi-p392905",
-     "title": "Yabancı Damat ile şöhreti yakalamıştı: Özgür Çevik'in anne acısı",
-     "snippet": "Yabancı Damat dizisiyle geniş kitleler tarafından tanınan oyuncu Özgür Çevik, annesi Nihal Çevik'in vefatıyla sarsıldı. ...",
-     "published": "2026-12-23T06:32:49.000Z"
-    }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b2b00756e636fbf81392006.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b2b00756e636fbf81392006.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "تصاویر و واکنش‌های بازیگر ترک، تولگا یوجه، در پی خوابیدن در خیابان",
+   "summaryFa": "بازیگر ترک، تولگا یوجه، در یه‌نی‌کوی استانبول در حالی که روی پیاده‌رو خوابیده بود دیده شد و به افراد و خبرنگاران واکنش نشان داد.",
+   "telegramTitleFa": "واکنش تولگا یوجه به خبرنگاران پس از خوابیدن در پیاده‌روی استانبول",
+   "telegramSummaryFa": "تولگا یوجه در یه‌نی‌کوی استانبول روی پیاده‌رو خوابیده بود و پس از اینکه شهروندان خواستند به او کمک کنند، به آن‌ها و خبرنگارانی که تصویربرداری می‌کردند واکنش نشان داد. تخمین زده می‌شود این بازیگر تحت تأثیر الکل بوده است.",
+   "bodyFa": [
+    "تصاویری از تولگا یوجه، بازیگر ترک، در میان شهروندان بازتاب یافته است. او در منطقه یه‌نی‌کوی استانبول در روز روشن روی پیاده‌رو دراز کشیده بود که توسط شهروندان پیدا شد.",
+    "بر اساس اطلاعات منتشرشده، این بازیگر به کسانی که قصد داشتند به او کمک کنند حمله کرد و برای به هوش آمدن او به صورتش آب پاشیدند. همچنین گزارش شده است که او نسبت به خبرنگارانی که در حال تصویربرداری بودند واکنش نشان داده و تخمین زده می‌شود که تحت تأثیر الکل بوده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "77050455bc95",
@@ -539,7 +986,16 @@
      "snippet": "Usta oyuncu Kadir İnanır'ın vasiyetnamesi sonrası başlayan miras tartışması mahkemeye taşındı. Hayat arkadaşı Jülide Kur...",
      "published": "2026-12-23T05:56:23.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kadir-inanirin-yegenine-bir-dava-daha-1-liralik-manevi-tazminat-talebipng-9ULFNo8q5k_H0wgi5Ys8-w.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kadir-inanirin-yegenine-bir-dava-daha-1-liralik-manevi-tazminat-talebipng-9ULFNo8q5k_H0wgi5Ys8-w.png?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/tuzlu-kahveye-bir-oyuncu-daha-veda-mi-ediyor-osmanin-afrika-karari-dikkat-cekti-2jpg-Y8Vc-tK_FkiobwJB_w1lzw.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yangin-1png-sCEJiySUBEaPELZ9F3rfLA.png?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b2bc1aaf4678357b8c012efpng-e6HIGoXFxU_iomZ1IwCtqg.png?w=320&h=248&mode=crop&scale=both"
+   ],
+   "mediaDone": true
   },
   {
    "id": "2d8fd18f0c2a",
@@ -568,7 +1024,16 @@
      "snippet": "Sinema dünyası, gerçek bir efsanesini kaybetti. Uzun hayatı ve kariyeri boyunca nice filme imza atan, Hollywood'un en önemli ödüllerinden Oscar'ı tam dört kez kucaklayan Clint Eastwood 96 yaşında hayata veda etti.",
      "published": "2026-12-23T05:46:00.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b2b78a89a08a601f67d56d4.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b2b78a89a08a601f67d56d4.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true
   },
   {
    "id": "1bc839b3d607",
@@ -595,9 +1060,22 @@
      "url": "https://www.haberturk.com/magazin/nevra-serezli-pop-da-dinlerim-rock-da-3937128",
      "title": "\"Pop da dinlerim rock da...\"",
      "snippet": "Farklı müzik türlerine ilgi duyduğunu söyleyen 82 yaşındaki usta oyuncu Nevra Serezli, \"Pop da dinlerim rock da dinlerim. İsimleri ve sözleri aklımda kalmaz ama duyunca 'Ben bunu biliyorum' olurum\" dedi",
-     "published": "2026-12-23T05:42:26.000Z"
+     "published": "2026-12-23T05:42:26.000Z",
+     "titleFa": "«پاپ هم گوش می‌دهم، راک هم...»"
     }
-   ]
+   ],
+   "mediaDone": true,
+   "titleFa": "نورور سرزلی و آصلهان گونر در کنسرت «شب یلدا در موسیقی» شرکت کردند",
+   "summaryFa": "نورور سرزلی و آصلهان گونر در یک کنسرت شرکت کردند و درباره علاقه‌شان به موسیقی صحبت نمودند. این هنرمندان نظرات خود را درباره سبک‌های مختلف موسیقی بیان کردند.",
+   "telegramTitleFa": "حضور نورور سرزلی و آصلهان گونر در کنسرت «شب یلدا در موسیقی»",
+   "telegramSummaryFa": "نورور سرزلی و آصلهان گونر در کنسرت بنیاد آموزش موسیقی در کتابخانه رامی شرکت کردند. سرزلی اعلام کرد که به سبک‌های مختلف از جمله پاپ و راک علاقه دارد.",
+   "bodyFa": [
+    "کتابخانه رامی میزبان کنسرت «شب یلدا در موسیقی» از سوی بنیاد آموزش موسیقی بود. این رویداد که ترکیبی از موسیقی، شعر، تاریخ و ادبیات بود، با حضور چهره‌های سرشناسی همچون نورور سرزلی و آصلهان گونر برگزار شد.",
+    "نورور سرزلی، بازیگر ۸۲ ساله، در گفت‌وگو با خبرنگاران از علاقه خود به سبک‌های گوناگون موسیقی سخن گفت. او اشاره کرد که علاوه بر موسیقی سنتی، به پاپ و راک نیز گوش می‌دهد و حتی با گروه‌های کره‌ای نیز آشنایی دارد. او همچنین یادآور شد که از دوران کودکی و به واسطه رادیو گوش دادن پدرش با موسیقی سنتی آشنا بوده است.",
+    "آصلهان گونر نیز در این مراسم از اشتیاق خود برای شنیدن آثار ارزشمند موسیقی سنتی گفت و خود را عاشق این سبک معرفی کرد. او همچنین به جایگاه خود در عرصه بازیگری اشاره کرده و بیان نمود که همواره توسط مخاطبان به عنوان دختر خانواده شناخته شده و مورد محبت قرار گرفته است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "e83ac133e772",
@@ -637,7 +1115,16 @@
    ],
    "mergedIds": [
     "147d1b7eaa76"
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b2b54ece82d798d7b1815ed.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b2b54ece82d798d7b1815ed.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true
   },
   {
    "id": "672a7ffa4a6a",
@@ -666,9 +1153,29 @@
      "url": "https://www.milliyet.com.tr/magazin/ferdanin-kahramani-olacak-mi-7727473",
      "title": "Ferda’nın ‘Kahraman’ı olacak mı?",
      "snippet": "Kanal D’nin yeni dizisi ‘Karakuyu’nun tanıtımı duygu yüklü sahnelerle ekrana geldi. Kahraman’ın (Onur Tuna) Ferda’ya (Özge Törer) yönelttiği, “Benimle evlenmeyi göze alabilir misin?” sorusu, ikili arasında yaşanacak gelişmelere dair merakı artırdı. Heyecan dolu bir bölümle ekrana gelecek dizide Aliy",
-     "published": "2026-12-23T04:01:45.000Z"
+     "published": "2026-12-23T04:01:45.000Z",
+     "titleFa": "آیا او «قهرمان» فردا خواهد شد؟"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b2b010d6e636fbf81392010.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b2b010d6e636fbf81392010.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "انتشار تیزر جدید سریال «کاراکویو» و توجه بینندگان به رابطه قهرمان و فردا",
+   "summaryFa": "تیزر جدید سریال «کاراکویو» از شبکه کانال دی با صحنه‌هایی احساسی منتشر شد. در این تیزر، شخصیت قهرمان از فردا درباره تصمیمش برای ازدواج سؤال می‌پرسد.",
+   "telegramTitleFa": "پرسش غیرمنتظره قهرمان از فردا در تیزر جدید سریال «کاراکویو»",
+   "telegramSummaryFa": "در تیزر جدید سریال «کاراکویو»، شخصیت قهرمان (اونور تونا) از فردا (اوزگه تورر) می‌پرسد آیا جرئت ازدواج با او را دارد یا خیر. این مجموعه از شبکه کانال دی پخش می‌شود.",
+   "bodyFa": [
+    "تیزر تبلیغاتی جدیدی از سریال تلویزیونی «کاراکویو» (Karakuyu) محصول شبکه کانال دی منتشر شده است. قسمت نخست این سریال توانسته رضایت بینندگان را جلب کند و انتشار این پیش‌نمایش جدید، اشتیاق مخاطبان را برای دنبال کردن ادامه داستان افزایش داده است.",
+    "در صحنه‌های احساسی این تیزر، شخصیت «قهرمان» با بازی اونور تونا خطاب به «فردا» با بازی اوزگه تورر پرسشی مطرح می‌کند و می‌گوید: «آیا جرئت داری با من ازدواج کنی؟». این پرسش چالش‌برانگیز کنجکاوی بینندگان را درباره مسیر رابطه این دو شخصیت و اتفاقات پیش رو در قسمت‌های بعدی برانگیخته است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "21a1882e3d41",
@@ -695,9 +1202,29 @@
      "url": "https://www.milliyet.com.tr/magazin/filmi-klibe-tasidi-7727472",
      "title": "Filmi klibe taşıdı",
      "snippet": "Son yedi yılın en büyük Türk filmi açılışına imza atan yapımdaki performansının yer aldığı klibiyle seyirciyi 90’lı yıllara götüren oyuncu, beğeni yağmuruna tutuldu.",
-     "published": "2026-12-23T04:01:45.000Z"
+     "published": "2026-12-23T04:01:45.000Z",
+     "titleFa": "فیلم را به کلیپ تبدیل کرد"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b2b00cd6e636fbf8139200b.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b2b00cd6e636fbf8139200b.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "انتشار موزیک ویدیو بارگذاری شده از فیلم «دو خانواده میان» با بازی دمت اووگار",
+   "summaryFa": "دمت اووگار قطعه «Aldatıldık» با اثر از سزن آکسو را که در فیلم «دو خانواده میان» اجرا کرده بود، به صورت دیجیتال منتشر کرد. این فیلم در دو هفته بیش از ۲.۴ میلیون مخاطب داشته است.",
+   "telegramTitleFa": "انتشار موزیک ویدیوی «Aldatıldık» با صدای دمت اووگار",
+   "telegramSummaryFa": "دمت اووگار قطعه «Aldatıldık» اثر سزن آکسو را که در فیلم «دو خانواده میان» خوانده بود، به صورت دیجیتال منتشر کرد و مخاطبان را به دهه ۹۰ برد.",
+   "bodyFa": [
+    "دمت اووگار، بازیگر سرشناس، قطعه موسیقی «Aldatıldık» را که سروده سزن آکسو است و او در فیلم «دو خانواده میان» (2 Aile Arasında) اجرا کرده بود، در پلتفرم‌های دیجیتال منتشر کرد.",
+    "این اثر که بخشی از عملکرد او در این فیلم محصول شرکت BKM است، با استقبال مخاطبان روبه‌رو شد و آن‌ها را به فضای دهه ۹۰ میلادی برد. فیلم مذکور همچنین توانسته است در مدت دو هفته، بیش از ۲.۴ میلیون تماشاگر را به سالن‌های سینما بکشاند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "3916186ee572",
@@ -726,9 +1253,29 @@
      "url": "https://www.milliyet.com.tr/magazin/bizde-efsaneler-bitmez-7727470",
      "title": "‘Bizde efsaneler bitmez’",
      "snippet": "MESUT YILMAZ -Wilma Elles, Burak Sergen, Fırat Çelik, Aslıhan Karalar, Merih Öztürk, Irmak Arıcı ve Okan Buruk’un da aralarında bulunduğu sanat ve spor camiasının akın ettiği gece adeta şıklık yarışına sahne oldu. İstanbul Boğazı’nın soğuğuna kürklü ceketiyle önlem alan Altuğ, Rusya’da gördüğü yoğun",
-     "published": "2026-12-23T04:01:45.000Z"
+     "published": "2026-12-23T04:01:45.000Z",
+     "titleFa": "«در ما افسانه‌ها تمام نمی‌شوند»"
     }
-   ]
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b2b002c6e636fbf81392001.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b2b002c6e636fbf81392001.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "حضور چهره‌های مطرح هنری و ورزشی در جشن سال نو مجله Snob Magazin",
+   "summaryFa": "جمعی از چهره‌های سرشناس از جمله امره آلتوغ، مریح اؤزتورک و بوراک سرگن در جشن سال نو مجله Snob Magazin شرکت کردند. استایل امره آلتوغ در این مراسم توجه رسانه‌ها را به خود جلب کرد.",
+   "telegramTitleFa": "حضور امره آلتوغ و مریح اؤزتورک در جشن سال نو Snob Magazin",
+   "telegramSummaryFa": "چهره‌های مطرح عرصه هنر و ورزش در مهمانی سال نو مجله Snob Magazin گرد هم آمدند. امره آلتوغ نیز با کت پوست خود در سرمای استانبول توجه رسانه‌ها را جلب کرد.",
+   "bodyFa": [
+    "جشن سال نو مجله Snob Magazin با حضور جمعی از شخصیت‌های شناخته‌شده دنیای هنر و ورزش برگزار شد. در این مراسم چهره‌هایی مانند ویلما الس، بوراک سرگن، فرات چلیک، آسلیهان کارالار، مریح اؤزتورک، ایرماک آریجی و اوکان بوروک شرکت داشتند.",
+    "امره آلتوغ نیز یکی از میهمانان این شب بود که با استایل ویژه و پوشیدن کت پوست برای مقابله با سرمای تنگه استانبول، مورد توجه حاضران و عکاسان قرار گرفت."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "8f5e2b42c3a1",
@@ -1188,7 +1735,16 @@
      "snippet": "OKTAY Kaynarca, Fahriye Evcen ve Caner Cindoruk'u buluşturan atv'nin yeni dizisi 'Hamal', 1 Ocak Cuma günü ilk bölümüyle ekranda! Dizide; Hamal Kemal (Oktay Kaynarca) yıllardır Eminönü'nde... Devamı için tıklayınız",
      "published": "2026-12-22T16:23:44.000Z"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/55dfb6/1200/675/0/0/973/547?u=https://isbh.tmgrup.com.tr/sbh/2026/12/22/bazi-yukler-sirtta-bazisi-yurekte-tasinir-1797956495233.jpeg",
+    "https://iasbh.tmgrup.com.tr/5e199b/752/395/0/9/973/520?u=https://isbh.tmgrup.com.tr/sbh/2026/12/22/bazi-yukler-sirtta-bazisi-yurekte-tasinir-1797956495233.jpeg",
+    "https://iasbh.tmgrup.com.tr/0d0532/0/0/74/0/1277/720?u=https://isbh.tmgrup.com.tr/sbh/2026/12/22/julide-kuraldan-yegen-inanira-1-liralik-tazminat-davasi-1797957047226.jpeg",
+    "https://iasbh.tmgrup.com.tr/f56d29/0/0/0/138/383/366?u=https://isbh.tmgrup.com.tr/sbh/2026/12/22/4-gun-dag-havasi-aldilar-1797954216072.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/770x250-googlenews.webp",
+    "https://isbh.tmgrup.com.tr/sbh/site/v5/i/sabah-app-download.png"
+   ],
+   "mediaDone": true
   },
   {
    "id": "9a691a508169",
@@ -1306,9 +1862,27 @@
      "url": "https://www.sabah.com.tr/yazarlar/gunaydin/idil-cimrin/2026/12/23/dizi-aksamina-ne-hazirlasam",
      "title": "Dizi akşamına ne hazırlasam?",
      "snippet": "Dizi akşamları evde ayrı bir heyecan olur. Arkadaşlar toplanır, ekranın karşısına geçilir ve kimse yerinden kalkmak istemez. Bu nedenle böyle akşamların sofrası da kendine özgüdür. Çatal bıçak gerektirmeyen,... Devamı için tıklayınız",
-     "published": "2026-12-22T15:51:20.000Z"
+     "published": "2026-12-22T15:51:20.000Z",
+     "titleFa": "برای شب تماشای سریال چه غذایی آماده کنم؟"
     }
-   ]
+   ],
+   "images": [
+    "https://iasbh.tmgrup.com.tr/2da44a/0/0/0/0/335/596?u=https://isbh.tmgrup.com.tr/sbh/2026/12/22/dizi-aksamina-ne-hazirlasam-1797954585374.jpeg",
+    "https://iasbh.tmgrup.com.tr/4f037c/1200/675/0/0/335/596?u=https://isbh.tmgrup.com.tr/sbh/2026/12/22/dizi-aksamina-ne-hazirlasam-1797954585374.jpeg",
+    "https://isbh.tmgrup.com.tr/sbh/2026/04/04/1775286965973.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v3/i/halkbank-ureten-turkiye.png?v=26960",
+    "https://isbh.tmgrup.com.tr/sbh/site/v3/i/ztk-1-v2.png",
+    "https://isbh.tmgrup.com.tr/sbh/site/v3/i/ztk-2-v2.png"
+   ],
+   "mediaDone": true,
+   "titleFa": "پیشنهادهایی برای تهیه خوراکی‌های مناسب شب‌های تماشای سریال",
+   "summaryFa": "مطلبی در روزنامه صباح به بررسی ویژگی‌های خوراکی‌های مناسب برای دورهمی‌های تماشای سریال در خانه پرداخته است.",
+   "bodyFa": [
+    "بر اساس مطلب منتشرشده در روزنامه صباح، دورهمی‌های خانگی برای تماشای سریال نیازمند منوی غذایی ویژه‌ای است تا افراد بدون نیاز به ترک صندلی خود غذا بخورند.",
+    "در این گزارش توصیه شده که برای این شب‌ها از خوراکی‌های لقمه‌ای و بدون نیاز به قاشق و چنگال استفاده شود که هم به‌صورت گرم و هم سرد طعم مناسبی داشته باشند."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "312dfa2725bd",
@@ -1752,35 +2326,6 @@
    ],
    "ai": true,
    "aiTries": 1
-  },
-  {
-   "id": "c341d694ecdb",
-   "url": "https://www.hurriyet.com.tr/kelebek/hayat/ozgur-cevikin-anne-acisi-baska-alemlerde-kavusmak-dilegiyle-43423177",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Özgür Çevik'in anne acısı: Başka alemlerde kavuşmak dileğiyle...",
-   "snippet": "Yabancı Damat dizisi ile şöhret olan oyuncu Özgür Çevik'in annesi Nihal Çevik hayatını kaybetti.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2a7c1d052c311acfb600df.jpg",
-   "video": null,
-   "published": "2026-12-22T13:33:20.000Z",
-   "scope": "dizi",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/hayat/ozgur-cevikin-anne-acisi-baska-alemlerde-kavusmak-dilegiyle-43423177",
-     "title": "Özgür Çevik'in anne acısı: Başka alemlerde kavuşmak dileğiyle...",
-     "snippet": "Yabancı Damat dizisi ile şöhret olan oyuncu Özgür Çevik'in annesi Nihal Çevik hayatını kaybetti.",
-     "published": "2026-12-22T13:33:20.000Z"
-    }
-   ]
   },
   {
    "id": "0ee5a0543a33",
@@ -13741,93 +14286,6 @@
    ],
    "ai": true,
    "aiTries": 1
-  },
-  {
-   "id": "8a1a15886cd6",
-   "url": "https://www.haberturk.com/magazin/zeynep-alkan-babam-bir-sey-gormustur-3935849",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "\"Baba-kız bir tiyatro yazıyoruz\"",
-   "snippet": "Zeynep Alkan, babası Hamdi Alkan ile birlikte bir tiyatro oyunu yazdıklarını açıkladı. Alkan, \"Bizim birlikte bir tiyatro hayalimiz var. Baba-kız bir tiyatro yazıyoruz\" dedi",
-   "image": "https://im.haberturk.com/l/2026/12/17/ver1797537341/3935849/jpg/1920x1080",
-   "video": null,
-   "published": "2026-12-18T04:37:48.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/zeynep-alkan-babam-bir-sey-gormustur-3935849",
-     "title": "\"Baba-kız bir tiyatro yazıyoruz\"",
-     "snippet": "Zeynep Alkan, babası Hamdi Alkan ile birlikte bir tiyatro oyunu yazdıklarını açıkladı. Alkan, \"Bizim birlikte bir tiyatro hayalimiz var. Baba-kız bir tiyatro yazıyoruz\" dedi",
-     "published": "2026-12-18T04:37:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "a4ab8042c4a1",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/gizem-karaca-ve-kizi-kovid-oldu-iki-gundur-atesler-icinde-bebegim-7723952",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Gizem Karaca ve kızı salgın kurbanı oldu! 'İki gündür ateşler içinde bebeğim'",
-   "snippet": "Anne olduktan sonra ekranlara ara veren oyuncu Gizem Karaca, sosyal medyadan yaptığı paylaşımla covid olduklarını açıkladı. Karaca, minik kızı Leyla Yaz'ın ateşler içinde olduğunu belirtti.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b2424ea593a0c3b3e49540c.jpg",
-   "video": null,
-   "published": "2026-12-18T04:22:16.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/gizem-karaca-ve-kizi-kovid-oldu-iki-gundur-atesler-icinde-bebegim-7723952",
-     "title": "Gizem Karaca ve kızı salgın kurbanı oldu! 'İki gündür ateşler içinde bebeğim'",
-     "snippet": "Anne olduktan sonra ekranlara ara veren oyuncu Gizem Karaca, sosyal medyadan yaptığı paylaşımla covid olduklarını açıkladı. Karaca, minik kızı Leyla Yaz'ın ateşler içinde olduğunu belirtti.",
-     "published": "2026-12-18T04:22:16.000Z"
-    }
-   ]
-  },
-  {
-   "id": "ec5dd9d7300f",
-   "url": "https://www.milliyet.com.tr/magazin/imaj-tazeledi-7724029",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "İmaj tazeledi",
-   "snippet": "İkonikleşen uzun sarı saçını kısacık kestiren Süperstar, alışılmışın dışındaki yeni görünümüyle dikkatleri üzerine çekti. Yeni şarkısı ‘Kalbim Senin’ öncesi imaj tazeleyen sanatçı, yeni tarzıyla sevenlerinin beğenisini topladı.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b24646e593a0c3b3e495512.jpg",
-   "video": null,
-   "published": "2026-12-18T04:01:23.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/imaj-tazeledi-7724029",
-     "title": "İmaj tazeledi",
-     "snippet": "İkonikleşen uzun sarı saçını kısacık kestiren Süperstar, alışılmışın dışındaki yeni görünümüyle dikkatleri üzerine çekti. Yeni şarkısı ‘Kalbim Senin’ öncesi imaj tazeleyen sanatçı, yeni tarzıyla sevenlerinin beğenisini topladı.",
-     "published": "2026-12-18T04:01:23.000Z"
-    }
-   ]
   },
   {
    "id": "6ce89c6b74f9",
@@ -40630,53 +41088,6 @@
     "differ": [],
     "unconfirmed": []
    },
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "19d26f326b6a",
-   "url": "https://www.hurriyet.com.tr/kelebek/magazin/artik-bes-kisi-oldular-unlu-oyuncu-44-yasinda-ucuncu-cocugunu-dogurdu-43382234",
-   "source": "hurriyet-kelebek",
-   "sourceName": "Hürriyet",
-   "lang": "tr",
-   "title": "Artık beş kişi oldular! Ünlü oyuncu 44 yaşında üçüncü çocuğunu doğurdu",
-   "snippet": "2026 boyunca onu peş peşe birçok filmde izledik… Çok konuşulan Odyssey’den efsane film Şeytan marka Giyer’in ikinci bölümüne kadar birçok filmde rol alan ünlü oyuncu hayranlarına büyük bir sürpriz yaparak hamile olduğunu duyurdu.",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6afd605c3516f14679cc9f29.jpg",
-   "video": null,
-   "published": "2026-11-18T08:26:37.000Z",
-   "scope": "dizi",
-   "kind": "official",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "hurriyet-kelebek",
-     "name": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/kelebek/magazin/artik-bes-kisi-oldular-unlu-oyuncu-44-yasinda-ucuncu-cocugunu-dogurdu-43382234",
-     "title": "Artık beş kişi oldular! Ünlü oyuncu 44 yaşında üçüncü çocuğunu doğurdu",
-     "snippet": "2026 boyunca onu peş peşe birçok filmde izledik… Çok konuşulan Odyssey’den efsane film Şeytan marka Giyer’in ikinci bölümüne kadar birçok filmde rol alan ünlü oyuncu hayranlarına büyük bir sürpriz yaparak hamile olduğunu duyurdu.",
-     "published": "2026-11-18T08:26:37.000Z",
-     "titleFa": "اکنون آن‌ها پنج نفر شدند! بازیگر مشهور در ۴۴ سالگی سومین فرزند خود را به دنیا آورد"
-    }
-   ],
-   "images": [
-    "https://image.hurimg.com/i/hurriyet/90/620x350/6afd605c3516f14679cc9f29.jpg",
-    "https://image.hurimg.com/i/hurriyet/90/0x0/6afd605c3516f14679cc9f29.jpg",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3761",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3761",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3761",
-    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3761"
-   ],
-   "mediaDone": true,
-   "titleFa": "بازیگر ۴۴ ساله سومین فرزند خود را به دنیا آورد",
-   "summaryFa": "این بازیگر مشهور که در سال ۲۰۲۶ در فیلم‌های متعددی حضور داشته، با اعلام خبر بارداری خود هوادارانش را غافلگیر کرد و اکنون صاحب سومین فرزندش شده است.",
-   "bodyFa": [
-    "این بازیگر سرشناس که در طول سال ۲۰۲۶ در آثار متعددی از جمله فیلم پربحث «Odyssey» و دنباله فیلم افسانه‌ای «شطان پرادا می‌پوشد» به ایفای نقش پرداخته است، در سن ۴۴ سالگی سومین فرزند خود را به دنیا آورد.",
-    "او پیش‌تر با اعلام خبر بارداری خود به شکلی غیرمنتظره، هوادارانش را شگفت‌زده کرده بود و اکنون خانواده آن‌ها پنج نفره شده است."
-   ],
    "ai": true,
    "aiTries": 1
   }
