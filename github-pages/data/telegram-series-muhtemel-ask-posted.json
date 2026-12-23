@@ -388,7 +388,10 @@
     "news:c26e15d69dfd",
     "engagement:quiz:role:ekin-koc",
     "engagement-day:2026-12-19",
-    "slot:2026-12-19:3"
+    "slot:2026-12-19:3",
+    "engagement:quiz:role:feyyaz-serifoglu",
+    "engagement-day:2026-12-23",
+    "slot:2026-12-23:3"
   ],
   "contentHashes": [
     "7452641fdade7a791eef4f0d",
@@ -576,7 +579,7 @@
     "actor:ayca-aysin-turan": "2026-12-16",
     "episode:2": "2026-11-10",
     "actor:ekin-koc": "2026-12-19",
-    "actor:feyyaz-serifoglu": "2026-10-31",
+    "actor:feyyaz-serifoglu": "2026-12-23",
     "poll:independence": "2026-10-15",
     "actor:cansel-elcin": "2026-11-04",
     "actor:evrim-dogan": "2026-11-07",
@@ -617,7 +620,7 @@
     "episode:18": "2026-12-08",
     "episode:19": "2026-12-13"
   },
-  "updated": "2026-12-19T17:48:55.404Z",
+  "updated": "2026-12-23T14:59:19.652Z",
   "youtubeSources": {},
   "engagementReceipts": {
     "engagement:quiz:actor:ayca-aysin-turan": {
@@ -808,6 +811,13 @@
       "url": "https://t.me/ehtemalaneshgheh/227",
       "poll_id": "5852928457415066703",
       "date": "2026-12-19"
+    },
+    "engagement:quiz:role:feyyaz-serifoglu": {
+      "channel": "@ehtemalaneshgheh",
+      "message_id": 230,
+      "url": "https://t.me/ehtemalaneshgheh/230",
+      "poll_id": "5863759102215193776",
+      "date": "2026-12-23"
     }
   }
 }
