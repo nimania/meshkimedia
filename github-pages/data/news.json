@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:01:33.261Z",
+ "updated": "2026-12-23T02:27:22.985Z",
  "items": [
   {
    "id": "89c696d3e16d",
@@ -287,6 +287,59 @@
    "bodyFa": [
     "شبکه شو تی‌وی آنونس مربوط به قسمت سیزدهم سریال روزانه و محبوب «منekşe» را منتشر کرد و در اختیار مخاطبان قرار داد.",
     "این مجموعه تلویزیونی که تهیه‌کنندگی آن را شرکت لیمون یاپیم بر عهده دارد، با هنرمندی گوز بوزکورت و باتوخان دمیر در نقش‌های اصلی ساخته شده است."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "d4ed9ca7eec9",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/eren-kasikciyi-unutmadi-masterchef-somer-seften-duygulandiran-paylasim-7727254",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Eren Kaşıkçı'yı unutmadı! MasterChef Somer Şef'ten duygulandıran paylaşım",
+   "snippet": "Ünlü şef Somer Sivrioğlu, sosyal medya hesabından yaptığı duygu yüklü paylaşımla hayatını kaybeden MasterChef Türkiye 2021 şampiyonu Eren Kaşıkçı'yı andı.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b2a96876e636fbf81391e0f.jpg",
+   "video": null,
+   "published": "2026-12-22T15:26:53.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "masterchef-turkiye"
+    ],
+    "people": [],
+    "networks": [
+     "tv8"
+    ]
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/eren-kasikciyi-unutmadi-masterchef-somer-seften-duygulandiran-paylasim-7727254",
+     "title": "Eren Kaşıkçı'yı unutmadı! MasterChef Somer Şef'ten duygulandıran paylaşım",
+     "snippet": "Ünlü şef Somer Sivrioğlu, sosyal medya hesabından yaptığı duygu yüklü paylaşımla hayatını kaybeden MasterChef Türkiye 2021 şampiyonu Eren Kaşıkçı'yı andı.",
+     "published": "2026-12-22T15:26:53.000Z",
+     "titleFa": "ارن را فراموش نکرد! اشتراک‌گذاری احساسی از سومر سرآشپز مسترشف"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b2a96876e636fbf81391e0f.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b2a96876e636fbf81391e0f.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true,
+   "titleFa": "یادing ارن قاشقچی توسط سومر سیوری‌اوغلو در مسترشف ترکیه",
+   "summaryFa": "سومر سیوری‌اوغلو، سرآشپز معروف، با انتشار مطلبی احساسی در حساب مجازی خود، ارن قاشقچی، قهرمان مسترشف ترکیه ۲۰۲۱ را یاد کرد.",
+   "telegramTitleFa": "یادبود ارن قاشقچی قهرمان مسترشف ترکیه توسط سومر سرآشپز",
+   "telegramSummaryFa": "سومر سیوری‌اوغلو با انتشار پستی احساسی در شبکه‌های اجتماعی، یاد ارن قاشقچی، قهرمان مسترشف ترکیه ۲۰۲۱ را گرامی داشت.",
+   "bodyFa": [
+    "سومر سیوری‌اوغلو، سرآشپز شناخته‌شده، با انتشار پیامی احساسی در صفحه شخصی خود در شبکه‌های اجتماعی، یاد ارن قاشقچی را زنده نگه داشت.",
+    "ارن قاشقچی به عنوان قهرمان مسابقات مسترشف ترکیه در سال ۲۰۲۱ شناخته می‌شد و این یادبود بازتاب زیادی در میان طرفداران این برنامه داشت."
    ],
    "ai": true,
    "aiTries": 1
@@ -599,8 +652,58 @@
      "url": "https://www.haberturk.com/magazin/kirac-tan-istanbul-ormanlarindaki-kirlilige-tepki-bu-vatanin-kiymetini-bilmemiz-gerekiyor-3936952",
      "title": "Çevre kirliliğine isyan etti",
      "snippet": "Kıraç, İstanbul'un ormanlık alanlarında karşılaştığı çöp ve kirlilik manzarasına isyan etti. Doğa sevgisine ve çevre bilincine dikkat çeken şarkıcı, \"Bu vatanın kıymetini bilmemiz gerekiyor\" diyerek duyarlılık çağrısında bulundu",
-     "published": "2026-12-22T12:30:28.000Z"
+     "published": "2026-12-22T12:30:28.000Z",
+     "titleFa": "اعتراض به آلودگی محیط زیست"
     }
+   ],
+   "mediaDone": true,
+   "titleFa": "واکنش Kıraç به آلودگی محیط زیست در جنگل‌های استانبول",
+   "summaryFa": "خواننده معروف، Kıraç، نسبت به زباله‌ها و آلودگی‌های مشاهده شده در مناطق جنگلی استانبول اعتراض کرد. او با اشاره به اهمیت حفاظت از طبیعت، خواستار حفظ ارزش وطن شد.",
+   "telegramTitleFa": "اعتراض Kıraç به آلودگی و زباله‌ها در جنگل‌های استانبول",
+   "telegramSummaryFa": "خواننده ترکیه‌ای، Kıraç، هنگام پیاده‌روی در طبیعت با مشاهده زباله‌ها و آلودگی در جنگل‌های استانبول واکنش نشان داد. او با تأکید بر لزوم حفاظت از محیط زیست گفت باید قدر این وطن را بدانیم.",
+   "bodyFa": [
+    "Kıraç، خواننده سرشناس، در جریان پیاده‌روی خود در جنگل‌های استانبول با وضعیت نامناسب زباله‌ها و آلودگی محیط زیست روبه‌رو شد و نسبت به این شرایط واکنش نشان داد.",
+    "این خواننده با ابراز ناراحتی از بی‌توجهی‌های صورت‌گرفته به طبیعت، بر اهمیت حفاظت از زیبایی‌های طبیعی تأکید کرد و از عموم مردم خواست تا نسبت به حفظ محیط زیست مسئولانه‌تر رفتار کنند.",
+    "او در اظهارات خود بر ارزش بالای کشور تأکید کرده و خواستار توجه بیشتر به این مسئله شد. این واکنش و دعوت به مسئولیت‌پذیری اجتماعی بازتاب‌هایی نیز در شبکه‌های اجتماعی داشت."
+   ],
+   "ai": true,
+   "aiTries": 1
+  },
+  {
+   "id": "ceae882f399c",
+   "url": "https://www.milliyet.com.tr/magazin/hollywoodun-aci-kaybi-terminator-ve-aliensin-yildizi-lance-henriksen-hayatini-kaybetti-7727049",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "Hollywood'un acı kaybı! Terminatör ve Aliens'ın yıldızı Lance Henriksen hayatını kaybetti",
+   "snippet": "\"Millennium\" dizisi ve \"Aliens\" filmindeki rolleriyle tanınan aktör Lance James Henriksen'in hayatını kaybettiği bildirildi. Amerikalı aktör Henriksen'in eşi Jane Henriksen, gazetecilere açıklamasında, 86 yaşındaki aktörün kuzeybatıdaki Washington eyaletinde yaşamını yitirdiğini belirtti. LANCE JAMES HENRIKSEN KİMDİR? Lance James Henriksen, 1996-99 yapımı \"Millennium\" dizisindeki \"Frank Black\" rolü dolayısıyla 3 kez Altın Küre Ödülü'ne aday gösterilmişti. Henriksen 1984 yapımı \"The Terminator\" (",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b2a665a2d445760b85f7316.jpg",
+   "video": null,
+   "published": "2026-12-22T12:00:27.000Z",
+   "scope": "dizi",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/hollywoodun-aci-kaybi-terminator-ve-aliensin-yildizi-lance-henriksen-hayatini-kaybetti-7727049",
+     "title": "Hollywood'un acı kaybı! Terminatör ve Aliens'ın yıldızı Lance Henriksen hayatını kaybetti",
+     "snippet": "\"Millennium\" dizisi ve \"Aliens\" filmindeki rolleriyle tanınan aktör Lance James Henriksen'in hayatını kaybettiği bildirildi. Amerikalı aktör Henriksen'in eşi Jane Henriksen, gazetecilere açıklamasında, 86 yaşındaki aktörün kuzeybatıdaki Washington eyaletinde yaşamını yitirdiğini belirtti. LANCE JAME",
+     "published": "2026-12-22T12:00:27.000Z"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b2a665a2d445760b85f7316.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b2a665a2d445760b85f7316.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
    ],
    "mediaDone": true
   },
@@ -671,7 +774,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/magazin/kocaman-uc-saray-ve-bir-malikanede-bir-geceligine-basini-sokacak-yer-bulamadi-oz-abisinin-talimatiyla-sokakta-kalmis-43421978",
      "title": "Babanın şatosu olsa ne çare başını sokacak bir yer bulamadıktan sonra... Öz abisinin talimatıyla sokakta kalmış!",
      "snippet": "Görünüşe göre İngiliz kraliyet ailesindeki kardeş kavgası tarihe geçecek türden ayrıntılarla ilerliyor. Hatta büyük olasılıkla bir ara filmi ya da TV dizisi bile yapılabilir. Çünkü olup bitenler epey zamandır bu işlerle hiç ilgisi olmayanların bile dikkatini çekecek ayrıntılar içeriyor.",
-     "published": "2026-12-22T11:28:39.000Z"
+     "published": "2026-12-22T11:28:39.000Z",
+     "titleFa": "باختر کاخ پدری چه فایده ای دارد وقتی جایی برای سرپناه نداری... به دستور برادر بزرگترش بی سرپناه مانده است!"
     }
    ],
    "images": [
@@ -682,7 +786,17 @@
     "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
     "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "اختلافات در خاندان سلطنتی بریتانیا",
+   "summaryFa": "جزئیات تازه ای از اختلافات میان برادران در خاندان سلطنتی بریتانیا منتشر شده است.",
+   "telegramTitleFa": "جزئیات تازه از اختلاف برادران در خاندان سلطنتی بریتانیا",
+   "telegramSummaryFa": "گزارش ها حاکی از آن است که اختلاف میان برادران در خاندان سلطنتی بریتانیا با جزئیات قابل توجهی ادامه دارد.",
+   "bodyFa": [
+    "گزارش‌های تازه حاکی از آن است که اختلاف و درگیری میان برادران در خاندان سلطنتی بریتانیا با جزئیاتی چشمگیر ادامه دارد.",
+    "این تنش‌ها به گونه‌ای است که به گفته ناظران، حتی ممکن است در آینده به موضوعی برای ساخت فیلم یا سریال تلویزیونی تبدیل شود."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "2d22160d9339",
@@ -799,10 +913,21 @@
      "url": "https://www.haberturk.com/magazin/murat-basaran-ilham-kaynagim-esim-3936911",
      "title": "\"İlham kaynağım eşim\"",
      "snippet": "Yeni şarkısı 'Ya Sev Ya Da Git'i eşi Ayten Öztürk ile birlikte kaleme aldığını söyleyen Murat Başaran, samimi açıklamalarda bulundu",
-     "published": "2026-12-22T09:44:14.000Z"
+     "published": "2026-12-22T09:44:14.000Z",
+     "titleFa": "«الهام‌بخش من همسرم است»"
     }
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "مرات باشاران: الهام‌بخش من همسرم است",
+   "summaryFa": "مرات باشاران در گفتگویی اعلام کرد که ترانه جدید خود را با همراهی همسرش نوشته است. او همچنین از استفاده از هوش مصنوعی در ساخت کلیپ این اثر خبر داد.",
+   "telegramTitleFa": "مرات باشاران و ساخت ترانه جدید با همسرش",
+   "telegramSummaryFa": "مرات باشاران در مصاحبه‌ای اعلام کرد ترانه «یا سب یا دا گیت» را با همسرش نوشته و برای اولین بار در ساخت کلیپ آن از هوش مصنوعی استفاده کرده است.",
+   "bodyFa": [
+    "مرات باشاران، خواننده ترک، در جریان دیدار با هواداران خود در مالتب استانبول، به سوالات خبرنگاران پاسخ داد و درباره اثر جدید خود صحبت کرد. او اعلام کرد که ترانه جدیدش به نام «یا سب یا دا گیت» را به همراه همسرش، آیتن اوزتورک، نوشته است. به گفته این خواننده، ایده این اثر از یک فیلم گرفته شده و همسرش الهام‌بخش اصلی او در سرودن ترانه‌ها بوده است.",
+    "باشاران همچنین درباره استفاده از فناوری هوش مصنوعی در ساخت موزیک ویدیو این ترانه توضیح داد و اشاره کرد که این کار به دلیل هزینه‌های مناسب‌تر انجام شده است. با این حال، او تاکید کرد که آثار تولید شده با هوش مصنوعی و فناوری‌های مشابه از احساس واقعی بی بهره هستند و او شخصاً کار زنده و قلبی را ترجیح می‌دهد."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "4833aefb2e01",
@@ -1472,7 +1597,8 @@
      "url": "https://www.hurriyet.com.tr/kelebek/stil/esra-dermancioglu-isyan-etti-shrek-miyim-goril-miyim-43422464",
      "title": "Esra Dermancıoğlu isyan etti: Shrek miyim goril miyim",
      "snippet": "ESRA Dermancıoğlu, Ayşe Arman’ın ‘Sahici’ programına konuk oldu.",
-     "published": "2026-12-22T07:00:25.000Z"
+     "published": "2026-12-22T07:00:25.000Z",
+     "titleFa": "اعتراض اسرا درمانجی‌اوغلو: آیا من شرک هستم یا گوریل"
     }
    ],
    "images": [
@@ -1483,7 +1609,17 @@
     "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
     "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
    ],
-   "mediaDone": true
+   "mediaDone": true,
+   "titleFa": "اعتراض اسرا درمانجی‌اوغلو در برنامه عایشه آرمان",
+   "summaryFa": "اسرا درمانجی‌اوغلو به عنوان مهمان در برنامه «صاحیجی» با اجرای عایشه آرمان حضور یافت.",
+   "telegramTitleFa": "حضور اسرا درمانجی‌اوغلو در برنامه «صاحیجی» عایشه آرمان",
+   "telegramSummaryFa": "اسرا درمانجی‌اوغلو در برنامه «صاحیجی» با عایشه آرمان به گفتگو نشست.",
+   "bodyFa": [
+    "اسرا درمانجی‌اوغلو در برنامه «صاحیجی» به میزبانی عایشه آرمان حضور پیدا کرد.",
+    "این خبر بر اساس اطلاعات منتشرشده در رسانه‌ها بازتاب یافته و جزئیات بیشتری از این برنامه گزارش نشده است."
+   ],
+   "ai": true,
+   "aiTries": 1
   },
   {
    "id": "260bd280042a",
@@ -1586,6 +1722,36 @@
    ],
    "ai": true,
    "aiTries": 1
+  },
+  {
+   "id": "ed707ca05928",
+   "url": "https://www.haberturk.com/magazin/cengiz-bozkurt-un-kuzeni-prof-dr-burhanettin-sukru-bozkurt-hayatini-kaybetti-3936834",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "Ünlü oyuncunun acı günü",
+   "snippet": "Oyuncu Cengiz Bozkurt, amcasının oğlu ve LÖSEV ile LÖSANTE'nin kurucu yönetim kurulu üyelerinden Prof. Dr. Burhanettin Şükrü Bozkurt'un vefat ettiğini duyurdu",
+   "image": "https://im.haberturk.com/l/2026/12/22/ver1797921649/3936834/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-22T06:44:04.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/cengiz-bozkurt-un-kuzeni-prof-dr-burhanettin-sukru-bozkurt-hayatini-kaybetti-3936834",
+     "title": "Ünlü oyuncunun acı günü",
+     "snippet": "Oyuncu Cengiz Bozkurt, amcasının oğlu ve LÖSEV ile LÖSANTE'nin kurucu yönetim kurulu üyelerinden Prof. Dr. Burhanettin Şükrü Bozkurt'un vefat ettiğini duyurdu",
+     "published": "2026-12-22T06:44:04.000Z"
+    }
+   ],
+   "mediaDone": true
   },
   {
    "id": "8141998e1623",
@@ -6389,7 +6555,7 @@
      "title": "MasterChef'te son eleme adayı belli oldu: 19 Aralık dokunulmazlığı hangi takım kazandı?",
      "snippet": "MasterChef Türkiye'de haftanın son dokunulmazlık oyunu için kırmızı ve mavi takım karşı karşıya geldi. 19 Aralık 2026 Cu...",
      "published": "2026-12-20T06:13:52.000Z",
-     "titleFa": "آخرین نامزد حذف در مسترشف مشخص شد: در ۱۹ دسامبر مصونیت را کدام تیم برد؟"
+     "titleFa": "آخرین نامزد حذف در مسترشف مشخص شد: کدام تیم در ۱۹ دسامبر برنده مصونیت شد؟"
     },
     {
      "source": "milliyet-magazin",
@@ -6397,7 +6563,8 @@
      "url": "https://www.milliyet.com.tr/magazin/galeri/masterchef-turkiye-kim-kazandi-22-aralik-masterchef-ikinci-ceketi-kim-kazandi-7727411",
      "title": "MasterChef Türkiye kim kazandı? 22 Aralık MasterChef ikinci ceketi kim kazandı?",
      "snippet": "MasterChef Türkiye 2026'da finale doğru adım adım gidilirken heyecan da giderek artıyor. Birbirinden iddialı isimler, şeflerden ceketi kazanmak için ter döküyor. Peki, MasterChef Türkiye'de kim kazandı? 22 Aralık MasterChef ikinci ceketi kim kazandı? İşte detaylar..",
-     "published": "2026-12-22T21:29:28.000Z"
+     "published": "2026-12-22T21:29:28.000Z",
+     "titleFa": "چه کسی در مسترشف ترکیه برنده شد؟ دومین ژاکت مسترشف در ۲۲ دسامبر به چه کسی رسید؟"
     }
    ],
    "images": [
@@ -6409,17 +6576,40 @@
     "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/habergorseli6b26f72af4678357b8bf7d3dpng-6FBMaF47d06MeA1hAoca4A.png?w=320&h=248&mode=crop&scale=both"
    ],
    "mediaDone": true,
-   "titleFa": "مشخص شدن آخرین نامزد حذف و برنده مصونیت ۱۹ دسامبر در مسترشف ترکیه",
-   "summaryFa": "در رقابت شنبه ۱۹ دسامبر ۲۰۲۶ مسترشف ترکیه، تیم‌های قرمز و آبی بر سر آخرین مصونیت هفته به مصاف یکدیگر رفتند و تکلیف برنده و آخرین نامزد حذف مشخص شد.",
+   "titleFa": "تعیین آخرین نامزد حذف و برندگان رقابت‌های مسترشف ترکیه",
+   "summaryFa": "در مسابقه مسترشف ترکیه، رقابت میان تیم‌های قرمز و آبی برای کسب مصونیت و ژاکت دوم جریان دارد. جزئیات این رقابت‌ها و اسامی شرکت‌کنندگان در اخبار منتشر شده است.",
    "bodyFa": [
-    "در قسمت پخش‌شده برنامه مسترشف ترکیه در شامگاه شنبه ۱۹ دسامبر ۲۰۲۶، تیم‌های قرمز و آبی برای انجام آخرین رقابت مصونیت این هفته مقابل یکدیگر قرار گرفتند. در جریان این قسمت، برنده مصونیت تیمی و همچنین شرکت‌کننده‌ای که به عنوان چهارمین و آخرین نامزد به سبد حذف می‌رود، مشخص شدند."
+    "در مسابقه محبوب مسترشف ترکیه، رقابت میان تیم‌های قرمز و آبی برای تعیین آخرین نامزد حذف و کسب مصونیت در جریان است. بنا بر گزارش روزنامه سوزجو، در قسمت پخش‌شده در تاریخ ۱۹ دسامبر ۲۰۲۶، مسابقه نهایی مصونیت هفتگی برگزار شد و وضعیت چهارمین نامزد حذف مشخص گردید.",
+    "از سوی دیگر، روزنامه ملیت به روند فشرده مسابقات در مسترشف ترکیه ۲۰۲۶ و تلاش رقبا برای کسب ژاکت دوم در تاریخ ۲۲ دسامبر اشاره کرده است. این رقابت‌ها که در مراحل پایانی خود قرار دارد، هیجان زیادی را برای مخاطبان به همراه داشته و جزئیات عملکرد شرکت‌کنندگان مورد توجه رسانه‌ها قرار گرفته است."
    ],
    "ai": true,
-   "aiTries": 1,
+   "aiTries": 2,
    "mergedIds": [
     "131a9713b33d"
    ],
-   "regen": true
+   "telegramTitleFa": "مشخص شدن وضعیت رقابت‌های مسترشف ترکیه و تعیین نامزد حذف در ۱۹ دسامبر",
+   "telegramSummaryFa": "در برنامه مسترشف ترکیه مورخ ۱۹ دسامبر ۲۰۲۶، تیم‌های قرمز و آبی برای کسب مصونیت به رقابت پرداختند و آخرین نامزد حذف مشخص شد. همچنین روزنامه ملیت به رقابت برای کسب دومین ژاکت در ۲۲ دسامبر اشاره کرده است.",
+   "comparison": {
+    "agree": [
+     "هر دو منبع به مسابقه مسترشف ترکیه اشاره کرده‌اند."
+    ],
+    "differ": [
+     {
+      "topic": "تاریخ و موضوع محوری گزارش",
+      "views": [
+       {
+        "source": "sozcu-magazin",
+        "text": "به رقابت مصونیت و آخرین نامزد حذف در تاریخ ۱۹ دسامبر ۲۰۲۶ پرداخته است."
+       },
+       {
+        "source": "milliyet-magazin",
+        "text": "به مرحله فینال و رقابت برای کسب دومین ژاکت در تاریخ ۲۲ دسامبر اشاره کرده است."
+       }
+      ]
+     }
+    ],
+    "unconfirmed": []
+   }
   },
   {
    "id": "2f05f4800d12",
