@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:55:50.043006+00:00",
+  "generatedAt": "2026-12-26T21:44:54.782734+00:00",
   "mode": "discovery-only-no-auto-publication",
   "firstPriority": "tuzlu-kahve",
   "totalExistingOriginalEpisodes": 81,
   "processedThisRun": [
-    "muhtemel-ask:2",
-    "omur-usta:1",
-    "sevdan-bir-ates:1",
-    "sevdan-bir-ates:2"
+    "sevdan-bir-ates:3",
+    "tuzlu-kahve:1",
+    "tuzlu-kahve:2",
+    "tuzlu-kahve:3"
   ],
   "episodes": [
     {
@@ -16,7 +16,7 @@
       "seriesSlug": "tuzlu-kahve",
       "seriesTitle": "قهوهٔ شور",
       "originalEpisode": 1,
-      "checkedAt": "2026-12-20T04:53:57.163554+00:00",
+      "checkedAt": "2026-12-26T21:44:54.782734+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -48,7 +48,7 @@
       "seriesSlug": "tuzlu-kahve",
       "seriesTitle": "قهوهٔ شور",
       "originalEpisode": 2,
-      "checkedAt": "2026-12-20T04:53:57.163554+00:00",
+      "checkedAt": "2026-12-26T21:44:54.782734+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -80,7 +80,7 @@
       "seriesSlug": "tuzlu-kahve",
       "seriesTitle": "قهوهٔ شور",
       "originalEpisode": 3,
-      "checkedAt": "2026-12-20T04:53:57.163554+00:00",
+      "checkedAt": "2026-12-26T21:44:54.782734+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -2192,7 +2192,7 @@
       "seriesSlug": "sevdan-bir-ates",
       "seriesTitle": "عشقت یک آتش است",
       "originalEpisode": 3,
-      "checkedAt": "2026-12-19T21:13:15.656120+00:00",
+      "checkedAt": "2026-12-26T21:44:54.782734+00:00",
       "languagesToTry": [
         "tr",
         "fa",
