@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T22:49:12.498593+00:00",
+  "generatedAt": "2026-12-26T05:47:24.081265+00:00",
   "mode": "discovery-only-no-auto-publication",
   "firstPriority": "tuzlu-kahve",
   "totalExistingOriginalEpisodes": 81,
   "processedThisRun": [
-    "sevdan-bir-ates:7",
-    "mercan-kosk:1",
-    "mercan-kosk:2",
-    "mercan-kosk:3"
+    "sevdan-bir-ates:8",
+    "mercan-kosk:4",
+    "mercan-kosk:5",
+    "muhtemel-ask:1"
   ],
   "episodes": [
     {
@@ -1424,7 +1424,7 @@
       "seriesSlug": "mercan-kosk",
       "seriesTitle": "عمارت مرجان",
       "originalEpisode": 4,
-      "checkedAt": "2026-12-19T16:58:44.319450+00:00",
+      "checkedAt": "2026-12-26T05:47:24.081265+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -1456,7 +1456,7 @@
       "seriesSlug": "mercan-kosk",
       "seriesTitle": "عمارت مرجان",
       "originalEpisode": 5,
-      "checkedAt": "2026-12-19T16:58:44.319450+00:00",
+      "checkedAt": "2026-12-26T05:47:24.081265+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -1488,7 +1488,7 @@
       "seriesSlug": "muhtemel-ask",
       "seriesTitle": "احتمالاً عشقه",
       "originalEpisode": 1,
-      "checkedAt": "2026-12-19T16:58:44.319450+00:00",
+      "checkedAt": "2026-12-26T05:47:24.081265+00:00",
       "languagesToTry": [
         "tr",
         "fa",
@@ -2352,7 +2352,7 @@
       "seriesSlug": "sevdan-bir-ates",
       "seriesTitle": "عشقت یک آتش است",
       "originalEpisode": 8,
-      "checkedAt": "2026-12-19T11:57:38.807339+00:00",
+      "checkedAt": "2026-12-26T05:47:24.081265+00:00",
       "languagesToTry": [
         "tr",
         "fa",
