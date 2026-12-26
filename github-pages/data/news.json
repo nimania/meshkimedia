@@ -1,6 +1,67 @@
 {
- "updated": "2026-12-26T13:14:21.694Z",
+ "updated": "2026-12-26T13:59:17.176Z",
  "items": [
+  {
+   "id": "716fe638cb8e",
+   "url": "https://www.hurriyet.com.tr/kelebek/magazin/yedi-cocuklu-unlu-ciftin-milyonlari-var-ama-parayi-kurus-kurus-harciyorlar-eski-oyuncaklarini-sanki-yeni-almisiz-gibi-43425685",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Yedi çocuklu ünlü çiftin milyonları var: Ama parayı kuruş kuruş harcıyorlar... Eski oyuncaklarını sanki yeni almışız gibi hediye ediyoruz",
+   "snippet": "Şöyle bir düşününce herkesin aklından \"Milyonlarım olsa ne güzel harcarım\" diye bir düşünce geçer. Bu hayali genellikle de kısıtlı bir parayla yaşayanlar kurar.",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2d1c539a08a601f67d5f20.jpg",
+   "video": null,
+   "published": "2026-12-26T13:37:00.000Z",
+   "scope": "general",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/magazin/yedi-cocuklu-unlu-ciftin-milyonlari-var-ama-parayi-kurus-kurus-harciyorlar-eski-oyuncaklarini-sanki-yeni-almisiz-gibi-43425685",
+     "title": "Yedi çocuklu ünlü çiftin milyonları var: Ama parayı kuruş kuruş harcıyorlar... Eski oyuncaklarını sanki yeni almışız gibi hediye ediyoruz",
+     "snippet": "Şöyle bir düşününce herkesin aklından \"Milyonlarım olsa ne güzel harcarım\" diye bir düşünce geçer. Bu hayali genellikle de kısıtlı bir parayla yaşayanlar kurar.",
+     "published": "2026-12-26T13:37:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "fa437dec3e38",
+   "url": "https://www.haberturk.com/magazin/deniz-isin-eglenmeye-ciktik-3938037",
+   "source": "haberturk-magazin",
+   "sourceName": "Habertürk",
+   "lang": "tr",
+   "title": "\"Eğlenmeye çıktık\"",
+   "snippet": "Deniz Işın ve Gürhan Altundaşar, Etiler'de birlikte eğlendi. Mekân çıkışında basın mensuplarıyla sohbet eden ikili, ardından taksiye binerek ayrıldı",
+   "image": "https://im.haberturk.com/l/2026/12/26/ver1798291290/3938037/jpg/1920x1080",
+   "video": null,
+   "published": "2026-12-26T13:21:53.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [],
+    "people": [
+     "deniz-isin"
+    ],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "haberturk-magazin",
+     "name": "Habertürk",
+     "url": "https://www.haberturk.com/magazin/deniz-isin-eglenmeye-ciktik-3938037",
+     "title": "\"Eğlenmeye çıktık\"",
+     "snippet": "Deniz Işın ve Gürhan Altundaşar, Etiler'de birlikte eğlendi. Mekân çıkışında basın mensuplarıyla sohbet eden ikili, ardından taksiye binerek ayrıldı",
+     "published": "2026-12-26T13:21:53.000Z"
+    }
+   ],
+   "mediaDone": true
+  },
   {
    "id": "b698d2dc2085",
    "url": "https://www.milliyet.com.tr/magazin/guller-ve-gunahlara-kar-yagdi-7827333",
@@ -1597,6 +1658,35 @@
      "title": "‘Beklediğinize değecek’",
      "snippet": "atv'nin başrollerinde Oktay Kaynarca, Fahriye Evcen ve Caner Cindoruk'u buluşturan yeni dizisi 'Hamal'da Egemen karakterini canlandıran Cindoruk, projenin bilinmeyenlerini anlattı. Senaryonun masal gibi... Devamı için tıklayınız",
      "published": "2026-12-25T16:05:54.000Z"
+    }
+   ]
+  },
+  {
+   "id": "2d9ce6cde5c0",
+   "url": "https://www.sabah.com.tr/magazin/batumda-hayranlariyla-bulusacak-7729533",
+   "source": "sabah-magazin",
+   "sourceName": "Sabah",
+   "lang": "tr",
+   "title": "Batum’da hayranlarıyla buluşacak",
+   "snippet": "SAHNE enerjisi ve iddialı tarzıyla dikkat çeken Petek Dinçöz, yeni yılı komşu da karşılamaya hazırlanıyor. Yılbaşı gecesinde Batum'da sahne alacak olan ünlü sanatçı, sevilen şarkıları ve yüksek enerjili... Devamı için tıklayınız",
+   "image": "https://iasbh.tmgrup.com.tr/66c3d6/1200/675/0/119/454/374?u=https://isbh.tmgrup.com.tr/sbh/2026/12/25/batumda-hayranlariyla-bulusacak-1798214546055.jpeg",
+   "video": null,
+   "published": "2026-12-25T16:02:31.000Z",
+   "scope": "general",
+   "kind": "rumor",
+   "entities": {
+    "series": [],
+    "people": [],
+    "networks": []
+   },
+   "sources": [
+    {
+     "source": "sabah-magazin",
+     "name": "Sabah",
+     "url": "https://www.sabah.com.tr/magazin/batumda-hayranlariyla-bulusacak-7729533",
+     "title": "Batum’da hayranlarıyla buluşacak",
+     "snippet": "SAHNE enerjisi ve iddialı tarzıyla dikkat çeken Petek Dinçöz, yeni yılı komşu da karşılamaya hazırlanıyor. Yılbaşı gecesinde Batum'da sahne alacak olan ünlü sanatçı, sevilen şarkıları ve yüksek enerjili... Devamı için tıklayınız",
+     "published": "2026-12-25T16:02:31.000Z"
     }
    ]
   },
@@ -13500,97 +13590,6 @@
    "bodyFa": [
     "یاسمین ساکال‌اوغلو، کمدین سرشناس، در آستانه سال نو خورشیدی یا میلادی (مطابق متن) با انتشار پستی به ترند این روزهای شبکه‌های اجتماعی واکنش نشان داد.",
     "او در این اقدام طنزآمیز با در دست داشتن یک تی‌شیشه یا ابزار نظافت به سراغ این جریان رفت و این ویدیو یا تصویر به سرعت در فضای مجازی توجه مخاطبان را به خود جلب کرد."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "b921c5ba2821",
-   "url": "https://www.haberturk.com/magazin/foto/ezgi-mola-eski-esiyle-bir-arada-3936550",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "Eski eşler bir arada",
-   "snippet": "Ünlü oyuncu Ezgi Mola, eski eşi Mustafa Aksakallı ve oğlu Can ile görüntülendi",
-   "image": "https://im.haberturk.com/l/2026/12/21/ver1797835213/3936550/jpg/1920x1080",
-   "video": null,
-   "published": "2026-12-21T06:41:23.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/foto/ezgi-mola-eski-esiyle-bir-arada-3936550",
-     "title": "Eski eşler bir arada",
-     "snippet": "Ünlü oyuncu Ezgi Mola, eski eşi Mustafa Aksakallı ve oğlu Can ile görüntülendi",
-     "published": "2026-12-21T06:41:23.000Z",
-     "titleFa": "همسران سابق در کنار یکدیگر"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "دیدار ezgi mola و mustafa aksakallı برای پسرشان",
-   "summaryFa": "بازیگر مشهور ezgi mola و همسر سابقش mustafa aksakallı به خاطر پسرشان can در منطقه bebek دیده شدند. این زوج سابق که در سال ۲۰۲۵ از یکدیگر جدا شده بودند، همچنان برای فرزندشان با هم ملاقات می‌کنند.",
-   "telegramTitleFa": "دیدار ezgi mola و mustafa aksakallı پس از جدایی",
-   "telegramSummaryFa": "ezgi mola و همسر سابقش mustafa aksakallı برای پسرشان can در منطقه bebek کنار یکدیگر دیده شدند. این زوج سابق که در سال ۲۰۲۵ از هم جدا شده بودند، اولویت خود را شادی فرزندشان قرار داده‌اند.",
-   "bodyFa": [
-    "بازیگر مشهور ezgi mola و همسر سابقش mustafa aksakallı که در سال ۲۰۲۳ پس از چهار سال رابطه ازدواج کرده و در سال ۲۰۲۵ از یکدیگر جدا شده بودند، بار دیگر در کنار هم دیده شدند. این زوج سابق به خاطر پسرشان can به دیدارها و ارتباط خود ادامه می‌دهند.",
-    "mola و aksakallı اخیراً در منطقه bebek استانبول توسط دوربین‌ها ثبت شدند و با حالات شاداب خود توجه‌ها را به خود جلب کردند. آن‌ها پیش از این نیز در همین منطقه برای فرزندشان گرد هم آمده بودند و همواره تلاش می‌کنند تا خوشحالی کودک خود را در اولویت قرار دهند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "ee9f6829165a",
-   "url": "https://www.sozcu.com.tr/galatasaray-in-sol-kanadi-meger-mahlasli-bir-sarkiciymis-ikiz-ogullari-icin-sarki-yazdi-klip-cekti-p392354",
-   "source": "sozcu-magazin",
-   "sourceName": "Sözcü",
-   "lang": "tr",
-   "title": "Galatasaray'ın sol kanadı meğer mahlaslı bir şarkıcıymış: İkiz oğulları için şarkı yazdı, klip çekti",
-   "snippet": "Galatasaray’ın yıldız futbolcusu Rafael Leão, bu kez yeşil sahalardaki performansıyla değil, mikrofon başındaki sürprizi...",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/galatasarayleaojpg-8BeVNKaIwE_YND8GQqG2UQ.jpg",
-   "video": null,
-   "published": "2026-12-21T06:11:50.000Z",
-   "scope": "general",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "sozcu-magazin",
-     "name": "Sözcü",
-     "url": "https://www.sozcu.com.tr/galatasaray-in-sol-kanadi-meger-mahlasli-bir-sarkiciymis-ikiz-ogullari-icin-sarki-yazdi-klip-cekti-p392354",
-     "title": "Galatasaray'ın sol kanadı meğer mahlaslı bir şarkıcıymış: İkiz oğulları için şarkı yazdı, klip çekti",
-     "snippet": "Galatasaray’ın yıldız futbolcusu Rafael Leão, bu kez yeşil sahalardaki performansıyla değil, mikrofon başındaki sürprizi...",
-     "published": "2026-12-21T06:11:50.000Z",
-     "titleFa": "گناه‌کار اصلی جناح چپ گلاتاسارای یک خواننده با نام مستعار از آب درآمد: او برای پسران دوقلوی خود ترانه سرود و کلیپ ساخت"
-    }
-   ],
-   "images": [
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/galatasarayleaojpg-8BeVNKaIwE_YND8GQqG2UQ.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/galatasarayleaojpg-8BeVNKaIwE_YND8GQqG2UQ.jpg?w=1270&h=675&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/leao-ikizjpg-vrWfbifL2kS3jqKmy_Auvg.jpg",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/esekjpg-RfVsElL770WPmu5NceItgQ.jpg?w=288&h=162&mode=crop&scale=both",
-    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kimmilyonerolmakister500binjpg-m7zeakRXXU_xz3rlca2Q1g.jpg?w=288&h=162&mode=crop&scale=both"
-   ],
-   "mediaDone": true,
-   "titleFa": "رافائيل لياو، بازیکن گлатаاسارای، برای پسران دوقلوی خود ترانه و کلیپ ساخت",
-   "summaryFa": "رافائيل لياو، ستاره پرتغالی گلاتاسارای، ترانه‌ای رپ برای پسران دوقلوی خود که زودرس به دنیا آمده بودند ساخت و در کلیپ آن از فرزندانش استفاده کرد.",
-   "telegramTitleFa": "اقدام غیرمنتظره رافائيل لياو بازیکن گلاتاسارای با انتشار ترانه و کلیپ برای پسران دوقلویش",
-   "telegramSummaryFa": "رافائيل لياو، بازیکن تیم گلاتاسارای، برای پسران دوقلوی خود که نارس به دنیا آمده و ماه‌ها در بیمارستان بستری بودند، یک ترانه رپ آماده کرد و در کلیپ آن نیز به کودکانش پرداخت.",
-   "bodyFa": [
-    "رافائيل لياو، بازیکن پرتغالی تیم گلاتاسارای، در اتفاقی تازه به جای زمین مسابقه با فعالیتی در زمینه موسیقی مورد توجه قرار گرفت.",
-    "این بازیکن برای پسران دوقلوی خود که به صورت زودرس متولد شده و ماه‌ها در بیمارستان تحت مراقبت بودند، یک ترانه رپ ویژه تهیه کرد.",
-    "او علاوه بر سرودن این قطعه موسیقایی که بازتابی از ابعاد زندگی‌اش محسوب می‌شود، در ویدیوی کلیپ آن نیز از فرزندان دوقلوی خود بهره برده است."
    ],
    "ai": true,
    "aiTries": 1
@@ -41105,56 +41104,6 @@
      "جزئیات رویدادهای این قسمت از جمله تله سونای برای مصطفی و ناراحتی ایلکیم و خیال از توجه سرحد به کادر تنها توسط منبع دوم گزارش شده است."
     ]
    },
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "4803752469cc",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/uzak-sehirin-atesi-ersin-arici-esine-askini-haykirdi-seninle-her-seye-varim-ben-7705054",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Uzak Şehir'in Ateş'i Ersin Arıcı eşine aşkını haykırdı: Seninle her şeye varım ben!",
-   "snippet": "Uzak Şehir dizisinde Ateş karakterini canlandıran Ersin Arıcı, eşi Beril Pozam'ın doğum gününü romantik bir mesajla kutladı.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b0161b8545758672f578d39.jpg",
-   "video": null,
-   "published": "2026-11-21T09:27:04.000Z",
-   "scope": "linked",
-   "kind": "media",
-   "entities": {
-    "series": [
-     "uzak-sehir"
-    ],
-    "people": [],
-    "networks": [
-     "kanal-d"
-    ]
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/uzak-sehirin-atesi-ersin-arici-esine-askini-haykirdi-seninle-her-seye-varim-ben-7705054",
-     "title": "Uzak Şehir'in Ateş'i Ersin Arıcı eşine aşkını haykırdı: Seninle her şeye varım ben!",
-     "snippet": "Uzak Şehir dizisinde Ateş karakterini canlandıran Ersin Arıcı, eşi Beril Pozam'ın doğum gününü romantik bir mesajla kutladı.",
-     "published": "2026-11-21T09:27:04.000Z",
-     "titleFa": "ابراز عشق ارسین آریجی بازیگر نقش آتش در شهر دور به همسرش: با تو برای همه چیز حاضرم!"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b0161b8545758672f578d39.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b0161b8545758672f578d39.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "تبریک عاشقانه ارسین آریجی بازیگر سریال شهر دور به همسرش بریل پوزام",
-   "summaryFa": "ارسین آریجی، بازیگر نقش آتش در سریال «شهر دور»، تولد همسرش بریل پوزام را با پیامی رمانتیک تبریک گفت.",
-   "bodyFa": [
-    "ارسین آریجی که در سریال «شهر دور» ایفاگر نقش «آتش» است، سالروز تولد همسرش بریل پوزام را با انتشار یک پیام عاشقانه تبریک گفت. او در این پیام ابراز داشت که همراه با همسرش برای مواجهه با هر چیزی آماده است."
-   ],
    "ai": true,
    "aiTries": 1
   }
