@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:55:25.461Z",
+ "updated": "2026-12-27T01:34:49.637Z",
  "items": [
   {
    "id": "6c7c8bbd8379",
@@ -185,6 +185,48 @@
      "published": "2026-12-26T16:59:24.000Z"
     }
    ]
+  },
+  {
+   "id": "68683e1b862d",
+   "url": "https://www.milliyet.com.tr/magazin/galeri/masterchef-sampiyonu-esra-tokelli-babaanne-oldu-ikiz-torunlarini-ilk-kez-paylasti-7827425",
+   "source": "milliyet-magazin",
+   "sourceName": "Milliyet",
+   "lang": "tr",
+   "title": "MasterChef şampiyonu Esra Tokelli babaanne oldu! İkiz torunlarını ilk kez paylaştı",
+   "snippet": "MasterChef Türkiye All Star şampiyonu Esra Tokelli, ikiz torunlarına kavuşmanın sevincini yaşıyor. İlk kez babaanne olan Tokelli, minik kız torunları Alya ve Parla'nın doğum sonrası ilk karelerini duygusal sözlerle paylaştı.",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b2fe2f82a0822c73984a2dc.jpg",
+   "video": null,
+   "published": "2026-12-26T15:53:36.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "masterchef-turkiye"
+    ],
+    "people": [],
+    "networks": [
+     "tv8"
+    ]
+   },
+   "sources": [
+    {
+     "source": "milliyet-magazin",
+     "name": "Milliyet",
+     "url": "https://www.milliyet.com.tr/magazin/galeri/masterchef-sampiyonu-esra-tokelli-babaanne-oldu-ikiz-torunlarini-ilk-kez-paylasti-7827425",
+     "title": "MasterChef şampiyonu Esra Tokelli babaanne oldu! İkiz torunlarını ilk kez paylaştı",
+     "snippet": "MasterChef Türkiye All Star şampiyonu Esra Tokelli, ikiz torunlarına kavuşmanın sevincini yaşıyor. İlk kez babaanne olan Tokelli, minik kız torunları Alya ve Parla'nın doğum sonrası ilk karelerini duygusal sözlerle paylaştı.",
+     "published": "2026-12-26T15:53:36.000Z"
+    }
+   ],
+   "images": [
+    "https://image.milimaj.com/i/milliyet/75/460x340/6b2fe2f82a0822c73984a2dc.jpg",
+    "https://image.milimaj.com/i/milliyet/75/0x0/6b2fe2f82a0822c73984a2dc.jpg",
+    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
+    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
+    "https://static.milliyet.com.tr/images/common/_youtube.svg",
+    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
+   ],
+   "mediaDone": true
   },
   {
    "id": "d629dde40f6e",
@@ -40918,53 +40960,6 @@
    "bodyFa": [
     "مerve اردوغان کاریم بازیگری که یک دهه پیش با ایفای نقش گلزار در سریال «عشق و ماوی» از شبکه ATV توجه مخاطبان را به خود جلب کرده بود، این روزها در عرصه تئاتر فعالیت دارد.",
     "این بازیگر در نمایشی روان‌شناختی و هیجانی به نام «تهدید خطرناک» که توسط تئاتر دولتی استانبول به روی صحنه می‌رود، به نقش‌آفرینی پرداخته است. متن این اثر توسط نورمن جیمز کریسپ نوشته شده است."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "62f1f1e4b879",
-   "url": "https://www.milliyet.com.tr/magazin/galeri/instagram-detayi-ele-verdi-demet-ozdemirin-hangi-ulkede-oldugu-ortaya-cikti-7705207",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Instagram detayı ele verdi! Demet Özdemir'in hangi ülkede olduğu ortaya çıktı",
-   "snippet": "Dizilerin aranılan yüzlerinden Demet Özdemir, paylaşımlarıyla adından söz ettirmeye devam ediyor. Sık sık seyahat eden ünlü oyuncunun yeni pozları sonrası hangi ülkede olduğu öğrenildi.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b01bd89545758672f578e77.jpg",
-   "video": null,
-   "published": "2026-11-21T15:50:34.000Z",
-   "scope": "dizi",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/galeri/instagram-detayi-ele-verdi-demet-ozdemirin-hangi-ulkede-oldugu-ortaya-cikti-7705207",
-     "title": "Instagram detayı ele verdi! Demet Özdemir'in hangi ülkede olduğu ortaya çıktı",
-     "snippet": "Dizilerin aranılan yüzlerinden Demet Özdemir, paylaşımlarıyla adından söz ettirmeye devam ediyor. Sık sık seyahat eden ünlü oyuncunun yeni pozları sonrası hangi ülkede olduğu öğrenildi.",
-     "published": "2026-11-21T15:50:34.000Z",
-     "titleFa": "جزئیات اینستاگرام فاش کرد! مشخص شد دمت اوزدمیر در کدام کشور است"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b01bd89545758672f578e77.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b01bd89545758672f578e77.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "مشخص شدن محل سفر دمت اوزدمیر از روی تصاویر اینستاگرام",
-   "summaryFa": "دمت اوزدمیر، بازیگر مطرح ترکیه‌ای، با انتشار عکس‌های جدید در اینستاگرام خبرساز شد. جزئیات این تصاویر مشخص کرده است که او در کدام کشور حضور دارد.",
-   "bodyFa": [
-    "دمت اوزدمیر، یکی از چهره‌های شناخته‌شده سریال‌های ترکیه‌ای، با به اشتراک گذاشتن تصاویر جدیدی در صفحه اینستاگرام خود دوباره توجه‌ها را به سمت خود جلب کرده است.",
-    "این بازیگر که به انجام سفرهای متعدد معروف است، با انتشار این عکس‌های تازه باعث شد تا جزئیات پست‌هایش کشور محل حضور او را فاش کند."
    ],
    "ai": true,
    "aiTries": 1
