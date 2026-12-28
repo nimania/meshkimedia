@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-27T20:47:12.475Z",
+ "updated": "2026-12-28T01:13:44.097Z",
  "items": [
+  {
+   "id": "f307c1176a6b",
+   "url": "https://www.hurriyet.com.tr/kelebek/televizyon/daha-17nin-31-bolumunde-neler-oldu-43429077",
+   "source": "hurriyet-kelebek",
+   "sourceName": "Hürriyet",
+   "lang": "tr",
+   "title": "Daha 17'nin 31. bölümünde neler oldu? 'Beni bırakma abi!'",
+   "snippet": "Beş yaşında kaybettiği ailesinden geride kalan tek kişi olan kardeşini aramak için Bodrum’a gelen on yedi yaşındaki Aras'ın Akkayalarla yolunun kesişmesiyle zorlu bir mücadeleye dönüşen hayatını konu alan 'Daha 17' 31. bölümü ile ekranlardaydı...",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3183e3640bbb504c810cd9.jpg",
+   "video": null,
+   "published": "2026-12-27T21:42:58.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "abi",
+     "daha-17"
+    ],
+    "people": [],
+    "networks": [
+     "atv",
+     "kanal-d"
+    ]
+   },
+   "sources": [
+    {
+     "source": "hurriyet-kelebek",
+     "name": "Hürriyet",
+     "url": "https://www.hurriyet.com.tr/kelebek/televizyon/daha-17nin-31-bolumunde-neler-oldu-43429077",
+     "title": "Daha 17'nin 31. bölümünde neler oldu? 'Beni bırakma abi!'",
+     "snippet": "Beş yaşında kaybettiği ailesinden geride kalan tek kişi olan kardeşini aramak için Bodrum’a gelen on yedi yaşındaki Aras'ın Akkayalarla yolunun kesişmesiyle zorlu bir mücadeleye dönüşen hayatını konu alan 'Daha 17' 31. bölümü ile ekranlardaydı...",
+     "published": "2026-12-27T21:42:58.000Z"
+    }
+   ],
+   "images": [
+    "https://image.hurimg.com/i/hurriyet/90/620x350/6b3183e3640bbb504c810cd9.jpg",
+    "https://image.hurimg.com/i/hurriyet/90/0x0/6b3183e3640bbb504c810cd9.jpg",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-next-social-v1.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-linkedin.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-youtube.svg?v=azure-3878",
+    "https://static.hurriyet.com.tr/static/images/redesign/ic-app-store.png?v=azure-3878"
+   ],
+   "mediaDone": true
+  },
   {
    "id": "c777f37ff8f5",
    "url": "https://www.sozcu.com.tr/atilla-tas-kiziyla-son-konusmasini-anlatti-p394144",
@@ -40263,53 +40307,6 @@
    "summaryFa": "کنان ایمیرزالی‌اوغلو و همسرش سینم کوبال پس از گذراندن تعطیلات میان‌دوره به همراه فرزندانشان در آنتالیا، به استانبول بازگشتند.",
    "bodyFa": [
     "بر اساس گزارش‌های منتشرشده، سینم کوبال و کنان ایمیرزالی‌اوغلو تعطیلات میان‌دوره را فرصتی برای سفر خانوادگی دانستند و این مدت را همراه با فرزندانشان در آنتالیا سپری کردند. این زوج پس از پایان این تعطیلات مجدداً به استانبول بازگشته‌اند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "7f0f0a1fffe1",
-   "url": "https://www.milliyet.com.tr/magazin/uc-yillik-ask-bitti-7705858",
-   "source": "milliyet-magazin",
-   "sourceName": "Milliyet",
-   "lang": "tr",
-   "title": "Üç yıllık aşk bitti",
-   "snippet": "Çift, ayrılığın ardından sosyal medyada da birbirlerini takipten çıktı. Dizi setindeki arkadaşlıkları aşka dönüşen ikili, üç yıllık ilişkilerini noktalamış oldu. Koçak, geçtiğimiz haftalarda “İlişkim de işim de iyi gidiyor. Hayatımın şükür dönemindeyim” demişti.",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b03688e1c3369444cf1da86.jpg",
-   "video": null,
-   "published": "2026-11-23T04:02:12.000Z",
-   "scope": "dizi",
-   "kind": "media",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": []
-   },
-   "sources": [
-    {
-     "source": "milliyet-magazin",
-     "name": "Milliyet",
-     "url": "https://www.milliyet.com.tr/magazin/uc-yillik-ask-bitti-7705858",
-     "title": "Üç yıllık aşk bitti",
-     "snippet": "Çift, ayrılığın ardından sosyal medyada da birbirlerini takipten çıktı. Dizi setindeki arkadaşlıkları aşka dönüşen ikili, üç yıllık ilişkilerini noktalamış oldu. Koçak, geçtiğimiz haftalarda “İlişkim de işim de iyi gidiyor. Hayatımın şükür dönemindeyim” demişti.",
-     "published": "2026-11-23T04:02:12.000Z",
-     "titleFa": "عشق سه ساله به پایان رسید"
-    }
-   ],
-   "images": [
-    "https://image.milimaj.com/i/milliyet/75/460x340/6b03688e1c3369444cf1da86.jpg",
-    "https://image.milimaj.com/i/milliyet/75/0x0/6b03688e1c3369444cf1da86.jpg",
-    "https://static.milliyet.com.tr/images/common/milliyet75-torch.svg?v=5",
-    "https://static.milliyet.com.tr/images/common/_next-white-1.svg",
-    "https://static.milliyet.com.tr/images/common/_youtube.svg",
-    "https://static.milliyet.com.tr/images/common/_tiktok.svg"
-   ],
-   "mediaDone": true,
-   "titleFa": "پایان رابطه سه ساله ایلول تومبار و انس کوچاک",
-   "summaryFa": "ایلول تومبار و انس کوچاک پس از سه سال رابطه از یکدیگر جدا شدند و همدیگر را در شبکه‌های اجتماعی آنفالو کردند.",
-   "bodyFa": [
-    "ایلول تومبار و انس کوچاک که پیش‌تر گفتگوهایی درباره احتمال ازدواج آن‌ها مطرح شده بود، به رابطه عاشقانه خود پایان دادند. آشنایی و دوستی این دو بازیگر در صحنه فیلم‌برداری سریال آغاز شده و به عشقی تبدیل گشته بود که سه سال به طول انجامید.",
-    "این دو پس از جدایی، یکدیگر را در شبکه‌های اجتماعی نیز آنفالو کردند. این جدایی در حالی رخ می‌دهد که انس کوچاک در هفته‌های گذشته اعلام کرده بود هم رابطه‌اش و هم شرایط کاری‌اش به خوبی پیش می‌رود و در دوره‌ای از زندگی خود به سر می‌برد که شکرگزار آن است."
    ],
    "ai": true,
    "aiTries": 1
