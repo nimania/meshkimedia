@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:08:19.486Z",
+  "updatedAt": "2026-12-30T14:54:46.407Z",
   "metric": "Rating %",
   "windowDays": 120,
   "source": {
@@ -27,6 +27,233 @@
     }
   },
   "days": [
+    {
+      "date": "29.12.2026",
+      "weekday": "",
+      "hasNumbers": {
+        "total": true,
+        "ab": true,
+        "abc1": true
+      },
+      "categories": {
+        "total": [
+          {
+            "rank": 1,
+            "program": "SUSUZ YAZ",
+            "network": "KANAL D",
+            "rating": 13.36,
+            "share": 33.86
+          },
+          {
+            "rank": 2,
+            "program": "SUSUZ YAZ (OZET)",
+            "network": "KANAL D",
+            "rating": 7.41,
+            "share": 19.39
+          },
+          {
+            "rank": 3,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 6.34,
+            "share": 39.76
+          },
+          {
+            "rank": 4,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 5.86,
+            "share": 23.08
+          },
+          {
+            "rank": 5,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.53,
+            "share": 13.6
+          },
+          {
+            "rank": 6,
+            "program": "ANNE YARISI",
+            "network": "NOW",
+            "rating": 4.48,
+            "share": 11.17
+          },
+          {
+            "rank": 7,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 4.41,
+            "share": 13.28
+          },
+          {
+            "rank": 8,
+            "program": "MEHMED FETIHLER SULTANI",
+            "network": "TRT 1",
+            "rating": 4.29,
+            "share": 10.55
+          },
+          {
+            "rank": 9,
+            "program": "ATV GUN ORTASI",
+            "network": "ATV",
+            "rating": 3.17,
+            "share": 19.21
+          },
+          {
+            "rank": 10,
+            "program": "ANNE YARISI (OZET)",
+            "network": "NOW",
+            "rating": 2.91,
+            "share": 7.59
+          }
+        ],
+        "ab": [
+          {
+            "rank": 1,
+            "program": "SUSUZ YAZ",
+            "network": "KANAL D",
+            "rating": 8.93,
+            "share": 25.61
+          },
+          {
+            "rank": 2,
+            "program": "SUSUZ YAZ (OZET)",
+            "network": "KANAL D",
+            "rating": 4.79,
+            "share": 15.07
+          },
+          {
+            "rank": 3,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 4.66,
+            "share": 39.03
+          },
+          {
+            "rank": 4,
+            "program": "MEHMED FETIHLER SULTANI",
+            "network": "TRT 1",
+            "rating": 4.27,
+            "share": 11.86
+          },
+          {
+            "rank": 5,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 3.83,
+            "share": 14.61
+          },
+          {
+            "rank": 6,
+            "program": "TUZLU KAHVE",
+            "network": "STAR TV",
+            "rating": 3.83,
+            "share": 10.86
+          },
+          {
+            "rank": 7,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 3.04,
+            "share": 9.07
+          },
+          {
+            "rank": 8,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 2.7,
+            "share": 14.6
+          },
+          {
+            "rank": 9,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 2.56,
+            "share": 9.8
+          },
+          {
+            "rank": 10,
+            "program": "ANNE YARISI",
+            "network": "NOW",
+            "rating": 2.5,
+            "share": 7.06
+          }
+        ],
+        "abc1": [
+          {
+            "rank": 1,
+            "program": "SUSUZ YAZ",
+            "network": "KANAL D",
+            "rating": 10.91,
+            "share": 28.21
+          },
+          {
+            "rank": 2,
+            "program": "MUGE ANLI ILE TATLI SERT",
+            "network": "ATV",
+            "rating": 6.44,
+            "share": 42.6
+          },
+          {
+            "rank": 3,
+            "program": "SUSUZ YAZ (OZET)",
+            "network": "KANAL D",
+            "rating": 6.2,
+            "share": 17.28
+          },
+          {
+            "rank": 4,
+            "program": "MEHMED FETIHLER SULTANI",
+            "network": "TRT 1",
+            "rating": 4.99,
+            "share": 12.55
+          },
+          {
+            "rank": 5,
+            "program": "OZAN GUNDOGDU ILE NOW ANA HABER",
+            "network": "NOW",
+            "rating": 4.72,
+            "share": 15.55
+          },
+          {
+            "rank": 6,
+            "program": "ESRA EROL'DA",
+            "network": "ATV",
+            "rating": 4.1,
+            "share": 19.69
+          },
+          {
+            "rank": 7,
+            "program": "ANNE YARISI",
+            "network": "NOW",
+            "rating": 3.69,
+            "share": 9.41
+          },
+          {
+            "rank": 8,
+            "program": "TUZLU KAHVE",
+            "network": "STAR TV",
+            "rating": 3.52,
+            "share": 8.99
+          },
+          {
+            "rank": 9,
+            "program": "ATV ANA HABER",
+            "network": "ATV",
+            "rating": 3.35,
+            "share": 11.07
+          },
+          {
+            "rank": 10,
+            "program": "MASTERCHEF TURKIYE",
+            "network": "TV8",
+            "rating": 2.95,
+            "share": 7.92
+          }
+        ]
+      }
+    },
     {
       "date": "28.12.2026",
       "weekday": "",
@@ -27036,233 +27263,6 @@
             "network": "ATV",
             "rating": 1.52,
             "share": 6.36
-          }
-        ]
-      }
-    },
-    {
-      "date": "31.08.2026",
-      "weekday": "",
-      "hasNumbers": {
-        "total": true,
-        "ab": true,
-        "abc1": true
-      },
-      "categories": {
-        "total": [
-          {
-            "rank": 1,
-            "program": "ALTI USTU ISTANBUL",
-            "network": "ATV",
-            "rating": 7.69,
-            "share": 28.26
-          },
-          {
-            "rank": 2,
-            "program": "ALTI USTU ISTANBUL (OZET)",
-            "network": "ATV",
-            "rating": 4.03,
-            "share": 15.89
-          },
-          {
-            "rank": 3,
-            "program": "MASTERCHEF TURKIYE",
-            "network": "TV8",
-            "rating": 3,
-            "share": 11.64
-          },
-          {
-            "rank": 4,
-            "program": "MUGE ANLI ILE TATLI SERT",
-            "network": "ATV",
-            "rating": 2.9,
-            "share": 24.75
-          },
-          {
-            "rank": 5,
-            "program": "ESRA EROL'DA",
-            "network": "ATV",
-            "rating": 2.32,
-            "share": 16.2
-          },
-          {
-            "rank": 6,
-            "program": "ATV ANA HABER",
-            "network": "ATV",
-            "rating": 1.98,
-            "share": 10.3
-          },
-          {
-            "rank": 7,
-            "program": "NOW ANA HABER",
-            "network": "NOW",
-            "rating": 1.72,
-            "share": 8.9
-          },
-          {
-            "rank": 8,
-            "program": "ATV GUN ORTASI",
-            "network": "ATV",
-            "rating": 1.7,
-            "share": 13.48
-          },
-          {
-            "rank": 9,
-            "program": "GELINIM MUTFAKTA",
-            "network": "KANAL D",
-            "rating": 1.46,
-            "share": 11.58
-          },
-          {
-            "rank": 10,
-            "program": "HABABAM SINIFI TATILDE (T.S)",
-            "network": "STAR TV",
-            "rating": 1.44,
-            "share": 5.44
-          }
-        ],
-        "ab": [
-          {
-            "rank": 1,
-            "program": "ALTI USTU ISTANBUL",
-            "network": "ATV",
-            "rating": 4.28,
-            "share": 17.57
-          },
-          {
-            "rank": 2,
-            "program": "MASTERCHEF TURKIYE",
-            "network": "TV8",
-            "rating": 3.47,
-            "share": 15.06
-          },
-          {
-            "rank": 3,
-            "program": "ALTI USTU ISTANBUL (OZET)",
-            "network": "ATV",
-            "rating": 2.07,
-            "share": 9.13
-          },
-          {
-            "rank": 4,
-            "program": "MUGE ANLI ILE TATLI SERT",
-            "network": "ATV",
-            "rating": 1.86,
-            "share": 20.57
-          },
-          {
-            "rank": 5,
-            "program": "NOW ANA HABER",
-            "network": "NOW",
-            "rating": 1.53,
-            "share": 8.93
-          },
-          {
-            "rank": 6,
-            "program": "ATV ANA HABER",
-            "network": "ATV",
-            "rating": 1.43,
-            "share": 8.47
-          },
-          {
-            "rank": 7,
-            "program": "HABABAM SINIFI TATILDE (T.S)",
-            "network": "STAR TV",
-            "rating": 1.36,
-            "share": 5.68
-          },
-          {
-            "rank": 8,
-            "program": "ESRA EROL'DA",
-            "network": "ATV",
-            "rating": 1.35,
-            "share": 11.66
-          },
-          {
-            "rank": 9,
-            "program": "MASTERCHEF TURKIYE OZET",
-            "network": "TV8",
-            "rating": 1.12,
-            "share": 5.55
-          },
-          {
-            "rank": 10,
-            "program": "KANAL D ANA HABER",
-            "network": "KANAL D",
-            "rating": 1.11,
-            "share": 6.4
-          }
-        ],
-        "abc1": [
-          {
-            "rank": 1,
-            "program": "ALTI USTU ISTANBUL",
-            "network": "ATV",
-            "rating": 6.61,
-            "share": 24.75
-          },
-          {
-            "rank": 2,
-            "program": "ALTI USTU ISTANBUL (OZET)",
-            "network": "ATV",
-            "rating": 3.68,
-            "share": 15.33
-          },
-          {
-            "rank": 3,
-            "program": "MASTERCHEF TURKIYE",
-            "network": "TV8",
-            "rating": 3.34,
-            "share": 13.16
-          },
-          {
-            "rank": 4,
-            "program": "MUGE ANLI ILE TATLI SERT",
-            "network": "ATV",
-            "rating": 2.61,
-            "share": 25.42
-          },
-          {
-            "rank": 5,
-            "program": "NOW ANA HABER",
-            "network": "NOW",
-            "rating": 1.94,
-            "share": 10.56
-          },
-          {
-            "rank": 6,
-            "program": "ATV ANA HABER",
-            "network": "ATV",
-            "rating": 1.88,
-            "share": 10.27
-          },
-          {
-            "rank": 7,
-            "program": "ESRA EROL'DA",
-            "network": "ATV",
-            "rating": 1.87,
-            "share": 15.09
-          },
-          {
-            "rank": 8,
-            "program": "ATV GUN ORTASI",
-            "network": "ATV",
-            "rating": 1.38,
-            "share": 12.81
-          },
-          {
-            "rank": 9,
-            "program": "MASTERCHEF TURKIYE OZET",
-            "network": "TV8",
-            "rating": 1.3,
-            "share": 6.06
-          },
-          {
-            "rank": 10,
-            "program": "HABABAM SINIFI TATILDE (T.S)",
-            "network": "STAR TV",
-            "rating": 1.26,
-            "share": 4.98
           }
         ]
       }
