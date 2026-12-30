@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-30T14:54:47.723Z",
+ "updated": "2026-12-30T16:12:32.478Z",
  "items": [
+  {
+   "id": "64d3f4b33bb2",
+   "url": "https://www.sozcu.com.tr/sevdan-bir-ates-izleyicilerine-kotu-haber-yeni-bolum-son-anda-iptal-edildi-p394992",
+   "source": "sozcu-magazin",
+   "sourceName": "Sözcü",
+   "lang": "tr",
+   "title": "Sevdan Bir Ateş izleyicilerine kötü haber: Yeni bölüm son anda iptal edildi",
+   "snippet": "Show TV'nin çarşamba akşamları izleyiciyle buluşan dizisi Sevdan Bir Ateş'in 17'nci bölümü, yayınlanmasına saatler kala ...",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdanjpg-OXvUpUxg70afub3gbKG4HQ.jpg",
+   "video": null,
+   "published": "2026-12-30T14:58:48.000Z",
+   "scope": "linked",
+   "kind": "media",
+   "entities": {
+    "series": [
+     "sevdan-bir-ates"
+    ],
+    "people": [],
+    "networks": [
+     "show-tv"
+    ]
+   },
+   "sources": [
+    {
+     "source": "sozcu-magazin",
+     "name": "Sözcü",
+     "url": "https://www.sozcu.com.tr/sevdan-bir-ates-izleyicilerine-kotu-haber-yeni-bolum-son-anda-iptal-edildi-p394992",
+     "title": "Sevdan Bir Ateş izleyicilerine kötü haber: Yeni bölüm son anda iptal edildi",
+     "snippet": "Show TV'nin çarşamba akşamları izleyiciyle buluşan dizisi Sevdan Bir Ateş'in 17'nci bölümü, yayınlanmasına saatler kala ...",
+     "published": "2026-12-30T14:58:48.000Z"
+    }
+   ],
+   "images": [
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdanjpg-OXvUpUxg70afub3gbKG4HQ.jpg",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/sevdanjpg-OXvUpUxg70afub3gbKG4HQ.jpg?w=1270&h=675&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/ss1png-k4S6AR4tx0OgCc2oc_AVhA.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/6/haberarasi-1png-nvs6CnK090eVi_Ty3JOH-g.png",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/bina-7jpg-sQyDfD4sTkG5ARbJcc6v6g.jpg?w=288&h=162&mode=crop&scale=both",
+    "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/eytjpg-lyEQz-z-_EWP81h4QoSj6g.jpg?w=288&h=162&mode=crop&scale=both"
+   ],
+   "mediaDone": true
+  },
   {
    "id": "02d9098fcbaf",
    "url": "https://www.milliyet.com.tr/magazin/galeri/neymar-besinci-kez-baba-oldu-iste-minik-kizi-7835025",
@@ -39023,54 +39065,6 @@
    "bodyFa": [
     "در قسمت ۲۵ نوامبر مسابقه آشپزی مسترشف ترکیه، رقابت فشرده‌ای میان شرکت‌کنندگان برای به دست آوردن مصونیت شکل گرفت.",
     "بر اساس اطلاعات منتشرشده، دراستانه پایان این قسمت، تیم برنده و همچنین نامزد مشخص‌شده برای حذف از مسابقه مشخص گشتند."
-   ],
-   "ai": true,
-   "aiTries": 1
-  },
-  {
-   "id": "3a136b12ce0f",
-   "url": "https://www.haberturk.com/magazin/menekse-den-yeni-tanitim-geldi-3930137",
-   "source": "haberturk-magazin",
-   "sourceName": "Habertürk",
-   "lang": "tr",
-   "title": "\"Menekşe bu adamla mı evleniyor?\"",
-   "snippet": "SHOW TV'nin yeni günlük dizisi Menekşe'nin ilk bölümünden yeni bir tanıtım daha izleyiciyle buluştu",
-   "image": "https://im.haberturk.com/l/2026/11/25/ver1795631050/3930137/jpg/1920x1080",
-   "video": null,
-   "published": "2026-11-25T18:27:02.000Z",
-   "scope": "dizi",
-   "kind": "official",
-   "entities": {
-    "series": [],
-    "people": [],
-    "networks": [
-     "show-tv"
-    ]
-   },
-   "sources": [
-    {
-     "source": "haberturk-magazin",
-     "name": "Habertürk",
-     "url": "https://www.haberturk.com/magazin/menekse-den-yeni-tanitim-geldi-3930137",
-     "title": "\"Menekşe bu adamla mı evleniyor?\"",
-     "snippet": "SHOW TV'nin yeni günlük dizisi Menekşe'nin ilk bölümünden yeni bir tanıtım daha izleyiciyle buluştu",
-     "published": "2026-11-25T18:27:02.000Z",
-     "titleFa": "«Menekşe bu adamla mı evleniyor?»"
-    }
-   ],
-   "videos": [
-    {
-     "provider": "youtube",
-     "id": "9odXXaTf84s"
-    }
-   ],
-   "mediaDone": true,
-   "titleFa": "انتشار معرفی‌نامه جدید از سریال روزانه «بنفشه» در شو تی‌وی",
-   "summaryFa": "سریال روزانه «بنفشه» از دوشنبه هر روز هفته روی آنتن شو تی‌وی می‌رود. در معرفی جدید این مجموعه، واکنش مرات به خبر ازدواج بنفشه و تلاش‌های رۆکسان به نمایش درآمده است.",
-   "bodyFa": [
-    "شبکه شو تی‌وی تازه‌ترین معرفی‌نامه از قسمت اول سریال روزانه «بنفشه» به تهیه‌کنندگی لیمون یاپیم را منتشر کرد. این سریال قرار است از روز دوشنبه، هر هفته در روزهای کاری روی آنتن برود.",
-    "در این ویدئوی تبلیغاتی، واکنش مرات به خبر ازدواج بنفشه تمام خانواده را تحت تاثیر قرار می‌دهد و بنفشه در آستانه ازدواج با مردی قرار می‌گیرد که تمایلی به آن ندارد. در همین حال، رۆکسان تلاش می‌کند تا هرطور شده از دو پسر خود محافظت کند.",
-    "این سریال که داستان عشق بزرگ بنفشه و مرات را روایت می‌کند، با بازی گۆز بوزکورت و باتوهان دمیر به عنوان بازیگران اصلی ساخته شده است و ترکیبی از بازیگران جوان و باتجربه را در کنار هم دارد."
    ],
    "ai": true,
    "aiTries": 1
