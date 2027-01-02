@@ -27,6 +27,27 @@
     ]);
     if (!response.ok) throw new Error(`Calendar HTTP ${response.status}`);
     const data = await response.json();
+    // An explicitly sourced, limited supplement never claims that the full
+    // Dizilah calendar was refreshed. Missing supplement is safe to ignore.
+    const supplement = await fetch(`${root}data/calendar-official.json?v=${Date.now()}`, { cache: "no-store" })
+      .then(r => r.ok ? r.json() : null).catch(() => null);
+    let supplementCount = 0;
+    if (supplement?.source?.url && Array.isArray(supplement.entries)) {
+      let origin;
+      try { origin = new URL(supplement.source.url); } catch {}
+      if (origin?.protocol === "https:" && origin.hostname === "www.atv.com.tr") {
+        for (const e of supplement.entries) {
+          if (!/^\d{4}-\d{2}-\d{2}$/.test(e.date) || !series[e.slug] ||
+              !Number.isInteger(e.season) || e.season < 1 ||
+              !Number.isInteger(e.episode) || e.episode < 1) continue;
+          const rows = data.days[e.date] ||= [];
+          if (rows.some(x => x.slug === e.slug && x.season === e.season && x.episode === e.episode)) continue;
+          rows.push({ slug: e.slug, season: e.season, episode: e.episode,
+            officialUrl: origin.href, scheduled: e.status === "scheduled" });
+          supplementCount++;
+        }
+      }
+    }
     const dates = Object.keys(data.days || {}).sort();
     if (!dates.length) throw new Error("Empty calendar");
     const today = localDay();
@@ -35,12 +56,17 @@
       (series[entry.slug] || data.shows[entry.slug] || {}).network)))].filter(Boolean);
     networkSelect.innerHTML = '<option value="">همهٔ شبکه‌ها</option>' +
       networkIds.map((id) => `<option value="${D.esc(id)}">${D.esc(networks[id]?.name || id)}</option>`).join("");
-    status.textContent = `${numeral.format(count)} پخش در ${numeral.format(dates.length)} روز · آخرین بررسی: ${D.isoToFa(data.source.checkedAt)}`;
+    status.textContent = `${numeral.format(count)} پخش در ${numeral.format(dates.length)} روز · آخرین بررسی دیزیلا: ${D.isoToFa(data.source.checkedAt)}`;
     const source = document.querySelector("#calendar-source");
     source.href = data.source.url;
     source.textContent = "قدرت‌گرفته از دیزیلا ↗";
-    note.hidden = today <= dates.at(-1);
-    if (!note.hidden) note.textContent = `آخرین تاریخ تأییدشده ${D.isoToFa(dates.at(-1))} است؛ پخش‌های بعدی هنوز ثبت نشده‌اند.`;
+    note.hidden = !supplementCount && today <= dates.at(-1);
+    if (!note.hidden && supplementCount) {
+      note.textContent = `تقویم عمومی دیزیلا به‌روز نیست. فقط ${numeral.format(supplementCount)} ردیف محدود از فهرست رسمی ATV، بررسی ${D.isoToFa(supplement.source.checkedAt)}، افزوده شده؛ این پوشش کامل همهٔ شبکه‌ها نیست. `;
+      const link = document.createElement("a");
+      link.href = supplement.source.url; link.target = "_blank"; link.rel = "noopener noreferrer";
+      link.textContent = "منبع رسمی ATV ↗"; note.append(link);
+    } else if (!note.hidden) note.textContent = `آخرین تاریخ تأییدشده ${D.isoToFa(dates.at(-1))} است؛ پخش‌های بعدی هنوز ثبت نشده‌اند.`;
     function render() {
       const term = fold(search.value.trim());
       const network = networkSelect.value;
@@ -64,15 +90,16 @@
             const net = networks[show.network];
             const known = series[entry.slug];
             const existing = known && D.allEpisodes(known).find((ep) => ep.date === date);
-            const href = known ? `${root}dizi/${known.slug}/bolum-${existing?.number || entry.episode}/` : data.source.url;
+            const href = entry.officialUrl || (known ? `${root}dizi/${known.slug}/bolum-${existing?.number || entry.episode}/` : data.source.url);
             const image = show.hero ? `<img src="${D.esc(show.hero)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
-            return `<a class="calendar-card" href="${D.esc(href)}"${known ? "" : ' target="_blank" rel="noopener noreferrer"'}>
+            return `<a class="calendar-card" href="${D.esc(href)}"${known && !entry.officialUrl ? "" : ' target="_blank" rel="noopener noreferrer"'}>
               <span class="calendar-poster">${image}<span class="calendar-poster-letter">${D.esc((show.titleFa || show.titleTr).slice(0, 1))}</span></span>
               <span class="calendar-card-body"><span class="calendar-card-network">${D.networkMark(networks, show.network)}</span>
                 <strong>${D.esc(show.titleFa || show.titleTr)}</strong>
                 ${show.titleFa ? `<span class="calendar-original" dir="ltr">${D.esc(show.titleTr)}</span>` : ""}
                 <span class="calendar-episode">فصل ${numeral.format(entry.season)} · قسمت ${numeral.format(existing?.number || entry.episode)}</span>
                 ${entry.premiere === "series" ? '<em class="calendar-premiere">شروع سریال</em>' : ""}
+                ${entry.officialUrl ? `<span class="calendar-external">${entry.scheduled ? "برنامهٔ اعلام‌شده" : "فهرست رسمی ATV"} ↗</span>` : ""}
                 ${known ? "" : '<span class="calendar-external">جزئیات در مرجع ↗</span>'}
               </span></a>`;
           }).join("")}</div></section>`).join("") : '<div class="notice">برای این جستجو برنامه‌ای پیدا نشد.</div>';
